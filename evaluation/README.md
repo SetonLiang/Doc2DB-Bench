@@ -344,9 +344,9 @@ Examples, checked against the scorer by `tests/test_readme.py`:
 
 ### Counting
 
-- **Expected cells:** every column present in a ground-truth row, including empty ones.
-- **Generated cells:** every column present in a predicted row.
-- **Correct cells:** cells that match under the rules above. A cell empty in the ground truth counts as correct only when the prediction has that column and leaves it empty. (The paper defines these totals over non-empty cells only; that change is #17.)
+- **Expected cells:** ground-truth cells that are non-empty, as in the paper.
+- **Generated cells:** predicted cells that are non-empty, including those in predicted rows paired with no ground-truth row.
+- **Correct cells:** cells that match under the rules above. A cell empty on both sides is not counted at all, so leaving an empty column out of a prediction costs nothing.
 - **Not scored:** primary keys of entity tables that the documents don't state (`meta.json` `if_primary_allowed`). `--evaluate-entity-pk` scores them where `meta.json` doesn't say.
 - **Precision, recall and F1:** precision = correct ÷ generated, recall = correct ÷ expected, F1 = their harmonic mean.
 

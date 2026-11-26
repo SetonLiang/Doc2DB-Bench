@@ -75,13 +75,12 @@ def test_dates_compared_at_ground_truth_precision(evaluator, expected, generated
     assert evaluator.compare_cell_values(expected, generated)["match"] is match
 
 
-@known("scorer: empty cells counted, contrary to the paper's non-empty definition")
 def test_null_cells_not_counted(evaluator):
     m = evaluator.calculate_cell_metrics(
         {"T": [{"id": 1, "x": "a"}]},
         {"T": [{"id": 1, "x": "a", "note": None}]},
     )
-    assert m["total_expected_cells"] == 2  # today: 3
+    assert m["total_expected_cells"] == 2  # was 3 (report 023)
 
 
 def test_whitespace_only_gt_value_counts_as_empty(evaluator):
