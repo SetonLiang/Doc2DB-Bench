@@ -6,10 +6,59 @@ values; one that relies on memory of the original data, or on the original docum
 wrong. Evaluating a model on the original and on each variant shows how sensitive it is to such
 changes.
 
-Each variant has the same layout as `dataset/`, so every evaluation script runs on it unchanged:
+Each variant has the same layout as `dataset/`, so every evaluation script runs on it unchanged.
 
-    python evaluation/llm_evaluate_cascade.py --dataset-dir dataset-variants/variant-1 \
-        --output-dir outputs/variant-1 ...
+## Running the variants
+
+Run a model on the original dataset and on each variant with the same settings, keeping each run's
+output in its own folder. From `evaluation/` (see [evaluation/README.md](../evaluation/README.md)
+for the scripts and their options):
+
+```bash
+MODEL=gpt-4o
+for DATA in dataset dataset-variants/variant-1 dataset-variants/variant-2 dataset-variants/variant-3; do
+    OUT=../outputs/llm-$(basename $DATA)
+    python llm_evaluate_cascade.py --eval-mode pipeline --model $MODEL \
+        --dataset-dir ../$DATA --output-dir $OUT
+    python test_dataset_evaluate.py --evaluate-only --model $MODEL \
+        --dataset-dir ../$DATA --output-dir $OUT
+done
+```
+
+Give the extraction and the scorer the same `--dataset-dir`: the scorer must compare against the
+variant's ground truth, not the original's. Any other method (`docetl_evaluate.py`,
+`langchain_evaluate.py`, `langextract_evaluate.py`, or your own system) works the same way: point
+it at a variant's folder, then score its outputs against that folder.
+
+Then average each run over the 42 cases and compare (`leaderboard.py` counts a missing or failed
+case as 0):
+
+```bash
+python - <<'PY'
+from pathlib import Path
+from leaderboard import case_scores, mean_scores
+
+model = "gpt-4o"
+for data in ["dataset", "dataset-variants/variant-1", "dataset-variants/variant-2", "dataset-variants/variant-3"]:
+    rows = case_scores(model, mode="only", eval_mode="pipeline",
+                       output_dir=Path("../outputs") / f"llm-{Path(data).name}", dataset_dir=Path("..") / data)
+    scores = mean_scores(rows)
+    print(f"{data:28} cell_f1={scores['cell_f1']:.3f}  entity_f1={scores['entity_f1']:.3f}  "
+          f"relation_f1={scores['relation_f1']:.3f}")
+PY
+```
+
+`mode="only"` is the cascade baseline's file naming; backend runs of `test_dataset_evaluate.py` use
+`single` or `multi`. Pass the `eval_mode` the run used (`pipeline`, `pipeline-oracle` or `oracle`).
+
+Model output varies from run to run, so run the original dataset at least twice. A variant's drop
+means something only if it is larger than the gap between two runs of the original.
+
+To see what a model did with the changed values, read the case's `mutations.json`: each kept
+mutation lists its cells as `table`, `row` (the 0-based position in that table's file),
+`primary_key`, `column`, `old` and `new`. Look those cells up in the model's extracted tables. A
+model that outputs `old` on a variant is answering from the original data, not from the documents
+it was given.
 
 ## What a variant changes
 
