@@ -130,7 +130,9 @@ Doc2DB-Bench/
 ├── app.py
 ├── assets/
 ├── dataset/
+├── dataset-variants/
 ├── llm/
+├── mutation/
 ├── data_construction/
 │   ├── README.md
 │   ├── README_ZH.md
@@ -170,6 +172,8 @@ See [`data_construction/README.md`](./data_construction/README.md) for the detai
 - produce fine-grained analysis notebooks
 
 See [`evaluation/README.md`](./evaluation/README.md) for baseline usage, metric definitions, output files, and notebook-based analysis.
+
+3. [`mutation/`](./mutation/): Makes the mutated variants in [`dataset-variants/`](./dataset-variants/): copies of `dataset/` in which some facts were changed in the documents and the ground truth together, to measure how sensitive a system is to such changes. Every evaluation script runs on a variant through `--dataset-dir`. See [`mutation/README.md`](./mutation/README.md) for how the mutations were written and validated.
 
 ## 🚀Getting Started
 

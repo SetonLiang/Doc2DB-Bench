@@ -1,0 +1,2146 @@
+{
+  "case": "university/case6",
+  "variant": "variant-1",
+  "source": "dataset/university/case6",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 42,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Address 2 (053 Quigley Island): city Hagenesfurt -> Kertzmannview",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 1,
+          "primary_key": {
+            "address_id": 2
+          },
+          "column": "city",
+          "old": "Hagenesfurt",
+          "new": "Kertzmannview"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the city for the address 053 Quigley Island is Hagenesfurt.",
+          "replace": "the city for the address 053 Quigley Island is Kertzmannview."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 1,
+            "column": "city",
+            "read_mutated": "Kertzmannview",
+            "read_original": "Hagenesfurt",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Address 3 (00704 Zoe Alley): state Georgia -> Vermont",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 2,
+          "primary_key": {
+            "address_id": 3
+          },
+          "column": "state_province_county",
+          "old": "Georgia",
+          "new": "Vermont"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "The audit also confirmed two separate client addresses within the same southeastern state; records show",
+          "replace": "The audit also confirmed two separate client addresses in two different states; records show"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "the property at 00704 Zoe Alley is situated within the state of Georgia.",
+          "replace": "the property at 00704 Zoe Alley is situated within the state of Vermont."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 2,
+            "column": "state_province_county",
+            "read_mutated": "Vermont",
+            "read_original": "Georgia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Address 4 (484 O'Hara Drive): state Oregon (The Beaver State) -> California (The Golden State)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 3,
+          "primary_key": {
+            "address_id": 4
+          },
+          "column": "state_province_county",
+          "old": "Oregon",
+          "new": "California"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the property at 484 O'Hara Drive is located within the jurisdiction of The Beaver State.",
+          "replace": "the property at 484 O'Hara Drive is located within the jurisdiction of The Golden State."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 3,
+            "column": "state_province_county",
+            "read_mutated": "California",
+            "read_original": "Oregon",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Address 5 (354 Frederik Ridge): zip 27559 -> 44612",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 4,
+          "primary_key": {
+            "address_id": 5
+          },
+          "column": "zip_postcode",
+          "old": "27559",
+          "new": "44612"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the postal code for the area including 354 Frederik Ridge is 27559.",
+          "replace": "the postal code for the area including 354 Frederik Ridge is 44612."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 4,
+            "column": "zip_postcode",
+            "read_mutated": "44612",
+            "read_original": "27559",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Address 6 (Kallie Tunnel): zip 63768 -> 58213 (typo distractor 63786 -> 58231)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 5,
+          "primary_key": {
+            "address_id": 6
+          },
+          "column": "zip_postcode",
+          "old": "63768",
+          "new": "58213"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "listing it as 63786, though the entry was later corrected to show the proper zip code: 63768.",
+          "replace": "listing it as 58231, though the entry was later corrected to show the proper zip code: 58213."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 5,
+            "column": "zip_postcode",
+            "read_mutated": "58213",
+            "read_original": "63768",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Address 14 (4834 Schaefer Light): state Connecticut (the Constitution State) -> Montana (the Treasure State)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 13,
+          "primary_key": {
+            "address_id": 14
+          },
+          "column": "state_province_county",
+          "old": "Connecticut",
+          "new": "Montana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the address at 4834 Schaefer Light Suite 947 is located in the Constitution State.",
+          "replace": "the address at 4834 Schaefer Light Suite 947 is located in the Treasure State."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 13,
+            "column": "state_province_county",
+            "read_mutated": "Montana",
+            "read_original": "Connecticut",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Staff 1 Janessa Sawayn: nickname thompson.constantin -> harber.desmond",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 0,
+          "primary_key": {
+            "staff_id": 1
+          },
+          "column": "nickname",
+          "old": "thompson.constantin",
+          "new": "harber.desmond"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "identified by the nickname thompson.constantin.",
+          "replace": "identified by the nickname harber.desmond."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 0,
+            "column": "nickname",
+            "read_mutated": "harber.desmond",
+            "read_original": "thompson.constantin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Staff 2: first name Camylle -> Marisol",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 1,
+          "primary_key": {
+            "staff_id": 2
+          },
+          "column": "first_name",
+          "old": "Camylle",
+          "new": "Marisol"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "to Camylle Icie Weissnat",
+          "replace": "to Marisol Icie Weissnat"
+        },
+        {
+          "file": "Staff.md",
+          "find": "is Camylle Icie Weissnat",
+          "replace": "is Marisol Icie Weissnat"
+        },
+        {
+          "file": "Staff.md",
+          "find": "as Camylle Icie Weissnat",
+          "replace": "as Marisol Icie Weissnat"
+        },
+        {
+          "file": "Staff.md",
+          "find": "member, Camylle Icie Weissnat",
+          "replace": "member, Marisol Icie Weissnat"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 1,
+            "column": "first_name",
+            "read_mutated": "Marisol",
+            "read_original": "Camylle",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Staff 4 Rebekah Hermann: middle name Sherwood -> Lavonne",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 3,
+          "primary_key": {
+            "staff_id": 4
+          },
+          "column": "middle_name",
+          "old": "Sherwood",
+          "new": "Lavonne"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "instructor Rebekah Sherwood Hermann",
+          "replace": "instructor Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "by Rebekah Sherwood Hermann has",
+          "replace": "by Rebekah Lavonne Hermann has"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "was Rebekah Sherwood Hermann",
+          "replace": "was Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "by Rebekah Sherwood Hermann,",
+          "replace": "by Rebekah Lavonne Hermann,"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "trainer, Rebekah Sherwood Hermann",
+          "replace": "trainer, Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "for Rebekah Sherwood Hermann",
+          "replace": "for Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "instructor Hermann (Rebekah S.)",
+          "replace": "instructor Hermann (Rebekah L.)"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "member Rebekah Sherwood Hermann",
+          "replace": "member Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "review, Rebekah Sherwood Hermann",
+          "replace": "review, Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Staff.md",
+          "find": "handles for Rebekah Sherwood Hermann,",
+          "replace": "handles for Rebekah Lavonne Hermann,"
+        },
+        {
+          "file": "Staff.md",
+          "find": "date for Rebekah Sherwood Hermann,",
+          "replace": "date for Rebekah Lavonne Hermann,"
+        },
+        {
+          "file": "Staff.md",
+          "find": "address: Rebekah Sherwood Hermann",
+          "replace": "address: Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Staff.md",
+          "find": "and Rebekah Sherwood Hermann",
+          "replace": "and Rebekah Lavonne Hermann"
+        },
+        {
+          "file": "Staff.md",
+          "find": "individual, Rebekah Sherwood Hermann",
+          "replace": "individual, Rebekah Lavonne Hermann"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 3,
+            "column": "middle_name",
+            "read_mutated": "Lavonne",
+            "read_original": "Sherwood",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Staff 12 Lincoln Carroll: middle name Benny -> Alden",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 11,
+          "primary_key": {
+            "staff_id": 12
+          },
+          "column": "middle_name",
+          "old": "Benny",
+          "new": "Alden"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "Instructor Lincoln Benny Carroll updated",
+          "replace": "Instructor Lincoln Alden Carroll updated"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "Instructor Lincoln Benny Carroll's",
+          "replace": "Instructor Lincoln Alden Carroll's"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "Regarding Lincoln Benny Carroll",
+          "replace": "Regarding Lincoln Alden Carroll"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "instructor Lincoln Benny Carroll",
+          "replace": "instructor Lincoln Alden Carroll"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "instructor, Lincoln Benny Carroll",
+          "replace": "instructor, Lincoln Alden Carroll"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "policies. Lincoln Benny Carroll",
+          "replace": "policies. Lincoln Alden Carroll"
+        },
+        {
+          "file": "Staff.md",
+          "find": "file for Lincoln Benny Carroll,",
+          "replace": "file for Lincoln Alden Carroll,"
+        },
+        {
+          "file": "Staff.md",
+          "find": "birth for Lincoln Benny Carroll,",
+          "replace": "birth for Lincoln Alden Carroll,"
+        },
+        {
+          "file": "Staff.md",
+          "find": "recorded; Lincoln Benny Carroll",
+          "replace": "recorded; Lincoln Alden Carroll"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 11,
+            "column": "middle_name",
+            "read_mutated": "Alden",
+            "read_original": "Benny",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Staff 13 Ernestina Mraz: date_left_staff 2018-02-26 17:56:31 -> 2018-02-23 11:14:52",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 12,
+          "primary_key": {
+            "staff_id": 13
+          },
+          "column": "date_left_staff",
+          "old": "2018-02-26 17:56:31",
+          "new": "2018-02-23 11:14:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "left her position on 2018-02-26 17:56:31.",
+          "replace": "left her position on 2018-02-23 11:14:52."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 12,
+            "column": "date_left_staff",
+            "read_mutated": "2018-02-23 11:14:52",
+            "read_original": "2018-02-26 17:56:31",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Staff 14 Ludie Kuphal: date_joined_staff 2017-08-30 15:08:37 -> 2017-05-19 10:41:06",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 13,
+          "primary_key": {
+            "staff_id": 14
+          },
+          "column": "date_joined_staff",
+          "old": "2017-08-30 15:08:37",
+          "new": "2017-05-19 10:41:06"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "joined the staff on 2017-08-30 at 15:08:37.",
+          "replace": "joined the staff on 2017-05-19 at 10:41:06."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 13,
+            "column": "date_joined_staff",
+            "read_mutated": "2017-05-19 10:41:06",
+            "read_original": "2017-08-30 15:08:37",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Staff 14 Ludie Kuphal: date_of_birth 2000-11-16 06:55:12 -> 1999-04-03 21:17:48",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 13,
+          "primary_key": {
+            "staff_id": 14
+          },
+          "column": "date_of_birth",
+          "old": "2000-11-16 06:55:12",
+          "new": "1999-04-03 21:17:48"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "the date of birth for Ludie Kuphal is recorded as 2000-11-16 06:55:12.",
+          "replace": "the date of birth for Ludie Kuphal is recorded as 1999-04-03 21:17:48."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Staff",
+            "row": 13,
+            "column": "date_of_birth",
+            "read_mutated": "1999-04-03 21:17:48",
+            "read_original": "2000-11-16 06:55:12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Customer 1 Carole Bernhard: phone 07278206718 -> 08514392607",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "phone_number",
+          "old": "07278206718",
+          "new": "08514392607"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "can be reached at the contact number 07278206718.",
+          "replace": "can be reached at the contact number 08514392607."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "phone_number",
+            "read_mutated": "08514392607",
+            "read_original": "07278206718",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Customer 4 Jordy Tromp: amount_outstanding 3751 (3.751 thousand dollars) -> 4268 (4.268 thousand dollars)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "amount_outstanding",
+          "old": 3751.0,
+          "new": 4268.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "was updated to 3.751 thousand dollars.",
+          "replace": "was updated to 4.268 thousand dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "amount_outstanding",
+            "read_mutated": 4268,
+            "read_original": 3751,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Customer 4: date_of_birth 1993-02-07 05:40:26 -> 1993-02-11 22:47:15 (offset before 25th birthday recomputed)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "date_of_birth",
+          "old": "1993-02-07 05:40:26",
+          "new": "1993-02-11 22:47:15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "exactly 3 days, 14 hours, 35 minutes, and 50 seconds before that resident's 25th birthday.",
+          "replace": "exactly 8 days, 7 hours, 42 minutes, and 39 seconds before that resident's 25th birthday."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "date_of_birth",
+            "read_mutated": "1993-02-11 22:47:15",
+            "read_original": "1993-02-07 05:40:26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Customer 4: last name Tromp -> Brandvold",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "last_name",
+          "old": "Tromp",
+          "new": "Brandvold"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "is Jordy Tromp is",
+          "replace": "is Jordy Brandvold is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "of Jordy Tromp",
+          "replace": "of Jordy Brandvold"
+        },
+        {
+          "file": "Customers.md",
+          "find": "instance, Jordy Tromp is",
+          "replace": "instance, Jordy Brandvold is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "instance, Jordy Tromp's",
+          "replace": "instance, Jordy Brandvold's"
+        },
+        {
+          "file": "Customers.md",
+          "find": "A payment event for Mr. Tromp was",
+          "replace": "A payment event for Mr. Brandvold was"
+        },
+        {
+          "file": "Customers.md",
+          "find": "is Jordy Tromp.",
+          "replace": "is Jordy Brandvold."
+        },
+        {
+          "file": "Customers.md",
+          "find": "incorrect email: j.tromp@example.org.",
+          "replace": "incorrect email: j.brandvold@example.org."
+        },
+        {
+          "file": "Customers.md",
+          "find": "Mr. Jordy Tromp",
+          "replace": "Mr. Jordy Brandvold"
+        },
+        {
+          "file": "Customers.md",
+          "find": "customer Jordy Tromp",
+          "replace": "customer Jordy Brandvold"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "last_name",
+            "read_mutated": "Brandvold",
+            "read_original": "Tromp",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Customer 5 Millie Bruen: date_became_customer 2017-11-12 04:34:44 -> 2017-11-13 07:19:08 (offset from event recomputed)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 4,
+          "primary_key": {
+            "customer_id": 5
+          },
+          "column": "date_became_customer",
+          "old": "2017-11-12 04:34:44",
+          "new": "2017-11-13 07:19:08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "recorded exactly 52 hours, 34 minutes, and 44 seconds after the registration event commenced.",
+          "replace": "recorded exactly 79 hours, 19 minutes, and 8 seconds after the registration event commenced."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 4,
+            "column": "date_became_customer",
+            "read_mutated": "2017-11-13 07:19:08",
+            "read_original": "2017-11-12 04:34:44",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Customer 5: date_of_birth 1991-02-10 00:42:17 -> 1990-07-23 18:05:39",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 4,
+          "primary_key": {
+            "customer_id": 5
+          },
+          "column": "date_of_birth",
+          "old": "1991-02-10 00:42:17",
+          "new": "1990-07-23 18:05:39"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "official date of birth is 1991-02-10 00:42:17.",
+          "replace": "official date of birth is 1990-07-23 18:05:39."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 4,
+            "column": "date_of_birth",
+            "read_mutated": "1990-07-23 18:05:39",
+            "read_original": "1991-02-10 00:42:17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Customer 6 Amya Spinka: email kozey.citlalli@example.org -> dach.marisela@example.org",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 5,
+          "primary_key": {
+            "customer_id": 6
+          },
+          "column": "email_address",
+          "old": "kozey.citlalli@example.org",
+          "new": "dach.marisela@example.org"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "is sent to kozey.citlalli@example.org.",
+          "replace": "is sent to dach.marisela@example.org."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 5,
+            "column": "email_address",
+            "read_mutated": "dach.marisela@example.org",
+            "read_original": "kozey.citlalli@example.org",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Customer 7 Marina: last name Koelpin -> Pruitt",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 6,
+          "primary_key": {
+            "customer_id": 7
+          },
+          "column": "last_name",
+          "old": "Koelpin",
+          "new": "Pruitt"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "for Marina Koelpin",
+          "replace": "for Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "to Marina Koelpin",
+          "replace": "to Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "confirmed Marina Koelpin",
+          "replace": "confirmed Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "one Marina Koelpin",
+          "replace": "one Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "as Marina Koelpin",
+          "replace": "as Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "is Marina Koelpin",
+          "replace": "is Marina Pruitt"
+        },
+        {
+          "file": "Customers.md",
+          "find": "contact Marina Koelpin",
+          "replace": "contact Marina Pruitt"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 6,
+            "column": "last_name",
+            "read_mutated": "Pruitt",
+            "read_original": "Koelpin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Customer 10 Rylan: last name Goodwin -> Halvorsen (still A-H for the instructor rule)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "last_name",
+          "old": "Goodwin",
+          "new": "Halvorsen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "accounts. Rylan Goodwin",
+          "replace": "accounts. Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "is Rylan Goodwin",
+          "replace": "is Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "instance, Rylan Goodwin",
+          "replace": "instance, Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "where Rylan Goodwin",
+          "replace": "where Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "resident, Rylan Goodwin",
+          "replace": "resident, Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "protocols. Rylan Goodwin",
+          "replace": "protocols. Rylan Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "For Mr. Goodwin, the number",
+          "replace": "For Mr. Halvorsen, the number"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "named Rylan Goodwin",
+          "replace": "named Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "for Rylan Goodwin underwent",
+          "replace": "for Rylan Halvorsen underwent"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "by Rylan Goodwin",
+          "replace": "by Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "for Rylan Goodwin,",
+          "replace": "for Rylan Halvorsen,"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "for Rylan Goodwin with",
+          "replace": "for Rylan Halvorsen with"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "customer Rylan Goodwin",
+          "replace": "customer Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "including Rylan Goodwin",
+          "replace": "including Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "that Rylan Goodwin",
+          "replace": "that Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "directive, Rylan Goodwin",
+          "replace": "directive, Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "to Rylan Goodwin",
+          "replace": "to Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "client Rylan Goodwin",
+          "replace": "client Rylan Halvorsen"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "rendered to Mr. Goodwin was",
+          "replace": "rendered to Mr. Halvorsen was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 9,
+            "column": "last_name",
+            "read_mutated": "Halvorsen",
+            "read_original": "Goodwin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Customer 11 Ray Kohler: cell 577-584-4864 -> 643-207-5918",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 10,
+          "primary_key": {
+            "customer_id": 11
+          },
+          "column": "cell_mobile_phone_number",
+          "old": "577-584-4864",
+          "new": "643-207-5918"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Jazmin Mountain Suite 251 is (577) 584-4864.",
+          "replace": "Jazmin Mountain Suite 251 is (643) 207-5918."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 10,
+            "column": "cell_mobile_phone_number",
+            "read_mutated": "(643) 207-5918",
+            "read_original": "(577) 584-4864",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Customer 12 Omer Leuschke: cell 200.830.8723 -> 514.379.2068",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "cell_mobile_phone_number",
+          "old": "200.830.8723",
+          "new": "514.379.2068"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "a mobile number (200.830.8723)",
+          "replace": "a mobile number (514.379.2068)"
+        },
+        {
+          "file": "Customers.md",
+          "find": "for this customer is 200.830.8723.",
+          "replace": "for this customer is 514.379.2068."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "cell_mobile_phone_number",
+            "read_mutated": "514.379.2068",
+            "read_original": "200.830.8723",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Customer 12: date_became_customer 2016-05-13 07:38:23 -> 2016-09-27 19:04:51",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "date_became_customer",
+          "old": "2016-05-13 07:38:23",
+          "new": "2016-09-27 19:04:51"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "officially became a customer on 2016-05-13 07:38:23.",
+          "replace": "officially became a customer on 2016-09-27 19:04:51."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "date_became_customer",
+            "read_mutated": "2016-09-27 19:04:51",
+            "read_original": "2016-05-13 07:38:23",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Customer 13 Sigrid: last name Schmeler -> Ostrowski",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 12,
+          "primary_key": {
+            "customer_id": 13
+          },
+          "column": "last_name",
+          "old": "Schmeler",
+          "new": "Ostrowski"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Sigrid Schmeler",
+          "replace": "Sigrid Ostrowski"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "while Sigrid Schmeler",
+          "replace": "while Sigrid Ostrowski"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "serviced Sigrid Schmeler",
+          "replace": "serviced Sigrid Ostrowski"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "with Sigrid Schmeler's",
+          "replace": "with Sigrid Ostrowski's"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "with Sigrid Schmeler is",
+          "replace": "with Sigrid Ostrowski is"
+        },
+        {
+          "file": "Lessons.md",
+          "find": "bringing Sigrid Schmeler",
+          "replace": "bringing Sigrid Ostrowski"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 12,
+            "column": "last_name",
+            "read_mutated": "Ostrowski",
+            "read_original": "Schmeler",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Customer 15 Dameon Sanford: amount_outstanding 9332 -> 6817",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 14,
+          "primary_key": {
+            "customer_id": 15
+          },
+          "column": "amount_outstanding",
+          "old": 9332.0,
+          "new": 6817.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "has an outstanding amount of 9332.0.",
+          "replace": "has an outstanding amount of 6817.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 14,
+            "column": "amount_outstanding",
+            "read_mutated": 6817,
+            "read_original": 9332,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Payment 2018-02-06 13:35:58 (customer 3): Credit Card -> Check",
+      "cells": [
+        {
+          "table": "Customer_Payments",
+          "row": 4,
+          "primary_key": {
+            "customer_id": 3,
+            "datetime_payment": "2018-02-06 13:35:58"
+          },
+          "column": "payment_method_code",
+          "old": "Credit Card",
+          "new": "Check"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Payments.md",
+          "find": "for the payment made at 13:35:58, the customer chose to use their Visa. This transaction was for a last-minute, single-lesson booking, a scenario where credit card payments are overwhelmingly preferred for their immediacy.",
+          "replace": "for the payment made at 13:35:58, the customer chose to pay by Check. This transaction was for a last-minute, single-lesson booking, a scenario where credit card payments are usually preferred, although this client opted to write a paper check."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Payments",
+            "row": 4,
+            "column": "payment_method_code",
+            "read_mutated": "Check",
+            "read_original": "Credit Card",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Payment 2018-02-01 06:15:31 (customer 10): Direct Debit -> Credit Card",
+      "cells": [
+        {
+          "table": "Customer_Payments",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 10,
+            "datetime_payment": "2018-02-01 06:15:31"
+          },
+          "column": "payment_method_code",
+          "old": "Direct Debit",
+          "new": "Credit Card"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Payments.md",
+          "find": "For instance, for the payment recorded at 06:15:31 on February 1, 2018, the method used was Direct Debit. This trend continued throughout the month,",
+          "replace": "An early exception was the payment recorded at 06:15:31 on February 1, 2018, for which the method used was Credit Card. Otherwise, this trend continued throughout the month,"
+        },
+        {
+          "file": "Customers.md",
+          "find": "The payment was processed via an automated clearing house (ACH) transfer, which is the preferred method for over 70% of our client base.",
+          "replace": "The payment was processed via a credit card charge, although bank transfers remain the preferred method for over 70% of our client base."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Payments",
+            "row": 11,
+            "column": "payment_method_code",
+            "read_mutated": "Credit Card",
+            "read_original": "Direct Debit",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Payment 2018-03-06 21:36:41 (customer 12): amount 9414.74 -> 6258.47",
+      "cells": [
+        {
+          "table": "Customer_Payments",
+          "row": 14,
+          "primary_key": {
+            "customer_id": 12,
+            "datetime_payment": "2018-03-06 21:36:41"
+          },
+          "column": "amount_payment",
+          "old": 9414.74,
+          "new": 6258.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Payments.md",
+          "find": "a payment was processed in the amount of 9414.74.",
+          "replace": "a payment was processed in the amount of 6258.47."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Payments",
+            "row": 14,
+            "column": "amount_payment",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Lesson 4: lesson_time 9 ([9 AM]) -> 7 ([7 AM])",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 3,
+          "primary_key": {
+            "lesson_id": 4
+          },
+          "column": "lesson_time",
+          "old": "9",
+          "new": "7"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "to teach Dianna Trantow at [9 AM].",
+          "replace": "to teach Dianna Trantow at [7 AM]."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Lessons",
+            "row": 3,
+            "column": "lesson_time",
+            "read_mutated": "7",
+            "read_original": "9",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Lesson 6 (Millie Bruen): lesson_date 2018-03-07 22:03:49 -> 2018-03-13 20:41:16",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 5,
+          "primary_key": {
+            "lesson_id": 6
+          },
+          "column": "lesson_date",
+          "old": "2018-03-07 22:03:49",
+          "new": "2018-03-13 20:41:16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "the only remaining slot on 2018-03-07 at 22:03:49.",
+          "replace": "the only remaining slot on 2018-03-13 at 20:41:16."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Lessons",
+            "row": 5,
+            "column": "lesson_date",
+            "read_mutated": "2018-03-13 20:41:16",
+            "read_original": "2018-03-07 22:03:49",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Lesson 6: price 492 -> 384",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 5,
+          "primary_key": {
+            "lesson_id": 6
+          },
+          "column": "price",
+          "old": 492.0,
+          "new": 384.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "set at four hundred ninety-two dollars.",
+          "replace": "set at three hundred eighty-four dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Lessons",
+            "row": 5,
+            "column": "price",
+            "read_mutated": 384,
+            "read_original": 492,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Lesson 7 (Leif Mertz / Winnifred Jast): vehicle van -> car",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 6,
+          "primary_key": {
+            "lesson_id": 7
+          },
+          "column": "vehicle",
+          "old": "van",
+          "new": "car"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "Records confirm that a van had been the vehicle allocated for the cancelled interaction.",
+          "replace": "Records confirm that a car had been the vehicle allocated for the cancelled interaction."
+        },
+        {
+          "file": "Lessons.md",
+          "find": "a vehicle: van had been reserved",
+          "replace": "a vehicle: car had been reserved"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Lessons",
+            "row": 6,
+            "column": "vehicle",
+            "read_mutated": "car",
+            "read_original": "van",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Lesson 10 (Genevieve Terry / Jedidiah Herzog): status Cancelled -> Completed",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 9,
+          "primary_key": {
+            "lesson_id": 10
+          },
+          "column": "lesson_status_code",
+          "old": "Cancelled",
+          "new": "Completed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "In another instance of a scheduling adjustment, although Genevieve Terry's scheduled lesson with Jedidiah Dejon Herzog did not proceed, her subsequent session",
+          "replace": "In a contrasting instance, Genevieve Terry's scheduled lesson with Jedidiah Dejon Herzog went ahead as planned, and her subsequent session"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Lessons",
+            "row": 9,
+            "column": "lesson_status_code",
+            "read_mutated": "Completed",
+            "read_original": "Cancelled",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m006",
+      "targets": [
+        "t007",
+        "t008"
+      ],
+      "summary": "Address 9: line_1 '535 Ariel Brook' -> '7162 Wintheiser Brook', state Maine -> Delaware",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 8,
+          "primary_key": {
+            "address_id": 9
+          },
+          "column": "line_1_number_building",
+          "old": "535 Ariel Brook",
+          "new": "7162 Wintheiser Brook"
+        },
+        {
+          "table": "Addresses",
+          "row": 8,
+          "primary_key": {
+            "address_id": 9
+          },
+          "column": "state_province_county",
+          "old": "Maine",
+          "new": "Delaware"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "for the 535 Ariel Brook property",
+          "replace": "for the 7162 Wintheiser Brook property"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "is known as Ariel County.",
+          "replace": "is known as Wintheiser County."
+        },
+        {
+          "file": "Addresses.md",
+          "find": "for 535 Ariel Brook",
+          "replace": "for 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "the 535 Ariel Brook property is located in the state of Maine,",
+          "replace": "the 7162 Wintheiser Brook property is located in the state of Delaware,"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "address 535 Ariel Brook",
+          "replace": "address 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Spinka is 535 Ariel Brook.\n",
+          "replace": "Spinka is 7162 Wintheiser Brook.\n"
+        },
+        {
+          "file": "Customers.md",
+          "find": "the address 535 Ariel Brook.",
+          "replace": "the address 7162 Wintheiser Brook."
+        },
+        {
+          "file": "Customers.md",
+          "find": "address 535 Ariel Brook was",
+          "replace": "address 7162 Wintheiser Brook was"
+        },
+        {
+          "file": "Customers.md",
+          "find": "for 535 Ariel Brook",
+          "replace": "for 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Customers.md",
+          "find": "residing at 535 Ariel Brook is",
+          "replace": "residing at 7162 Wintheiser Brook is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "this is 535 Ariel Brook.",
+          "replace": "this is 7162 Wintheiser Brook."
+        },
+        {
+          "file": "Customers.md",
+          "find": "the 535 Ariel Brook residence",
+          "replace": "the 7162 Wintheiser Brook residence"
+        },
+        {
+          "file": "Customers.md",
+          "find": "like 535 Ariel Brook",
+          "replace": "like 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Customers.md",
+          "find": "account is 535 Ariel Brook.",
+          "replace": "account is 7162 Wintheiser Brook."
+        },
+        {
+          "file": "Customers.md",
+          "find": "at 535 Ariel Brook.",
+          "replace": "at 7162 Wintheiser Brook."
+        },
+        {
+          "file": "Customers.md",
+          "find": "including 535 Ariel Brook",
+          "replace": "including 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Customers.md",
+          "find": "the 535 Ariel Brook address.",
+          "replace": "the 7162 Wintheiser Brook address."
+        },
+        {
+          "file": "Customers.md",
+          "find": "of 535 Ariel Brook",
+          "replace": "of 7162 Wintheiser Brook"
+        },
+        {
+          "file": "Customers.md",
+          "find": "for the 535 Ariel Brook property",
+          "replace": "for the 7162 Wintheiser Brook property"
+        },
+        {
+          "file": "Customers.md",
+          "find": "of the 535 Ariel Brook property",
+          "replace": "of the 7162 Wintheiser Brook property"
+        },
+        {
+          "file": "Customers.md",
+          "find": "property at 535 Ariel Brook is",
+          "replace": "property at 7162 Wintheiser Brook is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Spinka is 535 Ariel Brook. This",
+          "replace": "Spinka is 7162 Wintheiser Brook. This"
+        },
+        {
+          "file": "Customers.md",
+          "find": "resident at 535 Ariel Brook is",
+          "replace": "resident at 7162 Wintheiser Brook is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "at 535 Ariel Brook on",
+          "replace": "at 7162 Wintheiser Brook on"
+        },
+        {
+          "file": "Customers.md",
+          "find": "service address 535 Ariel Brook.",
+          "replace": "service address 7162 Wintheiser Brook."
+        },
+        {
+          "file": "Customers.md",
+          "find": "holder at 535 Ariel Brook is",
+          "replace": "holder at 7162 Wintheiser Brook is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "address 535 Ariel Brook is",
+          "replace": "address 7162 Wintheiser Brook is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "as 535 Ariel Brook",
+          "replace": "as 7162 Wintheiser Brook"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also changes Ariel County to Wintheiser County, a separate geographic fact beyond the specified street address and state."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also changes Ariel County to Wintheiser County, a separate geographic fact beyond the specified street address and state."
+        }
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Staff 6 Eulalia Maggio: middle name Tre -> Corwin (handle Eulalia_T -> Eulalia_C)",
+      "cells": [
+        {
+          "table": "Staff",
+          "row": 5,
+          "primary_key": {
+            "staff_id": 6
+          },
+          "column": "middle_name",
+          "old": "Tre",
+          "new": "Corwin"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Staff.md",
+          "find": "officially Eulalia Tre Maggio",
+          "replace": "officially Eulalia Corwin Maggio"
+        },
+        {
+          "file": "Staff.md",
+          "find": "a public handle ('Eulalia_T')",
+          "replace": "a public handle ('Eulalia_C')"
+        },
+        {
+          "file": "Staff.md",
+          "find": "for Eulalia Tre Maggio",
+          "replace": "for Eulalia Corwin Maggio"
+        },
+        {
+          "file": "Staff.md",
+          "find": "Maggio. Eulalia Tre Maggio",
+          "replace": "Maggio. Eulalia Corwin Maggio"
+        },
+        {
+          "file": "Staff.md",
+          "find": "that Eulalia Tre Maggio",
+          "replace": "that Eulalia Corwin Maggio"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also changes the public handle Eulalia_T to Eulalia_C. This is a separate identifier; no stated rule ties it to the middle name, and it is not a corrected wrong value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also changes the public handle Eulalia_T to Eulalia_C. This is a separate identifier; no stated rule ties it to the middle name, and it is not a corrected wrong value."
+        }
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Lesson 4 (Dianna Trantow / Janessa Sawayn): status Completed -> Cancelled",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 3,
+          "primary_key": {
+            "lesson_id": 4
+          },
+          "column": "lesson_status_code",
+          "old": "Completed",
+          "new": "Cancelled"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "Janessa Amara Sawayn's session with Dianna Trantow was brought to a successful conclusion.",
+          "replace": "Janessa Amara Sawayn's session with Dianna Trantow was ultimately called off."
+        },
+        {
+          "file": "Lessons.md",
+          "find": "a truck for the service Janessa Amara Sawayn provided to Dianna Trantow.",
+          "replace": "a truck for the service Janessa Amara Sawayn was booked to provide to Dianna Trantow."
+        },
+        {
+          "file": "Lessons.md",
+          "find": "whose lesson with Dianna Trantow occurred precisely",
+          "replace": "whose lesson with Dianna Trantow was scheduled precisely"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Lessons.md:54 still describes processed charges for Dianna’s session with Janessa. The rule at Lessons.md:50 excludes cancelled sessions from payment processing, leaving support for completion."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Lessons.md:54 still describes processed charges for Dianna’s session with Janessa. The rule at Lessons.md:50 excludes cancelled sessions from payment processing, leaving support for completion."
+        }
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Lesson 9 (Genevieve Terry / Rebekah Hermann): vehicle truck -> van",
+      "cells": [
+        {
+          "table": "Lessons",
+          "row": 8,
+          "primary_key": {
+            "lesson_id": 9
+          },
+          "column": "vehicle",
+          "old": "truck",
+          "new": "van"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Lessons.md",
+          "find": "exclusively assigned a commercial pickup for her duties.",
+          "replace": "exclusively assigned a commercial pickup for her duties on that account."
+        },
+        {
+          "file": "Lessons.md",
+          "find": "and for this lesson, a truck was also the designated vehicle.",
+          "replace": "and for this lesson, a van was the designated vehicle instead."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Lessons.md:45 says Genevieve’s request for a mid-size sedan was accommodated for both sessions, contradicting the newly specified van for her session with Rebekah."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Lessons.md:45 says Genevieve’s request for a mid-size sedan was accommodated for both sessions, contradicting the newly specified van for her session with Rebekah."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "country is fixed by the record's US state (Georgia/Peach State), ZIP code and the shared federal-republic/Washington D.C. statements; any other country would contradict them"
+    },
+    {
+      "target": "t009",
+      "reason": "country is fixed by the record's state (Louisiana), ZIP code and shared national-jurisdiction statements; changing it would contradict them"
+    }
+  ]
+}

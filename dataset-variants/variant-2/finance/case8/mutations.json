@@ -1,0 +1,1876 @@
+{
+  "case": "finance/case8",
+  "variant": "variant-2",
+  "source": "dataset/finance/case8",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 38,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Coupon 13: coupon_amount 770.82 -> 734.57",
+      "cells": [
+        {
+          "table": "Discount_Coupons",
+          "row": 12,
+          "primary_key": {
+            "coupon_id": 13
+          },
+          "column": "coupon_amount",
+          "old": 770.82,
+          "new": 734.57
+        }
+      ],
+      "edits": [
+        {
+          "file": "Discount_Coupons.md",
+          "find": "recorded as seven hundred seventy dollars and eighty-two cents",
+          "replace": "recorded as seven hundred thirty-four dollars and fifty-seven cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Discount_Coupons",
+            "row": 12,
+            "column": "coupon_amount",
+            "read_mutated": 734.57,
+            "read_original": 770.82,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Coupon 15: date_issued 2017-07-02 06:49:42 -> 2017-08-14 07:21:09",
+      "cells": [
+        {
+          "table": "Discount_Coupons",
+          "row": 14,
+          "primary_key": {
+            "coupon_id": 15
+          },
+          "column": "date_issued",
+          "old": "2017-07-02 06:49:42",
+          "new": "2017-08-14 07:21:09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Discount_Coupons.md",
+          "find": "the coupon generated on July 2, 2017, at 06:49:42",
+          "replace": "the coupon generated on August 14, 2017, at 07:21:09"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Discount_Coupons",
+            "row": 14,
+            "column": "date_issued",
+            "read_mutated": "2017-08-14 07:21:09",
+            "read_original": "2017-07-02 06:49:42",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Customer 1 Geovany Homenick: good -> bad",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "good_or_bad_customer",
+          "old": "good",
+          "new": "bad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Of these, Geovany Homenick’s account has earned a 'favorable' rating, classified internally as characteristic of a good customer The account belonging to Geovany has been given a 'favorable' rating. A 'favorable' rating is an internal classification assigned to a good customer.",
+          "replace": "Of these, Geovany Homenick’s account has received a 'probationary' rating, classified internally as characteristic of a bad customer The account belonging to Geovany has been given a 'probationary' rating. A 'probationary' rating is an internal classification assigned to a bad customer."
+        },
+        {
+          "file": "Payments.md",
+          "find": "linked to prime client accounts",
+          "replace": "linked to premier client accounts"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "good_or_bad_customer",
+            "read_mutated": "bad",
+            "read_original": "good",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Customer 2 Jailyn Gerlach: gender_mf 0 -> 1",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 1,
+          "primary_key": {
+            "customer_id": 2
+          },
+          "column": "gender_mf",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "categorized explicitly as male under gender_mf code ‘0’",
+          "replace": "categorized explicitly as male under gender_mf code ‘1’"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 1,
+            "column": "gender_mf",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer 5 Ericka Greenholt: date_last_hire 2018-02-25 04:40:15 -> 2018-02-23 16:32:08",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 4,
+          "primary_key": {
+            "customer_id": 5
+          },
+          "column": "date_last_hire",
+          "old": "2018-02-25 04:40:15",
+          "new": "2018-02-23 16:32:08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "The most recent hiring date for Ericka Greenholt was on February 25, 2018. Her official hire was logged at 4 hours, 40 minutes, and 15 seconds past midnight",
+          "replace": "The most recent hiring date for Ericka Greenholt was on February 23, 2018. Her official hire was logged at 16 hours, 32 minutes, and 8 seconds past midnight"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 4,
+            "column": "date_last_hire",
+            "read_mutated": "2018-02-23 16:32:08",
+            "read_original": "2018-02-25 04:40:15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Customer 8 Elinore Crona: date_last_hire 2018-03-04 08:59:40 -> 2018-03-06 14:26:13",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 7,
+          "primary_key": {
+            "customer_id": 8
+          },
+          "column": "date_last_hire",
+          "old": "2018-03-04 08:59:40",
+          "new": "2018-03-06 14:26:13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "2018-03-04 08:59:40, ",
+          "replace": "2018-03-06 14:26:13, "
+        },
+        {
+          "file": "Customers.md",
+          "find": "2018-03-04 08:59:40 ",
+          "replace": "2018-03-06 14:26:13 "
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 7,
+            "column": "date_last_hire",
+            "read_mutated": "2018-03-06 14:26:13",
+            "read_original": "2018-03-04 08:59:40",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Customer 10 Layne Terry: bad -> good",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "good_or_bad_customer",
+          "old": "bad",
+          "new": "good"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "delinquency. For instance, Layne",
+          "replace": "delinquency. By contrast, Layne"
+        },
+        {
+          "file": "Customers.md",
+          "find": "account has been assigned status code '0'.",
+          "replace": "account has been assigned status code 'G'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 9,
+            "column": "good_or_bad_customer",
+            "read_mutated": "good",
+            "read_original": "bad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Customer 12 Vergie Nicolas: date_became_customer 2016-02-03 10:31:18 -> 2016-03-14 13:47:06",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "date_became_customer",
+          "old": "2016-02-03 10:31:18",
+          "new": "2016-03-14 13:47:06"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "a creation date of February 3, 2016 followed by an official account activation precisely recorded at 10:31:18",
+          "replace": "a creation date of March 14, 2016 followed by an official account activation precisely recorded at 13:47:06"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "date_became_customer",
+            "read_mutated": "2016-03-14 13:47:06",
+            "read_original": "2016-02-03 10:31:18",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Customer 12: first_name Vergie -> Odessa",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "first_name",
+          "old": "Vergie",
+          "new": "Odessa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "and Vergie ",
+          "replace": "and Odessa "
+        },
+        {
+          "file": "Customers.md",
+          "find": "associated with Vergie Nicolas flagged ",
+          "replace": "associated with Odessa Nicolas flagged "
+        },
+        {
+          "file": "Customers.md",
+          "find": "associated with Vergie Nicolas is ",
+          "replace": "associated with Odessa Nicolas is "
+        },
+        {
+          "file": "Customers.md",
+          "find": "of Vergie ",
+          "replace": "of Odessa "
+        },
+        {
+          "file": "Customers.md",
+          "find": "with Vergie Nicolas, ",
+          "replace": "with Odessa Nicolas, "
+        },
+        {
+          "file": "Customers.md",
+          "find": "against Vergie ",
+          "replace": "against Odessa "
+        },
+        {
+          "file": "Payments.md",
+          "find": "placed by Vergie Nicolas ",
+          "replace": "placed by Odessa Nicolas "
+        },
+        {
+          "file": "Payments.md",
+          "find": "for Vergie Nicolas, ",
+          "replace": "for Odessa Nicolas, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "for Vergie Nicolas's ",
+          "replace": "for Odessa Nicolas's "
+        },
+        {
+          "file": "Payments.md",
+          "find": "The booking initiated by Vergie",
+          "replace": "The booking initiated by Odessa"
+        },
+        {
+          "file": "Payments.md",
+          "find": "by Vergie Nicolas, ",
+          "replace": "by Odessa Nicolas, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "account for Vergie Nicolas ",
+          "replace": "account for Odessa Nicolas "
+        },
+        {
+          "file": "Payments.md",
+          "find": "booking initiated by Vergie Nicolas on June ",
+          "replace": "booking initiated by Odessa Nicolas on June "
+        },
+        {
+          "file": "Payments.md",
+          "find": "observed for Vergie Nicolas ",
+          "replace": "observed for Odessa Nicolas "
+        },
+        {
+          "file": "Payments.md",
+          "find": "initiated by Vergie Nicolas culminated ",
+          "replace": "initiated by Odessa Nicolas culminated "
+        },
+        {
+          "file": "Payments.md",
+          "find": "booking by Vergie Nicolas ",
+          "replace": "booking by Odessa Nicolas "
+        },
+        {
+          "file": "Payments.md",
+          "find": "made by Vergie Nicolas ",
+          "replace": "made by Odessa Nicolas "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "named Vergie Nicolas, ",
+          "replace": "named Odessa Nicolas, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "individual named Vergie Nicolas. ",
+          "replace": "individual named Odessa Nicolas. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Vergie Nicolas's ",
+          "replace": "of Odessa Nicolas's "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "name Vergie ",
+          "replace": "name Odessa "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Vergie Nicolas, ",
+          "replace": "for Odessa Nicolas, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "from Vergie ",
+          "replace": "from Odessa "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Vergie Nicolas ",
+          "replace": "of Odessa Nicolas "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Vergie Nicolas. ",
+          "replace": "for Odessa Nicolas. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Vergie Nicolas.\n",
+          "replace": "for Odessa Nicolas.\n"
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer named Vergie Nicolas. ",
+          "replace": "customer named Odessa Nicolas. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "with Vergie ",
+          "replace": "with Odessa "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer Vergie ",
+          "replace": "customer Odessa "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "purchase. Vergie ",
+          "replace": "purchase. Odessa "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Vergie Nicolas ",
+          "replace": "for Odessa Nicolas "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "by Vergie ",
+          "replace": "by Odessa "
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "first_name",
+            "read_mutated": "Odessa",
+            "read_original": "Vergie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Booking 2: booking_end_date 2018-02-19 21:53:31 -> 2018-02-19 23:14:06",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 1,
+          "primary_key": {
+            "booking_id": 2
+          },
+          "column": "booking_end_date",
+          "old": "2018-02-19 21:53:31",
+          "new": "2018-02-19 23:14:06"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "a total of 1 hour, 53 minutes, and 31 seconds",
+          "replace": "a total of 3 hours, 14 minutes, and 6 seconds"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 1,
+            "column": "booking_end_date",
+            "read_mutated": "2018-02-19 23:14:06",
+            "read_original": "2018-02-19 21:53:31",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Booking 4: booking_start_date 2017-06-05 17:56:01 -> 2017-06-02 17:56:01",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 3,
+          "primary_key": {
+            "booking_id": 4
+          },
+          "column": "booking_start_date",
+          "old": "2017-06-05 17:56:01",
+          "new": "2017-06-02 17:56:01"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "18:00:00 on June 5th, 2017",
+          "replace": "18:00:00 on June 2nd, 2017"
+        },
+        {
+          "file": "Payments.md",
+          "find": "which started on 2017-06-05, was assigned",
+          "replace": "which started on 2017-06-02, was assigned"
+        },
+        {
+          "file": "Payments.md",
+          "find": "2017-06-05 was paid in full",
+          "replace": "2017-06-02 was paid in full"
+        },
+        {
+          "file": "Payments.md",
+          "find": "5, 2017, the payment's reference",
+          "replace": "2, 2017, the payment's reference"
+        },
+        {
+          "file": "Payments.md",
+          "find": "on June 5, 2017, at 17:56:01, where",
+          "replace": "on June 2, 2017, at 17:56:01, where"
+        },
+        {
+          "file": "Payments.md",
+          "find": "17:56:01 on June 5, 2017 carried",
+          "replace": "17:56:01 on June 2, 2017 carried"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "17:56:01 on 2017-06-05, and assigned",
+          "replace": "17:56:01 on 2017-06-02, and assigned"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "made on June 5, 2017, at 17:56:01, pertained",
+          "replace": "made on June 2, 2017, at 17:56:01, pertained"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "The booking made on 2017-06-05 at 17:56:01 was processed",
+          "replace": "The booking made on 2017-06-02 at 17:56:01 was processed"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "On June 5, 2017, at precisely 17:56:01",
+          "replace": "On June 2, 2017, at precisely 17:56:01"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "A booking made on 2017-06-05 at 17:56:01 was assigned",
+          "replace": "A booking made on 2017-06-02 at 17:56:01 was assigned"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 3,
+            "column": "booking_start_date",
+            "read_mutated": "2017-06-02 17:56:01",
+            "read_original": "2017-06-05 17:56:01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Booking 6: amount_of_discount 27.78 -> 34.63 (20.00 + 14.63)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 6
+          },
+          "column": "amount_of_discount",
+          "old": 27.78,
+          "new": 34.63
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "an additional promotional saving of $7.78",
+          "replace": "an additional promotional saving of $14.63"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 5,
+            "column": "amount_of_discount",
+            "read_mutated": 34.63,
+            "read_original": 27.78,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Booking 6: booking_end_date 2018-01-14 00:29:01 -> 2018-01-09 02:46:37",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 6
+          },
+          "column": "booking_end_date",
+          "old": "2018-01-14 00:29:01",
+          "new": "2018-01-09 02:46:37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "at twenty-nine minutes and one second past midnight on January 14th, 2018",
+          "replace": "at forty-six minutes and thirty-seven seconds past two in the morning on January 9th, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 5,
+            "column": "booking_end_date",
+            "read_mutated": "2018-01-09 02:46:37",
+            "read_original": "2018-01-14 00:29:01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Booking 6: booking_start_date 2016-06-05 05:18:17 -> 2016-06-05 05:42:36 (payment 1 offset rewritten to keep its date)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 6
+          },
+          "column": "booking_start_date",
+          "old": "2016-06-05 05:18:17",
+          "new": "2016-06-05 05:42:36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "placed at 05:18:17 on ",
+          "replace": "placed at 05:42:36 on "
+        },
+        {
+          "file": "Payments.md",
+          "find": "at 05:18:17. ",
+          "replace": "at 05:42:36. "
+        },
+        {
+          "file": "Payments.md",
+          "find": "exactly 05:18:17. ",
+          "replace": "exactly 05:42:36. "
+        },
+        {
+          "file": "Payments.md",
+          "find": "registered at 05:18:17 on ",
+          "replace": "registered at 05:42:36 on "
+        },
+        {
+          "file": "Payments.md",
+          "find": "precisely at 05:18:17 on ",
+          "replace": "precisely at 05:42:36 on "
+        },
+        {
+          "file": "Payments.md",
+          "find": "at 05:18:17 exemplifies ",
+          "replace": "at 05:42:36 exemplifies "
+        },
+        {
+          "file": "Payments.md",
+          "find": "05:18:17, ",
+          "replace": "05:42:36, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "2016-06-05 05:18:17. ",
+          "replace": "2016-06-05 05:42:36. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "05:18:17",
+          "replace": "05:42:36"
+        },
+        {
+          "file": "Payments.md",
+          "find": "exactly eleven hours, nine minutes, and forty-three seconds after",
+          "replace": "exactly ten hours, forty-five minutes, and twenty-four seconds after"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 5,
+            "column": "booking_start_date",
+            "read_mutated": "2016-06-05 05:42:36",
+            "read_original": "2016-06-05 05:18:17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Booking 8: amount_of_discount 61.55 -> 73.85 (40.00 + 33.85)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 7,
+          "primary_key": {
+            "booking_id": 8
+          },
+          "column": "amount_of_discount",
+          "old": 61.55,
+          "new": 73.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "a loyalty credit accounted for another $21.55 price cut",
+          "replace": "a loyalty credit accounted for another $33.85 price cut"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 7,
+            "column": "amount_of_discount",
+            "read_mutated": 73.85,
+            "read_original": 61.55,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Booking 8: amount_outstanding 68.02 -> 59.37 (40.01 + 19.36)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 7,
+          "primary_key": {
+            "booking_id": 8
+          },
+          "column": "amount_outstanding",
+          "old": 68.02,
+          "new": 59.37
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "one amounting to $40.01 and another for $28.01",
+          "replace": "one amounting to $40.01 and another for $19.36"
+        },
+        {
+          "file": "Bookings.md",
+          "find": "one for $40.01 and another for $28.01, resulting in a total amount outstanding of 68.02",
+          "replace": "one for $40.01 and another for $19.36, resulting in a total amount outstanding of 59.37"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 7,
+            "column": "amount_outstanding",
+            "read_mutated": 59.37,
+            "read_original": 68.02,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Booking 8: booking_start_date 2016-09-26 01:09:20 -> 2016-09-28 03:42:51",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 7,
+          "primary_key": {
+            "booking_id": 8
+          },
+          "column": "booking_start_date",
+          "old": "2016-09-26 01:09:20",
+          "new": "2016-09-28 03:42:51"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "starting on September 26th, 2016, at precisely nine minutes and twenty seconds past one in the morning",
+          "replace": "starting on September 28th, 2016, at precisely forty-two minutes and fifty-one seconds past three in the morning"
+        },
+        {
+          "file": "Payments.md",
+          "find": "September 26, 2016, at 01:09:20",
+          "replace": "September 28, 2016, at 03:42:51"
+        },
+        {
+          "file": "Payments.md",
+          "find": "2016-09-26 01:09:20",
+          "replace": "2016-09-28 03:42:51"
+        },
+        {
+          "file": "Payments.md",
+          "find": "01:09:20 on September 26, 2016",
+          "replace": "03:42:51 on September 28, 2016"
+        },
+        {
+          "file": "Payments.md",
+          "find": "2016-09-26 at 01:09:20",
+          "replace": "2016-09-28 at 03:42:51"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 7,
+            "column": "booking_start_date",
+            "read_mutated": "2016-09-28 03:42:51",
+            "read_original": "2016-09-26 01:09:20",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Booking 8: count_hired 746 -> 718",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 7,
+          "primary_key": {
+            "booking_id": 8
+          },
+          "column": "count_hired",
+          "old": "746",
+          "new": "718"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "amounts to seven hundred and forty-six",
+          "replace": "amounts to seven hundred and eighteen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 7,
+            "column": "count_hired",
+            "read_mutated": "718",
+            "read_original": "746",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Booking 11: amount_payable 273.28 -> 291.67 (250.00 + 41.67)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 10,
+          "primary_key": {
+            "booking_id": 11
+          },
+          "column": "amount_payable",
+          "old": 273.28,
+          "new": 291.67
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "has accumulated $23.28 in outstanding charges",
+          "replace": "has accumulated $41.67 in outstanding charges"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 10,
+            "column": "amount_payable",
+            "read_mutated": 291.67,
+            "read_original": 273.28,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Booking 15: amount_of_refund 124.95 -> 157.82",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 14,
+          "primary_key": {
+            "booking_id": 15
+          },
+          "column": "amount_of_refund",
+          "old": 124.95,
+          "new": 157.82
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "totaling 12,495 cents",
+          "replace": "totaling 15,782 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 14,
+            "column": "amount_of_refund",
+            "read_mutated": 181.19,
+            "read_original": 181.19,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Payment 1: amount_due 369.52 -> 418.37",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 0,
+          "primary_key": {
+            "payment_id": 1
+          },
+          "column": "amount_due",
+          "old": 369.52,
+          "new": 418.37
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "an outstanding total of 36,952 cents",
+          "replace": "an outstanding total of 41,837 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 0,
+            "column": "amount_due",
+            "read_mutated": 418.37,
+            "read_original": 369.52,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Payment 3 (Strosin, Nov 6 2016 booking): amount_paid_in_full_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 2,
+          "primary_key": {
+            "payment_id": 3
+          },
+          "column": "amount_paid_in_full_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "IMPORTANT: Not every account follows this pattern. Company policy states that any account with a pending charge is not considered fully paid. The account for Marilou Strosin showed a pending charge related to her November 6th booking.",
+          "replace": "IMPORTANT: Not every account is cleared this way. Company policy states that any account with a pending charge is not considered fully paid. The account for Marilou Strosin, however, showed a zero balance with no pending charge on her November 6th booking."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 2,
+            "column": "amount_paid_in_full_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Payment 5: amount_due 830.25 -> 764.18",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 4,
+          "primary_key": {
+            "payment_id": 5
+          },
+          "column": "amount_due",
+          "old": 830.25,
+          "new": 764.18
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "an outstanding balance of 83,025 cents",
+          "replace": "an outstanding balance of 76,418 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 4,
+            "column": "amount_due",
+            "read_mutated": 764.18,
+            "read_original": 830.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Payment 7 (Crona, Dec 7 2016 booking): payment_type_code Cash -> Credit Card",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 6,
+          "primary_key": {
+            "payment_id": 7
+          },
+          "column": "payment_type_code",
+          "old": "Cash",
+          "new": "Credit Card"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "fully settled with no balance due, a payment recorded as physical currency in the system.",
+          "replace": "fully settled with no balance due, a payment recorded under the 'CC' code in the system."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 6,
+            "column": "payment_type_code",
+            "read_mutated": "Credit Card",
+            "read_original": "Cash",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Payment 12: amount_paid 685.32 -> 598.47",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 11,
+          "primary_key": {
+            "payment_id": 12
+          },
+          "column": "amount_paid",
+          "old": 685.32,
+          "new": 598.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "a payment charge totaling 68,532 cents",
+          "replace": "a payment charge totaling 59,847 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 11,
+            "column": "amount_paid",
+            "read_mutated": 598.47,
+            "read_original": 685.32,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Products_Booked (booking 14, Book collection C): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 1,
+          "primary_key": {
+            "booking_id": 14,
+            "product_id": 1
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "This early return allowed us to make the collection available again well ahead of the projected turnaround window, which speaks to the efficiency of our streamlined check-in process.",
+          "replace": "Although the return came in after its due date, our streamlined check-in process made the collection available again shortly afterwards."
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "was also satisfactorily concluded with the return registered as being on schedule, underscoring the reliability of this collection within the user community",
+          "replace": "was concluded only after its due date, with the return registered as overdue, a reminder that even this collection sees lapses within the user community"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "was completed with its return registered as being on schedule",
+          "replace": "was completed with its return registered as overdue"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 1,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Products_Booked (booking 15, Book collection A): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 4,
+          "primary_key": {
+            "booking_id": 15,
+            "product_id": 3
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "confirms that all materials included in the set were returned within the expected timeframe",
+          "replace": "confirms that the materials included in the set were returned only after the expected timeframe had lapsed, making the return overdue"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "A final audit of that rental confirmed all materials were returned in a timely manner.",
+          "replace": "A final audit of that rental confirmed the materials were returned past their due date."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 4,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Products_Booked (booking 10, DVD collection A): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 10,
+            "product_id": 4
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "Conversely, certain transactions demonstrate exemplary on-time comprehension of lending terms. For example, the 'DVD collection A' rental starting May 6, 2016, at 03:50:49 completed its circulation with the return status officially recorded as 'On-Time,' affirming adherence to lending schedules",
+          "replace": "This applied as well to the 'DVD collection A' rental starting May 6, 2016, at 03:50:49, which completed its circulation with the return status officially recorded as 'Overdue,' reflecting a lapse in lending schedules"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 5,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Products_Booked (booking 14, DVD collection B): returned_yn 1 -> 0",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 6,
+          "primary_key": {
+            "booking_id": 14,
+            "product_id": 5
+          },
+          "column": "returned_yn",
+          "old": "1",
+          "new": "0"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "the booking transaction timed at 11:04:18 on April 25, 2016, was finalized with the item successfully checked back in, marking a clear completion of that rental cycle. The transaction for the 'DVD collection B', booked at 11:04:18 on April 25, 2016, has been finalized, with the item successfully checked back in.",
+          "replace": "the booking transaction timed at 11:04:18 on April 25, 2016, was closed out without the item ever being checked back in, leaving that rental cycle incomplete. The transaction for the 'DVD collection B', booked at 11:04:18 on April 25, 2016, has been closed, with the item never checked back in."
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "Despite the finalization of the transactional check-in process, the system raised a flag",
+          "replace": "With no check-in ever recorded, the system raised a flag"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 6,
+            "column": "returned_yn",
+            "read_mutated": "0",
+            "read_original": "1",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Products_Booked (booking 1, Book collection B): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 11,
+          "primary_key": {
+            "booking_id": 1,
+            "product_id": 2
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "was returned according to schedule, highlighting another instance of effective borrower compliance",
+          "replace": "was returned after its due date, highlighting an instance where borrower compliance lapsed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 11,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Customer 10 Layne: last_name Terry -> Tolliver (namesakes renamed too)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "last_name",
+          "old": "Terry",
+          "new": "Tolliver"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Terry's ",
+          "replace": "Tolliver's "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Layne Terry is ",
+          "replace": "Layne Tolliver is "
+        },
+        {
+          "file": "Customers.md",
+          "find": "example, Layne Terry, whose ",
+          "replace": "example, Layne Tolliver, whose "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Layne Terry underwent ",
+          "replace": "Layne Tolliver underwent "
+        },
+        {
+          "file": "Customers.md",
+          "find": "of Layne Terry, whose ",
+          "replace": "of Layne Tolliver, whose "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Layne Terry’s booking ",
+          "replace": "Layne Tolliver’s booking "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Layne Terry for ",
+          "replace": "Layne Tolliver for "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Layne Terry’s booking, ",
+          "replace": "Layne Tolliver’s booking, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Layne Terry at ",
+          "replace": "Layne Tolliver at "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Terry, ",
+          "replace": "Tolliver, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Layne Terry is ",
+          "replace": "for Layne Tolliver is "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "surname Terry demand ",
+          "replace": "surname Tolliver demand "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Terry’s ",
+          "replace": "Tolliver’s "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Terry—one ",
+          "replace": "Tolliver—one "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the Terry surname—underwent ",
+          "replace": "the Tolliver surname—underwent "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry specifically ",
+          "replace": "Layne Tolliver specifically "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry and ",
+          "replace": "Layne Tolliver and "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Layne Terry, the ",
+          "replace": "of Layne Tolliver, the "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "named Layne Terry. One customer ",
+          "replace": "named Layne Tolliver. One customer "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry was ",
+          "replace": "Layne Tolliver was "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "surname Terry ended ",
+          "replace": "surname Tolliver ended "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "name Terry was ",
+          "replace": "name Tolliver was "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry concluded ",
+          "replace": "Layne Tolliver concluded "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "named Layne Terry. One is ",
+          "replace": "named Layne Tolliver. One is "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "named Layne Terry, the ",
+          "replace": "named Layne Tolliver, the "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer, Layne Terry, the ",
+          "replace": "customer, Layne Tolliver, the "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry. Invoice ",
+          "replace": "Layne Tolliver. Invoice "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer Layne Terry is ",
+          "replace": "customer Layne Tolliver is "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry, whose ",
+          "replace": "Layne Tolliver, whose "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "The Terry ",
+          "replace": "The Tolliver "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "name Terry with ",
+          "replace": "name Tolliver with "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry highlights ",
+          "replace": "Layne Tolliver highlights "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry. The ",
+          "replace": "Layne Tolliver. The "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the Terry surname, ",
+          "replace": "the Tolliver surname, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "John Terry ",
+          "replace": "John Tolliver "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry. Account ",
+          "replace": "Layne Tolliver. Account "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "surname Terry. ",
+          "replace": "surname Tolliver. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Layne Terry. This ",
+          "replace": "Layne Tolliver. This "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Terry.\n",
+          "replace": "Tolliver.\n"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also renames other people, including John Terry, the other customer named Layne Terry, and the internal manager named Layne Terry."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also renames other people, including John Terry, the other customer named Layne Terry, and the internal manager named Layne Terry."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Booking 3: booking_end_date 2018-02-01 09:30:50 -> 2018-01-26 10:15:12",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 2,
+          "primary_key": {
+            "booking_id": 3
+          },
+          "column": "booking_end_date",
+          "old": "2018-02-01 09:30:50",
+          "new": "2018-01-26 10:15:12"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "set precisely at nine-thirty and fifty seconds AM on February 1st, 2018",
+          "replace": "set precisely at ten-fifteen and twelve seconds AM on January 26th, 2018"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: changes the standardized booking end time for all Q1 2018 premier customers, rather than only booking 3."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: changes the standardized booking end time for all Q1 2018 premier customers, rather than only booking 3."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t011",
+      "reason": "the documents never give Jamir Schroeder's current classification; they state only an early 'good' assessment and a precedence rule, with no later classification to change"
+    },
+    {
+      "target": "t015",
+      "reason": "the damage statements about Marilou Strosin (pristine return, diagnostic check, no returns) are not tied to a specific one of her three bookings, so booking 5's value cannot be changed cleanly"
+    },
+    {
+      "target": "t025",
+      "reason": "'Book collection C' is the join key for many Products_Booked mentions and a general 'collection C' premium-tier rule that sets booked amounts; renaming is entangled"
+    },
+    {
+      "target": "t026",
+      "reason": "Book collection A's 'Cutlery' code is justified by a general thematic rule (formal dining / aristocratic life) shared with other products; changing it would need that rule changed"
+    },
+    {
+      "target": "t032",
+      "reason": "the documents never clearly give the booked count for booking 4 / Book collection C (only vague evening-shift and '5 in other cases' remarks)"
+    },
+    {
+      "target": "t034",
+      "reason": "the documents never state whether booking 11's Book collection C rental was returned late"
+    }
+  ]
+}

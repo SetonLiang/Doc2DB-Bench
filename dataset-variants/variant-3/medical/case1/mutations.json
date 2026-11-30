@@ -1,0 +1,441 @@
+{
+  "case": "medical/case1",
+  "variant": "variant-3",
+  "source": "dataset/medical/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 10,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Physician Christopher Turk Position 'Surgical Attending Physician' -> 'Trauma Attending Physician' (prefix now his subspecialty)",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 2,
+          "primary_key": {
+            "EmployeeID": 3
+          },
+          "column": "Position",
+          "old": "Surgical Attending Physician",
+          "new": "Trauma Attending Physician"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "formed by prefixing the base title with his department, which is Surgery.",
+          "replace": "formed by prefixing the base title with his surgical subspecialty, which is Trauma."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 2,
+            "column": "Position",
+            "read_mutated": "Trauma Attending Physician",
+            "read_original": "Surgery Attending Physician",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Physician Keith Dudemeister SSN 888888888 -> 853172604",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 7,
+          "primary_key": {
+            "EmployeeID": 8
+          },
+          "column": "SSN",
+          "old": 888888888,
+          "new": 853172604
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "assigned to Keith Dudemeister is 888-88-8888.",
+          "replace": "assigned to Keith Dudemeister is 853-17-2604."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 7,
+            "column": "SSN",
+            "read_mutated": 853172604,
+            "read_original": 888888888,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Physician 9 name 'Molly Clock' -> 'Nadia Ferrante' (every mention renamed)",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 8,
+          "primary_key": {
+            "EmployeeID": 9
+          },
+          "column": "Name",
+          "old": "Molly Clock",
+          "new": "Nadia Ferrante"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "Molly Clock is",
+          "replace": "Nadia Ferrante is"
+        },
+        {
+          "file": "Physician.md",
+          "find": "Molly Clock's",
+          "replace": "Nadia Ferrante's"
+        },
+        {
+          "file": "Affiliated_With.md",
+          "find": "Molly Clock",
+          "replace": "Nadia Ferrante"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Molly Clock was",
+          "replace": "Nadia Ferrante was"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Molly Clock's",
+          "replace": "Nadia Ferrante's"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Molly Clock and",
+          "replace": "Nadia Ferrante and"
+        },
+        {
+          "file": "Affiliated_With.md",
+          "find": "Dr. Clock",
+          "replace": "Dr. Ferrante"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Dr. Clock that",
+          "replace": "Dr. Ferrante that"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "by Dr. Clock and",
+          "replace": "by Dr. Ferrante and"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "both Dr. Clock and",
+          "replace": "both Dr. Ferrante and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 8,
+            "column": "Name",
+            "read_mutated": "Nadia Ferrante",
+            "read_original": "Molly Clock",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Physician 9 Position 'Attending Psychiatrist' -> 'Attending Child Psychiatrist'",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 8,
+          "primary_key": {
+            "EmployeeID": 9
+          },
+          "column": "Position",
+          "old": "Attending Psychiatrist",
+          "new": "Attending Child Psychiatrist"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "fully licensed psychiatrist.",
+          "replace": "fully licensed child psychiatrist."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 8,
+            "column": "Position",
+            "read_mutated": "Attending Child Psychiatrist",
+            "read_original": "Attending Psychiatrist",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Patient John Smith phone 555-0256 -> 555-0731",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 0,
+          "primary_key": {
+            "SSN": 100000001
+          },
+          "column": "Phone",
+          "old": "555-0256",
+          "new": "555-0731"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "His direct line is 555.0256 for urgent",
+          "replace": "His direct line is 555.0731 for urgent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 0,
+            "column": "Phone",
+            "read_mutated": "555-0731",
+            "read_original": "555.0256",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Appointment 36549879 (John Smith, 2008-04-25) End 11:00 -> 11:30",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 2,
+          "primary_key": {
+            "AppointmentID": 36549879
+          },
+          "column": "End",
+          "old": "2008-04-25 11:00",
+          "new": "2008-04-25 11:30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "the appointment ended at 11:00 on 2008-04-25.",
+          "replace": "the appointment ended at 11:30 on 2008-04-25."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 2,
+            "column": "End",
+            "read_mutated": "2008-04-25 11:30",
+            "read_original": "2008-04-25 11:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Appointment 59871321 (Dennis Doe, 2008-04-26) End 11:00 -> 11:30",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 4,
+          "primary_key": {
+            "AppointmentID": 59871321
+          },
+          "column": "End",
+          "old": "2008-04-26 11:00",
+          "new": "2008-04-26 11:30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "concluded at eleven in the morning on April 26th, 2008.",
+          "replace": "concluded at half past eleven in the morning on April 26th, 2008."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 4,
+            "column": "End",
+            "read_mutated": "2008-04-26 11:30",
+            "read_original": "2008-04-26 11:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Appointment 69879231 (Random J. Patient, start 11:00) End 12:00 -> 11:45 via a stated 45-minute duration",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 5,
+          "primary_key": {
+            "AppointmentID": 69879231
+          },
+          "column": "End",
+          "old": "2008-04-26 12:00",
+          "new": "2008-04-26 11:45"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "began at 11:00 on April 26, 2008. Later that day",
+          "replace": "began at 11:00 on April 26, 2008, and lasted forty-five minutes. Later that day"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 5,
+            "column": "End",
+            "read_mutated": "2008-04-26 11:45",
+            "read_original": "2008-04-26 12:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Appointment 76983231 (John Smith, noon 2008-04-26) End 13:00 -> 13:30 (ninety-minute block)",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 6,
+          "primary_key": {
+            "AppointmentID": 76983231
+          },
+          "column": "End",
+          "old": "2008-04-26 13:00",
+          "new": "2008-04-26 13:30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "for a one-hour block ending at 13:00.",
+          "replace": "for a ninety-minute block ending at 13:30."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 6,
+            "column": "End",
+            "read_mutated": "2008-04-26 13:30",
+            "read_original": "2008-04-26 13:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [],
+  "declined": [
+    {
+      "target": "t006",
+      "reason": "The documents never give the value: they give the erroneous entry 65465420 and say only that an addendum corrected 'a single-digit error', without stating which digit or the corrected number."
+    }
+  ]
+}

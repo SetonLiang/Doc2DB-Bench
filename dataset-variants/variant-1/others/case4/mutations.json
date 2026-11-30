@@ -1,0 +1,2411 @@
+{
+  "case": "others/case4",
+  "variant": "variant-1",
+  "source": "dataset/others/case4",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 50,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Dish 'Broiled Green Bluefish, Maitre d'Hotel': name -> 'Broiled Green Bluefish, Colbert'",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 0,
+          "primary_key": {
+            "id": 496253
+          },
+          "column": "name",
+          "old": "Broiled Green Bluefish, Maitre d'Hotel ",
+          "new": "Broiled Green Bluefish, Colbert "
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "GREEN BLUEFISH, MAITRE D'HOTEL ~ fresh-caught,",
+          "replace": "GREEN BLUEFISH, COLBERT ~ fresh-caught,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Broiled Green Bluefish, Maitre d'Hotel was recorded in",
+          "replace": "Broiled Green Bluefish, Colbert was recorded in"
+        },
+        {
+          "file": "Dish.md",
+          "find": "GREEN BLUEFISH, MAITRE D'HOTEL ~ a",
+          "replace": "GREEN BLUEFISH, COLBERT ~ a"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Bluefish, Maitre d'Hotel dish",
+          "replace": "Bluefish, Colbert dish"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Bluefish, Maitre d'Hotel made",
+          "replace": "Bluefish, Colbert made"
+        },
+        {
+          "file": "Dish.md",
+          "find": "GREEN BLUEFISH, MAITRE D'HOTEL ~ fresh fillet,",
+          "replace": "GREEN BLUEFISH, COLBERT ~ fresh fillet,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "GREEN BLUEFISH, MAITRE D'HOTEL ~ fresh Atlantic",
+          "replace": "GREEN BLUEFISH, COLBERT ~ fresh Atlantic"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Green Bluefish, Maitre d'Hotel was last",
+          "replace": "Green Bluefish, Colbert was last"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Broiled Green Bluefish, Maitre d'Hotel was recorded as",
+          "replace": "Broiled Green Bluefish, Colbert was recorded as"
+        },
+        {
+          "file": "Dish.md",
+          "find": "GREEN BLUEFISH, MAITRE D'HOTEL ~ fresh catch,",
+          "replace": "GREEN BLUEFISH, COLBERT ~ fresh catch,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "Green Bluefish, Maitre d'Hotel was exactly",
+          "replace": "Green Bluefish, Colbert was exactly"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 0,
+            "column": "name",
+            "read_mutated": "Broiled Green Bluefish, Colbert",
+            "read_original": "Broiled Green Bluefish, Maitre d'Hotel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Dish 'Planked shad, Marlborough special': lowest/highest price 0.0 -> 0.6",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 2,
+          "primary_key": {
+            "id": 37737
+          },
+          "column": "lowest_price",
+          "old": 0.0,
+          "new": 0.6
+        },
+        {
+          "table": "Dish",
+          "row": 2,
+          "primary_key": {
+            "id": 37737
+          },
+          "column": "highest_price",
+          "old": 0.0,
+          "new": 0.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "is provided to patrons as a complimentary offering. A complimentary offering requires the customer to pay no money for the item.",
+          "replace": "is offered to patrons at a fixed charge. That fixed charge requires the customer to pay exactly sixty cents for the item."
+        },
+        {
+          "file": "Dish.md",
+          "find": "offered exclusively as a chef's complimentary tasting item. Patrons are never subjected to any monetary charge for complimentary tasting items.",
+          "replace": "offered exclusively as a chef's fixed-price tasting item. Patrons are never charged more than sixty cents for fixed-price tasting items."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 2,
+            "column": "lowest_price",
+            "read_mutated": 0.6,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Dish",
+            "row": 2,
+            "column": "highest_price",
+            "read_mutated": 0.6,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Dish 'Burgundy, Native': lowest/highest price 0.0 -> 0.65",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 3,
+          "primary_key": {
+            "id": 296993
+          },
+          "column": "lowest_price",
+          "old": 0.0,
+          "new": 0.65
+        },
+        {
+          "table": "Dish",
+          "row": 3,
+          "primary_key": {
+            "id": 296993
+          },
+          "column": "highest_price",
+          "old": 0.0,
+          "new": 0.65
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "Similarly, the restaurant's policy dictates that patrons incur absolutely no monetary cost for any menu item classified as a welcome gift. The Burgundy, Native is strictly classified as a welcome gift for all diners. Our sommelier, trained at the Institut de la Vigne in Bordeaux, personally selects each vintage for the welcome program.",
+          "replace": "Separately, the restaurant's policy dictates that patrons incur a minimum charge of exactly sixty-five cents for any menu item classified as a house pour. The Burgundy, Native is strictly classified as a house pour for all diners. Our sommelier, trained at the Institut de la Vigne in Bordeaux, personally selects each vintage for the house-pour program."
+        },
+        {
+          "file": "Dish.md",
+          "find": "all Burgundy, Native menu offerings were provided on a complimentary basis.",
+          "replace": "all Burgundy, Native menu offerings were poured at sixty-five cents, never more."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 3,
+            "column": "lowest_price",
+            "read_mutated": 0.65,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Dish",
+            "row": 3,
+            "column": "highest_price",
+            "read_mutated": 0.65,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Dish 'Clam, Broth, cold': times_appeared 1 -> 2",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 6,
+          "primary_key": {
+            "id": 462301
+          },
+          "column": "times_appeared",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "The cold Clam Broth appears on the menu a single time.",
+          "replace": "The cold Clam Broth appears on the menu two separate times."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 6,
+            "column": "times_appeared",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Dish 'Hamburger Steak Platter, French Fried Potatoes': first_appeared 0 -> 1938",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 7,
+          "primary_key": {
+            "id": 289812
+          },
+          "column": "first_appeared",
+          "old": 0,
+          "new": 1938
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "The initial appearance year for the Hamburger Steak Platter, French Fried Potatoes is completely unrecorded, and so it shares the same default classification as the chilled clam broth above.",
+          "replace": "The initial appearance year for the Hamburger Steak Platter, French Fried Potatoes, by contrast, is recorded: it debuted exactly nine years before the 1947 expansion of our lunch counter seating, so it does not share the default classification of the chilled clam broth above."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 7,
+            "column": "first_appeared",
+            "read_mutated": 1938,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Dish 'Cooked Cereal with Cream': first_appeared 1941 -> 1934",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 9,
+          "primary_key": {
+            "id": 191062
+          },
+          "column": "first_appeared",
+          "old": 1941,
+          "new": 1934
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "Cooked cereal with cream first appeared on menus in the year 1941.",
+          "replace": "Cooked cereal with cream first appeared on menus in the year 1934."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 9,
+            "column": "first_appeared",
+            "read_mutated": 1934,
+            "read_original": 1941,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Dish 'St julien J. Calvet & co': lowest_price 0.75 -> 0.6",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 14,
+          "primary_key": {
+            "id": 496064
+          },
+          "column": "lowest_price",
+          "old": 0.75,
+          "new": 0.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "the absolute bottom price stands at 0.75. Small 0.75 / Large 1.50",
+          "replace": "the absolute bottom price stands at 0.60. Small 0.60 / Large 1.50"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 14,
+            "column": "lowest_price",
+            "read_mutated": 0.6,
+            "read_original": 0.75,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Dish 'Malaga grapes': last_appeared 1941 -> 1937",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 15,
+          "primary_key": {
+            "id": 153
+          },
+          "column": "last_appeared",
+          "old": 1941,
+          "new": 1937
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "in the year 1941. Our fruit purveyor",
+          "replace": "in the year 1937. Our fruit purveyor"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 15,
+            "column": "last_appeared",
+            "read_mutated": 1937,
+            "read_original": 1941,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Dish 'Malaga grapes': name -> 'Almeria grapes'",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 15,
+          "primary_key": {
+            "id": 153
+          },
+          "column": "name",
+          "old": "Malaga grapes",
+          "new": "Almeria grapes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ fresh,",
+          "replace": "ALMERIA GRAPES ~ fresh,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "accompaniment. Malaga grapes",
+          "replace": "accompaniment. Almeria grapes"
+        },
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ seedless,",
+          "replace": "ALMERIA GRAPES ~ seedless,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "cheese. Malaga grapes",
+          "replace": "cheese. Almeria grapes"
+        },
+        {
+          "file": "Dish.md",
+          "find": "for Malaga grapes",
+          "replace": "for Almeria grapes"
+        },
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ The Malaga grape variety",
+          "replace": "ALMERIA GRAPES ~ The Almeria grape variety"
+        },
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ sweet,",
+          "replace": "ALMERIA GRAPES ~ sweet,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "appearance of Malaga grapes on",
+          "replace": "appearance of Almeria grapes on"
+        },
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ plump, sun-ripened clusters presented",
+          "replace": "ALMERIA GRAPES ~ plump, sun-ripened clusters presented"
+        },
+        {
+          "file": "Dish.md",
+          "find": "the Malaga grapes",
+          "replace": "the Almeria grapes"
+        },
+        {
+          "file": "Dish.md",
+          "find": "MALAGA GRAPES ~ plump, sun-ripened clusters from",
+          "replace": "ALMERIA GRAPES ~ plump, sun-ripened clusters from"
+        },
+        {
+          "file": "Dish.md",
+          "find": "order of Malaga grapes was",
+          "replace": "order of Almeria grapes was"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "named Malaga grapes is",
+          "replace": "named Almeria grapes is"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "the Malaga grapes has",
+          "replace": "the Almeria grapes has"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "the Malaga grapes is",
+          "replace": "the Almeria grapes is"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "\nMALAGA GRAPES ~ .25",
+          "replace": "\nALMERIA GRAPES ~ .25"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "The dish named Malaga grapes, which has",
+          "replace": "The dish named Almeria grapes, which has"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "page. MALAGA GRAPES ~",
+          "replace": "page. ALMERIA GRAPES ~"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "the Malaga grapes.",
+          "replace": "the Almeria grapes."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "the Malaga grapes entry",
+          "replace": "the Almeria grapes entry"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "The dish named Malaga grapes has no description.",
+          "replace": "The dish named Almeria grapes has no description."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "4, the Malaga grapes dish is",
+          "replace": "4, the Almeria grapes dish is"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "MALAGA GRAPES ~ A dish named Malaga grapes has no description",
+          "replace": "ALMERIA GRAPES ~ A dish named Almeria grapes has no description"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "linking the Malaga grapes dish to",
+          "replace": "linking the Almeria grapes dish to"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "MALAGA GRAPES →",
+          "replace": "ALMERIA GRAPES →"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "'Malaga grapes'",
+          "replace": "'Almeria grapes'"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "pages. Malaga grapes,",
+          "replace": "pages. Almeria grapes,"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "MALAGA GRAPES ~ page",
+          "replace": "ALMERIA GRAPES ~ page"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "~\nMALAGA GRAPES ~",
+          "replace": "~\nALMERIA GRAPES ~"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "a dish named Malaga grapes, which has",
+          "replace": "a dish named Almeria grapes, which has"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "of the Malaga grapes dish is",
+          "replace": "of the Almeria grapes dish is"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "0.334286.\n\nMALAGA GRAPES ~\nSELECT",
+          "replace": "0.334286.\n\nALMERIA GRAPES ~\nSELECT"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "the Malaga grapes at",
+          "replace": "the Almeria grapes at"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 15,
+            "column": "name",
+            "read_mutated": "Almeria grapes",
+            "read_original": "Malaga grapes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Dish 'Apollinaris': lowest_price 0.0 -> 0.75",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 16,
+          "primary_key": {
+            "id": 776
+          },
+          "column": "lowest_price",
+          "old": 0.0,
+          "new": 0.75
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "the lowest price charged for Apollinaris is 0.0.",
+          "replace": "the lowest price charged for Apollinaris is 0.75."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 16,
+            "column": "lowest_price",
+            "read_mutated": 0.75,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Dish 'Nesselrode Pudding': highest_price 50.0 -> 35.0",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 18,
+          "primary_key": {
+            "id": 3952
+          },
+          "column": "highest_price",
+          "old": 50.0,
+          "new": 35.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "The peak cost recorded for the Nesselrode Pudding was exactly five thousand cents. 50.00",
+          "replace": "The peak cost recorded for the Nesselrode Pudding was exactly three thousand five hundred cents. 35.00"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 18,
+            "column": "highest_price",
+            "read_mutated": 35.0,
+            "read_original": 50.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t014",
+        "t015"
+      ],
+      "summary": "Dish 'Plain stew, oysters': menus_appeared 1 -> 2, times_appeared 1 -> 3",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 19,
+          "primary_key": {
+            "id": 21967
+          },
+          "column": "menus_appeared",
+          "old": 1,
+          "new": 2
+        },
+        {
+          "table": "Dish",
+          "row": 19,
+          "primary_key": {
+            "id": 21967
+          },
+          "column": "times_appeared",
+          "old": 1,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "The dish 'Plain stew, oysters' appeared on exactly one menu.",
+          "replace": "The dish 'Plain stew, oysters' appeared on exactly two menus."
+        },
+        {
+          "file": "Dish.md",
+          "find": "This dish has a total appearance count of 1, making it among our rarest archival entries",
+          "replace": "This dish has a total appearance count of 3, making it among our rarer archival entries"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 19,
+            "column": "menus_appeared",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Dish",
+            "row": 19,
+            "column": "times_appeared",
+            "read_mutated": 3,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Dish 'Double porterhouse with mushrooms': menus_appeared 14 -> 11",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 20,
+          "primary_key": {
+            "id": 22054
+          },
+          "column": "menus_appeared",
+          "old": 14,
+          "new": 11
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "was featured on 14 different menus.",
+          "replace": "was featured on 11 different menus."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 20,
+            "column": "menus_appeared",
+            "read_mutated": 11,
+            "read_original": 14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Dish 'Tuna Fish Sandwich and Soup du Jour': menus_appeared 1 -> 2 (times_appeared 1 -> 2)",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 24,
+          "primary_key": {
+            "id": 157452
+          },
+          "column": "menus_appeared",
+          "old": 1,
+          "new": 2
+        },
+        {
+          "table": "Dish",
+          "row": 24,
+          "primary_key": {
+            "id": 157452
+          },
+          "column": "times_appeared",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "The Tuna Fish Sandwich and Soup du Jour was featured on a menu. This specific item combination made an appearance exactly one time across all records.",
+          "replace": "The Tuna Fish Sandwich and Soup du Jour was featured on two menus. This specific item combination made an appearance on exactly two menus across all records."
+        },
+        {
+          "file": "Dish.md",
+          "find": "The Tuna Fish Sandwich and Soup du Jour appears once on the menu.",
+          "replace": "The Tuna Fish Sandwich and Soup du Jour appears twice on the menu."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 24,
+            "column": "menus_appeared",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Dish",
+            "row": 24,
+            "column": "times_appeared",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Dish 'RADISHES': last_appeared 1921 -> 1926",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 28,
+          "primary_key": {
+            "id": 373890
+          },
+          "column": "last_appeared",
+          "old": 1921,
+          "new": 1926
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "Radishes were last featured on the menu two decades after the turn of the 20th century. To be precise, it was the year immediately following the end of that second decade. That places their final bow in 1921,",
+          "replace": "Radishes were last featured on the menu a quarter century after the turn of the 20th century. To be precise, it was the year immediately following that quarter-century mark. That places their final bow in 1926,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 28,
+            "column": "last_appeared",
+            "read_mutated": 1926,
+            "read_original": 1921,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Menu 28786 (28x22cm): location 'Larre Ii' -> 'Chez Vaudrel'",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 1,
+          "primary_key": {
+            "id": 28786
+          },
+          "column": "location",
+          "old": "Larre Ii",
+          "new": "Chez Vaudrel"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "actively used for dining service at Larre Ii. Larre Ii, situated",
+          "replace": "actively used for dining service at Chez Vaudrel. Chez Vaudrel, situated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 1,
+            "column": "location",
+            "read_mutated": "Chez Vaudrel",
+            "read_original": "Larre Ii",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t021",
+        "t041"
+      ],
+      "summary": "Menu 28786 (28x22cm): page_count 2 -> 6; its MenuPage 53875 page_number 2 -> 6",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 1,
+          "primary_key": {
+            "id": 28786
+          },
+          "column": "page_count",
+          "old": 2,
+          "new": 6
+        },
+        {
+          "table": "MenuPage",
+          "row": 14,
+          "primary_key": {
+            "id": 53875
+          },
+          "column": "page_number",
+          "old": 2,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The 28x22cm menu consists of exactly 2 pages.",
+          "replace": "The 28x22cm menu consists of exactly 6 pages."
+        },
+        {
+          "file": "MenuPage.md",
+          "find": "Information regarding the 28x22cm menu can be found on page number 2.",
+          "replace": "Information regarding the 28x22cm menu can be found on page number 6."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "Also on page 2, our lunch combination makes its appearance:\n\nThis dish is located on menu page number 2, a page with a full width of 3759.",
+          "replace": "Also on this menu, our lunch combination makes its appearance:\n\nThis dish is located on menu page number 6, a page with a full width of 3759."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "Menu page 2 has a full width recorded as 3759.",
+          "replace": "Menu page 6 has a full width recorded as 3759."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "MenuPage 2, which has a full width of 3759,",
+          "replace": "MenuPage 6, which has a full width of 3759,"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "## PAGE 2 — LUNCH COMBOS\n\nTUNA FISH SANDWICH AND SOUP DU JOUR — featured on menu page number 2, which has a full width of 3759,",
+          "replace": "## PAGE 6 — LUNCH COMBOS\n\nTUNA FISH SANDWICH AND SOUP DU JOUR — featured on menu page number 6, which has a full width of 3759,"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "# PAGE 2\n\nMenu page number 2 has a full width of 3759.",
+          "replace": "# PAGE 6\n\nMenu page number 6 has a full width of 3759."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "## LUNCH COMBOS — PAGE 2\n\nA specific menu page is identified by page number 2 and has a full width of 3759.",
+          "replace": "## LUNCH COMBOS — PAGE 6\n\nA specific menu page is identified by page number 6 and has a full width of 3759."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "On menu page 2, the y-axis position of the 'Tuna",
+          "replace": "On menu page 6, the y-axis position of the 'Tuna"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 1,
+            "column": "page_count",
+            "read_mutated": 6,
+            "read_original": 2,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "MenuPage",
+            "row": 14,
+            "column": "page_number",
+            "read_mutated": 6,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Menu 32607 (Wm. F. Healy's 42nd St. Grill): call_number 1918-0340_wotm -> 1918-0415_wotm",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 2,
+          "primary_key": {
+            "id": 32607
+          },
+          "column": "call_number",
+          "old": "1918-0340_wotm",
+          "new": "1918-0415_wotm"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "42nd St. Grill is 1918-0340_wotm.",
+          "replace": "42nd St. Grill is 1918-0415_wotm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 2,
+            "column": "call_number",
+            "read_mutated": "1918-0415_wotm",
+            "read_original": "1918-0340_wotm",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Menu 32607 (Wm. F. Healy's 42nd St. Grill): notes '' -> 'Prices pencilled in by hand'",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 2,
+          "primary_key": {
+            "id": 32607
+          },
+          "column": "notes",
+          "old": "",
+          "new": "Prices pencilled in by hand"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "There are no supplementary notes recorded for Wm. F. Healy's 42nd St. Grill. The documentation for the 19.5x13cm item has an empty notes section. Both entries sit quietly in the catalog, unadorned by curatorial annotation.",
+          "replace": "The notes recorded for Wm. F. Healy's 42nd St. Grill read exactly \"Prices pencilled in by hand\". The documentation for the 19.5x13cm item carries no other notes. Both entries sit quietly in the catalog, with little curatorial annotation."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 2,
+            "column": "notes",
+            "read_mutated": "Prices pencilled in by hand",
+            "read_original": "",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Menu 32607 (Wm. F. Healy's 42nd St. Grill): page_count 1 -> 2",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 2,
+          "primary_key": {
+            "id": 32607
+          },
+          "column": "page_count",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "42nd St. Grill consists of a single page. Several researchers have speculated that single-page formats",
+          "replace": "42nd St. Grill consists of exactly 2 pages. Several researchers have speculated that compact formats"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 2,
+            "column": "page_count",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Menu 22905 (Planters Hotel folder): status complete -> under review",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 3,
+          "primary_key": {
+            "id": 22905
+          },
+          "column": "status",
+          "old": "complete",
+          "new": "under review"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The cataloging system assigned it the standardized category designation of 'complete'.",
+          "replace": "The cataloging system assigned it the standardized category designation of 'under review'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 3,
+            "column": "status",
+            "read_mutated": "under review",
+            "read_original": "complete",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Menu 22197 (7.25X7.5 booklet): sponsor -> 'DIRECTORS OF THE MERCHANTS' EXCHANGE OF ST.LOUIS'",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 5,
+          "primary_key": {
+            "id": 22197
+          },
+          "column": "sponsor",
+          "old": "OFFICERS & MEMBERS OF THE BUSINESS MEN'S LEAGUE OF ST.LOUIS",
+          "new": "DIRECTORS OF THE MERCHANTS' EXCHANGE OF ST.LOUIS"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The menu's sponsor was the OFFICERS & MEMBERS OF THE BUSINESS MEN'S LEAGUE OF ST.LOUIS.",
+          "replace": "The menu's sponsor was the DIRECTORS OF THE MERCHANTS' EXCHANGE OF ST.LOUIS."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 5,
+            "column": "sponsor",
+            "read_mutated": "DIRECTORS OF THE MERCHANTS' EXCHANGE OF ST.LOUIS",
+            "read_original": "OFFICERS & MEMBERS OF THE BUSINESS MEN'S LEAGUE OF ST.LOUIS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Menu 26770 (glossy booklet): status complete -> under review",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 7,
+          "primary_key": {
+            "id": 26770
+          },
+          "column": "status",
+          "old": "complete",
+          "new": "under review"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "its production status is considered finished. The booklet's rich typography and playful ALL CAPS item names—characteristic of mid-century luncheon menus—are now fully preserved.",
+          "replace": "its production status is still under review. The booklet's rich typography and playful ALL CAPS item names—characteristic of mid-century luncheon menus—are still being preserved."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 7,
+            "column": "status",
+            "read_mutated": "under review",
+            "read_original": "complete",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Menu 33444 (Waldorf Astoria): call_number 1915-0183 -> 1915-0472",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 8,
+          "primary_key": {
+            "id": 33444
+          },
+          "column": "call_number",
+          "old": "1915-0183",
+          "new": "1915-0472"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The call number is 1915-0183.",
+          "replace": "The call number is 1915-0472."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 8,
+            "column": "call_number",
+            "read_mutated": "1915-0472",
+            "read_original": "1915-0183",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Menu 19097 (Norddeutscher Lloyd Bremen): dish_count 88 -> 104",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 9,
+          "primary_key": {
+            "id": 19097
+          },
+          "column": "dish_count",
+          "old": 88,
+          "new": 104
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "This menu features 88 distinct dishes",
+          "replace": "This menu features 104 distinct dishes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 9,
+            "column": "dish_count",
+            "read_mutated": 104,
+            "read_original": 88,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Menu 34653 (Waldorf-Astoria): notes -> 'Silver wedding of Mr. and Mrs. A. Kessler'",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 10,
+          "primary_key": {
+            "id": 34653
+          },
+          "column": "notes",
+          "old": "Silver wedding of Mr. and Mrs. H. Merz",
+          "new": "Silver wedding of Mr. and Mrs. A. Kessler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "of Mr. and Mrs. H. Merz'.",
+          "replace": "of Mr. and Mrs. A. Kessler'."
+        },
+        {
+          "file": "Menu.md",
+          "find": "of Mr. and Mrs. H. Merz,\"",
+          "replace": "of Mr. and Mrs. A. Kessler,\""
+        },
+        {
+          "file": "Menu.md",
+          "find": "of Mr. and Mrs. H. Merz at",
+          "replace": "of Mr. and Mrs. A. Kessler at"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 10,
+            "column": "notes",
+            "read_mutated": "Silver wedding of Mr. and Mrs. A. Kessler",
+            "read_original": "Silver wedding of Mr. and Mrs. H. Merz",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Menu 14479 (Touro Club broadside): call_number 1907-1134 -> 1907-1209",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 11,
+          "primary_key": {
+            "id": 14479
+          },
+          "column": "call_number",
+          "old": "1907-1134",
+          "new": "1907-1209"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The call number assigned to this item is 1907-1134.",
+          "replace": "The call number assigned to this item is 1907-1209."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 11,
+            "column": "call_number",
+            "read_mutated": "1907-1209",
+            "read_original": "1907-1134",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Menu 33210 (Healy's Forty-second Street Restaurant): call_number 1917-0960_wotm -> 1917-0815_wotm",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 13,
+          "primary_key": {
+            "id": 33210
+          },
+          "column": "call_number",
+          "old": "1917-0960_wotm",
+          "new": "1917-0815_wotm"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "has the specific call number 1917-0960_wotm.",
+          "replace": "has the specific call number 1917-0815_wotm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 13,
+            "column": "call_number",
+            "read_mutated": "1917-0815_wotm",
+            "read_original": "1917-0960_wotm",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Menu 33210 (Healy's Forty-second Street Restaurant): physical_description 33x18.5cm -> 35x20.5cm",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 13,
+          "primary_key": {
+            "id": 33210
+          },
+          "column": "physical_description",
+          "old": "33x18.5cm",
+          "new": "35x20.5cm"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "The 33x18.5cm menu was",
+          "replace": "The 35x20.5cm menu was"
+        },
+        {
+          "file": "Menu.md",
+          "find": "sized 33x18.5cm,",
+          "replace": "sized 35x20.5cm,"
+        },
+        {
+          "file": "Menu.md",
+          "find": "measures 33 by 18.5 centimeters.",
+          "replace": "measures 35 by 20.5 centimeters."
+        },
+        {
+          "file": "Menu.md",
+          "find": "the 33x18.5cm physical",
+          "replace": "the 35x20.5cm physical"
+        },
+        {
+          "file": "Menu.md",
+          "find": "piece—measuring 33 by 18.5 centimeters—remains",
+          "replace": "piece—measuring 35 by 20.5 centimeters—remains"
+        },
+        {
+          "file": "Menu.md",
+          "find": "Restaurant measures 33x18.5cm. This item",
+          "replace": "Restaurant measures 35x20.5cm. This item"
+        },
+        {
+          "file": "Menu.md",
+          "find": "The 33x18.5cm document",
+          "replace": "The 35x20.5cm document"
+        },
+        {
+          "file": "Menu.md",
+          "find": "Restaurant measures 33x18.5cm. The",
+          "replace": "Restaurant measures 35x20.5cm. The"
+        },
+        {
+          "file": "Menu.md",
+          "find": "its 33x18.5cm format",
+          "replace": "its 35x20.5cm format"
+        },
+        {
+          "file": "Menu.md",
+          "find": "of 33x18.5cm.",
+          "replace": "of 35x20.5cm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Menu",
+            "row": 13,
+            "column": "physical_description",
+            "read_mutated": "35x20.5cm",
+            "read_original": "33x18.5cm",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t038"
+      ],
+      "summary": "MenuPage 28852 (7.25X7.5 booklet): page_number 10 -> 9",
+      "cells": [
+        {
+          "table": "MenuPage",
+          "row": 3,
+          "primary_key": {
+            "id": 28852
+          },
+          "column": "page_number",
+          "old": 10,
+          "new": 9
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuPage.md",
+          "find": "The remaining sections are found on pages 4, 5, 7, and 10.",
+          "replace": "The remaining sections are found on pages 4, 5, 7, and 9."
+        },
+        {
+          "file": "MenuPage.md",
+          "find": "remaining sections distributed across pages 4, 5, 7, and 10",
+          "replace": "remaining sections distributed across pages 4, 5, 7, and 9"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "featured on page 10, a",
+          "replace": "featured on page 9, a"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "on page 10 (which",
+          "replace": "on page 9 (which"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "found on menu page 10 (full width 2841)",
+          "replace": "found on menu page 9 (full width 2841)"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "on page 10 (full",
+          "replace": "on page 9 (full"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "appears on menu page 10 (full width 2841).",
+          "replace": "appears on menu page 9 (full width 2841)."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "found on page 10, showcases",
+          "replace": "found on page 9, showcases"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "Page 10",
+          "replace": "Page 9"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "on page 10, the",
+          "replace": "on page 9, the"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "menu page 10,",
+          "replace": "menu page 9,"
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "On page 10,",
+          "replace": "On page 9,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuPage",
+            "row": 3,
+            "column": "page_number",
+            "read_mutated": 9,
+            "read_original": 10,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t039"
+      ],
+      "summary": "MenuPage 26424 (CARD; 6 X 9;): full_height 3723 -> 3610",
+      "cells": [
+        {
+          "table": "MenuPage",
+          "row": 5,
+          "primary_key": {
+            "id": 26424
+          },
+          "column": "full_height",
+          "old": 3723,
+          "new": 3610
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuPage.md",
+          "find": "The full height of this card menu is 3723 mm.",
+          "replace": "The full height of this card menu is 3610 mm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuPage",
+            "row": 5,
+            "column": "full_height",
+            "read_mutated": 3610,
+            "read_original": 3723,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t042"
+      ],
+      "summary": "MenuItem 563679 (Shrimp Cocktail): ypos 0.376737 -> 0.412958",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 1,
+          "primary_key": {
+            "id": 563679
+          },
+          "column": "ypos",
+          "old": 0.376737,
+          "new": 0.412958
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "promotional slot on its respective menu page is exactly 0.376737.",
+          "replace": "promotional slot on its respective menu page is exactly 0.412958."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "at vertical coordinate 0.376737,",
+          "replace": "at vertical coordinate 0.412958,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 1,
+            "column": "ypos",
+            "read_mutated": 0.412958,
+            "read_original": 0.376737,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t044"
+      ],
+      "summary": "MenuItem 1383367 (broiled Gosling): created_at 2015-05-05 02:45:00 UTC -> 2015-05-08 03:20:00 UTC",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 3,
+          "primary_key": {
+            "id": 1383367
+          },
+          "column": "created_at",
+          "old": "2015-05-05 02:45:00 UTC",
+          "new": "2015-05-08 03:20:00 UTC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "recorded on the fifth of May, twenty-fifteen, at two forty-five in the morning,",
+          "replace": "recorded on the eighth of May, twenty-fifteen, at three twenty in the morning,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 3,
+            "column": "created_at",
+            "read_mutated": "2015-05-08 03:20:00 UTC",
+            "read_original": "2015-05-05 02:45:00 UTC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t045"
+      ],
+      "summary": "MenuItem 48303 (Double porterhouse): xpos 0.348571 -> 0.462857",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 6,
+          "primary_key": {
+            "id": 48303
+          },
+          "column": "xpos",
+          "old": 0.348571,
+          "new": 0.462857
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "calculated across its rendering nodes to be exactly 0.348571.",
+          "replace": "calculated across its rendering nodes to be exactly 0.462857."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 6,
+            "column": "xpos",
+            "read_mutated": 0.462857,
+            "read_original": 0.348571,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t046"
+      ],
+      "summary": "MenuItem 1039382 (Malaga grapes): ypos 0.861871 -> 0.912643",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 7,
+          "primary_key": {
+            "id": 1039382
+          },
+          "column": "ypos",
+          "old": 0.861871,
+          "new": 0.912643
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "located at a y-axis position of 0.861871.",
+          "replace": "located at a y-axis position of 0.912643."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "at y-axis 0.861871, this",
+          "replace": "at y-axis 0.912643, this"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 7,
+            "column": "ypos",
+            "read_mutated": 0.912643,
+            "read_original": 0.861871,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t047"
+      ],
+      "summary": "MenuItem 1353738 (Corned beef hash): ypos 0.253137 -> 0.284519",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 9,
+          "primary_key": {
+            "id": 1353738
+          },
+          "column": "ypos",
+          "old": 0.253137,
+          "new": 0.284519
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "is set to exactly 0.253137.",
+          "replace": "is set to exactly 0.284519."
+        },
+        {
+          "file": "MenuItem.md",
+          "find": "at y-axis 0.253137 on",
+          "replace": "at y-axis 0.284519 on"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 9,
+            "column": "ypos",
+            "read_mutated": 0.284519,
+            "read_original": 0.253137,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t048"
+      ],
+      "summary": "MenuItem 412966 (RADISHES): created_at 2011-06-29 15:16:38 UTC -> 2011-07-14 15:16:38 UTC",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 10,
+          "primary_key": {
+            "id": 412966
+          },
+          "column": "created_at",
+          "old": "2011-06-29 15:16:38 UTC",
+          "new": "2011-07-14 15:16:38 UTC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "stamped on the twenty-ninth of June in the year two thousand and eleven.",
+          "replace": "stamped on the fourteenth of July in the year two thousand and eleven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 10,
+            "column": "created_at",
+            "read_mutated": "2011-07-14 15:16:38 UTC",
+            "read_original": "2011-06-29 15:16:38 UTC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t049"
+      ],
+      "summary": "MenuItem 707405 (Patate al Forno): created_at 2011-12-31 10:30:12 UTC -> 2011-12-28 10:30:12 UTC",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 11,
+          "primary_key": {
+            "id": 707405
+          },
+          "column": "created_at",
+          "old": "2011-12-31 10:30:12 UTC",
+          "new": "2011-12-28 10:30:12 UTC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "initially established on the thirty-first of December 2011 at 10:30:12 AM",
+          "replace": "initially established on the twenty-eighth of December 2011 at 10:30:12 AM"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 11,
+            "column": "created_at",
+            "read_mutated": "2011-12-28 10:30:12 UTC",
+            "read_original": "2011-12-31 10:30:12 UTC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t050"
+      ],
+      "summary": "MenuItem 773767 (1/2 Pollito Saltado Casena): updated_at 2012-02-02 18:17:08 UTC -> 2012-02-14 09:05:33 UTC",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 13,
+          "primary_key": {
+            "id": 773767
+          },
+          "column": "updated_at",
+          "old": "2012-02-02 18:17:08 UTC",
+          "new": "2012-02-14 09:05:33 UTC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "All updates for this dish were finalized at exactly 2012-02-02 18:17:08 UTC. The Groundhog Day timestamp",
+          "replace": "All updates for this dish were finalized at exactly 2012-02-14 09:05:33 UTC. The Valentine's Day timestamp"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "MenuItem",
+            "row": 13,
+            "column": "updated_at",
+            "read_mutated": "2012-02-14 09:05:33 UTC",
+            "read_original": "2012-02-02 18:17:08 UTC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Dish 'Nordsee-Seezunge Mullerin Art': name -> 'Ostsee-Seezunge Mullerin Art'",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 13,
+          "primary_key": {
+            "id": 242212
+          },
+          "column": "name",
+          "old": "Nordsee-Seezunge Mullerin Art",
+          "new": "Ostsee-Seezunge Mullerin Art"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MULLERIN ART ~ The dish is",
+          "replace": "OSTSEE-SEEZUNGE MULLERIN ART ~ The dish is"
+        },
+        {
+          "file": "Dish.md",
+          "find": "named Nordsee-Seezunge Mullerin",
+          "replace": "named Ostsee-Seezunge Mullerin"
+        },
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MULLERIN ART ~ a",
+          "replace": "OSTSEE-SEEZUNGE MULLERIN ART ~ a"
+        },
+        {
+          "file": "Dish.md",
+          "find": "adapted from a North Sea coastal tradition",
+          "replace": "adapted from a Baltic coastal tradition"
+        },
+        {
+          "file": "Dish.md",
+          "find": "of the Nordsee-Seezunge Mullerin Art",
+          "replace": "of the Ostsee-Seezunge Mullerin Art"
+        },
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MULLERIN ART ~ The dish Nordsee-Seezunge Mullerin",
+          "replace": "OSTSEE-SEEZUNGE MULLERIN ART ~ The dish Ostsee-Seezunge Mullerin"
+        },
+        {
+          "file": "Dish.md",
+          "find": "first appearance in the year 1958. North Sea sole",
+          "replace": "first appearance in the year 1958. Baltic sole"
+        },
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MÜLLERIN",
+          "replace": "OSTSEE-SEEZUNGE MÜLLERIN"
+        },
+        {
+          "file": "Dish.md",
+          "find": "1950. Nordsee-Seezunge Mullerin",
+          "replace": "1950. Ostsee-Seezunge Mullerin"
+        },
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MULLERIN ART ~ delicate sole,",
+          "replace": "OSTSEE-SEEZUNGE MULLERIN ART ~ delicate sole,"
+        },
+        {
+          "file": "Dish.md",
+          "find": "The Nordsee-Seezunge Mullerin",
+          "replace": "The Ostsee-Seezunge Mullerin"
+        },
+        {
+          "file": "Dish.md",
+          "find": "NORDSEE-SEEZUNGE MULLERIN ART ~ delicate North Sea sole, pan-fried",
+          "replace": "OSTSEE-SEEZUNGE MULLERIN ART ~ delicate Baltic sole, pan-fried"
+        },
+        {
+          "file": "Dish.md",
+          "find": "the Nordsee-Seezunge Mullerin Art dish,",
+          "replace": "the Ostsee-Seezunge Mullerin Art dish,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edits also change the recipe’s historical origin from a North Sea coastal tradition to a Baltic tradition (docs/Dish.md:148), beyond changing the dish’s name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edits also change the recipe’s historical origin from a North Sea coastal tradition to a Baltic tradition (docs/Dish.md:148), beyond changing the dish’s name."
+        }
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Dish '1/2 Pollito Saltado Casena': first_appeared 1944 -> 1939",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 26,
+          "primary_key": {
+            "id": 306115
+          },
+          "column": "first_appeared",
+          "old": 1944,
+          "new": 1939
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "This first appearance occurred in the year 1944.",
+          "replace": "This first appearance occurred in the year 1939."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Dish.md still says this dish appeared exactly once (line 178), with its last appearance in 1944 (line 390). Together these imply its first appearance was also 1944, contradicting 1939."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Dish.md still says this dish appeared exactly once (line 178), with its last appearance in 1944 (line 390). Together these imply its first appearance was also 1944, contradicting 1939."
+        }
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Menu 33210: sponsor Healy's Forty-second Street Restaurant -> Halloran Brewing Company",
+      "cells": [
+        {
+          "table": "Menu",
+          "row": 13,
+          "primary_key": {
+            "id": 33210
+          },
+          "column": "sponsor",
+          "old": "Healy's Forty-second Street Restaurant",
+          "new": "Halloran Brewing Company"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Menu.md",
+          "find": "formally sponsored by Healy's Forty-second Street Restaurant. Financial backing for the menu's production was provided directly by Healy's Forty-second Street Restaurant.",
+          "replace": "formally sponsored by the Halloran Brewing Company. Financial backing for the menu's production was provided directly by the Halloran Brewing Company."
+        },
+        {
+          "file": "Menu.md",
+          "find": "Healy's Forty-second Street Restaurant acted as the sole sponsor for this document rather than relying on external advertisers.",
+          "replace": "The Halloran Brewing Company, an external advertiser, acted as the sole sponsor for this document rather than the restaurant itself."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: docs/Menu.md:17 still introduces the menu as an example of self-sponsored publications, contradicting its new sole sponsorship by an external advertiser."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: docs/Menu.md:17 still introduces the menu as an example of self-sponsored publications, contradicting its new sole sponsorship by an external advertiser."
+        }
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t043"
+      ],
+      "summary": "MenuItem 375361 (Apollinaris): xpos 0.55 -> 0.62",
+      "cells": [
+        {
+          "table": "MenuItem",
+          "row": 2,
+          "primary_key": {
+            "id": 375361
+          },
+          "column": "xpos",
+          "old": 0.55,
+          "new": 0.62
+        }
+      ],
+      "edits": [
+        {
+          "file": "MenuItem.md",
+          "find": "assigns the dish an x-axis position of 0.55 on",
+          "replace": "assigns the dish an x-axis position of 0.62 on"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: the edited placement rule applies to any dish lacking a description, changing other qualifying records’ x-axis positions as well as Apollinaris’s."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: the edited placement rule applies to any dish lacking a description, changing other qualifying records’ x-axis positions as well as Apollinaris’s."
+        }
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Dish 'Plain stew, oysters': lowest_price 40.0 -> 30.0",
+      "cells": [
+        {
+          "table": "Dish",
+          "row": 19,
+          "primary_key": {
+            "id": 21967
+          },
+          "column": "lowest_price",
+          "old": 40.0,
+          "new": 30.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Dish.md",
+          "find": "offered at a rate consisting of four ten-unit denominations. 0.40.",
+          "replace": "offered at a rate consisting of three ten-unit denominations. 0.30."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Dish",
+            "row": 19,
+            "column": "lowest_price",
+            "read_mutated": 0.3,
+            "read_original": 40.0,
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "Dish[19].lowest_price: contradicted (read 0.3 from the mutated documents, 40.0 from the original)"
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "target": "t027",
+      "reason": "place 'le petit bedon' is the same establishment the documents give as this menu's location and sponsor; changing place alone would contradict the location statements"
+    },
+    {
+      "target": "t033",
+      "reason": "location 'Gramercy Park Hotel' is the same establishment given as this menu's sponsor and place; changing location alone would contradict those statements"
+    },
+    {
+      "target": "t034",
+      "reason": "the documents never state the occasion of the two-page letterhead menu"
+    },
+    {
+      "target": "t040",
+      "reason": "full_height 6303 comes from the 'Grand Banner' rule that sets both Waldorf Astoria pages (rows 7 and 10) to the same height; it cannot be changed for one page without changing the shared rule"
+    }
+  ]
+}

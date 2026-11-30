@@ -1,0 +1,928 @@
+{
+  "case": "finance/case6",
+  "variant": "variant-1",
+  "source": "dataset/finance/case6",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 20,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Building 'Torre KOI': 67 stories -> 54",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 0,
+          "primary_key": {
+            "id": 1
+          },
+          "column": "Stories",
+          "old": 67,
+          "new": 54
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "Torre KOI has a total of 67 stories",
+          "replace": "Torre KOI has a total of 54 stories"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 0,
+            "column": "Stories",
+            "read_mutated": 54,
+            "read_original": 67,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Building 'Torre Mitikah': City Mexico City -> Guadalajara",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "City",
+          "old": "Mexico City",
+          "new": "Guadalajara"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "Our holdings include Torre Mitikah is a prominent skyscraper located in Mexico City,",
+          "replace": "Beyond the capital, our holdings include Torre Mitikah is a prominent skyscraper located in Guadalajara,"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Torre Mitikah has 60 stories, while the nearby Chapultepec Uno",
+          "replace": "Torre Mitikah has 60 stories, while Chapultepec Uno"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "the Coyoacán district's newest mixed-use development",
+          "replace": "the Zapopan district's newest mixed-use development"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 1,
+            "column": "City",
+            "read_mutated": "Guadalajara",
+            "read_original": "Mexico City",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Building 'LIU East' renamed -> 'Torre Cumbres Sur'",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "name",
+          "old": "LIU East",
+          "new": "Torre Cumbres Sur"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "the LIU East building is being constructed",
+          "replace": "the Torre Cumbres Sur building is being constructed"
+        },
+        {
+          "file": "buildings.md",
+          "find": "The height of LIU East is planned",
+          "replace": "The height of Torre Cumbres Sur is planned"
+        },
+        {
+          "file": "buildings.md",
+          "find": "the mid-rise LIU East building",
+          "replace": "the mid-rise Torre Cumbres Sur building"
+        },
+        {
+          "file": "buildings.md",
+          "find": "the status of the LIU East tower",
+          "replace": "the status of the Torre Cumbres Sur tower"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Torre New York Life and the LIU East tower, both",
+          "replace": "Torre New York Life and the Torre Cumbres Sur tower, both"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Total is a tenant in the LIU East building, leveraging",
+          "replace": "Total is a tenant in the Torre Cumbres Sur building, leveraging"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Total moved into the LIU East building in 2022",
+          "replace": "Total moved into the Torre Cumbres Sur building in 2022"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Total, is a tenant in the LIU East building, having",
+          "replace": "Total, is a tenant in the Torre Cumbres Sur building, having"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 7,
+            "column": "name",
+            "read_mutated": "Torre Cumbres Sur",
+            "read_original": "LIU East",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Building 'Residencial Vidalta Torre Altaire 2' renamed -> 'Residencial Vidalta Torre Cendra 2'",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "name",
+          "old": "Residencial Vidalta Torre Altaire 2",
+          "new": "Residencial Vidalta Torre Cendra 2"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "like the Residencial Vidalta Torre Altaire 2 is located",
+          "replace": "like the Residencial Vidalta Torre Cendra 2 is located"
+        },
+        {
+          "file": "buildings.md",
+          "find": "The height of Residencial Vidalta Torre Altaire 2 is",
+          "replace": "The height of Residencial Vidalta Torre Cendra 2 is"
+        },
+        {
+          "file": "buildings.md",
+          "find": "the Residencial Vidalta Torre Altaire 2 has 44 stories",
+          "replace": "the Residencial Vidalta Torre Cendra 2 has 44 stories"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Construction on the Residencial Vidalta Torre Altaire 2 has been",
+          "replace": "Construction on the Residencial Vidalta Torre Cendra 2 has been"
+        },
+        {
+          "file": "buildings.md",
+          "find": "The development of the Residencial Vidalta Torre Altaire 2, for example",
+          "replace": "The development of the Residencial Vidalta Torre Cendra 2, for example"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Citigroup's move to Residencial Vidalta Torre Altaire 2",
+          "replace": "Citigroup's move to Residencial Vidalta Torre Cendra 2"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Citigroup's relocation to Residencial Vidalta Torre Altaire 2",
+          "replace": "Citigroup's relocation to Residencial Vidalta Torre Cendra 2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 8,
+            "column": "name",
+            "read_mutated": "Residencial Vidalta Torre Cendra 2",
+            "read_original": "Residencial Vidalta Torre Altaire 2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "Building 'Reforma 90' renamed -> 'Reforma 277', Status on-hold -> proposed",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "name",
+          "old": "Reforma 90",
+          "new": "Reforma 277"
+        },
+        {
+          "table": "buildings",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Status",
+          "old": "on-hold",
+          "new": "proposed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "such as the Reforma 90 tower is being developed",
+          "replace": "such as the Reforma 277 tower is being developed"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Reforma 90's planned height",
+          "replace": "Reforma 277's planned height"
+        },
+        {
+          "file": "buildings.md",
+          "find": "the proposed Reforma 90 tower is slated",
+          "replace": "the proposed Reforma 277 tower is slated"
+        },
+        {
+          "file": "buildings.md",
+          "find": "The current status of the Reforma 90 project is on-hold. In a similar vein, the development",
+          "replace": "The Reforma 277 project, by contrast, has not been paused, and its current status remains proposed. Meanwhile, the development"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Similarly, the proposed Reforma 90 tower, slated to have 42 stories, has been affected by these market dynamics. The project's current status is therefore considered to be on-hold. This classification reflects a temporary cessation of all forward progress pending a strategic re-evaluation by its stakeholders.",
+          "replace": "By contrast, the proposed Reforma 277 tower, slated to have 42 stories, has not been affected by these market dynamics. The project's current status is therefore still considered to be proposed. This classification reflects a project that has not yet broken ground, pending final approvals from its stakeholders."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "tenant in the Reforma 90 building",
+          "replace": "tenant in the Reforma 277 building"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 10,
+            "column": "name",
+            "read_mutated": "Reforma 277",
+            "read_original": "Reforma 90",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "buildings",
+            "row": 10,
+            "column": "Status",
+            "read_mutated": "proposed",
+            "read_original": "on-hold",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Company 'JPMorgan Chase': assets 2117.6 -> 1842.9 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 0,
+          "primary_key": {
+            "id": 1
+          },
+          "column": "Assets_billion",
+          "old": 2117.6,
+          "new": 1842.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "a total value of $2117.6 billion",
+          "replace": "a total value of $1842.9 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 0,
+            "column": "Assets_billion",
+            "read_mutated": 1842.9,
+            "read_original": 2117.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Company 'Berkshire Hathaway': Headquarters USA -> Canada",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "Headquarters",
+          "old": "USA",
+          "new": "Canada"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Berkshire Hathaway is based in the USA., and similarly,",
+          "replace": "Berkshire Hathaway is based in Canada., while"
+        },
+        {
+          "file": "Companies.md",
+          "find": " in the USA. This domestic concentration",
+          "replace": " in the USA. This regional concentration"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 7,
+            "column": "Headquarters",
+            "read_mutated": "Canada",
+            "read_original": "USA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Company 'Berkshire Hathaway': profits 13.0 -> 15.8 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "Profits_billion",
+          "old": 13.0,
+          "new": 15.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Berkshire Hathaway's profits amounted to $13.0 billion",
+          "replace": "Berkshire Hathaway's profits amounted to $15.8 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 7,
+            "column": "Profits_billion",
+            "read_mutated": 15.8,
+            "read_original": 13.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Company 'Petrobras': assets 313.2 -> 287.4 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "Assets_billion",
+          "old": 313.2,
+          "new": 287.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Petrobras's total assets were valued at $313.2 billion",
+          "replace": "Petrobras's total assets were valued at $287.4 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 8,
+            "column": "Assets_billion",
+            "read_mutated": 287.4,
+            "read_original": 313.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Company 'BNP Paribas': profits 10.5 (8 + 2.5) -> 9.1 (8 + 1.1) billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Profits_billion",
+          "old": 10.5,
+          "new": 9.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "contributed a further $2.5 billion to its profits",
+          "replace": "contributed a further $1.1 billion to its profits"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 10,
+            "column": "Profits_billion",
+            "read_mutated": 9.1,
+            "read_original": 10.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Company 'BNP Paribas' renamed -> 'Banque Delorme'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "name",
+          "old": "BNP Paribas",
+          "new": "Banque Delorme"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas maintains its corporate headquarters",
+          "replace": "Banque Delorme maintains its corporate headquarters"
+        },
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas is a major player in the banking industry",
+          "replace": "Banque Delorme is a major player in the banking industry"
+        },
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas recorded sales",
+          "replace": "Banque Delorme recorded sales"
+        },
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas's Corporate & Institutional",
+          "replace": "Banque Delorme's Corporate & Institutional"
+        },
+        {
+          "file": "Companies.md",
+          "find": "For BNP Paribas, the bank's other operations",
+          "replace": "For Banque Delorme, the bank's other operations"
+        },
+        {
+          "file": "Companies.md",
+          "find": "the assets held by BNP Paribas were",
+          "replace": "the assets held by Banque Delorme were"
+        },
+        {
+          "file": "Companies.md",
+          "find": "The market value for BNP Paribas was",
+          "replace": "The market value for Banque Delorme was"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "We have also observed that BNP Paribas is a tenant",
+          "replace": "We have also observed that Banque Delorme is a tenant"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "The new tenant is the French international banking group, BNP Paribas. This move",
+          "replace": "The new tenant is the French international banking group, Banque Delorme. This move"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "BNP Paribas signed its lease agreement",
+          "replace": "Banque Delorme signed its lease agreement"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "the French international banking group, BNP Paribas, became",
+          "replace": "the French international banking group, Banque Delorme, became"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 10,
+            "column": "name",
+            "read_mutated": "Banque Delorme",
+            "read_original": "BNP Paribas",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Company 'Wells Fargo' renamed -> 'Halstead Bancorp'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 11,
+          "primary_key": {
+            "id": 12
+          },
+          "column": "name",
+          "old": "Wells Fargo",
+          "new": "Halstead Bancorp"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "financial services giant Wells Fargo is headquartered",
+          "replace": "financial services giant Halstead Bancorp is headquartered"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo is a major American commercial bank",
+          "replace": "Halstead Bancorp is a major American commercial bank"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo reported sales",
+          "replace": "Halstead Bancorp reported sales"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo's profits for the period",
+          "replace": "Halstead Bancorp's profits for the period"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo possessed total assets",
+          "replace": "Halstead Bancorp possessed total assets"
+        },
+        {
+          "file": "Companies.md",
+          "find": "The market value for Wells Fargo was",
+          "replace": "The market value for Halstead Bancorp was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 11,
+            "column": "name",
+            "read_mutated": "Halstead Bancorp",
+            "read_original": "Wells Fargo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Company 'AT&T Inc.' renamed -> 'Northline Telecom Inc.'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 13,
+          "primary_key": {
+            "id": 14
+          },
+          "column": "name",
+          "old": "AT&T Inc.",
+          "new": "Northline Telecom Inc."
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "AT&T Inc. is headquartered in the USA",
+          "replace": "Northline Telecom Inc. is headquartered in the USA"
+        },
+        {
+          "file": "Companies.md",
+          "find": "AT&T Inc. is classified as belonging",
+          "replace": "Northline Telecom Inc. is classified as belonging"
+        },
+        {
+          "file": "Companies.md",
+          "find": "AT&T Inc. recorded sales",
+          "replace": "Northline Telecom Inc. recorded sales"
+        },
+        {
+          "file": "Companies.md",
+          "find": "In telecommunications, AT&T's domestic profitability provided a foundation for its broader operations. AT&T Inc.'s net income",
+          "replace": "In telecommunications, Northline's domestic profitability provided a foundation for its broader operations. Northline Telecom Inc.'s net income"
+        },
+        {
+          "file": "Companies.md",
+          "find": "such as those seen at AT&T Inc. A review",
+          "replace": "such as those seen at Northline Telecom Inc. A review"
+        },
+        {
+          "file": "Companies.md",
+          "find": "AT&T Inc. possesses total assets",
+          "replace": "Northline Telecom Inc. possesses total assets"
+        },
+        {
+          "file": "Companies.md",
+          "find": "AT&T Inc. has a market value",
+          "replace": "Northline Telecom Inc. has a market value"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 13,
+            "column": "name",
+            "read_mutated": "Northline Telecom Inc.",
+            "read_original": "AT&T Inc.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Office location GE at Torre Reforma: move-in 2024 -> 2026",
+      "cells": [
+        {
+          "table": "Office_locations",
+          "row": 3,
+          "primary_key": {
+            "building_id": 4,
+            "company_id": 3
+          },
+          "column": "move_in_year",
+          "old": 2024,
+          "new": 2026
+        }
+      ],
+      "edits": [
+        {
+          "file": "Office_locations.md",
+          "find": "at Torre Reforma is set for 2024.",
+          "replace": "at Torre Reforma is set for 2026."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Office_locations",
+            "row": 3,
+            "column": "move_in_year",
+            "read_mutated": 2026,
+            "read_original": 2024,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Company 'Gazprom': Headquarters Russia -> Norway",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 14,
+          "primary_key": {
+            "id": 15
+          },
+          "column": "Headquarters",
+          "old": "Russia",
+          "new": "Norway"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Gazprom is headquartered in the Russian Federation.",
+          "replace": "Gazprom is headquartered in the Kingdom of Norway."
+        },
+        {
+          "file": "Companies.md",
+          "find": "the Russian firm Gazprom",
+          "replace": "the Norwegian firm Gazprom"
+        },
+        {
+          "file": "Companies.md",
+          "find": "within the Russian Federation's business community.",
+          "replace": "within the Russian Federation's business community, where the Norwegian company conducts much of its trade."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: Edit 3 adds that Gazprom conducts much of its trade in Russia (Companies.md:63), introducing a separate operational fact beyond changing its headquarters."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: Edit 3 adds that Gazprom conducts much of its trade in Russia (Companies.md:63), introducing a separate operational fact beyond changing its headquarters."
+        }
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Office location GE at Corporativo BBVA Bancomer: move-in 2025 -> 2027 (ICBC stays 2026)",
+      "cells": [
+        {
+          "table": "Office_locations",
+          "row": 4,
+          "primary_key": {
+            "building_id": 5,
+            "company_id": 3
+          },
+          "column": "move_in_year",
+          "old": 2025,
+          "new": 2027
+        }
+      ],
+      "edits": [
+        {
+          "file": "Office_locations.md",
+          "find": "is scheduled to move in within the next 12 months, and the Industrial and Commercial Bank of China, which will follow a year later.",
+          "replace": "is scheduled to move in three years later, and the Industrial and Commercial Bank of China, which will arrive one year before General Electric."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/Office_locations.md:13 still frames these arrivals as occurring over “the next two years,” but GE’s revised arrival is three years after 2024 (2027). The calculations otherwise support GE 2027 and preserve ICBC 2026."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/Office_locations.md:13 still frames these arrivals as occurring over “the next two years,” but GE’s revised arrival is three years after 2024 (2027). The calculations otherwise support GE 2027 and preserve ICBC 2026."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t007",
+      "reason": "the building's name 'Ritz-Carlton Mexico City' itself states the city; changing City would contradict the name (a name change is a separate cell)"
+    },
+    {
+      "target": "t009",
+      "reason": "JPMorgan Chase's banking industry is entangled with many banking-sector passages (consumer banking, banking-industry comparisons, regulatory context) across the document"
+    },
+    {
+      "target": "t010",
+      "reason": "the company name 'PetroChina' itself implies China; a different headquarters would contradict the name"
+    }
+  ]
+}

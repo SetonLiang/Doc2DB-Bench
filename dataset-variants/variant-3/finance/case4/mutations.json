@@ -1,0 +1,3956 @@
+{
+  "case": "finance/case4",
+  "variant": "variant-3",
+  "source": "dataset/finance/case4",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 95,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Customer 4573 Craig Carlson: first name Craig -> Russell",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 5,
+          "primary_key": {
+            "CustomerID": 4573
+          },
+          "column": "FirstName",
+          "old": "Craig",
+          "new": "Russell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "flagged that Craig Carlson has",
+          "replace": "flagged that Russell Carlson has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 5,
+            "column": "FirstName",
+            "read_mutated": "Russell",
+            "read_original": "Craig",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Customer 1042 Amanda Allen: last name Allen -> Prescott",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "CustomerID": 1042
+          },
+          "column": "LastName",
+          "old": "Allen",
+          "new": "Prescott"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Amanda Allen does not",
+          "replace": "Amanda Prescott does not"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "LastName",
+            "read_mutated": "Prescott",
+            "read_original": "Allen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Customer 16560 Roger Raje: last name Raje -> Dhillon",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 16,
+          "primary_key": {
+            "CustomerID": 16560
+          },
+          "column": "LastName",
+          "old": "Raje",
+          "new": "Dhillon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "customer Raje Roger has",
+          "replace": "customer Dhillon Roger has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Roger Raje involved",
+          "replace": "customer Roger Dhillon involved"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 16,
+            "column": "LastName",
+            "read_mutated": "Dhillon",
+            "read_original": "Raje",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer 19727 Zachary Jai: first name Zachary -> Elias",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 17,
+          "primary_key": {
+            "CustomerID": 19727
+          },
+          "column": "FirstName",
+          "old": "Zachary",
+          "new": "Elias"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "system as Jai Zachary.",
+          "replace": "system as Jai Elias."
+        },
+        {
+          "file": "Customers.md",
+          "find": "profile for Jai Zachary has",
+          "replace": "profile for Jai Elias has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 17,
+            "column": "FirstName",
+            "read_mutated": "Elias",
+            "read_original": "Zachary",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Customer 13849 Meagan Madan: first name Meagan -> Priya",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 29,
+          "primary_key": {
+            "CustomerID": 13849
+          },
+          "column": "FirstName",
+          "old": "Meagan",
+          "new": "Priya"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Meagan Madan does not",
+          "replace": "Priya Madan does not"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 29,
+            "column": "FirstName",
+            "read_mutated": "Priya",
+            "read_original": "Meagan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Customer 11150 Katelyn Adams: first name Katelyn -> Brianna",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 30,
+          "primary_key": {
+            "CustomerID": 11150
+          },
+          "column": "FirstName",
+          "old": "Katelyn",
+          "new": "Brianna"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "entry for Katelyn Adams has",
+          "replace": "entry for Brianna Adams has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 30,
+            "column": "FirstName",
+            "read_mutated": "Brianna",
+            "read_original": "Katelyn",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Customer 9106 Jason Carter: first name Jason -> Trevor",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 31,
+          "primary_key": {
+            "CustomerID": 9106
+          },
+          "column": "FirstName",
+          "old": "Jason",
+          "new": "Trevor"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "shows that Jason Carter does",
+          "replace": "shows that Trevor Carter does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 31,
+            "column": "FirstName",
+            "read_mutated": "Trevor",
+            "read_original": "Jason",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Customer 11030 Kari Dominguez: first name Kari -> Ingrid",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 34,
+          "primary_key": {
+            "CustomerID": 11030
+          },
+          "column": "FirstName",
+          "old": "Kari",
+          "new": "Ingrid"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Similarly, Kari Dominguez has",
+          "replace": "Similarly, Ingrid Dominguez has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 34,
+            "column": "FirstName",
+            "read_mutated": "Ingrid",
+            "read_original": "Kari",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Customer 3040 Caleb Parker: first name Caleb -> Damon",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 36,
+          "primary_key": {
+            "CustomerID": 3040
+          },
+          "column": "FirstName",
+          "old": "Caleb",
+          "new": "Damon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "first name is Caleb;",
+          "replace": "first name is Damon;"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Caleb Parker.",
+          "replace": "customer Damon Parker."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 36,
+            "column": "FirstName",
+            "read_mutated": "Damon",
+            "read_original": "Caleb",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Customer 12450 Linda Navarro: last name Navarro -> Okonkwo",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 37,
+          "primary_key": {
+            "CustomerID": 12450
+          },
+          "column": "LastName",
+          "old": "Navarro",
+          "new": "Okonkwo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "file for Linda Navarro does",
+          "replace": "file for Linda Okonkwo does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 37,
+            "column": "LastName",
+            "read_mutated": "Okonkwo",
+            "read_original": "Navarro",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Customer 11271 Kathleen Winter: first name Kathleen -> Rosalind",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 40,
+          "primary_key": {
+            "CustomerID": 11271
+          },
+          "column": "FirstName",
+          "old": "Kathleen",
+          "new": "Rosalind"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "entry for Kathleen Winter has",
+          "replace": "entry for Rosalind Winter has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 40,
+            "column": "FirstName",
+            "read_mutated": "Rosalind",
+            "read_original": "Kathleen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Customer 4091 Christy Sun: first name Christy -> Valerie",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 45,
+          "primary_key": {
+            "CustomerID": 4091
+          },
+          "column": "FirstName",
+          "old": "Christy",
+          "new": "Valerie"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "named Christy Sun does",
+          "replace": "named Valerie Sun does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 45,
+            "column": "FirstName",
+            "read_mutated": "Valerie",
+            "read_original": "Christy",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Customer 18919 Trisha Guo: first name Trisha -> Imogen",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 51,
+          "primary_key": {
+            "CustomerID": 18919
+          },
+          "column": "FirstName",
+          "old": "Trisha",
+          "new": "Imogen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Trisha Guo does not",
+          "replace": "Imogen Guo does not"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 51,
+            "column": "FirstName",
+            "read_mutated": "Imogen",
+            "read_original": "Trisha",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Customer 2280 Birgit Seidel: last name Seidel -> Ostermann",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 53,
+          "primary_key": {
+            "CustomerID": 2280
+          },
+          "column": "LastName",
+          "old": "Seidel",
+          "new": "Ostermann"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Birgit Seidel does not",
+          "replace": "Birgit Ostermann does not"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 53,
+            "column": "LastName",
+            "read_mutated": "Ostermann",
+            "read_original": "Seidel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Customer 11955 Kristy Sanz: last name Sanz -> Molina",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 63,
+          "primary_key": {
+            "CustomerID": 11955
+          },
+          "column": "LastName",
+          "old": "Sanz",
+          "new": "Molina"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Kristy Sanz is listed",
+          "replace": "Kristy Molina is listed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 63,
+            "column": "LastName",
+            "read_mutated": "Molina",
+            "read_original": "Sanz",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Customer 5330 Derek Graham: last name Graham -> Whitlock",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 64,
+          "primary_key": {
+            "CustomerID": 5330
+          },
+          "column": "LastName",
+          "old": "Graham",
+          "new": "Whitlock"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "records for Derek Graham do",
+          "replace": "records for Derek Whitlock do"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 64,
+            "column": "LastName",
+            "read_mutated": "Whitlock",
+            "read_original": "Graham",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Customer 8749 Jake Zhang: first name Jake -> Bryce",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 68,
+          "primary_key": {
+            "CustomerID": 8749
+          },
+          "column": "FirstName",
+          "old": "Jake",
+          "new": "Bryce"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Jake Zhang does",
+          "replace": "record for Bryce Zhang does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 68,
+            "column": "FirstName",
+            "read_mutated": "Bryce",
+            "read_original": "Jake",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021",
+        "t022"
+      ],
+      "summary": "Customer 2340 Blake M Harris: last name Harris -> Thornton, middle initial M -> K",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 69,
+          "primary_key": {
+            "CustomerID": 2340
+          },
+          "column": "LastName",
+          "old": "Harris",
+          "new": "Thornton"
+        },
+        {
+          "table": "Customers",
+          "row": 69,
+          "primary_key": {
+            "CustomerID": 2340
+          },
+          "column": "MiddleInitial",
+          "old": "M",
+          "new": "K"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Harris Blake's middle initial is M.",
+          "replace": "Thornton Blake's middle initial is K."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 69,
+            "column": "LastName",
+            "read_mutated": "Thornton",
+            "read_original": "Harris",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Customers",
+            "row": 69,
+            "column": "MiddleInitial",
+            "read_mutated": "K",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Customer 8846 James Hayes: middle initial R -> P",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 76,
+          "primary_key": {
+            "CustomerID": 8846
+          },
+          "column": "MiddleInitial",
+          "old": "R",
+          "new": "P"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "middle initial of James Hayes is R.",
+          "replace": "middle initial of James Hayes is P."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 76,
+            "column": "MiddleInitial",
+            "read_mutated": "P",
+            "read_original": "R",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Customer 16359 Riley Peterson: first name Riley -> Corinne",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 91,
+          "primary_key": {
+            "CustomerID": 16359
+          },
+          "column": "FirstName",
+          "old": "Riley",
+          "new": "Corinne"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Riley Peterson's middle",
+          "replace": "Corinne Peterson's middle"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 91,
+            "column": "FirstName",
+            "read_mutated": "Corinne",
+            "read_original": "Riley",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Customer 12965 Mackenzie Reed: first name Mackenzie -> Juliana",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 92,
+          "primary_key": {
+            "CustomerID": 12965
+          },
+          "column": "FirstName",
+          "old": "Mackenzie",
+          "new": "Juliana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "account for Reed Mackenzie has",
+          "replace": "account for Reed Juliana has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 92,
+            "column": "FirstName",
+            "read_mutated": "Juliana",
+            "read_original": "Mackenzie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Customer 4682 Daisy Sanz: last name Sanz -> Ferraro",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 94,
+          "primary_key": {
+            "CustomerID": 4682
+          },
+          "column": "LastName",
+          "old": "Sanz",
+          "new": "Ferraro"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Daisy Sanz does",
+          "replace": "record for Daisy Ferraro does"
+        },
+        {
+          "file": "Customers.md",
+          "find": "profile for Daisy Sanz.\n",
+          "replace": "profile for Daisy Ferraro.\n"
+        },
+        {
+          "file": "Customers.md",
+          "find": "profile for Daisy Sanz, a detail",
+          "replace": "profile for Daisy Ferraro, a detail"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 94,
+            "column": "LastName",
+            "read_mutated": "Ferraro",
+            "read_original": "Sanz",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Customer 8082 Ian Walker: last name Walker -> Prentice",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 97,
+          "primary_key": {
+            "CustomerID": 8082
+          },
+          "column": "LastName",
+          "old": "Walker",
+          "new": "Prentice"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "profile for Ian Walker does",
+          "replace": "profile for Ian Prentice does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 97,
+            "column": "LastName",
+            "read_mutated": "Prentice",
+            "read_original": "Walker",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Customer 240 Adriana Suri: last name Suri -> Castell",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 101,
+          "primary_key": {
+            "CustomerID": 240
+          },
+          "column": "LastName",
+          "old": "Suri",
+          "new": "Castell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Adriana Suri's full name",
+          "replace": "Adriana Castell's full name"
+        },
+        {
+          "file": "Sales.md",
+          "find": "named Adriana Suri for",
+          "replace": "named Adriana Castell for"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Blotchet-Halls and Adriana Suri was",
+          "replace": "Blotchet-Halls and Adriana Castell was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 101,
+            "column": "LastName",
+            "read_mutated": "Castell",
+            "read_original": "Suri",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Customer 960 Alvin She: last name She -> Okoro",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 104,
+          "primary_key": {
+            "CustomerID": 960
+          },
+          "column": "LastName",
+          "old": "She",
+          "new": "Okoro"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "customer named She Alvin.",
+          "replace": "customer named Okoro Alvin."
+        },
+        {
+          "file": "Customers.md",
+          "find": "For example, She Alvin's middle",
+          "replace": "For example, Okoro Alvin's middle"
+        },
+        {
+          "file": "Customers.md",
+          "find": "has a middle initial. She Alvin's middle",
+          "replace": "has a middle initial. Okoro Alvin's middle"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Johnson White, Alvin She, and",
+          "replace": "Johnson White, Alvin Okoro, and"
+        },
+        {
+          "file": "Sales.md",
+          "find": "between White and She highlights",
+          "replace": "between White and Okoro highlights"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Alvin She, and",
+          "replace": "customer Alvin Okoro, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 104,
+            "column": "LastName",
+            "read_mutated": "Okoro",
+            "read_original": "She",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Customer 1333 Angel Evans: last name Evans -> Marquez",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 107,
+          "primary_key": {
+            "CustomerID": 1333
+          },
+          "column": "LastName",
+          "old": "Evans",
+          "new": "Marquez"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "entry for Angel Evans does",
+          "replace": "entry for Angel Marquez does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Angel Evans.",
+          "replace": "customer Angel Marquez."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 107,
+            "column": "LastName",
+            "read_mutated": "Marquez",
+            "read_original": "Evans",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Customer 2800 Brittany Hughes: last name Hughes -> Caldwell",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 112,
+          "primary_key": {
+            "CustomerID": 2800
+          },
+          "column": "LastName",
+          "old": "Hughes",
+          "new": "Caldwell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Brittany Hughes does",
+          "replace": "record for Brittany Caldwell does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Brittany Hughes for",
+          "replace": "customer Brittany Caldwell for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 112,
+            "column": "LastName",
+            "read_mutated": "Caldwell",
+            "read_original": "Hughes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Customer 3680 Cesar Perez: first name Cesar -> Rafael",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 116,
+          "primary_key": {
+            "CustomerID": 3680
+          },
+          "column": "FirstName",
+          "old": "Cesar",
+          "new": "Rafael"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "customer Cesar Perez has",
+          "replace": "customer Rafael Perez has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Cesar Perez",
+          "replace": "customer Rafael Perez"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 116,
+            "column": "FirstName",
+            "read_mutated": "Rafael",
+            "read_original": "Cesar",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Customer 4160 Clarence Pal: last name Pal -> Abbott",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 118,
+          "primary_key": {
+            "CustomerID": 4160
+          },
+          "column": "LastName",
+          "old": "Pal",
+          "new": "Abbott"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "customer Clarence Pal does",
+          "replace": "customer Clarence Abbott does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Ringer, Clarence Pal, and",
+          "replace": "Ringer, Clarence Abbott, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 118,
+            "column": "LastName",
+            "read_mutated": "Abbott",
+            "read_original": "Pal",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Customer 4560 Craig Gutierrez: first name Craig -> Nolan",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 119,
+          "primary_key": {
+            "CustomerID": 4560
+          },
+          "column": "FirstName",
+          "old": "Craig",
+          "new": "Nolan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "true for Craig Gutierrez does",
+          "replace": "true for Nolan Gutierrez does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Craig Gutierrez, who",
+          "replace": "customer Nolan Gutierrez, who"
+        },
+        {
+          "file": "Sales.md",
+          "find": "sale to Craig Gutierrez;",
+          "replace": "sale to Nolan Gutierrez;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 119,
+            "column": "FirstName",
+            "read_mutated": "Nolan",
+            "read_original": "Craig",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Customer 4800 Dalton Coleman: first name Dalton -> Garrett",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 120,
+          "primary_key": {
+            "CustomerID": 4800
+          },
+          "column": "FirstName",
+          "old": "Dalton",
+          "new": "Garrett"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Coleman Dalton has",
+          "replace": "record for Coleman Garrett has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Dalton Coleman involving",
+          "replace": "customer Garrett Coleman involving"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 120,
+            "column": "FirstName",
+            "read_mutated": "Garrett",
+            "read_original": "Dalton",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Customer 6080 Edward Ross: last name Ross -> Pryce",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 126,
+          "primary_key": {
+            "CustomerID": 6080
+          },
+          "column": "LastName",
+          "old": "Ross",
+          "new": "Pryce"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Edward Ross does",
+          "replace": "record for Edward Pryce does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Edward Ross was",
+          "replace": "customer Edward Pryce was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 126,
+            "column": "LastName",
+            "read_mutated": "Pryce",
+            "read_original": "Ross",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Customer 6800 Faith Patterson: last name Patterson -> Delacroix",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 130,
+          "primary_key": {
+            "CustomerID": 6800
+          },
+          "column": "LastName",
+          "old": "Patterson",
+          "new": "Delacroix"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "case for Faith Patterson has",
+          "replace": "case for Faith Delacroix has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Faith Patterson involving",
+          "replace": "customer Faith Delacroix involving"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 130,
+            "column": "LastName",
+            "read_mutated": "Delacroix",
+            "read_original": "Patterson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Customer 8240 Isabella Lopez: first name Isabella -> Graciela",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 136,
+          "primary_key": {
+            "CustomerID": 8240
+          },
+          "column": "FirstName",
+          "old": "Isabella",
+          "new": "Graciela"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for Isabella Lopez does",
+          "replace": "record for Graciela Lopez does"
+        },
+        {
+          "file": "Sales.md",
+          "find": "from Isabella Lopez for",
+          "replace": "from Graciela Lopez for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 136,
+            "column": "FirstName",
+            "read_mutated": "Graciela",
+            "read_original": "Isabella",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Customer 8557 Jacob Martinez: first name Jacob -> Mateo",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 137,
+          "primary_key": {
+            "CustomerID": 8557
+          },
+          "column": "FirstName",
+          "old": "Jacob",
+          "new": "Mateo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "records for Jacob Martinez list",
+          "replace": "records for Mateo Martinez list"
+        },
+        {
+          "file": "Customers.md",
+          "find": "entry for Jacob Martinez.",
+          "replace": "entry for Mateo Martinez."
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Jacob Martinez included",
+          "replace": "customer Mateo Martinez included"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 137,
+            "column": "FirstName",
+            "read_mutated": "Mateo",
+            "read_original": "Jacob",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Customer 8560 Jacob Rodriguez: last name Rodriguez -> Whitmore",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 138,
+          "primary_key": {
+            "CustomerID": 8560
+          },
+          "column": "LastName",
+          "old": "Rodriguez",
+          "new": "Whitmore"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Jacob Rodriguez's official",
+          "replace": "Jacob Whitmore's official"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Jacob Rodriguez that",
+          "replace": "customer Jacob Whitmore that"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Jacob Rodriguez involved",
+          "replace": "customer Jacob Whitmore involved"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 138,
+            "column": "LastName",
+            "read_mutated": "Whitmore",
+            "read_original": "Rodriguez",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Customer 9040 Jasmine Butler: last name Butler -> Kendrick",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 141,
+          "primary_key": {
+            "CustomerID": 9040
+          },
+          "column": "LastName",
+          "old": "Butler",
+          "new": "Kendrick"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "where Jasmine Butler has",
+          "replace": "where Jasmine Kendrick has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "returns. Jasmine Butler has",
+          "replace": "returns. Jasmine Kendrick has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "facilitated Butler's acquisition",
+          "replace": "facilitated Kendrick's acquisition"
+        },
+        {
+          "file": "Sales.md",
+          "find": "category, Jasmine Butler",
+          "replace": "category, Jasmine Kendrick"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 141,
+            "column": "LastName",
+            "read_mutated": "Kendrick",
+            "read_original": "Butler",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Customer 10320 Jordan Hill: first name Jordan -> Preston",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 146,
+          "primary_key": {
+            "CustomerID": 10320
+          },
+          "column": "FirstName",
+          "old": "Jordan",
+          "new": "Preston"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Hill Jordan's middle",
+          "replace": "Hill Preston's middle"
+        },
+        {
+          "file": "Sales.md",
+          "find": "concerning Jordan Hill for",
+          "replace": "concerning Preston Hill for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 146,
+            "column": "FirstName",
+            "read_mutated": "Preston",
+            "read_original": "Jordan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Customer 11520 Kellie Torres: first name Kellie -> Bridget",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 151,
+          "primary_key": {
+            "CustomerID": 11520
+          },
+          "column": "FirstName",
+          "old": "Kellie",
+          "new": "Bridget"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "records for Kellie Torres do",
+          "replace": "records for Bridget Torres do"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Kellie Torres was",
+          "replace": "customer Bridget Torres was"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Kellie Torres. This",
+          "replace": "customer Bridget Torres. This"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 151,
+            "column": "FirstName",
+            "read_mutated": "Bridget",
+            "read_original": "Kellie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Customer 12640 Lori Alvarez: middle initial C -> H",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 154,
+          "primary_key": {
+            "CustomerID": 12640
+          },
+          "column": "MiddleInitial",
+          "old": "C",
+          "new": "H"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Ms. Lori Alvarez's middle initial is C.",
+          "replace": "Ms. Lori Alvarez's middle initial is H."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 154,
+            "column": "MiddleInitial",
+            "read_mutated": "H",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Customer 13380 María Flores: first name María -> Lucía",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 157,
+          "primary_key": {
+            "CustomerID": 13380
+          },
+          "column": "FirstName",
+          "old": "María",
+          "new": "Lucía"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "record for María Flores's",
+          "replace": "record for Lucía Flores's"
+        },
+        {
+          "file": "Sales.md",
+          "find": "was María Flores,",
+          "replace": "was Lucía Flores,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 157,
+            "column": "FirstName",
+            "read_mutated": "Lucía",
+            "read_original": "María",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Customer 13627 Marvin Gomez: last name Gomez -> Ellison",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 158,
+          "primary_key": {
+            "CustomerID": 13627
+          },
+          "column": "LastName",
+          "old": "Gomez",
+          "new": "Ellison"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Marvin Gomez's middle",
+          "replace": "Marvin Ellison's middle"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Marvin Gomez.",
+          "replace": "customer Marvin Ellison."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 158,
+            "column": "LastName",
+            "read_mutated": "Ellison",
+            "read_original": "Gomez",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Customer 14560 Monica Prasad: last name Prasad -> Albrecht",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 161,
+          "primary_key": {
+            "CustomerID": 14560
+          },
+          "column": "LastName",
+          "old": "Prasad",
+          "new": "Albrecht"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "out for Monica Prasad,",
+          "replace": "out for Monica Albrecht,"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer Monica Prasad;",
+          "replace": "customer Monica Albrecht;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 161,
+            "column": "LastName",
+            "read_mutated": "Albrecht",
+            "read_original": "Prasad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Customer 15840 Rachel Ramirez: middle initial L -> W",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 164,
+          "primary_key": {
+            "CustomerID": 15840
+          },
+          "column": "MiddleInitial",
+          "old": "L",
+          "new": "W"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Rachel Ramirez's middle initial is L",
+          "replace": "Rachel Ramirez's middle initial is W"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 164,
+            "column": "MiddleInitial",
+            "read_mutated": "W",
+            "read_original": "L",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Customer 16720 Roy Romero: first name Roy -> Lyle",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 167,
+          "primary_key": {
+            "CustomerID": 16720
+          },
+          "column": "FirstName",
+          "old": "Roy",
+          "new": "Lyle"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "customer Roy Romero,",
+          "replace": "customer Lyle Romero,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 167,
+            "column": "FirstName",
+            "read_mutated": "Lyle",
+            "read_original": "Roy",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Customer 17200 Savannah Turner: first name Savannah -> Celeste",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 168,
+          "primary_key": {
+            "CustomerID": 17200
+          },
+          "column": "FirstName",
+          "old": "Savannah",
+          "new": "Celeste"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "show Savannah Turner has",
+          "replace": "show Celeste Turner has"
+        },
+        {
+          "file": "Sales.md",
+          "find": "with Savannah Turner for",
+          "replace": "with Celeste Turner for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 168,
+            "column": "FirstName",
+            "read_mutated": "Celeste",
+            "read_original": "Savannah",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Customer 17440 Shane Malhotra: middle initial E -> R",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 171,
+          "primary_key": {
+            "CustomerID": 17440
+          },
+          "column": "MiddleInitial",
+          "old": "E",
+          "new": "R"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Shane Malhotra's middle initial is E,",
+          "replace": "Shane Malhotra's middle initial is R,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 171,
+            "column": "MiddleInitial",
+            "read_mutated": "R",
+            "read_original": "E",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Customer 18000 Summer Rana: first name Summer -> Autumn",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 175,
+          "primary_key": {
+            "CustomerID": 18000
+          },
+          "column": "FirstName",
+          "old": "Summer",
+          "new": "Autumn"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Rana Summer's middle",
+          "replace": "Rana Autumn's middle"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer, Summer Rana;",
+          "replace": "customer, Autumn Rana;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 175,
+            "column": "FirstName",
+            "read_mutated": "Autumn",
+            "read_original": "Summer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Customer 19200 Victoria Rodriguez: middle initial M -> D",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 179,
+          "primary_key": {
+            "CustomerID": 19200
+          },
+          "column": "MiddleInitial",
+          "old": "M",
+          "new": "D"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Victoria's middle initial is M.",
+          "replace": "Victoria's middle initial is D."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 179,
+            "column": "MiddleInitial",
+            "read_mutated": "D",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Employee 2 Reginald Blotchet-Halls: middle initial l -> n",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 1,
+          "primary_key": {
+            "EmployeeID": 2
+          },
+          "column": "MiddleInitial",
+          "old": "l",
+          "new": "n"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "| Blotchet-Halls, Reginald | L | Mr. Reginald Blotchet-Halls's middle initial is L.",
+          "replace": "| Blotchet-Halls, Reginald | N | Mr. Reginald Blotchet-Halls's middle initial is N."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 1,
+            "column": "MiddleInitial",
+            "read_mutated": "N",
+            "read_original": "L",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t058",
+        "t059"
+      ],
+      "summary": "Employee 5 Innes del Castillo: last name 'del Castillo' -> 'de la Fuente', middle initial e -> a (vowel before 'e')",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 4,
+          "primary_key": {
+            "EmployeeID": 5
+          },
+          "column": "LastName",
+          "old": "del Castillo",
+          "new": "de la Fuente"
+        },
+        {
+          "table": "Employees",
+          "row": 4,
+          "primary_key": {
+            "EmployeeID": 5
+          },
+          "column": "MiddleInitial",
+          "old": "e",
+          "new": "a"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "| del Castillo Innes, V. | e | The middle initial for del Castillo Innes is 'e'.",
+          "replace": "| de la Fuente Innes, V. | a | The middle initial for de la Fuente Innes is 'a'."
+        },
+        {
+          "file": "Employees.md",
+          "find": "The initial for del Castillo Innes is 'e', which is the vowel immediately preceding the letter 'v'",
+          "replace": "The initial for de la Fuente Innes is 'a', which is the vowel immediately preceding the letter 'e'"
+        },
+        {
+          "file": "Sales.md",
+          "find": "involving Innes del Castillo,",
+          "replace": "involving Innes de la Fuente,"
+        },
+        {
+          "file": "Sales.md",
+          "find": "employee Innes del Castillo and",
+          "replace": "employee Innes de la Fuente and"
+        },
+        {
+          "file": "Sales.md",
+          "find": "handled by Innes del Castillo for",
+          "replace": "handled by Innes de la Fuente for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 4,
+            "column": "LastName",
+            "read_mutated": "de la Fuente",
+            "read_original": "del Castillo",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Employees",
+            "row": 4,
+            "column": "MiddleInitial",
+            "read_mutated": "a",
+            "read_original": "e",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Employee 13 Stearns MacFeather: middle initial a -> d",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 12,
+          "primary_key": {
+            "EmployeeID": 13
+          },
+          "column": "MiddleInitial",
+          "old": "a",
+          "new": "d"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "| Stearns, MacFeather | a | MacFeather Stearns' middle initial is 'a'.",
+          "replace": "| Stearns, MacFeather | d | MacFeather Stearns' middle initial is 'd'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 12,
+            "column": "MiddleInitial",
+            "read_mutated": "d",
+            "read_original": "a",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Employee 14 Heather McBadden: first name Heather -> Philippa",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 13,
+          "primary_key": {
+            "EmployeeID": 14
+          },
+          "column": "FirstName",
+          "old": "Heather",
+          "new": "Philippa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "| McBadden, Heather | M | A clerical error initially listed Heather McBadden's",
+          "replace": "| McBadden, Philippa | M | A clerical error initially listed Philippa McBadden's"
+        },
+        {
+          "file": "Employees.md",
+          "find": "In the case of Heather McBadden,",
+          "replace": "In the case of Philippa McBadden,"
+        },
+        {
+          "file": "Employees.md",
+          "find": "revealed a clerical error initially listed Heather McBadden's",
+          "replace": "revealed a clerical error initially listed Philippa McBadden's"
+        },
+        {
+          "file": "Sales.md",
+          "find": "customer of Heather McBadden.",
+          "replace": "customer of Philippa McBadden."
+        },
+        {
+          "file": "Sales.md",
+          "find": "involving employee Heather McBadden",
+          "replace": "involving employee Philippa McBadden"
+        },
+        {
+          "file": "Sales.md",
+          "find": "overseen by Heather McBadden.",
+          "replace": "overseen by Philippa McBadden."
+        },
+        {
+          "file": "Sales.md",
+          "find": "where Heather McBadden processed",
+          "replace": "where Philippa McBadden processed"
+        },
+        {
+          "file": "Sales.md",
+          "find": "managed by Heather McBadden was",
+          "replace": "managed by Philippa McBadden was"
+        },
+        {
+          "file": "Sales.md",
+          "find": "employee Heather McBadden and customer Marcus",
+          "replace": "employee Philippa McBadden and customer Marcus"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 13,
+            "column": "FirstName",
+            "read_mutated": "Philippa",
+            "read_original": "Heather",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Employee 18 Anne Ringer: middle initial i -> k",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 16,
+          "primary_key": {
+            "EmployeeID": 18
+          },
+          "column": "MiddleInitial",
+          "old": "i",
+          "new": "k"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "Anne Ringer's middle initial is i.",
+          "replace": "Anne Ringer's middle initial is k."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 16,
+            "column": "MiddleInitial",
+            "read_mutated": "k",
+            "read_original": "i",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Employee 20 Dean Straight: last name Straight -> Holbrook",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 18,
+          "primary_key": {
+            "EmployeeID": 20
+          },
+          "column": "LastName",
+          "old": "Straight",
+          "new": "Holbrook"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "For example, a review of Dean Straight's",
+          "replace": "For example, a review of Dean Holbrook's"
+        },
+        {
+          "file": "Employees.md",
+          "find": "A review of Dean Straight's personnel file was conducted as part",
+          "replace": "A review of Dean Holbrook's personnel file was conducted as part"
+        },
+        {
+          "file": "Employees.md",
+          "find": "'Dean T. Straight'",
+          "replace": "'Dean T. Holbrook'"
+        },
+        {
+          "file": "Sales.md",
+          "find": "transactions. Dean Straight facilitated",
+          "replace": "transactions. Dean Holbrook facilitated"
+        },
+        {
+          "file": "Sales.md",
+          "find": "involved employee Dean Straight and",
+          "replace": "involved employee Dean Holbrook and"
+        },
+        {
+          "file": "Sales.md",
+          "find": "processed by Dean Straight also",
+          "replace": "processed by Dean Holbrook also"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Sales representative Dean Straight also",
+          "replace": "Sales representative Dean Holbrook also"
+        },
+        {
+          "file": "Sales.md",
+          "find": "For instance, Dean Straight managed",
+          "replace": "For instance, Dean Holbrook managed"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Mr. Straight's performance",
+          "replace": "Mr. Holbrook's performance"
+        },
+        {
+          "file": "Sales.md",
+          "find": "employee Dean Straight conducted",
+          "replace": "employee Dean Holbrook conducted"
+        },
+        {
+          "file": "Sales.md",
+          "find": "employee Dean Straight oversaw",
+          "replace": "employee Dean Holbrook oversaw"
+        },
+        {
+          "file": "Sales.md",
+          "find": "as Dean Straight processed an order",
+          "replace": "as Dean Holbrook processed an order"
+        },
+        {
+          "file": "Sales.md",
+          "find": "processed by Dean Straight. Dean Straight, an employee,",
+          "replace": "processed by Dean Holbrook. Dean Holbrook, an employee,"
+        },
+        {
+          "file": "Sales.md",
+          "find": "activity of Dean Straight, who",
+          "replace": "activity of Dean Holbrook, who"
+        },
+        {
+          "file": "Sales.md",
+          "find": "handled by employee Dean Straight for",
+          "replace": "handled by employee Dean Holbrook for"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Mr. Straight also processed",
+          "replace": "Mr. Holbrook also processed"
+        },
+        {
+          "file": "Sales.md",
+          "find": "employee Dean Straight processed a sale",
+          "replace": "employee Dean Holbrook processed a sale"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 18,
+            "column": "LastName",
+            "read_mutated": "Holbrook",
+            "read_original": "Straight",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Employee 22 Johnson White: middle initial h -> j (eighth -> tenth letter)",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 20,
+          "primary_key": {
+            "EmployeeID": 22
+          },
+          "column": "MiddleInitial",
+          "old": "h",
+          "new": "j"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "with the eighth letter of the alphabet. This",
+          "replace": "with the tenth letter of the alphabet. This"
+        },
+        {
+          "file": "Employees.md",
+          "find": "Consequently, the eighth letter",
+          "replace": "Consequently, the tenth letter"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 20,
+            "column": "MiddleInitial",
+            "read_mutated": "J",
+            "read_original": "H",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Product 261: name 'Road-450 Red, 44' -> 'Road-450 Silver, 44'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 10,
+          "primary_key": {
+            "ProductID": 261
+          },
+          "column": "Name",
+          "old": "Road-450 Red, 44",
+          "new": "Road-450 Silver, 44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the Road-450 Red, 44 bike",
+          "replace": "the Road-450 Silver, 44 bike"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 10,
+            "column": "Name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Product 387: name 'Short-Sleeve Classic Jersey, M' -> 'Short-Sleeve Heritage Jersey, M'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 13,
+          "primary_key": {
+            "ProductID": 387
+          },
+          "column": "Name",
+          "old": "Short-Sleeve Classic Jersey, M",
+          "new": "Short-Sleeve Heritage Jersey, M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Short-Sleeve Classic Jersey, M (item 387)",
+          "replace": "Short-Sleeve Heritage Jersey, M (item 387)"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Short-Sleeve Classic Jersey, M was processed",
+          "replace": "Short-Sleeve Heritage Jersey, M was processed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 13,
+            "column": "Name",
+            "read_mutated": "Short-Sleeve Heritage Jersey, M",
+            "read_original": "Short-Sleeve Classic Jersey, M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Product 33 Front Derailleur Linkage: price 0.0 -> 18.4",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 24,
+          "primary_key": {
+            "ProductID": 33
+          },
+          "column": "Price",
+          "old": 0.0,
+          "new": 18.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "A clear example is that the 33, Front Derailleur Linkage has a price of 0.0, as its value is absorbed into",
+          "replace": "A clear exception is that the 33, Front Derailleur Linkage has a price of 18.4, as its value is not absorbed into"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 24,
+            "column": "Price",
+            "read_mutated": 18.4,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Product 6 LL Crankarm: price 380.4 -> 412.6 (in words)",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 33,
+          "primary_key": {
+            "ProductID": 6
+          },
+          "column": "Price",
+          "old": 380.4,
+          "new": 412.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "three hundred eighty dollars and forty cents",
+          "replace": "four hundred twelve dollars and sixty cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 33,
+            "column": "Price",
+            "read_mutated": 412.6,
+            "read_original": 380.4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Product 58 Hex Nut 7: price 151.6 -> 168.4",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 45,
+          "primary_key": {
+            "ProductID": 58
+          },
+          "column": "Price",
+          "old": 151.6,
+          "new": 168.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Hex Nut 7 is priced at 151.6",
+          "replace": "Hex Nut 7 is priced at 168.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 45,
+            "column": "Price",
+            "read_mutated": 168.4,
+            "read_original": 151.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t071"
+      ],
+      "summary": "Product 469 Touring-3000 Yellow, 58: price 742.35 -> 768.35",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 51,
+          "primary_key": {
+            "ProductID": 469
+          },
+          "column": "Price",
+          "old": 742.35,
+          "new": 768.35
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Touring-3000 Yellow model has a listed price of 742.35",
+          "replace": "Touring-3000 Yellow model has a listed price of 768.35"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 51,
+            "column": "Price",
+            "read_mutated": 768.35,
+            "read_original": 742.35,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Product 369: name 'Classic Vest, S' -> 'Thermal Vest, S'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 53,
+          "primary_key": {
+            "ProductID": 369
+          },
+          "column": "Name",
+          "old": "Classic Vest, S",
+          "new": "Thermal Vest, S"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the Classic Vest, size S (item 369)",
+          "replace": "the Thermal Vest, size S (item 369)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 53,
+            "column": "Name",
+            "read_mutated": "Thermal Vest, S",
+            "read_original": "Classic Vest, S",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Product 391 LL Touring Frame - Yellow, 62: price 333.42 -> 351.86",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 56,
+          "primary_key": {
+            "ProductID": 391
+          },
+          "column": "Price",
+          "old": 333.42,
+          "new": 351.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "LL Touring Frame - Yellow, 62 is 333.42",
+          "replace": "LL Touring Frame - Yellow, 62 is 351.86"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 56,
+            "column": "Price",
+            "read_mutated": 351.86,
+            "read_original": 333.42,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Product 431: name 'LL Mountain Frame - Black, 48' -> 'LL Mountain Frame - Silver, 46'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 62,
+          "primary_key": {
+            "ProductID": 431
+          },
+          "column": "Name",
+          "old": "LL Mountain Frame - Black, 48",
+          "new": "LL Mountain Frame - Silver, 46"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "LL Mountain Frame - Black, 48 (model 431)",
+          "replace": "LL Mountain Frame - Silver, 46 (model 431)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 62,
+            "column": "Name",
+            "read_mutated": "LL Mountain Frame - Silver, 46",
+            "read_original": "LL Mountain Frame - Black, 48",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Product 41 Thin-Jam Hex Nut 2: price 144.8 -> 131.2",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 87,
+          "primary_key": {
+            "ProductID": 41
+          },
+          "column": "Price",
+          "old": 144.8,
+          "new": 131.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Thin-Jam Hex Nut 2 has a price of 144.8",
+          "replace": "Thin-Jam Hex Nut 2 has a price of 131.2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 87,
+            "column": "Price",
+            "read_mutated": 131.2,
+            "read_original": 144.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Product 85 External Lock Washer 5: price 0.0 -> 14.6",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 109,
+          "primary_key": {
+            "ProductID": 85
+          },
+          "column": "Price",
+          "old": 0.0,
+          "new": 14.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Similarly, the External Lock Washer 5 is available at no cost, with a listed price of 0.0.",
+          "replace": "By contrast, the External Lock Washer 5 is sold separately, with a listed price of 14.6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 109,
+            "column": "Price",
+            "read_mutated": 14.6,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Product 133: name 'Lock Nut 21' -> 'Lock Nut 16'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 117,
+          "primary_key": {
+            "ProductID": 133
+          },
+          "column": "Name",
+          "old": "Lock Nut 21",
+          "new": "Lock Nut 16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "price for Lock Nut 21 is",
+          "replace": "price for Lock Nut 16 is"
+        },
+        {
+          "file": "Sales.md",
+          "find": "product Lock Nut 21.",
+          "replace": "product Lock Nut 16."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 117,
+            "column": "Name",
+            "read_mutated": "Lock Nut 16",
+            "read_original": "Lock Nut 21",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t080",
+        "t081"
+      ],
+      "summary": "Product 149 Lock Washer 7: name -> 'Lock Washer 12', price 564.0 -> 612.0",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 119,
+          "primary_key": {
+            "ProductID": 149
+          },
+          "column": "Name",
+          "old": "Lock Washer 7",
+          "new": "Lock Washer 12"
+        },
+        {
+          "table": "Products",
+          "row": 119,
+          "primary_key": {
+            "ProductID": 149
+          },
+          "column": "Price",
+          "old": 564.0,
+          "new": 612.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the Lock Washer 7 is listed as 564.0",
+          "replace": "the Lock Washer 12 is listed as 612.0"
+        },
+        {
+          "file": "Sales.md",
+          "find": "sale of Lock Washer 7,",
+          "replace": "sale of Lock Washer 12,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 119,
+            "column": "Name",
+            "read_mutated": "Lock Washer 12",
+            "read_original": "Lock Washer 7",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Products",
+            "row": 119,
+            "column": "Price",
+            "read_mutated": 612.0,
+            "read_original": 564.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t082"
+      ],
+      "summary": "Product 156 Metal Bar 1: price 190.8 -> 214.4",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 121,
+          "primary_key": {
+            "ProductID": 156
+          },
+          "column": "Price",
+          "old": 190.8,
+          "new": 214.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Metal Bar 1 is 190.8",
+          "replace": "Metal Bar 1 is 214.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 121,
+            "column": "Price",
+            "read_mutated": 214.4,
+            "read_original": 190.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t083"
+      ],
+      "summary": "Product 235: name 'LL Road Frame - Red, 62' -> 'LL Road Frame - Blue, 62'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 133,
+          "primary_key": {
+            "ProductID": 235
+          },
+          "column": "Name",
+          "old": "LL Road Frame - Red, 62",
+          "new": "LL Road Frame - Blue, 62"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "price of the LL Road Frame - Red, 62 is",
+          "replace": "price of the LL Road Frame - Blue, 62 is"
+        },
+        {
+          "file": "Sales.md",
+          "find": "involving the LL Road Frame - Red, 62,",
+          "replace": "involving the LL Road Frame - Blue, 62,"
+        },
+        {
+          "file": "Sales.md",
+          "find": "requested was the LL Road Frame - Red, 62.",
+          "replace": "requested was the LL Road Frame - Blue, 62."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 133,
+            "column": "Name",
+            "read_mutated": "LL Road Frame - Blue, 62",
+            "read_original": "LL Road Frame - Red, 62",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Product 236 ML Road Frame - Red, 44: price 594.83 -> 618.27",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 134,
+          "primary_key": {
+            "ProductID": 236
+          },
+          "column": "Price",
+          "old": 594.83,
+          "new": 618.27
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "ML Road Frame - Red, 44 is 594.83",
+          "replace": "ML Road Frame - Red, 44 is 618.27"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 134,
+            "column": "Price",
+            "read_mutated": 618.27,
+            "read_original": 594.83,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t085"
+      ],
+      "summary": "Product 360: name \"Men's Bib-Shorts, S\" -> \"Men's Race Shorts, S\"",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 150,
+          "primary_key": {
+            "ProductID": 360
+          },
+          "column": "Name",
+          "old": "Men's Bib-Shorts, S",
+          "new": "Men's Race Shorts, S"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "360 Men's Bib-Shorts in size S",
+          "replace": "360 Men's Race Shorts in size S"
+        },
+        {
+          "file": "Sales.md",
+          "find": "Men's Bib-Shorts, S, with",
+          "replace": "Men's Race Shorts, S, with"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 150,
+            "column": "Name",
+            "read_mutated": "Men's Race Shorts, S",
+            "read_original": "Men's Bib-Shorts, S",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t086"
+      ],
+      "summary": "Product 382: name 'Bike Wash - Dissolver' -> 'Bike Wash - Degreaser'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 153,
+          "primary_key": {
+            "ProductID": 382
+          },
+          "column": "Name",
+          "old": "Bike Wash - Dissolver",
+          "new": "Bike Wash - Degreaser"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Bike Wash - Dissolver is 7.95",
+          "replace": "Bike Wash - Degreaser is 7.95"
+        },
+        {
+          "file": "Sales.md",
+          "find": "product Bike Wash - Dissolver,",
+          "replace": "product Bike Wash - Degreaser,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 153,
+            "column": "Name",
+            "read_mutated": "Bike Wash - Degreaser",
+            "read_original": "Bike Wash - Dissolver",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Product 453: name 'Front Brakes' -> 'Caliper Brakes'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 160,
+          "primary_key": {
+            "ProductID": 453
+          },
+          "column": "Name",
+          "old": "Front Brakes",
+          "new": "Caliper Brakes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "part #453 front brakes",
+          "replace": "part #453 caliper brakes"
+        },
+        {
+          "file": "Products.md",
+          "find": "associated front brakes (part #453)",
+          "replace": "associated caliper brakes (part #453)"
+        },
+        {
+          "file": "Sales.md",
+          "find": "units of Front Brakes.",
+          "replace": "units of Caliper Brakes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 160,
+            "column": "Name",
+            "read_mutated": "Caliper Brakes",
+            "read_original": "Front Brakes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Product 479 Road-350-W Yellow, 42: price 1700.99 -> 1765.99",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 163,
+          "primary_key": {
+            "ProductID": 479
+          },
+          "column": "Price",
+          "old": 1700.99,
+          "new": 1765.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "Road-350-W Yellow, 42 model has a price of $1700.99. In contrast",
+          "replace": "Road-350-W Yellow, 42 model has a price of $1765.99. In contrast"
+        },
+        {
+          "file": "Products.md",
+          "find": "The Road-350-W Yellow, 42 model has a price of $1700.99, and",
+          "replace": "The Road-350-W Yellow, 42 model has a price of $1765.99, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 163,
+            "column": "Price",
+            "read_mutated": 1765.99,
+            "read_original": 1700.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Sale 1687380 (Walter Navarro, Road-350-W Yellow, 42): quantity 984 -> 924 (82 dozen -> 77 dozen)",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 10,
+          "primary_key": {
+            "SalesID": 1687380
+          },
+          "column": "Quantity",
+          "old": 984,
+          "new": 924
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "recorded as 82 dozen units",
+          "replace": "recorded as 77 dozen units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Sales",
+            "row": 10,
+            "column": "Quantity",
+            "read_mutated": 924,
+            "read_original": 984,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t090"
+      ],
+      "summary": "Sale 6001847 (Stacey Ye, Lock Washer 1): quantity 148 -> 128 (74 x 2 -> 64 x 2)",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 11,
+          "primary_key": {
+            "SalesID": 6001847
+          },
+          "column": "Quantity",
+          "old": 148,
+          "new": 128
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "calculated as 74 times 2",
+          "replace": "calculated as 64 times 2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Sales",
+            "row": 11,
+            "column": "Quantity",
+            "read_mutated": 128,
+            "read_original": 148,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t092"
+      ],
+      "summary": "Sale 3132482 (Adriana Suri, Bearing Ball): quantity 2 -> 12 (a single pair -> a single dozen)",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 16,
+          "primary_key": {
+            "SalesID": 3132482
+          },
+          "column": "Quantity",
+          "old": 2,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "quantity as a single pair",
+          "replace": "quantity as a single dozen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Sales",
+            "row": 16,
+            "column": "Quantity",
+            "read_mutated": 12,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m081",
+      "targets": [
+        "t093"
+      ],
+      "summary": "Sale 2079586 (Andre Arun, HL Mountain Frame - Silver, 48): quantity 751 -> 821 (820 + 1)",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 21,
+          "primary_key": {
+            "SalesID": 2079586
+          },
+          "column": "Quantity",
+          "old": 751,
+          "new": 821
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "logged as 750 units",
+          "replace": "logged as 820 units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Sales",
+            "row": 21,
+            "column": "Quantity",
+            "read_mutated": 821,
+            "read_original": 751,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m079",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Sale 2614869 (Grant Pal, Touring-3000 Blue, 58, split delivery): quantity 969 -> 912 (500 + 412)",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 12,
+          "primary_key": {
+            "SalesID": 2614869
+          },
+          "column": "Quantity",
+          "old": 969,
+          "new": 912
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "additional 469 units",
+          "replace": "additional 412 units"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 2: Sales.md:39 and :47 still give 969 units for Grant Pal’s Touring-3000 Blue, 58 order."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 2: Sales.md:39 and :47 still give 969 units for Grant Pal’s Touring-3000 Blue, 58 order."
+        }
+      }
+    },
+    {
+      "id": "m082",
+      "targets": [
+        "t094"
+      ],
+      "summary": "Sale 5294080 (Jasmine Butler, LL Road Frame - Black, 62, second mention): quantity 734 -> 688",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 34,
+          "primary_key": {
+            "SalesID": 5294080
+          },
+          "column": "Quantity",
+          "old": 734,
+          "new": 688
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "734 units of the LL Road Frame",
+          "replace": "688 units of the LL Road Frame"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 2: Sales.md:5 still supports 734 units for the same frame purchase through $440,400 ÷ $600, contradicting 688."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 2: Sales.md:5 still supports 734 units for the same frame purchase through $440,400 ÷ $600, contradicting 688."
+        }
+      }
+    },
+    {
+      "id": "m083",
+      "targets": [
+        "t095"
+      ],
+      "summary": "Sale 3448579 (Isaac James, Hex Nut 17, second mention): quantity 562 -> 604",
+      "cells": [
+        {
+          "table": "Sales",
+          "row": 64,
+          "primary_key": {
+            "SalesID": 3448579
+          },
+          "column": "Quantity",
+          "old": 562,
+          "new": 604
+        }
+      ],
+      "edits": [
+        {
+          "file": "Sales.md",
+          "find": "for this event of 562 units",
+          "replace": "for this event of 604 units"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 2: Sales.md:33 still states 562 units for Isaac James’s Hex Nut 17 transaction with Sheryl Hunter."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 2: Sales.md:33 still states 562 units for Isaac James’s Hex Nut 17 transaction with Sheryl Hunter."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t006",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t017",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t023",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t033",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t038",
+      "reason": "the documents give this middle initial only in an unattributed sentence ('her/his/this middle initial is ...') located by record order; its mentions can't all be identified with confidence"
+    },
+    {
+      "target": "t069",
+      "reason": "the price follows from the line-wide 'Classic Vest' rule (integer part 63) and the company apparel tier policy, shared with Classic Vest, S"
+    },
+    {
+      "target": "t075",
+      "reason": "the text ties Road-650 prices across sizes ('identical to other sizes in the same model line', price parity across size variations)"
+    },
+    {
+      "target": "t076",
+      "reason": "the value is given only for an unnamed model ('whose specific name is withheld'), shared in amount with other HL Mountain Frame - Black records; it can't be attributed cleanly"
+    }
+  ]
+}

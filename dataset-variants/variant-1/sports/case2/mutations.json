@@ -1,0 +1,3861 @@
+{
+  "case": "sports/case2",
+  "variant": "variant-1",
+  "source": "dataset/sports/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 97,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "City 1: Barcelona -> Valencia",
+      "cells": [
+        {
+          "table": "city",
+          "row": 0,
+          "primary_key": {
+            "id": 1
+          },
+          "column": "city_name",
+          "old": "Barcelona",
+          "new": "Valencia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "Barcelona Summer Olympics.;",
+          "replace": "Valencia Summer Olympics.;"
+        },
+        {
+          "file": "games.md",
+          "find": "The Barcelona games were established",
+          "replace": "The Valencia games were established"
+        },
+        {
+          "file": "games_city.md",
+          "find": "Games were held in Barcelona. The 1992",
+          "replace": "Games were held in Valencia. The 1992"
+        },
+        {
+          "file": "games_city.md",
+          "find": "Games were held in Barcelona. The 2012",
+          "replace": "Games were held in Valencia. The 2012"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 0,
+            "column": "city_name",
+            "read_mutated": "Valencia",
+            "read_original": "Barcelona",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "City 3: Antwerpen -> Mechelen",
+      "cells": [
+        {
+          "table": "city",
+          "row": 2,
+          "primary_key": {
+            "id": 3
+          },
+          "column": "city_name",
+          "old": "Antwerpen",
+          "new": "Mechelen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "Antwerp’s symbolic significance,",
+          "replace": "Mechelen’s symbolic significance,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "in the city of Antwerpen. The",
+          "replace": "in the city of Mechelen. The"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the city of Antwerpen..",
+          "replace": "the city of Mechelen.."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 2,
+            "column": "city_name",
+            "read_mutated": "Mechelen",
+            "read_original": "Antwerpen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "City 15: Sochi -> Kislovodsk",
+      "cells": [
+        {
+          "table": "city",
+          "row": 14,
+          "primary_key": {
+            "id": 15
+          },
+          "column": "city_name",
+          "old": "Sochi",
+          "new": "Kislovodsk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "were held in Sochi,",
+          "replace": "were held in Kislovodsk,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "games, held in Sochi,",
+          "replace": "games, held in Kislovodsk,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 14,
+            "column": "city_name",
+            "read_mutated": "Kislovodsk",
+            "read_original": "Sochi",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "City 26: Seoul -> Daejeon",
+      "cells": [
+        {
+          "table": "city",
+          "row": 25,
+          "primary_key": {
+            "id": 26
+          },
+          "column": "city_name",
+          "old": "Seoul",
+          "new": "Daejeon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "were held in Seoul. and",
+          "replace": "were held in Daejeon. and"
+        },
+        {
+          "file": "games_city.md",
+          "find": "held in Seoul.,",
+          "replace": "held in Daejeon.,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "such as Seoul, Moskva,",
+          "replace": "such as Daejeon, Moskva,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 25,
+            "column": "city_name",
+            "read_mutated": "Daejeon",
+            "read_original": "Seoul",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Games 4: 1900 Summer -> 1914 Summer (year 1900 -> 1914)",
+      "cells": [
+        {
+          "table": "games",
+          "row": 3,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "games_name",
+          "old": "1900 Summer",
+          "new": "1914 Summer"
+        },
+        {
+          "table": "games",
+          "row": 3,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "games_year",
+          "old": 1900,
+          "new": 1914
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1900 Summer Games were held in the year 1900.",
+          "replace": "The 1914 Summer Games were held in the year 1914."
+        },
+        {
+          "file": "games.md",
+          "find": "program for the 1900 Games featured",
+          "replace": "program for the 1914 Games featured"
+        },
+        {
+          "file": "games_city.md",
+          "find": "reuse: The 1900 Summer games were held in Paris. The 1900 Summer games were held in Paris.",
+          "replace": "reuse: The 1914 Summer games were held in Paris. The 1914 Summer games were held in Paris."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 3,
+            "column": "games_name",
+            "read_mutated": "1914 Summer",
+            "read_original": "1900 Summer",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 3,
+            "column": "games_year",
+            "read_mutated": 1914,
+            "read_original": 1900,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t018",
+        "t019"
+      ],
+      "summary": "Games 39: 2010 Winter -> 2009 Winter (year 2010 -> 2009); Raney Norman (born 1981) age there 29 -> 28",
+      "cells": [
+        {
+          "table": "games",
+          "row": 38,
+          "primary_key": {
+            "id": 39
+          },
+          "column": "games_name",
+          "old": "2010 Winter",
+          "new": "2009 Winter"
+        },
+        {
+          "table": "games",
+          "row": 38,
+          "primary_key": {
+            "id": 39
+          },
+          "column": "games_year",
+          "old": 2010,
+          "new": 2009
+        },
+        {
+          "table": "games_competitor",
+          "row": 16,
+          "primary_key": {
+            "id": 131116
+          },
+          "column": "age",
+          "old": 29,
+          "new": 28
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The Winter Games took place in the year 2010.",
+          "replace": "The Winter Games took place in the year 2009."
+        },
+        {
+          "file": "games.md",
+          "find": "1976, 1980, and 2010 remains",
+          "replace": "1976, 1980, and 2009 remains"
+        },
+        {
+          "file": "games.md",
+          "find": "The 2010 games were the seasonal edition",
+          "replace": "The 2009 games were the seasonal edition"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the host for the 2010 Winter games. and",
+          "replace": "the host for the 2009 Winter games. and"
+        },
+        {
+          "file": "games_city.md",
+          "find": "host for the 2010 Winter games.,",
+          "replace": "host for the 2009 Winter games.,"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "updated to include the 2010 Winter games",
+          "replace": "updated to include the 2009 Winter games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "The 2010 Winter games took place during the 2010 calendar year",
+          "replace": "The 2009 Winter games took place during the 2009 calendar year"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "For the 2010 Winter games, the use",
+          "replace": "For the 2009 Winter games, the use"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "For the 2010 Winter games, a special",
+          "replace": "For the 2009 Winter games, a special"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "the 2010 Winter games criterion",
+          "replace": "the 2009 Winter games criterion"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "2004, 2008, 2010, 2012,",
+          "replace": "2004, 2008, 2009, 2012,"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Team 'A' was the designated squad for the 2010 Winter games. At the time of the 2010 Winter games",
+          "replace": "Team 'A' was the designated squad for the 2009 Winter games. At the time of the 2009 Winter games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Participation in the 2010 Winter games was mandated",
+          "replace": "Participation in the 2009 Winter games was mandated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 38,
+            "column": "games_name",
+            "read_mutated": "2009 Winter",
+            "read_original": "2010 Winter",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 38,
+            "column": "games_year",
+            "read_mutated": 2009,
+            "read_original": 2010,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games_competitor",
+            "row": 16,
+            "column": "age",
+            "read_mutated": 28,
+            "read_original": 29,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t021"
+      ],
+      "summary": "NOC ETH region: Ethiopia -> Abyssinia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 4,
+          "primary_key": {
+            "id": 66
+          },
+          "column": "region_name",
+          "old": "Ethiopia",
+          "new": "Abyssinia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "represents the nation of Ethiopia",
+          "replace": "represents the nation of Abyssinia"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 4,
+            "column": "region_name",
+            "read_mutated": "Abyssinia",
+            "read_original": "Ethiopia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t022"
+      ],
+      "summary": "NOC NAM region: Namibia -> South West Africa",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 14,
+          "primary_key": {
+            "id": 143
+          },
+          "column": "region_name",
+          "old": "Namibia",
+          "new": "South West Africa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "represents the nation of Namibia",
+          "replace": "represents the nation of South West Africa"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 14,
+            "column": "region_name",
+            "read_mutated": "South West Africa",
+            "read_original": "Namibia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Italy NOC code: ITA -> ITL",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 15,
+          "primary_key": {
+            "id": 101
+          },
+          "column": "noc",
+          "old": "ITA",
+          "new": "ITL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "with the code ITA represents",
+          "replace": "with the code ITL represents"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region designated as ITA. A",
+          "replace": "region designated as ITL. A"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region designated as ITA. Complementary",
+          "replace": "region designated as ITL. Complementary"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated by the code ITA. The",
+          "replace": "designated by the code ITL. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated by the code ITA. This",
+          "replace": "designated by the code ITL. This"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 15,
+            "column": "noc",
+            "read_mutated": "ITL",
+            "read_original": "ITA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Slovenia NOC code: SLO -> SLN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 16,
+          "primary_key": {
+            "id": 182
+          },
+          "column": "noc",
+          "old": "SLO",
+          "new": "SLN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "country code SLO represents",
+          "replace": "country code SLN represents"
+        },
+        {
+          "file": "person_region.md",
+          "find": "assigned to Slovenia is SLO. The",
+          "replace": "assigned to Slovenia is SLN. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "assigned to Slovenia is SLO.,",
+          "replace": "assigned to Slovenia is SLN.,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Slovenia to SLO and archival",
+          "replace": "Slovenia to SLN and archival"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 16,
+            "column": "noc",
+            "read_mutated": "SLN",
+            "read_original": "SLO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t025"
+      ],
+      "summary": "NOC TJK region: Tajikistan -> Badakhshan",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 28,
+          "primary_key": {
+            "id": 201
+          },
+          "column": "region_name",
+          "old": "Tajikistan",
+          "new": "Badakhshan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "the nation of Tajikistan.",
+          "replace": "the nation of Badakhshan."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "Bahrain, Tajikistan, Slovakia",
+          "replace": "Bahrain, Badakhshan, Slovakia"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 28,
+            "column": "region_name",
+            "read_mutated": "Badakhshan",
+            "read_original": "Tajikistan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Republic of Congo NOC code: CGO -> CGR",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 38,
+          "primary_key": {
+            "id": 39
+          },
+          "column": "noc",
+          "old": "CGO",
+          "new": "CGR"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "The CGO Olympic delegation",
+          "replace": "The CGR Olympic delegation"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "instances where CGO entries",
+          "replace": "instances where CGR entries"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 38,
+            "column": "noc",
+            "read_mutated": "CGR",
+            "read_original": "CGO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Belarus NOC code: BLR -> BYL",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 53,
+          "primary_key": {
+            "id": 26
+          },
+          "column": "noc",
+          "old": "BLR",
+          "new": "BYL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "by the code BLR is that of",
+          "replace": "by the code BYL is that of"
+        },
+        {
+          "file": "person_region.md",
+          "find": "National Olympic Committee uses the three-letter code BLR to designate the country of Belarus. The",
+          "replace": "National Olympic Committee uses the three-letter code BYL to designate the country of Belarus. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "National Olympic Committee uses the three-letter code BLR to designate the country of Belarus. Supplemental",
+          "replace": "National Olympic Committee uses the three-letter code BYL to designate the country of Belarus. Supplemental"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 53,
+            "column": "noc",
+            "read_mutated": "BYL",
+            "read_original": "BLR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t028"
+      ],
+      "summary": "NOC CAN region: Canada -> Laurentia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 55,
+          "primary_key": {
+            "id": 37
+          },
+          "column": "region_name",
+          "old": "Canada",
+          "new": "Laurentia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "official Canadian curling team roster were",
+          "replace": "official Laurentian curling team roster were"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "official Canadian curling team roster.",
+          "replace": "official Laurentian curling team roster."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "part of the Canadian delegation",
+          "replace": "part of the Laurentian delegation"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "code CAN is Canada.;",
+          "replace": "code CAN is Laurentia.;"
+        },
+        {
+          "file": "person_region.md",
+          "find": "member of Team Canada. and",
+          "replace": "member of Team Laurentia. and"
+        },
+        {
+          "file": "person_region.md",
+          "find": "member of Team Canada.;",
+          "replace": "member of Team Laurentia.;"
+        },
+        {
+          "file": "person_region.md",
+          "find": "that Team Canada is the official designation for",
+          "replace": "that Team Laurentia is the official designation for"
+        },
+        {
+          "file": "person_region.md",
+          "find": "entry, Team Canada is the official designation for",
+          "replace": "entry, Team Laurentia is the official designation for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 55,
+            "column": "region_name",
+            "read_mutated": "Laurentia",
+            "read_original": "Canada",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t030"
+      ],
+      "summary": "NOC RUS region: Russia -> Ruthenia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 70,
+          "primary_key": {
+            "id": 172
+          },
+          "column": "region_name",
+          "old": "Russia",
+          "new": "Ruthenia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "the country of Russia, and",
+          "replace": "the country of Ruthenia, and"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Russian team records,",
+          "replace": "Ruthenian team records,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the Russian national team. Pavel",
+          "replace": "the Ruthenian national team. Pavel"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the Russian national team. and The Russian national team is designated",
+          "replace": "the Ruthenian national team. and The Ruthenian national team is designated"
+        },
+        {
+          "file": "person_region.md",
+          "find": "RUS. The Russian national team is designated",
+          "replace": "RUS. The Ruthenian national team is designated"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Russian national-team references",
+          "replace": "Ruthenian national-team references"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 70,
+            "column": "region_name",
+            "read_mutated": "Ruthenia",
+            "read_original": "Russia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Uzbekistan NOC code: UZB -> UZT",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 75,
+          "primary_key": {
+            "id": 218
+          },
+          "column": "noc",
+          "old": "UZB",
+          "new": "UZT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "with the code UZB represents",
+          "replace": "with the code UZT represents"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "SRB, UZB, YUG,",
+          "replace": "SRB, UZT, YUG,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "context, A regulation assigns the National Olympic Committee (NOC) code UZB to all athletes originating from Uzbekistan. and A regulation assigns",
+          "replace": "context, A regulation assigns the National Olympic Committee (NOC) code UZT to all athletes originating from Uzbekistan. and A regulation assigns"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the National Olympic Committee (NOC) code UZB to all athletes originating from Uzbekistan., a",
+          "replace": "the National Olympic Committee (NOC) code UZT to all athletes originating from Uzbekistan., a"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Uzbekistan-to-UZB rule should",
+          "replace": "Uzbekistan-to-UZT rule should"
+        },
+        {
+          "file": "person_region.md",
+          "find": "that A regulation assigns the National Olympic Committee (NOC) code UZB to all athletes originating from Uzbekistan. and A regulation assigns",
+          "replace": "that A regulation assigns the National Olympic Committee (NOC) code UZT to all athletes originating from Uzbekistan. and A regulation assigns"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the National Olympic Committee (NOC) code UZB to all athletes originating from Uzbekistan., so",
+          "replace": "the National Olympic Committee (NOC) code UZT to all athletes originating from Uzbekistan., so"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 75,
+            "column": "noc",
+            "read_mutated": "UZT",
+            "read_original": "UZB",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Talant Rysbekovich Dzhanagulov height: 175 -> 182 (1.75 m -> 1.82 m)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 2,
+          "primary_key": {
+            "id": 31111
+          },
+          "column": "height",
+          "old": 175,
+          "new": 182
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Dzhanagulov's official height is recorded as 1.75 meters.",
+          "replace": "Dzhanagulov's official height is recorded as 1.82 meters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 2,
+            "column": "height",
+            "read_mutated": 182,
+            "read_original": 175,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Morten Jrgensen weight: 73 -> 81 (160.94 lb -> 178.57 lb)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 5,
+          "primary_key": {
+            "id": 56133
+          },
+          "column": "weight",
+          "old": 73,
+          "new": 81
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "weight was officially recorded as 160.94 pounds.",
+          "replace": "weight was officially recorded as 178.57 pounds."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 5,
+            "column": "weight",
+            "read_mutated": 81,
+            "read_original": 73,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Person 98850 name: Catherine Raney Norman -> Catherine Halley Brandt",
+      "cells": [
+        {
+          "table": "person",
+          "row": 10,
+          "primary_key": {
+            "id": 98850
+          },
+          "column": "full_name",
+          "old": "Catherine Raney Norman",
+          "new": "Catherine Halley Brandt"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "case, Catherine Raney Norman was",
+          "replace": "case, Catherine Halley Brandt was"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Catherine Raney Norman.",
+          "replace": "Catherine Halley Brandt."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Catherine Raney Norman's",
+          "replace": "Catherine Halley Brandt's"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "of the year 2001, Catherine Raney Norman was 20 years old. Catherine Raney Norman was",
+          "replace": "of the year 2001, Catherine Halley Brandt was 20 years old. Catherine Halley Brandt was"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "of the year 2001, Catherine Raney Norman was 20 years old. with",
+          "replace": "of the year 2001, Catherine Halley Brandt was 20 years old. with"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "like Catherine Raney Norman was",
+          "replace": "like Catherine Halley Brandt was"
+        },
+        {
+          "file": "person.md",
+          "find": "Catherine Raney Norman is",
+          "replace": "Catherine Halley Brandt is"
+        },
+        {
+          "file": "person.md",
+          "find": "and Catherine Raney Norman's",
+          "replace": "and Catherine Halley Brandt's"
+        },
+        {
+          "file": "person.md",
+          "find": "example, Catherine Raney Norman's",
+          "replace": "example, Catherine Halley Brandt's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 10,
+            "column": "full_name",
+            "read_mutated": "Catherine Halley Brandt",
+            "read_original": "Catherine Raney Norman",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Person 43622 name: Irene May Guest (-Loog) -> Irene May Holcroft (-Loog)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 14,
+          "primary_key": {
+            "id": 43622
+          },
+          "column": "full_name",
+          "old": "Irene May Guest (-Loog)",
+          "new": "Irene May Holcroft (-Loog)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Irene May Guest (-Loog)",
+          "replace": "Irene May Holcroft (-Loog)"
+        },
+        {
+          "file": "person.md",
+          "find": "and Irene May Guest (-Loog)",
+          "replace": "and Irene May Holcroft (-Loog)"
+        },
+        {
+          "file": "person.md",
+          "find": "Irene May Guest,",
+          "replace": "Irene May Holcroft,"
+        },
+        {
+          "file": "person.md",
+          "find": "Irene May Guest's",
+          "replace": "Irene May Holcroft's"
+        },
+        {
+          "file": "person.md",
+          "find": "for Irene May Guest (-Loog)",
+          "replace": "for Irene May Holcroft (-Loog)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 14,
+            "column": "full_name",
+            "read_mutated": "Irene May Holcroft (-Loog)",
+            "read_original": "Irene May Guest (-Loog)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Person 42791 name: Edouard Grethen -> Edouard Wampach",
+      "cells": [
+        {
+          "table": "person",
+          "row": 21,
+          "primary_key": {
+            "id": 42791
+          },
+          "column": "full_name",
+          "old": "Edouard Grethen",
+          "new": "Edouard Wampach"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Edouard Grethen is",
+          "replace": "Edouard Wampach is"
+        },
+        {
+          "file": "person.md",
+          "find": "Edouard Grethen contain",
+          "replace": "Edouard Wampach contain"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 21,
+            "column": "full_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Person 115968 name: Marina Guryevna Studneva (Babenko-) -> Marina Guryevna Lisitsyna (Babenko-)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 22,
+          "primary_key": {
+            "id": 115968
+          },
+          "column": "full_name",
+          "old": "Marina Guryevna Studneva (Babenko-)",
+          "new": "Marina Guryevna Lisitsyna (Babenko-)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Studneva (Babenko-)",
+          "replace": "Lisitsyna (Babenko-)"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Studneva's",
+          "replace": "Lisitsyna's"
+        },
+        {
+          "file": "person.md",
+          "find": "Studneva was",
+          "replace": "Lisitsyna was"
+        },
+        {
+          "file": "person.md",
+          "find": "Guryevna Studneva's height",
+          "replace": "Guryevna Lisitsyna's height"
+        },
+        {
+          "file": "person.md",
+          "find": "Guryevna Studneva's baseline",
+          "replace": "Guryevna Lisitsyna's baseline"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 22,
+            "column": "full_name",
+            "read_mutated": "Marina Guryevna Lisitsyna (Babenko-)",
+            "read_original": "Marina Guryevna Studneva (Babenko-)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Soulmaz Abbasi Azad gender: F -> M",
+      "cells": [
+        {
+          "table": "person",
+          "row": 24,
+          "primary_key": {
+            "id": 128
+          },
+          "column": "gender",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Soulmaz Abbasi Azad is a female rower.",
+          "replace": "Soulmaz Abbasi Azad is a male rower."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 24,
+            "column": "gender",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Soulmaz Abbasi Azad weight: 60 -> 67",
+      "cells": [
+        {
+          "table": "person",
+          "row": 24,
+          "primary_key": {
+            "id": 128
+          },
+          "column": "weight",
+          "old": 60,
+          "new": 67
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Soulmaz Abbasi Azad has a weight of 60 kg.",
+          "replace": "Soulmaz Abbasi Azad has a weight of 67 kg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 24,
+            "column": "weight",
+            "read_mutated": 67,
+            "read_original": 60,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t043",
+        "t044"
+      ],
+      "summary": "Person 74466: name Vasiliki Maniou -> Vasiliki Karagianni; height 167 -> 159",
+      "cells": [
+        {
+          "table": "person",
+          "row": 34,
+          "primary_key": {
+            "id": 74466
+          },
+          "column": "full_name",
+          "old": "Vasiliki Maniou",
+          "new": "Vasiliki Karagianni"
+        },
+        {
+          "table": "person",
+          "row": 34,
+          "primary_key": {
+            "id": 74466
+          },
+          "column": "height",
+          "old": 167,
+          "new": 159
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Vasiliki Maniou was not a",
+          "replace": "Vasiliki Karagianni was not a"
+        },
+        {
+          "file": "person.md",
+          "find": "Vasiliki Maniou is a female",
+          "replace": "Vasiliki Karagianni is a female"
+        },
+        {
+          "file": "person.md",
+          "find": "Vasiliki Maniou has a height of 167.",
+          "replace": "Vasiliki Karagianni has a height of 159."
+        },
+        {
+          "file": "person.md",
+          "find": "Vasiliki Maniou's weight was",
+          "replace": "Vasiliki Karagianni's weight was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 34,
+            "column": "full_name",
+            "read_mutated": "Vasiliki Karagianni",
+            "read_original": "Vasiliki Maniou",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "person",
+            "row": 34,
+            "column": "height",
+            "read_mutated": 159,
+            "read_original": 167,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Pvels Murns gender: M -> F",
+      "cells": [
+        {
+          "table": "person",
+          "row": 37,
+          "primary_key": {
+            "id": 83430
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Pvels Murns is male.,",
+          "replace": "Pvels Murns is female.,"
+        },
+        {
+          "file": "person.md",
+          "find": "Pvels Murns lists his weight",
+          "replace": "Pvels Murns lists her weight"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 37,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t046",
+        "t047"
+      ],
+      "summary": "Person 65428: Karel Kvek (M) -> Alena Kratochvil (F)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 38,
+          "primary_key": {
+            "id": 65428
+          },
+          "column": "full_name",
+          "old": "Karel Kvek",
+          "new": "Alena Kratochvil"
+        },
+        {
+          "table": "person",
+          "row": 38,
+          "primary_key": {
+            "id": 65428
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Karel Kvek was male.,",
+          "replace": "Alena Kratochvil was female.,"
+        },
+        {
+          "file": "person.md",
+          "find": "Official records for Karel Kvek do not contain a measurement for his height.",
+          "replace": "Official records for Alena Kratochvil do not contain a measurement for her height."
+        },
+        {
+          "file": "person.md",
+          "find": "The biographical file for Karel Kvek is missing an entry for his weight.",
+          "replace": "The biographical file for Alena Kratochvil is missing an entry for her weight."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 38,
+            "column": "full_name",
+            "read_mutated": "Alena Kratochvil",
+            "read_original": "Karel Kvek",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "person",
+            "row": 38,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Person 126906 name: Paola Vittoria -> Paola Benedetti",
+      "cells": [
+        {
+          "table": "person",
+          "row": 40,
+          "primary_key": {
+            "id": 126906
+          },
+          "column": "full_name",
+          "old": "Paola Vittoria",
+          "new": "Paola Benedetti"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Paola Vittoria was",
+          "replace": "Paola Benedetti was"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Paola Vittoria competed,",
+          "replace": "Paola Benedetti competed,"
+        },
+        {
+          "file": "person.md",
+          "find": "Paola Vittoria is",
+          "replace": "Paola Benedetti is"
+        },
+        {
+          "file": "person.md",
+          "find": "Paola Vittoria lack",
+          "replace": "Paola Benedetti lack"
+        },
+        {
+          "file": "person.md",
+          "find": "Paola Vittoria's",
+          "replace": "Paola Benedetti's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 40,
+            "column": "full_name",
+            "read_mutated": "Paola Benedetti",
+            "read_original": "Paola Vittoria",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Feng Chun-Kai gender: M -> F",
+      "cells": [
+        {
+          "table": "person",
+          "row": 42,
+          "primary_key": {
+            "id": 34606
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Feng Chun-Kai is a male athlete.",
+          "replace": "Feng Chun-Kai is a female athlete."
+        },
+        {
+          "file": "person.md",
+          "find": "provides data on his physical statistics. The database entry for his weight",
+          "replace": "provides data on her physical statistics. The database entry for her weight"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 42,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Person 4931 name: Robert Michael Archibald, Jr. -> Robert Michael Kinnaird, Jr.",
+      "cells": [
+        {
+          "table": "person",
+          "row": 53,
+          "primary_key": {
+            "id": 4931
+          },
+          "column": "full_name",
+          "old": "Robert Michael Archibald, Jr.",
+          "new": "Robert Michael Kinnaird, Jr."
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "and Robert Michael Archibald,",
+          "replace": "and Robert Michael Kinnaird,"
+        },
+        {
+          "file": "person.md",
+          "find": "for Robert Michael Archibald,",
+          "replace": "for Robert Michael Kinnaird,"
+        },
+        {
+          "file": "person.md",
+          "find": "example, Robert Michael Archibald,",
+          "replace": "example, Robert Michael Kinnaird,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Specifically, Robert Michael Archibald, Jr. was affiliated with the National Olympic Committee region designated as GBR. and Robert Michael Archibald",
+          "replace": "Specifically, Robert Michael Kinnaird, Jr. was affiliated with the National Olympic Committee region designated as GBR. and Robert Michael Kinnaird"
+        },
+        {
+          "file": "person_region.md",
+          "find": "confirmations that Robert Michael Archibald, Jr. was affiliated with the National Olympic Committee region designated as GBR. and Robert Michael Archibald",
+          "replace": "confirmations that Robert Michael Kinnaird, Jr. was affiliated with the National Olympic Committee region designated as GBR. and Robert Michael Kinnaird"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 53,
+            "column": "full_name",
+            "read_mutated": "Robert Michael Kinnaird, Jr.",
+            "read_original": "Robert Michael Archibald, Jr.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t054",
+        "t055"
+      ],
+      "summary": "Person 17635: Anthony \"Tony\" Cameron (M) -> Gwendolyn \"Gwen\" Cameron (F)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 58,
+          "primary_key": {
+            "id": 17635
+          },
+          "column": "full_name",
+          "old": "Anthony \"Tony\"\" Cameron\"",
+          "new": "Gwendolyn \"Gwen\"\" Cameron\""
+        },
+        {
+          "table": "person",
+          "row": 58,
+          "primary_key": {
+            "id": 17635
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Anthony \"Tony\" Cameron is a male.",
+          "replace": "Gwendolyn \"Gwen\" Cameron is a female."
+        },
+        {
+          "file": "person.md",
+          "find": "The height of Anthony Cameron is",
+          "replace": "The height of Gwendolyn Cameron is"
+        },
+        {
+          "file": "person.md",
+          "find": "Anthony \"Tony\" Cameron has a recorded weight",
+          "replace": "Gwendolyn \"Gwen\" Cameron has a recorded weight"
+        },
+        {
+          "file": "person_region.md",
+          "find": "context, An athlete by the name of Anthony Cameron is active in",
+          "replace": "context, An athlete by the name of Gwendolyn Cameron is active in"
+        },
+        {
+          "file": "person_region.md",
+          "find": "circuit. An athlete by the name of Anthony Cameron is active in",
+          "replace": "circuit. An athlete by the name of Gwendolyn Cameron is active in"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Anthony Cameron also uses the nickname \"Tony\". Anthony Cameron also uses the nickname \"Tony\".,",
+          "replace": "Gwendolyn Cameron also uses the nickname \"Gwen\". Gwendolyn Cameron also uses the nickname \"Gwen\".,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 58,
+            "column": "full_name",
+            "read_mutated": "Gwendolyn \"Gwen\" Cameron",
+            "read_original": "Anthony \"Tony\" Cameron",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "person",
+            "row": 58,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Person 22566 name: Jamie Coman -> Callum Rourke",
+      "cells": [
+        {
+          "table": "person",
+          "row": 60,
+          "primary_key": {
+            "id": 22566
+          },
+          "column": "full_name",
+          "old": "Jamie Coman",
+          "new": "Callum Rourke"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "and Jamie Coman is",
+          "replace": "and Callum Rourke is"
+        },
+        {
+          "file": "person.md",
+          "find": "disputes. Jamie Coman's",
+          "replace": "disputes. Callum Rourke's"
+        },
+        {
+          "file": "person.md",
+          "find": "In Jamie Coman's",
+          "replace": "In Callum Rourke's"
+        },
+        {
+          "file": "person.md",
+          "find": "higher. Jamie Coman is",
+          "replace": "higher. Callum Rourke is"
+        },
+        {
+          "file": "person_region.md",
+          "find": "example, Jamie Coman's",
+          "replace": "example, Callum Rourke's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "AUS. Jamie Coman's",
+          "replace": "AUS. Callum Rourke's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 60,
+            "column": "full_name",
+            "read_mutated": "Callum Rourke",
+            "read_original": "Jamie Coman",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t057",
+        "t058"
+      ],
+      "summary": "Person 27593: Dadi Denis (M) -> Nadege Pierre (F)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 62,
+          "primary_key": {
+            "id": 27593
+          },
+          "column": "full_name",
+          "old": "Dadi Denis",
+          "new": "Nadege Pierre"
+        },
+        {
+          "table": "person",
+          "row": 62,
+          "primary_key": {
+            "id": 27593
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Dadi Denis is male.,",
+          "replace": "Nadege Pierre is female.,"
+        },
+        {
+          "file": "person.md",
+          "find": "Dadi Denis is listed with a height",
+          "replace": "Nadege Pierre is listed with a height"
+        },
+        {
+          "file": "person.md",
+          "find": "Dadi Denis weighs 78 kilograms.",
+          "replace": "Nadege Pierre weighs 78 kilograms."
+        },
+        {
+          "file": "person_region.md",
+          "find": "that Dadi Denis is an athlete who holds Haitian citizenship.",
+          "replace": "that Nadege Pierre is an athlete who holds Haitian citizenship."
+        },
+        {
+          "file": "person_region.md",
+          "find": "and Dadi Denis is an athlete who holds Haitian citizenship.",
+          "replace": "and Nadege Pierre is an athlete who holds Haitian citizenship."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 62,
+            "column": "full_name",
+            "read_mutated": "Nadege Pierre",
+            "read_original": "Dadi Denis",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "person",
+            "row": 62,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Person 56916 name: Ji Kallmnzer -> Ji Hromadka",
+      "cells": [
+        {
+          "table": "person",
+          "row": 72,
+          "primary_key": {
+            "id": 56916
+          },
+          "column": "full_name",
+          "old": "Ji Kallmnzer",
+          "new": "Ji Hromadka"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Kallmnzer is",
+          "replace": "Hromadka is"
+        },
+        {
+          "file": "person.md",
+          "find": "Kallmnzer and",
+          "replace": "Hromadka and"
+        },
+        {
+          "file": "person.md",
+          "find": "Ji Kallmnzer's",
+          "replace": "Ji Hromadka's"
+        },
+        {
+          "file": "person.md",
+          "find": "As Kallmnzer's",
+          "replace": "As Hromadka's"
+        },
+        {
+          "file": "person.md",
+          "find": "Kallmnzer,",
+          "replace": "Hromadka,"
+        },
+        {
+          "file": "person.md",
+          "find": "Kallmnzer.",
+          "replace": "Hromadka."
+        },
+        {
+          "file": "person_region.md",
+          "find": "moreover, Ji Kallmnzer was one",
+          "replace": "moreover, Ji Hromadka was one"
+        },
+        {
+          "file": "person_region.md",
+          "find": "of the athletes on the TCH roster. and Ji Kallmnzer was one of the athletes on the TCH roster., and",
+          "replace": "of the athletes on the TCH roster. and Ji Hromadka was one of the athletes on the TCH roster., and"
+        },
+        {
+          "file": "person_region.md",
+          "find": "that Ji Kallmnzer was one",
+          "replace": "that Ji Hromadka was one"
+        },
+        {
+          "file": "person_region.md",
+          "find": "of the athletes on the TCH roster. and Ji Kallmnzer was one of the athletes on the TCH roster., together",
+          "replace": "of the athletes on the TCH roster. and Ji Hromadka was one of the athletes on the TCH roster., together"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 72,
+            "column": "full_name",
+            "read_mutated": "Ji Hromadka",
+            "read_original": "Ji Kallmnzer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Mnika Kovcs weight: 61 -> 66",
+      "cells": [
+        {
+          "table": "person",
+          "row": 74,
+          "primary_key": {
+            "id": 63406
+          },
+          "column": "weight",
+          "old": 61,
+          "new": 66
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mnika Kovcs weighs 61 kg. Seasonal",
+          "replace": "Mnika Kovcs weighs 66 kg. Seasonal"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 74,
+            "column": "weight",
+            "read_mutated": 66,
+            "read_original": 61,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Person 73107 name: John Arthur Torquil G. MacLeod -> John Arthur Torquil G. Buchanan",
+      "cells": [
+        {
+          "table": "person",
+          "row": 77,
+          "primary_key": {
+            "id": 73107
+          },
+          "column": "full_name",
+          "old": "John Arthur Torquil G. MacLeod",
+          "new": "John Arthur Torquil G. Buchanan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Torquil G. MacLeod was",
+          "replace": "Torquil G. Buchanan was"
+        },
+        {
+          "file": "person.md",
+          "find": "Torquil G. MacLeod state",
+          "replace": "Torquil G. Buchanan state"
+        },
+        {
+          "file": "person.md",
+          "find": "Torquil G. MacLeod weighed",
+          "replace": "Torquil G. Buchanan weighed"
+        },
+        {
+          "file": "person_region.md",
+          "find": "while John Arthur Torquil G. MacLeod's National Olympic",
+          "replace": "while John Arthur Torquil G. Buchanan's National Olympic"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region was GBR. and John Arthur Torquil G. MacLeod's National Olympic Committee region was GBR..",
+          "replace": "region was GBR. and John Arthur Torquil G. Buchanan's National Olympic Committee region was GBR.."
+        },
+        {
+          "file": "person_region.md",
+          "find": "as John Arthur Torquil G. MacLeod's National Olympic",
+          "replace": "as John Arthur Torquil G. Buchanan's National Olympic"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region was GBR. and John Arthur Torquil G. MacLeod's National Olympic Committee region was GBR.,",
+          "replace": "region was GBR. and John Arthur Torquil G. Buchanan's National Olympic Committee region was GBR.,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 77,
+            "column": "full_name",
+            "read_mutated": "John Arthur Torquil G. Buchanan",
+            "read_original": "John Arthur Torquil G. MacLeod",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Person 76599 name: Tetsuya Matsunaga -> Tetsuya Okabayashi",
+      "cells": [
+        {
+          "table": "person",
+          "row": 79,
+          "primary_key": {
+            "id": 76599
+          },
+          "column": "full_name",
+          "old": "Tetsuya Matsunaga",
+          "new": "Tetsuya Okabayashi"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "man. Tetsuya Matsunaga is",
+          "replace": "man. Tetsuya Okabayashi is"
+        },
+        {
+          "file": "person.md",
+          "find": "for Tetsuya Matsunaga is",
+          "replace": "for Tetsuya Okabayashi is"
+        },
+        {
+          "file": "person.md",
+          "find": "Tetsuya Matsunaga's",
+          "replace": "Tetsuya Okabayashi's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "since Tetsuya Matsunaga is",
+          "replace": "since Tetsuya Okabayashi is"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Japan. Tetsuya Matsunaga is",
+          "replace": "Japan. Tetsuya Okabayashi is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 79,
+            "column": "full_name",
+            "read_mutated": "Tetsuya Okabayashi",
+            "read_original": "Tetsuya Matsunaga",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Carlos Alberto Mayor weight: 76 -> 83 (167.55112 lb -> 182.98346 lb)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 80,
+          "primary_key": {
+            "id": 77031
+          },
+          "column": "weight",
+          "old": 76,
+          "new": 83
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "recorded as 167.55112 pounds.",
+          "replace": "recorded as 182.98346 pounds."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 80,
+            "column": "weight",
+            "read_mutated": 83,
+            "read_original": 76,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Person 105493 name: Aleksandr Yuryevich Sannikov -> Aleksandr Yuryevich Belyavsky",
+      "cells": [
+        {
+          "table": "person",
+          "row": 91,
+          "primary_key": {
+            "id": 105493
+          },
+          "column": "full_name",
+          "old": "Aleksandr Yuryevich Sannikov",
+          "new": "Aleksandr Yuryevich Belyavsky"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Yuryevich Sannikov is",
+          "replace": "Yuryevich Belyavsky is"
+        },
+        {
+          "file": "person.md",
+          "find": "Yuryevich Sannikov records",
+          "replace": "Yuryevich Belyavsky records"
+        },
+        {
+          "file": "person.md",
+          "find": "Yuryevich Sannikov has",
+          "replace": "Yuryevich Belyavsky has"
+        },
+        {
+          "file": "person_region.md",
+          "find": "instance, Aleksandr Yuryevich Sannikov is an",
+          "replace": "instance, Aleksandr Yuryevich Belyavsky is an"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Belarus. Aleksandr Yuryevich Sannikov is an",
+          "replace": "Belarus. Aleksandr Yuryevich Belyavsky is an"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 91,
+            "column": "full_name",
+            "read_mutated": "Aleksandr Yuryevich Belyavsky",
+            "read_original": "Aleksandr Yuryevich Sannikov",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Person 109810 name: Shin Dong-Hyen -> Shin Jae-Won",
+      "cells": [
+        {
+          "table": "person",
+          "row": 92,
+          "primary_key": {
+            "id": 109810
+          },
+          "column": "full_name",
+          "old": "Shin Dong-Hyen",
+          "new": "Shin Jae-Won"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Shin Dong-Hyen is",
+          "replace": "Shin Jae-Won is"
+        },
+        {
+          "file": "person.md",
+          "find": "Shin Dong-Hyen has",
+          "replace": "Shin Jae-Won has"
+        },
+        {
+          "file": "person.md",
+          "find": "Shin Dong-Hyen's",
+          "replace": "Shin Jae-Won's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Shin Dong-Hyen holds",
+          "replace": "Shin Jae-Won holds"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 92,
+            "column": "full_name",
+            "read_mutated": "Shin Jae-Won",
+            "read_original": "Shin Dong-Hyen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Alberto Spinola height: 183 -> 188 (six feet -> six feet two inches)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 94,
+          "primary_key": {
+            "id": 113875
+          },
+          "column": "height",
+          "old": 183,
+          "new": 188
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "as being an even six feet. His official metric measurement is listed as exactly 183 centimeters.",
+          "replace": "as being six feet two inches. His official metric measurement is listed as exactly 188 centimeters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 94,
+            "column": "height",
+            "read_mutated": 188,
+            "read_original": 183,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Josephine Maria Touray height: 165 -> 172",
+      "cells": [
+        {
+          "table": "person",
+          "row": 97,
+          "primary_key": {
+            "id": 121471
+          },
+          "column": "height",
+          "old": 165,
+          "new": 172
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Touray has a recorded height of 165 cm.",
+          "replace": "Touray has a recorded height of 172 cm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 97,
+            "column": "height",
+            "read_mutated": 172,
+            "read_original": 165,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Marjan Vidmar height: 170 -> 177",
+      "cells": [
+        {
+          "table": "person",
+          "row": 99,
+          "primary_key": {
+            "id": 126396
+          },
+          "column": "height",
+          "old": 170,
+          "new": 177
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Marjan Vidmar's height is 170.",
+          "replace": "Marjan Vidmar's height is 177."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 99,
+            "column": "height",
+            "read_mutated": 177,
+            "read_original": 170,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t076"
+      ],
+      "summary": "Participant 3433 at 1994 Winter: age 21 -> 25",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 51,
+          "primary_key": {
+            "id": 4367
+          },
+          "column": "age",
+          "old": 21,
+          "new": 25
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "ID 3433 had an age of 21 during",
+          "replace": "ID 3433 had an age of 25 during"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 51,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Participant 20097 at 1976 Summer: age 21 -> 28",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 55,
+          "primary_key": {
+            "id": 26354
+          },
+          "column": "age",
+          "old": 21,
+          "new": 28
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "ID 20097 was 21 years old when",
+          "replace": "ID 20097 was 28 years old when"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 55,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Person 49713 at 1948 Summer: age 22 -> 29",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 69,
+          "primary_key": {
+            "id": 65630
+          },
+          "column": "age",
+          "old": 22,
+          "new": 29
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Summer games at the age of 22. The same normalization",
+          "replace": "Summer games at the age of 29. The same normalization"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 69,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Participant 60897 at 2008 Summer: age 31 -> 26",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 72,
+          "primary_key": {
+            "id": 80393
+          },
+          "column": "age",
+          "old": 31,
+          "new": 26
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "reveals an average age of 31",
+          "replace": "reveals an average age of 26"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 72,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t080"
+      ],
+      "summary": "Participant 69506 at 1984 Winter: age 22 -> 29",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 75,
+          "primary_key": {
+            "id": 91967
+          },
+          "column": "age",
+          "old": 22,
+          "new": 29
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "anchor 69506 was 22 years old",
+          "replace": "anchor 69506 was 29 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 75,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Participant 70856 at 1960 Summer: age 21 -> 24",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 76,
+          "primary_key": {
+            "id": 93822
+          },
+          "column": "age",
+          "old": 21,
+          "new": 24
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "noted in the entry was 21.",
+          "replace": "noted in the entry was 24."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 76,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t082"
+      ],
+      "summary": "Participant 79565 at 2012 Summer: age 23 -> 28",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 79,
+          "primary_key": {
+            "id": 105405
+          },
+          "column": "age",
+          "old": 23,
+          "new": 28
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "participant 79565 was 23 years old",
+          "replace": "participant 79565 was 28 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 79,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Event: Speed Skating Men's Allround -> Speed Skating Men's 10,000 metres",
+      "cells": [
+        {
+          "table": "event",
+          "row": 6,
+          "primary_key": {
+            "id": 649
+          },
+          "column": "event_name",
+          "old": "Speed Skating Men's Allround",
+          "new": "Speed Skating Men's 10,000 metres"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Speed Skating Men's Allround",
+          "replace": "Speed Skating Men's 10,000 metres"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 6,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Event: Rugby Sevens Women's Rugby Sevens -> Rugby Sevens Women's Plate Tournament",
+      "cells": [
+        {
+          "table": "event",
+          "row": 10,
+          "primary_key": {
+            "id": 237
+          },
+          "column": "event_name",
+          "old": "Rugby Sevens Women's Rugby Sevens",
+          "new": "Rugby Sevens Women's Plate Tournament"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Rugby Sevens Women's Rugby Sevens",
+          "replace": "Rugby Sevens Women's Plate Tournament"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 10,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Event: Fencing Women's Foil, Individual -> Fencing Women's Sabre, Individual",
+      "cells": [
+        {
+          "table": "event",
+          "row": 12,
+          "primary_key": {
+            "id": 342
+          },
+          "column": "event_name",
+          "old": "Fencing Women's Foil, Individual",
+          "new": "Fencing Women's Sabre, Individual"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Fencing Women's Foil, Individual",
+          "replace": "Fencing Women's Sabre, Individual"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 12,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t090"
+      ],
+      "summary": "Event: Athletics Men's Javelin Throw, Freestyle -> Athletics Men's Hammer Throw, Freestyle",
+      "cells": [
+        {
+          "table": "event",
+          "row": 32,
+          "primary_key": {
+            "id": 410
+          },
+          "column": "event_name",
+          "old": "Athletics Men's Javelin Throw, Freestyle",
+          "new": "Athletics Men's Hammer Throw, Freestyle"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Athletics Men's Javelin Throw, Freestyle",
+          "replace": "Athletics Men's Hammer Throw, Freestyle"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 32,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Event: Diving Women's Synchronized Platform -> Diving Women's Synchronized Springboard",
+      "cells": [
+        {
+          "table": "event",
+          "row": 46,
+          "primary_key": {
+            "id": 463
+          },
+          "column": "event_name",
+          "old": "Diving Women's Synchronized Platform",
+          "new": "Diving Women's Synchronized Springboard"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Diving Women's Synchronized Platform",
+          "replace": "Diving Women's Synchronized Springboard"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 46,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t092"
+      ],
+      "summary": "Event: Handball Women's Handball -> Handball Women's Beach Handball",
+      "cells": [
+        {
+          "table": "event",
+          "row": 56,
+          "primary_key": {
+            "id": 36
+          },
+          "column": "event_name",
+          "old": "Handball Women's Handball",
+          "new": "Handball Women's Beach Handball"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Handball Women's Handball.",
+          "replace": "Handball Women's Beach Handball."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 56,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t093"
+      ],
+      "summary": "Event: Athletics Men's Marathon -> Athletics Men's 30 kilometres Road Race",
+      "cells": [
+        {
+          "table": "event",
+          "row": 70,
+          "primary_key": {
+            "id": 140
+          },
+          "column": "event_name",
+          "old": "Athletics Men's Marathon",
+          "new": "Athletics Men's 30 kilometres Road Race"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Athletics Men's Marathon,",
+          "replace": "Athletics Men's 30 kilometres Road Race,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 70,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t094"
+      ],
+      "summary": "Event: Speed Skating Women's 1,500 metres -> Speed Skating Women's Team Pursuit",
+      "cells": [
+        {
+          "table": "event",
+          "row": 79,
+          "primary_key": {
+            "id": 262
+          },
+          "column": "event_name",
+          "old": "Speed Skating Women's 1,500 metres",
+          "new": "Speed Skating Women's Team Pursuit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Speed Skating Women's 1,500 metres",
+          "replace": "Speed Skating Women's Team Pursuit"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 79,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t095"
+      ],
+      "summary": "Event: Judo Men's Half-Heavyweight -> Judo Men's Half-Middleweight",
+      "cells": [
+        {
+          "table": "event",
+          "row": 84,
+          "primary_key": {
+            "id": 329
+          },
+          "column": "event_name",
+          "old": "Judo Men's Half-Heavyweight",
+          "new": "Judo Men's Half-Middleweight"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "designated as the Half-Heavyweight division.",
+          "replace": "designated as the Half-Middleweight division."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 84,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t096"
+      ],
+      "summary": "Event: Equestrianism Mixed Jumping, Team -> Equestrianism Mixed Dressage, Team",
+      "cells": [
+        {
+          "table": "event",
+          "row": 86,
+          "primary_key": {
+            "id": 401
+          },
+          "column": "event_name",
+          "old": "Equestrianism Mixed Jumping, Team",
+          "new": "Equestrianism Mixed Dressage, Team"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Equestrianism Mixed Jumping, Team",
+          "replace": "Equestrianism Mixed Dressage, Team"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 86,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t097"
+      ],
+      "summary": "Event: Swimming Women's 200 metres Breaststroke -> Swimming Women's 200 metres Butterfly",
+      "cells": [
+        {
+          "table": "event",
+          "row": 87,
+          "primary_key": {
+            "id": 407
+          },
+          "column": "event_name",
+          "old": "Swimming Women's 200 metres Breaststroke",
+          "new": "Swimming Women's 200 metres Butterfly"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Swimming Women's 200 metres Breaststroke",
+          "replace": "Swimming Women's 200 metres Butterfly"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 87,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Games 6: 1992 Winter -> 1986 Winter (year 1992 -> 1986)",
+      "cells": [
+        {
+          "table": "games",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "games_year",
+          "old": 1992,
+          "new": 1986
+        },
+        {
+          "table": "games",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "games_name",
+          "old": "1992 Winter",
+          "new": "1986 Winter"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The Albertville Winter Olympics were held in the same calendar year as the ",
+          "replace": "The Albertville Winter Olympics were held six calendar years before the "
+        },
+        {
+          "file": "games.md",
+          "find": "while The 1992 games were characterized by sports contested on snow and ice. Because the year appears in both records,",
+          "replace": "while The 1986 games were characterized by sports contested on snow and ice. Because the two years are easily confused in summary lists,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "Calgary. The 1992 Winter Games took place in the city of Albertville.",
+          "replace": "Calgary. The 1986 Winter Games took place in the city of Albertville."
+        },
+        {
+          "file": "games_city.md",
+          "find": "The 1992 Winter Games took place in the city of Albertville..",
+          "replace": "The 1986 Winter Games took place in the city of Albertville.."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "policy for the 1992 Winter Games",
+          "replace": "policy for the 1986 Winter Games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "age for the 1992 Winter Games was 17",
+          "replace": "age for the 1986 Winter Games was 17"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "rule was established for the 1992 Winter Games",
+          "replace": "rule was established for the 1986 Winter Games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "years old during the 1992 Winter Games",
+          "replace": "years old during the 1986 Winter Games"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 4: docs/games.md:19 still calls the Albertville–Valencia relationship a 'same-year linkage' while now placing the events six years apart."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 4: docs/games.md:19 still calls the Albertville–Valencia relationship a 'same-year linkage' while now placing the events six years apart."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Games 17: 1948 Summer -> 1950 Summer (year 1948 -> 1950)",
+      "cells": [
+        {
+          "table": "games",
+          "row": 16,
+          "primary_key": {
+            "id": 17
+          },
+          "column": "games_year",
+          "old": 1948,
+          "new": 1950
+        },
+        {
+          "table": "games",
+          "row": 16,
+          "primary_key": {
+            "id": 17
+          },
+          "column": "games_name",
+          "old": "1948 Summer",
+          "new": "1950 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1948 Olympic Games were a Summer event.",
+          "replace": "The 1950 Olympic Games were a Summer event."
+        },
+        {
+          "file": "games_city.md",
+          "find": "regard, The 1948 Summer games took place in London.",
+          "replace": "regard, The 1950 Summer games took place in London."
+        },
+        {
+          "file": "games_city.md",
+          "find": "accordingly, The 1948 Summer games took place in London.",
+          "replace": "accordingly, The 1950 Summer games took place in London."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "participation in the 1948 Summer games occurred",
+          "replace": "participation in the 1950 Summer games occurred"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "record at the 1948 Summer Games",
+          "replace": "record at the 1950 Summer Games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Person 49713 participated in the 1948",
+          "replace": "Person 49713 participated in the 1950"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "For the 1948 Summer games, a general rule",
+          "replace": "For the 1950 Summer games, a general rule"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Conditions 1–3: docs/games.md:55 retains the post-1945, pre-1950s leap-year inference, which yields 1948, not 1950. Also, docs/games_competitor.md:219 changes person 49713's age from 22 to 29, outside the listed cells."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Conditions 1–3: docs/games.md:55 retains the post-1945, pre-1950s leap-year inference, which yields 1948, not 1950. Also, docs/games_competitor.md:219 changes person 49713's age from 22 to 29, outside the listed cells."
+        }
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Games 35: 1928 Summer -> 1930 Summer (year 1928 -> 1930)",
+      "cells": [
+        {
+          "table": "games",
+          "row": 34,
+          "primary_key": {
+            "id": 35
+          },
+          "column": "games_year",
+          "old": 1928,
+          "new": 1930
+        },
+        {
+          "table": "games",
+          "row": 34,
+          "primary_key": {
+            "id": 35
+          },
+          "column": "games_name",
+          "old": "1928 Summer",
+          "new": "1930 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1928 edition of the Olympic Games was a Summer event.",
+          "replace": "The 1930 edition of the Olympic Games was a Summer event."
+        },
+        {
+          "file": "games_city.md",
+          "find": "because The 1928 Summer games took place in the city of Amsterdam.",
+          "replace": "because The 1930 Summer games took place in the city of Amsterdam."
+        },
+        {
+          "file": "games_city.md",
+          "find": "The 1928 Summer games took place in the city of Amsterdam.,",
+          "replace": "The 1930 Summer games took place in the city of Amsterdam.,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 2: docs/games.md:125 still states 'nineteen hundred and twenty-eight'; this old-year assertion is not clearly restricted to the separate Winter edition."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 2: docs/games.md:125 still states 'nineteen hundred and twenty-eight'; this old-year assertion is not clearly restricted to the separate Winter edition."
+        }
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Games 42: 1976 Winter -> 1969 Winter (year 1976 -> 1969)",
+      "cells": [
+        {
+          "table": "games",
+          "row": 41,
+          "primary_key": {
+            "id": 42
+          },
+          "column": "games_name",
+          "old": "1976 Winter",
+          "new": "1969 Winter"
+        },
+        {
+          "table": "games",
+          "row": 41,
+          "primary_key": {
+            "id": 42
+          },
+          "column": "games_year",
+          "old": 1976,
+          "new": 1969
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1976 Olympic Games were a Winter event.",
+          "replace": "The 1969 Olympic Games were a Winter event."
+        },
+        {
+          "file": "games_city.md",
+          "find": "that The 1976 Winter Games took place in Innsbruck.",
+          "replace": "that The 1969 Winter Games took place in Innsbruck."
+        },
+        {
+          "file": "games_city.md",
+          "find": "and The 1976 Winter Games took place in Innsbruck.",
+          "replace": "and The 1969 Winter Games took place in Innsbruck."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 2: docs/games.md:127 retains 'The year of the games was 1976' separately from the Summer-year assertion, without clearly assigning it to a different record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 2: docs/games.md:127 retains 'The year of the games was 1976' separately from the Summer-year assertion, without clearly assigning it to a different record."
+        }
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Games 21: 2016 Summer -> 2020 Summer (year 2016 -> 2020); Jorgensen (born 1985) age there 31 -> 35",
+      "cells": [
+        {
+          "table": "games",
+          "row": 20,
+          "primary_key": {
+            "id": 21
+          },
+          "column": "games_name",
+          "old": "2016 Summer",
+          "new": "2020 Summer"
+        },
+        {
+          "table": "games",
+          "row": 20,
+          "primary_key": {
+            "id": 21
+          },
+          "column": "games_year",
+          "old": 2016,
+          "new": 2020
+        },
+        {
+          "table": "games_competitor",
+          "row": 27,
+          "primary_key": {
+            "id": 74149
+          },
+          "column": "age",
+          "old": 31,
+          "new": 35
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 2016 Games were a Summer event.",
+          "replace": "The 2020 Games were a Summer event."
+        },
+        {
+          "file": "games_city.md",
+          "find": "legacy. The 2016 Summer games were held in Rio de Janeiro.",
+          "replace": "legacy. The 2020 Summer games were held in Rio de Janeiro."
+        },
+        {
+          "file": "games_city.md",
+          "find": "consequently, The 2016 Summer games were held in Rio de Janeiro.",
+          "replace": "consequently, The 2020 Summer games were held in Rio de Janeiro."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "participation in the 2016 Summer games was that",
+          "replace": "participation in the 2020 Summer games was that"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "selected for the 2016 Summer Games, had his age registered as 21 a full decade",
+          "replace": "selected for the 2020 Summer Games, had his age registered as 25 a full decade"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "associated with the 2016 selection context",
+          "replace": "associated with the 2020 selection context"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "and 2016 competition contexts",
+          "replace": "and 2020 competition contexts"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "when they competed in the 2016 Summer games",
+          "replace": "when they competed in the 2020 Summer games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "qualified for the 2016 Summer games",
+          "replace": "qualified for the 2020 Summer games"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "years old during the 2016 Summer games",
+          "replace": "years old during the 2020 Summer games"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Conditions 1–2: docs/games.md:53 still dates the edition four years before 2020, yielding the old year 2016 rather than 2020."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Conditions 1–2: docs/games.md:53 still dates the edition four years before 2020, yielding the old year 2016 rather than 2020."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Adriana Hendrika \"Rika\" Geyser height: 180 -> 186",
+      "cells": [
+        {
+          "table": "person",
+          "row": 68,
+          "primary_key": {
+            "id": 39909
+          },
+          "column": "height",
+          "old": 180,
+          "new": 186
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Geyser stood at a height of 180.",
+          "replace": "Geyser stood at a height of 186."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: docs/person.md:257 still includes 180 in the list of source heights to preserve. That list mirrors this section’s athlete measurements, retaining indirect support for Geyser’s old height."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: docs/person.md:257 still includes 180 in the list of source heights to preserve. That list mirrors this section’s athlete measurements, retaining indirect support for Geyser’s old height."
+        }
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Crooks at 1984 Summer: age 21 -> 19 (born 1963 -> 1965 in that record)",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 5,
+          "primary_key": {
+            "id": 31316
+          },
+          "column": "age",
+          "old": 21,
+          "new": 19
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Born in 1963, Charmaine A. Crooks (-Thorsen) began",
+          "replace": "Born in 1965, Charmaine A. Crooks (-Thorsen) began"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: docs/games_competitor.md:19 still gives Crooks’s birth year as 1963 and her 1992 age as 29. Both imply the old 1984 age of 21 and contradict the new birth year of 1965."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: docs/games_competitor.md:19 still gives Crooks’s birth year as 1963 and her 1992 age as 29. Both imply the old 1984 age of 21 and contradict the new birth year of 1965."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t007",
+      "reason": "Changing 1932 Summer to Winter would make it '1932 Winter', which is another games record (id 49)."
+    },
+    {
+      "target": "t008",
+      "reason": "Changing 1924 Summer to Winter would make it '1924 Winter', which is another games record (id 43)."
+    },
+    {
+      "target": "t010",
+      "reason": "1998 Winter's season is fixed by its snow-sport program (games.md), the Nagano host entry and the speed-skating rosters in games_competitor.md; a clean flip would mean rewriting those other facts."
+    },
+    {
+      "target": "t012",
+      "reason": "Season of 2016 Summer: the documents tie it to athletics/rowing rosters and many '2016 Summer' mentions; the games row is mutated through its year (t011) instead."
+    },
+    {
+      "target": "t013",
+      "reason": "Changing 1984 Summer to Winter would make it '1984 Winter', which is another games record (id 25)."
+    },
+    {
+      "target": "t014",
+      "reason": "Changing 1956 Winter to Summer would make it '1956 Summer', which is another games record (id 33)."
+    },
+    {
+      "target": "t015",
+      "reason": "Changing 1956 Summer to Winter would make it '1956 Winter', which is another games record (id 32)."
+    },
+    {
+      "target": "t016",
+      "reason": "1960 Summer's year is tied to Sjdelius's birth year (1933) and the 'four years later in the 1964 Summer games' age arithmetic, which also sets another game's ages."
+    },
+    {
+      "target": "t029",
+      "reason": "GBR appears in 13 places, inside the same sentences as the Archibald and MacLeod names (mutated separately), so the edits can't be kept separate and non-overlapping."
+    },
+    {
+      "target": "t032",
+      "reason": "Charmaine A. Crooks is clearly female (given name, she/her across several Olympic records); a gender flip isn't plausible."
+    },
+    {
+      "target": "t034",
+      "reason": "Rustem Abdullayevich Kazakov's patronymic and surname are male forms, and the records use he/his; a gender flip isn't plausible."
+    },
+    {
+      "target": "t042",
+      "reason": "Iliadis's weight is derived from world knowledge of the judo half-heavyweight upper limit, with no number in the documents to change; note the real limit (100 kg) already disagrees with the stored 90."
+    },
+    {
+      "target": "t050",
+      "reason": "Height 0 is a documented missing-value placeholder for Cyril Walter Horn; replacing it would need rewriting the placeholder explanation, not a fact."
+    },
+    {
+      "target": "t051",
+      "reason": "Weight 0 is a documented missing-value placeholder for Cyril Walter Horn; replacing it would need rewriting the placeholder explanation."
+    },
+    {
+      "target": "t053",
+      "reason": "Henry Frederick 'Harry' Barrett was in the 1908/1912 City of London Police tug-of-war team; a gender flip isn't plausible."
+    },
+    {
+      "target": "t060",
+      "reason": "Deborah 'Debbie' Henry-McCormick is clearly female by name; a gender flip isn't plausible."
+    },
+    {
+      "target": "t063",
+      "reason": "Height 0 is a documented missing-value placeholder for Anton Mackowiak; replacing it would need rewriting the placeholder explanation."
+    },
+    {
+      "target": "t067",
+      "reason": "Eileen O'Keeffe is described as 'She is an Irish hammer thrower' and has a clearly female name; a gender flip isn't plausible."
+    },
+    {
+      "target": "t068",
+      "reason": "Height 0 is a documented missing-value placeholder for Katherine Louise Rawls; replacing it would need rewriting the placeholder explanation."
+    },
+    {
+      "target": "t071",
+      "reason": "Alberto Spinola's male gender is stated about eight times across person.md and person_region.md, and the given name is male; a flip isn't plausible."
+    },
+    {
+      "target": "t083",
+      "reason": "Every Canoeing event name must begin with the sport name, so renaming it would rename four other event records."
+    },
+    {
+      "target": "t084",
+      "reason": "Every Fencing event name must begin with the sport name, so renaming it would rename four other event records."
+    },
+    {
+      "target": "t085",
+      "reason": "Every Cross Country Skiing event name must begin with the sport name, so renaming it would rename three other event records."
+    },
+    {
+      "target": "t086",
+      "reason": "Every Shooting event name must begin with the sport name, so renaming it would rename two other event records."
+    }
+  ]
+}

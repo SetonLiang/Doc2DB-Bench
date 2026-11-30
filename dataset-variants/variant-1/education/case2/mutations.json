@@ -1,0 +1,1455 @@
+{
+  "case": "education/case2",
+  "variant": "variant-1",
+  "source": "dataset/education/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 35,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Author 95 'Al Ries' -> 'Dale Kessner'",
+      "cells": [
+        {
+          "table": "author",
+          "row": 30,
+          "primary_key": {
+            "author_id": 95
+          },
+          "column": "author_name",
+          "old": "Al Ries",
+          "new": "Dale Kessner"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "It*. By Al Ries. New York:",
+          "replace": "It*. By Dale Kessner. New York:"
+        },
+        {
+          "file": "book.md",
+          "find": "Al Ries’s central",
+          "replace": "Dale Kessner’s central"
+        },
+        {
+          "file": "book_author.md",
+          "find": "By Al Ries. HarperBusiness.",
+          "replace": "By Dale Kessner. HarperBusiness."
+        },
+        {
+          "file": "book_author.md",
+          "find": "world, Al Ries is",
+          "replace": "world, Dale Kessner is"
+        },
+        {
+          "file": "book_author.md",
+          "find": "It*. By Al Ries. New York:",
+          "replace": "It*. By Dale Kessner. New York:"
+        },
+        {
+          "file": "book_author.md",
+          "find": "impact of Al Ries is a",
+          "replace": "impact of Dale Kessner is a"
+        },
+        {
+          "file": "book_author.md",
+          "find": "success, yet Ries’s work cut",
+          "replace": "success, yet Kessner’s work cut"
+        },
+        {
+          "file": "book_author.md",
+          "find": "ideas. Ries’s critique",
+          "replace": "ideas. Kessner’s critique"
+        },
+        {
+          "file": "book_author.md",
+          "find": "championing conglomeration, Ries provided",
+          "replace": "championing conglomeration, Kessner provided"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "author",
+            "row": 30,
+            "column": "author_name",
+            "read_mutated": "Dale Kessner",
+            "read_original": "Al Ries",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Author 6842 'Peter Fiell' -> 'Henrik Ostrander'",
+      "cells": [
+        {
+          "table": "author",
+          "row": 53,
+          "primary_key": {
+            "author_id": 6842
+          },
+          "column": "author_name",
+          "old": "Peter Fiell",
+          "new": "Henrik Ostrander"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book_author.md",
+          "find": "Now* by Peter Fiell, and *Common",
+          "replace": "Now* by Henrik Ostrander, and *Common"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Davis, Peter Fiell, J.",
+          "replace": "Davis, Henrik Ostrander, J."
+        },
+        {
+          "file": "book_author.md",
+          "find": "inclusion of Fiell's work",
+          "replace": "inclusion of Ostrander's work"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "author",
+            "row": 53,
+            "column": "author_name",
+            "read_mutated": "Henrik Ostrander",
+            "read_original": "Peter Fiell",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Author 7388 'Roald Dahl' -> 'Rupert Dunmore' (catalog code RD-11 still matches initials)",
+      "cells": [
+        {
+          "table": "author",
+          "row": 55,
+          "primary_key": {
+            "author_id": 7388
+          },
+          "column": "author_name",
+          "old": "Roald Dahl",
+          "new": "Rupert Dunmore"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book_author.md",
+          "find": "HM-99, Roald Dahl under",
+          "replace": "HM-99, Rupert Dunmore under"
+        },
+        {
+          "file": "book_author.md",
+          "find": "McCarthy, Roald Dahl, and",
+          "replace": "McCarthy, Rupert Dunmore, and"
+        },
+        {
+          "file": "book_author.md",
+          "find": "alongside Dahl’s whimsical",
+          "replace": "alongside Dunmore’s whimsical"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "author",
+            "row": 55,
+            "column": "author_name",
+            "read_mutated": "Rupert Dunmore",
+            "read_original": "Roald Dahl",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Publisher 'Harbor Press' -> 'Tidewater Press'",
+      "cells": [
+        {
+          "table": "publisher",
+          "row": 7,
+          "primary_key": {
+            "publisher_id": 839
+          },
+          "column": "publisher_name",
+          "old": "Harbor Press",
+          "new": "Tidewater Press"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "(9780060819224), Harbor Press (9780312010447),",
+          "replace": "(9780060819224), Tidewater Press (9780312010447),"
+        },
+        {
+          "file": "book.md",
+          "find": "must be Harbor Press, and the",
+          "replace": "must be Tidewater Press, and the"
+        },
+        {
+          "file": "book.md",
+          "find": "3*), Harbor Press (*How",
+          "replace": "3*), Tidewater Press (*How"
+        },
+        {
+          "file": "book.md",
+          "find": "released by Harbor Press. 688 pp.",
+          "replace": "released by Tidewater Press. 688 pp."
+        },
+        {
+          "file": "book.md",
+          "find": "that Harbor Press adheres",
+          "replace": "that Tidewater Press adheres"
+        },
+        {
+          "file": "book.md",
+          "find": "2007-01-09. Harbor Press was",
+          "replace": "2007-01-09. Tidewater Press was"
+        },
+        {
+          "file": "book.md",
+          "find": "example, Harbor Press established",
+          "replace": "example, Tidewater Press established"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "publisher",
+            "row": 7,
+            "column": "publisher_name",
+            "read_mutated": "Tidewater Press",
+            "read_original": "Harbor Press",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Publisher 'Re/Search Publications' -> 'Lantern Hill Publications'",
+      "cells": [
+        {
+          "table": "publisher",
+          "row": 18,
+          "primary_key": {
+            "publisher_id": 1668
+          },
+          "column": "publisher_name",
+          "old": "Re/Search Publications",
+          "new": "Lantern Hill Publications"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "published by Re/Search Publications in United",
+          "replace": "published by Lantern Hill Publications in United"
+        },
+        {
+          "file": "book.md",
+          "find": "issued by Re/Search Publications in the",
+          "replace": "issued by Lantern Hill Publications in the"
+        },
+        {
+          "file": "book.md",
+          "find": "publisher is Re/Search Publications, and the",
+          "replace": "publisher is Lantern Hill Publications, and the"
+        },
+        {
+          "file": "book.md",
+          "find": "space, Re/Search Publications is",
+          "replace": "space, Lantern Hill Publications is"
+        },
+        {
+          "file": "book.md",
+          "find": "Francisco: Re/Search Publications, 1989.",
+          "replace": "Francisco: Lantern Hill Publications, 1989."
+        },
+        {
+          "file": "book.md",
+          "find": "Re/Search Publications has long",
+          "replace": "Lantern Hill Publications has long"
+        },
+        {
+          "file": "book.md",
+          "find": "at Re/Search Publications applies",
+          "replace": "at Lantern Hill Publications applies"
+        },
+        {
+          "file": "book.md",
+          "find": "issued by Re/Search Publications on April",
+          "replace": "issued by Lantern Hill Publications on April"
+        },
+        {
+          "file": "book.md",
+          "find": "by Re/Search Publications, which",
+          "replace": "by Lantern Hill Publications, which"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "publisher",
+            "row": 18,
+            "column": "publisher_name",
+            "read_mutated": "Lantern Hill Publications",
+            "read_original": "Re/Search Publications",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Publisher 'Collection of Historical Scientific Instruments' -> 'Collection of Antique Surveying Devices'",
+      "cells": [
+        {
+          "table": "publisher",
+          "row": 20,
+          "primary_key": {
+            "publisher_id": 421
+          },
+          "column": "publisher_name",
+          "old": "Collection of Historical Scientific Instruments",
+          "new": "Collection of Antique Surveying Devices"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "The Collection of Historical Scientific Instruments released",
+          "replace": "The Collection of Antique Surveying Devices released"
+        },
+        {
+          "file": "book.md",
+          "find": "by the Collection of Historical Scientific Instruments has the",
+          "replace": "by the Collection of Antique Surveying Devices has the"
+        },
+        {
+          "file": "book.md",
+          "find": "by the Collection of Historical Scientific Instruments is notable",
+          "replace": "by the Collection of Antique Surveying Devices is notable"
+        },
+        {
+          "file": "book.md",
+          "find": "from the Collection of Historical Scientific Instruments is 364",
+          "replace": "from the Collection of Antique Surveying Devices is 364"
+        },
+        {
+          "file": "book.md",
+          "find": "studies, The Collection of Historical Scientific Instruments was the",
+          "replace": "studies, The Collection of Antique Surveying Devices was the"
+        },
+        {
+          "file": "book.md",
+          "find": "from the Collection of Historical Scientific Instruments was published",
+          "replace": "from the Collection of Antique Surveying Devices was published"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "publisher",
+            "row": 20,
+            "column": "publisher_name",
+            "read_mutated": "Collection of Antique Surveying Devices",
+            "read_original": "The Collection of Historical Scientific Instruments",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Publisher 'Barricade Books' -> 'Palisade Books'",
+      "cells": [
+        {
+          "table": "publisher",
+          "row": 26,
+          "primary_key": {
+            "publisher_id": 210
+          },
+          "column": "publisher_name",
+          "old": "Barricade Books",
+          "new": "Palisade Books"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "publisher Barricade Books. This",
+          "replace": "publisher Palisade Books. This"
+        },
+        {
+          "file": "book.md",
+          "find": "published by Barricade Books was assigned",
+          "replace": "published by Palisade Books was assigned"
+        },
+        {
+          "file": "book.md",
+          "find": "978-1-56971-488-1. Barricade Books has",
+          "replace": "978-1-56971-488-1. Palisade Books has"
+        },
+        {
+          "file": "book.md",
+          "find": "York: Barricade Books, 2023.",
+          "replace": "York: Palisade Books, 2023."
+        },
+        {
+          "file": "book.md",
+          "find": "Barricade Books published",
+          "replace": "Palisade Books published"
+        },
+        {
+          "file": "book.md",
+          "find": "by Barricade Books. 2022.",
+          "replace": "by Palisade Books. 2022."
+        },
+        {
+          "file": "book.md",
+          "find": "from Barricade Books provides",
+          "replace": "from Palisade Books provides"
+        },
+        {
+          "file": "book.md",
+          "find": "published by Barricade Books is in",
+          "replace": "published by Palisade Books is in"
+        },
+        {
+          "file": "book.md",
+          "find": "published by Barricade Books. This work",
+          "replace": "published by Palisade Books. This work"
+        },
+        {
+          "file": "book.md",
+          "find": "case of Barricade Books is the",
+          "replace": "case of Palisade Books is the"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "publisher",
+            "row": 26,
+            "column": "publisher_name",
+            "read_mutated": "Palisade Books",
+            "read_original": "Barricade Books",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Focus publication_date 2005-09-27 -> 2005-03-19 (kept as offset from start of month)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 2,
+          "primary_key": {
+            "book_id": 433
+          },
+          "column": "publication_date",
+          "old": "2005-09-27",
+          "new": "2005-03-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "occurred twenty-six days after September first, 2005.",
+          "replace": "occurred eighteen days after March first, 2005."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 2,
+            "column": "publication_date",
+            "read_mutated": "2005-03-19",
+            "read_original": "2005-09-27",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Good Poems for Hard Times isbn13 9780143037675 -> 9780143058922",
+      "cells": [
+        {
+          "table": "book",
+          "row": 4,
+          "primary_key": {
+            "book_id": 1570
+          },
+          "column": "isbn13",
+          "old": "9780143037675",
+          "new": "9780143058922"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "registered with the ISBN 9780143037675.",
+          "replace": "registered with the ISBN 9780143058922."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 4,
+            "column": "isbn13",
+            "read_mutated": "9780143058922",
+            "read_original": "9780143037675",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Good Poems for Hard Times publication_date 2006-08-29 -> 2006-10-27 (offset before 1 Nov)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 4,
+          "primary_key": {
+            "book_id": 1570
+          },
+          "column": "publication_date",
+          "old": "2006-08-29",
+          "new": "2006-10-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "just before the start of September 2006, positioning",
+          "replace": "just before the start of November 2006, positioning"
+        },
+        {
+          "file": "book.md",
+          "find": "was three days prior to September 1st, 2006.",
+          "replace": "was five days prior to November 1st, 2006."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 4,
+            "column": "publication_date",
+            "read_mutated": "2006-10-27",
+            "read_original": "2006-08-29",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Book 1882 title 'American Legal History: Cases and Materials' -> 'Foundations of American Law: Cases and Commentary'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 5,
+          "primary_key": {
+            "book_id": 1882
+          },
+          "column": "title",
+          "old": "American Legal History: Cases and Materials",
+          "new": "Foundations of American Law: Cases and Commentary"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "titled 'American Legal History: Cases and Materials', which",
+          "replace": "titled 'Foundations of American Law: Cases and Commentary', which"
+        },
+        {
+          "file": "book.md",
+          "find": "*American Legal History: Cases and Materials*. By Lawrence",
+          "replace": "*Foundations of American Law: Cases and Commentary*. By Lawrence"
+        },
+        {
+          "file": "book.md",
+          "find": "version of 'American Legal History: Cases and Materials' is produced",
+          "replace": "version of 'Foundations of American Law: Cases and Commentary' is produced"
+        },
+        {
+          "file": "book.md",
+          "find": "REVIEWS\n\n\t\t*American Legal History: Cases and Materials*.",
+          "replace": "REVIEWS\n\n\t\t*Foundations of American Law: Cases and Commentary*."
+        },
+        {
+          "file": "book.md",
+          "find": "book 'American Legal History: Cases and Materials', published",
+          "replace": "book 'Foundations of American Law: Cases and Commentary', published"
+        },
+        {
+          "file": "book_author.md",
+          "find": "studies.\n\n    *American Legal History: Cases and Materials*. By James W. Ely,",
+          "replace": "studies.\n\n    *Foundations of American Law: Cases and Commentary*. By James W. Ely,"
+        },
+        {
+          "file": "book_author.md",
+          "find": "textbook 'American Legal History: Cases and Materials'. The",
+          "replace": "textbook 'Foundations of American Law: Cases and Commentary'. The"
+        },
+        {
+          "file": "book_author.md",
+          "find": "comment.\n\nREVIEWS\n\n    *American Legal History: Cases and Materials*. By James W. Jr.",
+          "replace": "comment.\n\nREVIEWS\n\n    *Foundations of American Law: Cases and Commentary*. By James W. Jr."
+        },
+        {
+          "file": "book_author.md",
+          "find": "textbook, American Legal History: Cases and Materials, was",
+          "replace": "textbook, Foundations of American Law: Cases and Commentary, was"
+        },
+        {
+          "file": "book_author.md",
+          "find": "The fourth edition of *American Legal History* continues",
+          "replace": "The fourth edition of *Foundations of American Law* continues"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 5,
+            "column": "title",
+            "read_mutated": "Foundations of American Law: Cases and Commentary",
+            "read_original": "American Legal History: Cases and Materials",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Enquiry publication_date 2004-07-06 -> 2004-02-17",
+      "cells": [
+        {
+          "table": "book",
+          "row": 9,
+          "primary_key": {
+            "book_id": 3935
+          },
+          "column": "publication_date",
+          "old": "2004-07-06",
+          "new": "2004-02-17"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "the publication took place on July 6, 2004.",
+          "replace": "the publication took place on February 17, 2004."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 9,
+            "column": "publication_date",
+            "read_mutated": "2004-02-17",
+            "read_original": "2004-07-06",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Economics of Innocent Fraud publication_date 2004-04-26 -> 2004-03-09",
+      "cells": [
+        {
+          "table": "book",
+          "row": 14,
+          "primary_key": {
+            "book_id": 5656
+          },
+          "column": "publication_date",
+          "old": "2004-04-26",
+          "new": "2004-03-09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "advanced to the twenty-sixth of April, 2004",
+          "replace": "advanced to the ninth of March, 2004"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 14,
+            "column": "publication_date",
+            "read_mutated": "2004-03-09",
+            "read_original": "2004-04-26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Captivating isbn13 9780785264699 -> 9780785214373",
+      "cells": [
+        {
+          "table": "book",
+          "row": 18,
+          "primary_key": {
+            "book_id": 7399
+          },
+          "column": "isbn13",
+          "old": "9780785264699",
+          "new": "9780785214373"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "assigned the ISBN13 9780785264699.",
+          "replace": "assigned the ISBN13 9780785214373."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 18,
+            "column": "isbn13",
+            "read_mutated": "9780785214373",
+            "read_original": "9780785264699",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Captivating num_pages 243 -> 212",
+      "cells": [
+        {
+          "table": "book",
+          "row": 18,
+          "primary_key": {
+            "book_id": 7399
+          },
+          "column": "num_pages",
+          "old": 243,
+          "new": 212
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "United States English that contains 243 pages.",
+          "replace": "United States English that contains 212 pages."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 18,
+            "column": "num_pages",
+            "read_mutated": 212,
+            "read_original": 243,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Evermore num_pages 237 -> 258 (distractor 273 -> 285, still a digit swap)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 21,
+          "primary_key": {
+            "book_id": 8296
+          },
+          "column": "num_pages",
+          "old": 237,
+          "new": 258
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "listed the book's length as 273 pages",
+          "replace": "listed the book's length as 285 pages"
+        },
+        {
+          "file": "book.md",
+          "find": "official page count for the book is 237.",
+          "replace": "official page count for the book is 258."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 21,
+            "column": "num_pages",
+            "read_mutated": 258,
+            "read_original": 237,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Anime Encyclopedia num_pages 867 -> 912 (895 + 17)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 25,
+          "primary_key": {
+            "book_id": 10612
+          },
+          "column": "num_pages",
+          "old": 867,
+          "new": 912
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "written in English. Pp. 867. Cloth",
+          "replace": "written in English. Pp. 912. Cloth"
+        },
+        {
+          "file": "book.md",
+          "find": "consists of 850 pages, with a further 17",
+          "replace": "consists of 895 pages, with a further 17"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 25,
+            "column": "num_pages",
+            "read_mutated": 912,
+            "read_original": 867,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t026"
+      ],
+      "summary": "O Principe Caspian publication_date 2003-10-11 -> 2003-07-11 (offset from 2001-09-11)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 28,
+          "primary_key": {
+            "book_id": 11104
+          },
+          "column": "publication_date",
+          "old": "2003-10-11",
+          "new": "2003-07-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "released exactly two years and one month following",
+          "replace": "released exactly one year and ten months following"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 28,
+            "column": "publication_date",
+            "read_mutated": "2003-07-11",
+            "read_original": "2003-10-11",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Switch on the Night num_pages 40 -> 56",
+      "cells": [
+        {
+          "table": "book",
+          "row": 42,
+          "primary_key": {
+            "book_id": 5228
+          },
+          "column": "num_pages",
+          "old": 40,
+          "new": 56
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "The book has a total of 40 pages.",
+          "replace": "The book has a total of 56 pages."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 42,
+            "column": "num_pages",
+            "read_mutated": 56,
+            "read_original": 40,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Writer of Modern Life publication_date 2006-11-01 -> 2006-03-14",
+      "cells": [
+        {
+          "table": "book",
+          "row": 43,
+          "primary_key": {
+            "book_id": 5947
+          },
+          "column": "publication_date",
+          "old": "2006-11-01",
+          "new": "2006-03-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Baudelaire' on November 1st, 2006,",
+          "replace": "Baudelaire' on March 14th, 2006,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 43,
+            "column": "publication_date",
+            "read_mutated": "2006-03-14",
+            "read_original": "2006-11-01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Life of Our Lord isbn13 9780684865379 -> 9780684839172",
+      "cells": [
+        {
+          "table": "book",
+          "row": 45,
+          "primary_key": {
+            "book_id": 6296
+          },
+          "column": "isbn13",
+          "old": "9780684865379",
+          "new": "9780684839172"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "the publication's ISBN13 is 9780684865379.",
+          "replace": "the publication's ISBN13 is 9780684839172."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 45,
+            "column": "isbn13",
+            "read_mutated": "9780684839172",
+            "read_original": "9780684865379",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Life of Our Lord num_pages 128 -> 96",
+      "cells": [
+        {
+          "table": "book",
+          "row": 45,
+          "primary_key": {
+            "book_id": 6296
+          },
+          "column": "num_pages",
+          "old": 128,
+          "new": 96
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "1934. Pp. 128. $15.00",
+          "replace": "1934. Pp. 96. $15.00"
+        },
+        {
+          "file": "book.md",
+          "find": "the book has a total of 128 pages",
+          "replace": "the book has a total of 96 pages"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 45,
+            "column": "num_pages",
+            "read_mutated": 96,
+            "read_original": 128,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Missing Persons publication_date 1997-01-01 -> 1997-06-03",
+      "cells": [
+        {
+          "table": "book",
+          "row": 50,
+          "primary_key": {
+            "book_id": 7590
+          },
+          "column": "publication_date",
+          "old": "1997-01-01",
+          "new": "1997-06-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "the book was published on January 1, 1997.",
+          "replace": "the book was published on June 3, 1997."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 50,
+            "column": "publication_date",
+            "read_mutated": "1997-06-03",
+            "read_original": "1997-01-01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Book 7590 title -> 'Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 50,
+          "primary_key": {
+            "book_id": 7590
+          },
+          "column": "title",
+          "old": "Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel",
+          "new": "Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "*Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel*. By Carol",
+          "replace": "*Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel*. By Carol"
+        },
+        {
+          "file": "book.md",
+          "find": "edition of \"Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel\" was under",
+          "replace": "edition of \"Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel\" was under"
+        },
+        {
+          "file": "book.md",
+          "find": "of 'Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel', which",
+          "replace": "of 'Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel', which"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 50,
+            "column": "title",
+            "read_mutated": "Silent Witnesses and Hidden Lives: Women and Gender in Ancient Israel",
+            "read_original": "Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Main Street isbn13 9781593080365 -> 9781593082413",
+      "cells": [
+        {
+          "table": "book",
+          "row": 56,
+          "primary_key": {
+            "book_id": 9991
+          },
+          "column": "isbn13",
+          "old": "9781593080365",
+          "new": "9781593082413"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "\"Main Street\" is 9781593080365.",
+          "replace": "\"Main Street\" is 9781593082413."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 56,
+            "column": "isbn13",
+            "read_mutated": "9781593082413",
+            "read_original": "9781593080365",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Main Street publication_date 2003-08-01 -> 2003-10-14",
+      "cells": [
+        {
+          "table": "book",
+          "row": 56,
+          "primary_key": {
+            "book_id": 9991
+          },
+          "column": "publication_date",
+          "old": "2003-08-01",
+          "new": "2003-10-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "released by Alyson Books on August 1, 2003,",
+          "replace": "released by Alyson Books on October 14, 2003,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 56,
+            "column": "publication_date",
+            "read_mutated": "2003-10-14",
+            "read_original": "2003-08-01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m027",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Not Just a Pretty Face num_pages 80 -> 72 (also Jove's stated length rule)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 58,
+          "primary_key": {
+            "book_id": 10451
+          },
+          "column": "num_pages",
+          "old": 80,
+          "new": 72
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Alaska Native Cultures' is 80. $24.95",
+          "replace": "Alaska Native Cultures' is 72. $24.95"
+        },
+        {
+          "file": "book.md",
+          "find": "that are precisely 80 pages long",
+          "replace": "that are precisely 72 pages long"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changing Jove’s blanket manuscript-length rule from 80 to 72 pages also changes the implied lengths of other English-language Jove books, including 'Where the Red Fern Grows with Connections' and 'The Modern Mind'."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changing Jove’s blanket manuscript-length rule from 80 to 72 pages also changes the implied lengths of other English-language Jove books, including 'Where the Red Fern Grows with Connections' and 'The Modern Mind'."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "the documents never mention this author; the name is not given anywhere"
+    },
+    {
+      "target": "t002",
+      "reason": "the documents never mention this author; the name is not given anywhere"
+    },
+    {
+      "target": "t003",
+      "reason": "the documents never mention this author; the name is not given anywhere"
+    },
+    {
+      "target": "t004",
+      "reason": "the documents never mention this author; the name is not given anywhere"
+    },
+    {
+      "target": "t008",
+      "reason": "no document gives French as a book language; the language_name is never stated"
+    },
+    {
+      "target": "t009",
+      "reason": "no document gives Japanese as a book language; the language_name is never stated"
+    },
+    {
+      "target": "t010",
+      "reason": "no document gives Dutch as a book language; the language_name is never stated"
+    },
+    {
+      "target": "t011",
+      "reason": "no document gives Aleut as a book language; the language_name is never stated"
+    }
+  ]
+}

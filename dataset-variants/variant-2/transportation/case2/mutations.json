@@ -1,0 +1,970 @@
+{
+  "case": "transportation/case2",
+  "variant": "variant-2",
+  "source": "dataset/transportation/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 15,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Flight 99 LA->Washington D.C.: arrival 04/12/2005 09:40 -> 04/12/2005 14:25",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 0,
+          "primary_key": {
+            "flno": 99
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 09:40",
+          "new": "04/12/2005 14:25"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "its final destination of Washington D.C. at 04/12/2005 09:40. Ground handling crews at",
+          "replace": "its final destination of Washington D.C. at 04/12/2005 14:25. Ground handling crews at"
+        },
+        {
+          "file": "flight.md",
+          "find": "from San Francisco. Touching down at 09:40 after covering a distance",
+          "replace": "from San Francisco. Touching down at 14:25 after covering a distance"
+        },
+        {
+          "file": "flight.md",
+          "find": "04/12/2005 09:30, touches down at 04/12/2005 09:40, and has a ticket",
+          "replace": "04/12/2005 09:30, touches down at 04/12/2005 14:25, and has a ticket"
+        },
+        {
+          "file": "flight.md",
+          "find": "400. To align with its scheduled arrival time of 04/12/2005 09:40, the Boeing 747-400's",
+          "replace": "400. To align with its scheduled arrival time of 04/12/2005 14:25, the Boeing 747-400's"
+        },
+        {
+          "file": "flight.md",
+          "find": "400 completes the transit by touching down precisely 10 minutes after its recorded departure time",
+          "replace": "400 completes the transit by touching down precisely 4 hours and 55 minutes after its recorded departure time"
+        },
+        {
+          "file": "flight.md",
+          "find": "off at 09:30 and touching down at 09:40. Operations logs",
+          "replace": "off at 09:30 and touching down at 14:25. Operations logs"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 0,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 14:25",
+            "read_original": "04/12/2005 09:40",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Flight 13 from Los Angeles: destination Chicago -> Nashville",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 1,
+          "primary_key": {
+            "flno": 13
+          },
+          "column": "destination",
+          "old": "Chicago",
+          "new": "Nashville"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "operate all 1749-mile flights arriving in Chicago on 04/12/2005 08:45. For",
+          "replace": "operate all 1749-mile flights arriving in Nashville on 04/12/2005 08:45. For"
+        },
+        {
+          "file": "flight.md",
+          "find": "definitively map to just one true destination: Chicago. The frequency of routing",
+          "replace": "definitively map to just one true destination: Nashville. The frequency of routing"
+        },
+        {
+          "file": "flight.md",
+          "find": "to handle all scheduled journeys departing from Los Angeles to Chicago on 04/12/2005 at 08:45. Transiting this specific origin",
+          "replace": "to handle all scheduled journeys departing from Los Angeles to Nashville on 04/12/2005 at 08:45. Transiting this specific origin"
+        },
+        {
+          "file": "flight.md",
+          "find": "was dedicated entirely to servicing the commercial corridor originating in Los Angeles and terminating in Chicago. All scheduled flights allocated to this specific city-pair",
+          "replace": "was dedicated entirely to servicing the commercial corridor originating in Los Angeles and terminating in Nashville. All scheduled flights allocated to this specific city-pair"
+        },
+        {
+          "file": "flight.md",
+          "find": "quarter of 2005.\n\nReviewing the Los Angeles to Chicago corridor, the Airbus A340",
+          "replace": "quarter of 2005.\n\nReviewing the Los Angeles to Nashville corridor, the Airbus A340"
+        },
+        {
+          "file": "flight.md",
+          "find": "the 1749-mile air route originating in Los Angeles and terminating in Chicago. The itinerary for this",
+          "replace": "the 1749-mile air route originating in Los Angeles and terminating in Nashville. The itinerary for this"
+        },
+        {
+          "file": "flight.md",
+          "find": " the eastbound transcontinental service to Chicago rounded out the",
+          "replace": " the eastbound transcontinental service to Nashville rounded out the"
+        },
+        {
+          "file": "flight.md",
+          "find": "749-mile journey departing Los Angeles for Chicago on 04/12/2005 at 08",
+          "replace": "749-mile journey departing Los Angeles for Nashville on 04/12/2005 at 08"
+        },
+        {
+          "file": "flight.md",
+          "find": "Continuing the operational review beyond the Los Angeles to Chicago corridor, the scheduling committee turned",
+          "replace": "Continuing the operational review beyond the Los Angeles to Nashville corridor, the scheduling committee turned"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 1,
+            "column": "destination",
+            "read_mutated": "Nashville",
+            "read_original": "Chicago",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003",
+        "t004"
+      ],
+      "summary": "Flight 346 from Los Angeles: destination Dallas -> San Antonio; arrival 04/12/2005 07:05 -> 04/12/2005 16:50",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 2,
+          "primary_key": {
+            "flno": 346
+          },
+          "column": "destination",
+          "old": "Dallas",
+          "new": "San Antonio"
+        },
+        {
+          "table": "flight",
+          "row": 2,
+          "primary_key": {
+            "flno": 346
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 07:05",
+          "new": "04/12/2005 16:50"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "The flight itinerary lists Dallas as the planned destination for the route. Passenger load factors on the Los Angeles–Dallas corridor averaged 82 percent",
+          "replace": "The flight itinerary lists San Antonio as the planned destination for the route. Passenger load factors on the Los Angeles–San Antonio corridor averaged 82 percent"
+        },
+        {
+          "file": "flight.md",
+          "find": "scheduled destination for this 1251-mile flight route is Dallas. Passenger load projections for this new Los Angeles to Dallas segment indicated strong forward booking demand",
+          "replace": "scheduled destination for this 1251-mile flight route is San Antonio. Passenger load projections for this new Los Angeles to San Antonio segment indicated strong forward booking demand"
+        },
+        {
+          "file": "flight.md",
+          "find": " any flight departing from Los Angeles and destined for Dallas is automatically assigned to a Boeing 737-800",
+          "replace": " any flight departing from Los Angeles and destined for San Antonio is automatically assigned to a Boeing 737-800"
+        },
+        {
+          "file": "flight.md",
+          "find": "directly affect the Dallas pairing. The scheduled flight from Los Angeles to Dallas has a base ticket price of",
+          "replace": "directly affect the San Antonio pairing. The scheduled flight from Los Angeles to San Antonio has a base ticket price of"
+        },
+        {
+          "file": "flight.md",
+          "find": "in Los Angeles with a destination of Dallas covers a confirmed distance",
+          "replace": "in Los Angeles with a destination of San Antonio covers a confirmed distance"
+        },
+        {
+          "file": "flight.md",
+          "find": "mile threshold, the Dallas-bound service fell squarely within",
+          "replace": "mile threshold, the San Antonio-bound service fell squarely within"
+        },
+        {
+          "file": "flight.md",
+          "find": "the same city pair during the second week of April.\n\nThe Dallas market was served through a dedicated narrowbody assignment",
+          "replace": "the same city pair during the second week of April.\n\nThe San Antonio market was served through a dedicated narrowbody assignment"
+        },
+        {
+          "file": "flight.md",
+          "find": "flight traveling from Los Angeles to Dallas with a route distance",
+          "replace": "flight traveling from Los Angeles to San Antonio with a route distance"
+        },
+        {
+          "file": "flight.md",
+          "find": "scheduled flight departs from Los Angeles for Dallas, covering a verified route distance of",
+          "replace": "scheduled flight departs from Los Angeles for San Antonio, covering a verified route distance of"
+        },
+        {
+          "file": "flight.md",
+          "find": "flight is calculated as exactly 7 hours and 5 minutes past midnight (00:00) on 04/12/2005. The 07:05 arrival in Dallas positioned the 737-800",
+          "replace": "flight is calculated as exactly 16 hours and 50 minutes past midnight (00:00) on 04/12/2005. The 16:50 arrival in San Antonio positioned the 737-800"
+        },
+        {
+          "file": "flight.md",
+          "find": "a connecting southbound feeder service by mid-morning.\n\nMeanwhile, the Chicago",
+          "replace": "a connecting southbound feeder service by early evening.\n\nMeanwhile, the Chicago"
+        },
+        {
+          "file": "flight.md",
+          "find": "Terminal Route Analysis\n\nContinuing from the Dallas-bound service analysis, the operational review now shifts",
+          "replace": "Terminal Route Analysis\n\nContinuing from the San Antonio-bound service analysis, the operational review now shifts"
+        },
+        {
+          "file": "flight.md",
+          "find": "assignment protocols also governed the Dallas corridor. Company policy mandates",
+          "replace": "assignment protocols also governed the San Antonio corridor. Company policy mandates"
+        },
+        {
+          "file": "flight.md",
+          "find": "The scheduled flight departing from Los Angeles to Dallas on 04/12/2005 at 11:50 covers a total distance of",
+          "replace": "The scheduled flight departing from Los Angeles to San Antonio on 04/12/2005 at 11:50 covers a total distance of"
+        },
+        {
+          "file": "flight.md",
+          "find": "price for this Los Angeles to Dallas flight is 182.\n\nFinally,",
+          "replace": "price for this Los Angeles to San Antonio flight is 182.\n\nFinally,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 2,
+            "column": "destination",
+            "read_mutated": "San Antonio",
+            "read_original": "Dallas",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "flight",
+            "row": 2,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 16:50",
+            "read_original": "04/12/2005 07:05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Flight 76 Chicago->Los Angeles: arrival 04/12/2005 10:03 -> 04/12/2005 14:38",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 8,
+          "primary_key": {
+            "flno": 76
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 10:03",
+          "new": "04/12/2005 14:38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "from Chicago to Los Angeles logs an arrival date of 04/12/2005 10:03. This mid-morning arrival aligned with peak connecting traffic at Los",
+          "replace": "from Chicago to Los Angeles logs an arrival date of 04/12/2005 14:38. This mid-afternoon arrival aligned with peak connecting traffic at Los"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 8,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 14:38",
+            "read_original": "04/12/2005 10:03",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Aircraft 7: name Piper Archer III -> Cessna 172S Skyhawk",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 6,
+          "primary_key": {
+            "aid": 7
+          },
+          "column": "name",
+          "old": "Piper Archer III",
+          "new": "Cessna 172S Skyhawk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "training and feeder operations, the Piper Archer III continues to play an indispensable role. The Piper Archer III has a maximum uninterrupted flight",
+          "replace": "training and feeder operations, the Cessna 172S Skyhawk continues to play an indispensable role. The Cessna 172S Skyhawk has a maximum uninterrupted flight"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "air traffic control facilities. The Archer III fleet also underwent a full avionics",
+          "replace": "air traffic control facilities. The Skyhawk fleet also underwent a full avionics"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Adams was designated the new lead pilot for the Piper Archer III. Company policy also dictates that any employee",
+          "replace": "Adams was designated the new lead pilot for the Cessna 172S Skyhawk. Company policy also dictates that any employee"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Lisa Walker is on the roster. The Piper fleet continues to serve primarily",
+          "replace": "Lisa Walker is on the roster. The Cessna fleet continues to serve primarily"
+        },
+        {
+          "file": "certificate.md",
+          "find": "aircraft known as the Piper Archer III. His placement rounds",
+          "replace": "aircraft known as the Cessna 172S Skyhawk. His placement rounds"
+        },
+        {
+          "file": "certificate.md",
+          "find": "operational allocation for the Piper Archer III was designated exclusively to",
+          "replace": "operational allocation for the Cessna 172S Skyhawk was designated exclusively to"
+        },
+        {
+          "file": "certificate.md",
+          "find": "is the employee associated with the Piper Archer III. William Ward transferred from the",
+          "replace": "is the employee associated with the Cessna 172S Skyhawk. William Ward transferred from the"
+        },
+        {
+          "file": "certificate.md",
+          "find": "that this designated training aircraft is a Piper Archer III. Post-test inspections on the Piper Archer III revealed no discrepancies, and the aircraft",
+          "replace": "that this designated training aircraft is a Cessna 172S Skyhawk. Post-test inspections on the Cessna 172S Skyhawk revealed no discrepancies, and the aircraft"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to the Piper Archer III. Milo completed",
+          "replace": "assigned to the Cessna 172S Skyhawk. Milo completed"
+        },
+        {
+          "file": "certificate.md",
+          "find": "shows she was initially rated for the Piper Archer III, before adding qualifications for the",
+          "replace": "shows she was initially rated for the Cessna 172S Skyhawk, before adding qualifications for the"
+        },
+        {
+          "file": "certificate.md",
+          "find": "period. Her initial Piper Archer III rating was obtained",
+          "replace": "period. Her initial Cessna 172S Skyhawk rating was obtained"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to the Piper Archer III aircraft. This",
+          "replace": "assigned to the Cessna 172S Skyhawk aircraft. This"
+        },
+        {
+          "file": "certificate.md",
+          "find": " and Moore's availability on the Piper Archer III roster ensures adequate coverage",
+          "replace": " and Moore's availability on the Cessna 172S Skyhawk roster ensures adequate coverage"
+        },
+        {
+          "file": "certificate.md",
+          "find": "41, Embraer ERJ-145, SAAB 340, Piper Archer III, Tupolev 154, Lockheed L1011,",
+          "replace": "41, Embraer ERJ-145, SAAB 340, Cessna 172S Skyhawk, Tupolev 154, Lockheed L1011,"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to the Piper Archer III. Ward recently",
+          "replace": "assigned to the Cessna 172S Skyhawk. Ward recently"
+        },
+        {
+          "file": "certificate.md",
+          "find": "facility in Mesa, and his assignment to the Archer III supports the department's",
+          "replace": "facility in Mesa, and his assignment to the Skyhawk supports the department's"
+        },
+        {
+          "file": "certificate.md",
+          "find": "audit compliance purposes. The Piper Archer III is currently the only aircraft",
+          "replace": "audit compliance purposes. The Cessna 172S Skyhawk is currently the only aircraft"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Embraer ERJ-145, Piper Archer III, Lockheed L1011",
+          "replace": "Embraer ERJ-145, Cessna 172S Skyhawk, Lockheed L1011"
+        },
+        {
+          "file": "certificate.md",
+          "find": "the pilot for the Piper Archer III. Brooks recently",
+          "replace": "the pilot for the Cessna 172S Skyhawk. Brooks recently"
+        },
+        {
+          "file": "flight.md",
+          "find": "scheduled operations for the Piper Archer III on 04/12/2005 consisted of a",
+          "replace": "scheduled operations for the Cessna 172S Skyhawk on 04/12/2005 consisted of a"
+        },
+        {
+          "file": "flight.md",
+          "find": "flight schedule assigned to the Piper Archer III originating from Los Angeles on",
+          "replace": "flight schedule assigned to the Cessna 172S Skyhawk originating from Los Angeles on"
+        },
+        {
+          "file": "flight.md",
+          "find": "assed exactly one scheduled destination: Honolulu. The Piper Archer III's single-engine piston classification raised internal",
+          "replace": "assed exactly one scheduled destination: Honolulu. The Cessna 172S Skyhawk's single-engine piston classification raised internal"
+        },
+        {
+          "file": "flight.md",
+          "find": "that merits detailed analysis. The Piper Archer III was exclusively assigned to manage",
+          "replace": "that merits detailed analysis. The Cessna 172S Skyhawk was exclusively assigned to manage"
+        },
+        {
+          "file": "flight.md",
+          "find": "dual-assignment of both the Piper Archer III and the Embraer ERJ-145 to",
+          "replace": "dual-assignment of both the Cessna 172S Skyhawk and the Embraer ERJ-145 to"
+        },
+        {
+          "file": "flight.md",
+          "find": "to Honolulu, the Piper Archer III covered the 2551",
+          "replace": "to Honolulu, the Cessna 172S Skyhawk covered the 2551"
+        },
+        {
+          "file": "flight.md",
+          "find": "ticket price: 375.23), the Piper Archer III departed on 04/12/2005 09",
+          "replace": "ticket price: 375.23), the Cessna 172S Skyhawk departed on 04/12/2005 09"
+        },
+        {
+          "file": "flight.md",
+          "find": "premium over the Piper Archer III service reflects",
+          "replace": "premium over the Cessna 172S Skyhawk service reflects"
+        },
+        {
+          "file": "flight.md",
+          "find": "operating aircraft, the Piper Archer III, with every ticket for",
+          "replace": "operating aircraft, the Cessna 172S Skyhawk, with every ticket for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 6,
+            "column": "name",
+            "read_mutated": "Cessna 172S Skyhawk",
+            "read_original": "Piper Archer III",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Aircraft 16 (Schweizer 2-33 glider): distance 30 (18+12) -> 38 (22+16)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 8,
+          "primary_key": {
+            "aid": 16
+          },
+          "column": "distance",
+          "old": 30,
+          "new": 38
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "tracking data shows an initial outbound travel segment of 18. This outbound leg corresponded",
+          "replace": "tracking data shows an initial outbound travel segment of 22. This outbound leg corresponded"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "Front Range. This was followed by a secondary return travel segment of 12. The return segment, flown at a lower altitude",
+          "replace": "Front Range. This was followed by a secondary return travel segment of 16. The return segment, flown at a lower altitude"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "together. By summing the outbound segment of 18 and the return segment of 12, our officials confirmed the true distance of 30, a figure that now stands",
+          "replace": "together. By summing the outbound segment of 22 and the return segment of 16, our officials confirmed the true distance of 38, a figure that now stands"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 8,
+            "column": "distance",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Aircraft 9 Lockheed L1011: distance 6900 -> 6200 (km)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 9,
+          "primary_key": {
+            "aid": 9
+          },
+          "column": "distance",
+          "old": 6900,
+          "new": 6200
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "maximum distance of the aircraft at 6.9 thousand kilometers. This corrected figure of 6,900 kilometers became the definitive reference",
+          "replace": "maximum distance of the aircraft at 6.2 thousand kilometers. This corrected figure of 6,200 kilometers became the definitive reference"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 9,
+            "column": "distance",
+            "read_mutated": 6200,
+            "read_original": 6900,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Aircraft 13 Airbus A320: distance 2605 -> 3140",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 13,
+          "primary_key": {
+            "aid": 13
+          },
+          "column": "distance",
+          "old": 2605,
+          "new": 3140
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "the specific value on this scale is 2.605. This 2.605 thousand figure has proven",
+          "replace": "the specific value on this scale is 3.140. This 3.140 thousand figure has proven"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 13,
+            "column": "distance",
+            "read_mutated": 3140,
+            "read_original": 2605,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Employee James Smith: salary 120433 -> 137816",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 0,
+          "primary_key": {
+            "eid": 242518965
+          },
+          "column": "salary",
+          "old": 120433,
+          "new": 137816
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "in late 2023. This compensation is officially recorded as one hundred twenty thousand four hundred thirty-three U.S. dollars. His role has been instrumental in optimizing turnaround",
+          "replace": "in late 2023. This compensation is officially recorded as one hundred thirty-seven thousand eight hundred sixteen U.S. dollars. His role has been instrumental in optimizing turnaround"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 0,
+            "column": "salary",
+            "read_mutated": 137816,
+            "read_original": 120433,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Employee 141582651: name Mary Johnson -> Rachel Donnelly",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 1,
+          "primary_key": {
+            "eid": 141582651
+          },
+          "column": "name",
+          "old": "Mary Johnson",
+          "new": "Rachel Donnelly"
+        }
+      ],
+      "edits": [
+        {
+          "file": "certificate.md",
+          "find": "James Smith and Mary Johnson, and is led by",
+          "replace": "James Smith and Rachel Donnelly, and is led by"
+        },
+        {
+          "file": "certificate.md",
+          "find": "cancellation. Lastly, Mary Johnson was appointed as the",
+          "replace": "cancellation. Lastly, Rachel Donnelly was appointed as the"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Atlantic division, Mary Johnson. Internal training",
+          "replace": "Atlantic division, Rachel Donnelly. Internal training"
+        },
+        {
+          "file": "certificate.md",
+          "find": "selection board.\n\nMary Johnson has an extensive",
+          "replace": "selection board.\n\nRachel Donnelly has an extensive"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Boeing 767-400ER. Mary Johnson's certifications",
+          "replace": "Boeing 767-400ER. Rachel Donnelly's certifications"
+        },
+        {
+          "file": "employee.md",
+          "find": "flight scheduling division, Mary Johnson receives a base compensation of 150,000. Mary Johnson oversees the allocation of",
+          "replace": "flight scheduling division, Rachel Donnelly receives a base compensation of 150,000. Rachel Donnelly oversees the allocation of"
+        },
+        {
+          "file": "employee.md",
+          "find": "previous reporting period. Mary Johnson earns an additional fixed",
+          "replace": "previous reporting period. Rachel Donnelly earns an additional fixed"
+        },
+        {
+          "file": "employee.md",
+          "find": "frequency routes. The salary for Mary Johnson is calculated by adding her base",
+          "replace": "frequency routes. The salary for Rachel Donnelly is calculated by adding her base"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 1,
+            "column": "name",
+            "read_mutated": "Rachel Donnelly",
+            "read_original": "Mary Johnson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Employee John Williams: salary 153972 -> 167240 (rejected earlier figure $152,973 -> $166,241)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 2,
+          "primary_key": {
+            "eid": 11564812
+          },
+          "column": "salary",
+          "old": 153972,
+          "new": 167240
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "John Williams, which had listed his salary as $152,973. John Williams, currently",
+          "replace": "John Williams, which had listed his salary as $166,241. John Williams, currently"
+        },
+        {
+          "file": "employee.md",
+          "find": "quarter. His actual, confirmed salary is 153,972. The variance, while",
+          "replace": "quarter. His actual, confirmed salary is 167,240. The variance, while"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 2,
+            "column": "salary",
+            "read_mutated": 167240,
+            "read_original": 153972,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Employee Chad Stewart: salary 33546 (35000-1454) -> 31280 (35000-3720)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 15,
+          "primary_key": {
+            "eid": 310454877
+          },
+          "column": "salary",
+          "old": 33546,
+          "new": 31280
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "Stewart's true salary is exactly 1454 less than the invalid amount. The",
+          "replace": "Stewart's true salary is exactly 3720 less than the invalid amount. The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 15,
+            "column": "salary",
+            "read_mutated": 31280,
+            "read_original": 33546,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Employee George Wright: salary 289950 -> 263470",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 17,
+          "primary_key": {
+            "eid": 269734834
+          },
+          "column": "salary",
+          "old": 289950,
+          "new": 263470
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "of the departmental payroll. The base salary portion of this package is exactly 289.95k USD. This figure positions Wright among the highest-compensated operations",
+          "replace": "of the departmental payroll. The base salary portion of this package is exactly 263.47k USD. This figure positions Wright among the highest-compensated operations"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 17,
+            "column": "salary",
+            "read_mutated": 263470,
+            "read_original": 289950,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Flight 387 from Los Angeles (SAAB 340): destination Boston -> Providence",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 3,
+          "primary_key": {
+            "flno": 387
+          },
+          "column": "destination",
+          "old": "Boston",
+          "new": "Providence"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "for this specific SAAB 340 flight was Boston.\n\nMidcontinent hub",
+          "replace": "for this specific SAAB 340 flight was Providence.\n\nMidcontinent hub"
+        },
+        {
+          "file": "flight.md",
+          "find": "Los Angeles and arriving in Boston was operated using",
+          "replace": "Los Angeles and arriving in Providence was operated using"
+        },
+        {
+          "file": "flight.md",
+          "find": "and departure windows.\n\nFinally, the Washington D.C. and Boston corridors rounded out the Los Angeles outbound",
+          "replace": "and departure windows.\n\nFinally, the Washington D.C. and Providence corridors rounded out the Los Angeles outbound"
+        },
+        {
+          "file": "flight.md",
+          "find": "Airbus A320 was bound for Boston at a ticket price of",
+          "replace": "Airbus A320 was bound for Providence at a ticket price of"
+        },
+        {
+          "file": "flight.md",
+          "find": "On the domestic side, the Boston-bound service warrants close examination. The journey connecting Los Angeles to Boston was operated using a SAAB 340 aircraft.",
+          "replace": "On the domestic side, the Providence-bound service warrants close examination. The journey connecting Los Angeles to Providence was operated using a SAAB 340 aircraft."
+        },
+        {
+          "file": "flight.md",
+          "find": "in the morning. The calendar date for this arrival was the twelfth of April, 2005. Boston Logan's terminal B was undergoing renovation during this period, requiring arriving aircraft to utilize a",
+          "replace": "in the morning. The calendar date for this arrival was the twelfth of April, 2005. Providence's T. F. Green terminal was undergoing renovation during this period, requiring arriving aircraft to utilize a"
+        },
+        {
+          "file": "flight.md",
+          "find": "East Coast routes.\n\nThe Boston service also warranted detailed",
+          "replace": "East Coast routes.\n\nThe Providence service also warranted detailed"
+        },
+        {
+          "file": "flight.md",
+          "find": " The flight scheduled to travel from Los Angeles to Boston was operated by the SAAB 340",
+          "replace": " The flight scheduled to travel from Los Angeles to Providence was operated by the SAAB 340"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: edit 4 also changes the separate $199 Airbus A320 flight’s destination from Boston to Providence. The specified change concerns only the SAAB 340 flight."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: edit 4 also changes the separate $199 Airbus A320 flight’s destination from Boston to Providence. The specified change concerns only the SAAB 340 flight."
+        }
+      }
+    }
+  ],
+  "declined": []
+}

@@ -1,0 +1,3116 @@
+{
+  "case": "university/case1",
+  "variant": "variant-1",
+  "source": "dataset/university/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 60,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Student Ahmed Sukbhans: gpa 3.9 -> 3.3",
+      "cells": [
+        {
+          "table": "student",
+          "row": 3,
+          "primary_key": {
+            "student_id": 5
+          },
+          "column": "gpa",
+          "old": 3.9,
+          "new": 3.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Ahmed Sukbhans has a GPA of 3.9. Willie Rechert's grade point average was 2.9. Laughton Antonio's cumulative grade point total stands at 7.0.\n",
+          "replace": "Ahmed Sukbhans has a GPA of 3.3. Willie Rechert's grade point average was 2.9. Laughton Antonio's cumulative grade point total stands at 7.0.\n"
+        },
+        {
+          "file": "student.md",
+          "find": "Ahmed Sukbhans has a GPA of 3.9. Willie Rechert's grade point average was 2.9. Laughton Antonio's cumulative grade point total stands at 7.0. This",
+          "replace": "Ahmed Sukbhans has a GPA of 3.3. Willie Rechert's grade point average was 2.9. Laughton Antonio's cumulative grade point total stands at 7.0. This"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 3,
+            "column": "gpa",
+            "read_mutated": 3.3,
+            "read_original": 3.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Student Laughton Antonio: type RPG -> UG",
+      "cells": [
+        {
+          "table": "student",
+          "row": 5,
+          "primary_key": {
+            "student_id": 7
+          },
+          "column": "type",
+          "old": "RPG",
+          "new": "UG"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Antonio Laughton is classified as RPG.",
+          "replace": "Antonio Laughton is classified as UG."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 5,
+            "column": "type",
+            "read_mutated": "UG",
+            "read_original": "RPG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003",
+        "t004"
+      ],
+      "summary": "Students Phil Rawles: intelligence 5 -> 2 (TPG/GPA>=3.8 rule: last phone digit), phone (642) 4850405 -> (642) 9137712; Crichton Francescuccio: phone (326) 3015233 -> (326) 7408861 (adjacent mentions, so one mutation)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 9,
+          "primary_key": {
+            "student_id": 11
+          },
+          "column": "intelligence",
+          "old": 5,
+          "new": 2
+        },
+        {
+          "table": "student",
+          "row": 9,
+          "primary_key": {
+            "student_id": 11
+          },
+          "column": "phone_number",
+          "old": "(642) 4850405",
+          "new": "(642) 9137712"
+        },
+        {
+          "table": "student",
+          "row": 10,
+          "primary_key": {
+            "student_id": 12
+          },
+          "column": "phone_number",
+          "old": "(326) 3015233",
+          "new": "(326) 7408861"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Phil Rawles' phone number is (642) 4850405. Crichton Francescuccio's phone number is (326) 3015233",
+          "replace": "Phil Rawles' phone number is (642) 9137712. Crichton Francescuccio's phone number is (326) 7408861"
+        },
+        {
+          "file": "student.md",
+          "find": "Phil Rawles' is (642) 4850405. Crichton Francescuccio's phone number is (326) 3015233",
+          "replace": "Phil Rawles' is (642) 9137712. Crichton Francescuccio's phone number is (326) 7408861"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 9,
+            "column": "intelligence",
+            "read_mutated": 2,
+            "read_original": 5,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 9,
+            "column": "phone_number",
+            "read_mutated": "(642) 9137712",
+            "read_original": "(642) 4850405",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 10,
+            "column": "phone_number",
+            "read_mutated": "(326) 7408861",
+            "read_original": "(326) 3015233",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "Student Harrietta Lydford: l_name Lydford -> Wexcombe (email hlydfordc@hku.hk -> hwexcombec@hku.hk); type RPG -> TPG",
+      "cells": [
+        {
+          "table": "student",
+          "row": 11,
+          "primary_key": {
+            "student_id": 13
+          },
+          "column": "l_name",
+          "old": "Lydford",
+          "new": "Wexcombe"
+        },
+        {
+          "table": "student",
+          "row": 11,
+          "primary_key": {
+            "student_id": 13
+          },
+          "column": "email",
+          "old": "hlydfordc@hku.hk",
+          "new": "hwexcombec@hku.hk"
+        },
+        {
+          "table": "student",
+          "row": 11,
+          "primary_key": {
+            "student_id": 13
+          },
+          "column": "type",
+          "old": "RPG",
+          "new": "TPG"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "Lydford and",
+          "replace": "Wexcombe and"
+        },
+        {
+          "file": "RA.md",
+          "find": "Lydford nor",
+          "replace": "Wexcombe nor"
+        },
+        {
+          "file": "RA.md",
+          "find": "Lydford,",
+          "replace": "Wexcombe,"
+        },
+        {
+          "file": "registration.md",
+          "find": "Lydford in",
+          "replace": "Wexcombe in"
+        },
+        {
+          "file": "registration.md",
+          "find": "course. Harrietta Lydford",
+          "replace": "course. Harrietta Wexcombe"
+        },
+        {
+          "file": "registration.md",
+          "find": "Lydford,",
+          "replace": "Wexcombe,"
+        },
+        {
+          "file": "registration.md",
+          "find": "Lydford's",
+          "replace": "Wexcombe's"
+        },
+        {
+          "file": "student.md",
+          "find": "Lydford's phone",
+          "replace": "Wexcombe's phone"
+        },
+        {
+          "file": "student.md",
+          "find": "Lydford's is",
+          "replace": "Wexcombe's is"
+        },
+        {
+          "file": "student.md",
+          "find": "Harrietta Lydford's email address is hlydfordc@hku.hk.",
+          "replace": "Harrietta Wexcombe's email address is hwexcombec@hku.hk."
+        },
+        {
+          "file": "student.md",
+          "find": "Lydford possesses",
+          "replace": "Wexcombe possesses"
+        },
+        {
+          "file": "student.md",
+          "find": "Lydford has a GPA of 2.3,",
+          "replace": "Wexcombe has a GPA of 2.3,"
+        },
+        {
+          "file": "student.md",
+          "find": "On a standard four-point grading scale, an 85 percent average is equivalent to a 3.4. Harrietta Lydford",
+          "replace": "On a standard four-point grading scale, an 85 percent average is equivalent to a 3.4. Harrietta Wexcombe"
+        },
+        {
+          "file": "student.md",
+          "find": "Harrietta Lydford's assigned type is RPG,",
+          "replace": "Harrietta Wexcombe's assigned type is TPG,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 11,
+            "column": "l_name",
+            "read_mutated": "Wexcombe",
+            "read_original": "Lydford",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 11,
+            "column": "email",
+            "read_mutated": "hwexcombec@hku.hk",
+            "read_original": "hlydfordc@hku.hk",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 11,
+            "column": "type",
+            "read_mutated": "TPG",
+            "read_original": "RPG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Student Flor Benkhe: f_name Flor -> Marisol (email fbenkhee@hku.hk -> marisol.benkhe@connect.hku.hk)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 13,
+          "primary_key": {
+            "student_id": 15
+          },
+          "column": "f_name",
+          "old": "Flor",
+          "new": "Marisol"
+        },
+        {
+          "table": "student",
+          "row": 13,
+          "primary_key": {
+            "student_id": 15
+          },
+          "column": "email",
+          "old": "fbenkhee@hku.hk",
+          "new": "marisol.benkhe@connect.hku.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "Consequently, Flor",
+          "replace": "Consequently, Marisol"
+        },
+        {
+          "file": "RA.md",
+          "find": "Finally, Flor",
+          "replace": "Finally, Marisol"
+        },
+        {
+          "file": "registration.md",
+          "find": "Lastly, Flor",
+          "replace": "Lastly, Marisol"
+        },
+        {
+          "file": "registration.md",
+          "find": "to Flor",
+          "replace": "to Marisol"
+        },
+        {
+          "file": "registration.md",
+          "find": "results, Flor",
+          "replace": "results, Marisol"
+        },
+        {
+          "file": "registration.md",
+          "find": "course. Flor",
+          "replace": "course. Marisol"
+        },
+        {
+          "file": "registration.md",
+          "find": "Flor Benkhe's",
+          "replace": "Marisol Benkhe's"
+        },
+        {
+          "file": "student.md",
+          "find": "that Flor",
+          "replace": "that Marisol"
+        },
+        {
+          "file": "student.md",
+          "find": "5102637. Flor",
+          "replace": "5102637. Marisol"
+        },
+        {
+          "file": "student.md",
+          "find": "Flor Benkhe's email address is fbenkhee@hku.hk.",
+          "replace": "Marisol Benkhe's email address is marisol.benkhe@connect.hku.hk."
+        },
+        {
+          "file": "student.md",
+          "find": "and Flor",
+          "replace": "and Marisol"
+        },
+        {
+          "file": "student.md",
+          "find": "and Alvera McQuillin's GPA is 2.0. Flor",
+          "replace": "and Alvera McQuillin's GPA is 2.0. Marisol"
+        },
+        {
+          "file": "student.md",
+          "find": "2.3. Alvera McQuillin's GPA is 2.0. Flor",
+          "replace": "2.3. Alvera McQuillin's GPA is 2.0. Marisol"
+        },
+        {
+          "file": "student.md",
+          "find": "TPG. Flor",
+          "replace": "TPG. Marisol"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 13,
+            "column": "f_name",
+            "read_mutated": "Marisol",
+            "read_original": "Flor",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 13,
+            "column": "email",
+            "read_mutated": "marisol.benkhe@connect.hku.hk",
+            "read_original": "fbenkhee@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Student Oliy Spratling: gpa 2.6 -> 3.3",
+      "cells": [
+        {
+          "table": "student",
+          "row": 14,
+          "primary_key": {
+            "student_id": 16
+          },
+          "column": "gpa",
+          "old": 2.6,
+          "new": 3.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Oliy Spratling's GPA is 2.6. Grover Rosell maintained a foundational GPA of 2.0, with",
+          "replace": "Oliy Spratling's GPA is 3.3. Grover Rosell maintained a foundational GPA of 2.0, with"
+        },
+        {
+          "file": "student.md",
+          "find": "Oliy Spratling's GPA is 2.6. Grover Rosell maintained a foundational GPA of 2.0. An",
+          "replace": "Oliy Spratling's GPA is 3.3. Grover Rosell maintained a foundational GPA of 2.0. An"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 14,
+            "column": "gpa",
+            "read_mutated": 3.3,
+            "read_original": 2.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Student Grover Rosell: email grosellg@hku.hk -> grosellg@polyu.edu.hk",
+      "cells": [
+        {
+          "table": "student",
+          "row": 15,
+          "primary_key": {
+            "student_id": 17
+          },
+          "column": "email",
+          "old": "grosellg@hku.hk",
+          "new": "grosellg@polyu.edu.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "email address is grosellg@hku.hk.",
+          "replace": "email address is grosellg@polyu.edu.hk."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 15,
+            "column": "email",
+            "read_mutated": "grosellg@polyu.edu.hk",
+            "read_original": "grosellg@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Student Pablo Wellings: f_name Pablo -> Teodor (email pwellingsh@hku.hk -> teodor.wellings@connect.hku.hk; typo distractor pablo.w -> teodor.w)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 16,
+          "primary_key": {
+            "student_id": 18
+          },
+          "column": "f_name",
+          "old": "Pablo",
+          "new": "Teodor"
+        },
+        {
+          "table": "student",
+          "row": 16,
+          "primary_key": {
+            "student_id": 18
+          },
+          "column": "email",
+          "old": "pwellingsh@hku.hk",
+          "new": "teodor.wellings@connect.hku.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "grade. Pablo",
+          "replace": "grade. Teodor"
+        },
+        {
+          "file": "registration.md",
+          "find": "Meanwhile, Pablo",
+          "replace": "Meanwhile, Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "number 8749918. Pablo",
+          "replace": "number 8749918. Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "is 8749918. Pablo",
+          "replace": "is 8749918. Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "registered Pablo Wellings's email as pablo.w@hku.hk.",
+          "replace": "registered Teodor Wellings's email as teodor.w@hku.hk."
+        },
+        {
+          "file": "student.md",
+          "find": "current university email is pwellingsh@hku.hk.",
+          "replace": "current university email is teodor.wellings@connect.hku.hk."
+        },
+        {
+          "file": "student.md",
+          "find": "that Pablo",
+          "replace": "that Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "and Pablo",
+          "replace": "and Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "Pablo Wellings's GPA was 3.7. Finally,",
+          "replace": "Teodor Wellings's GPA was 3.7. Finally,"
+        },
+        {
+          "file": "student.md",
+          "find": "Pablo Wellings's GPA was 3.7. Rik's",
+          "replace": "Teodor Wellings's GPA was 3.7. Rik's"
+        },
+        {
+          "file": "student.md",
+          "find": "whom the standard university code for an undergraduate is UG. Pablo",
+          "replace": "whom the standard university code for an undergraduate is UG. Teodor"
+        },
+        {
+          "file": "student.md",
+          "find": "and the standard university code for an undergraduate is UG. Pablo",
+          "replace": "and the standard university code for an undergraduate is UG. Teodor"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 16,
+            "column": "f_name",
+            "read_mutated": "Teodor",
+            "read_original": "Pablo",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 16,
+            "column": "email",
+            "read_mutated": "teodor.wellings@connect.hku.hk",
+            "read_original": "pwellingsh@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011",
+        "t012"
+      ],
+      "summary": "Student Rik Unsworth: l_name Unsworth -> Hallowell; email runsworthi@cuhk.edu.com -> rhallowelli@nus.edu.sg",
+      "cells": [
+        {
+          "table": "student",
+          "row": 17,
+          "primary_key": {
+            "student_id": 19
+          },
+          "column": "l_name",
+          "old": "Unsworth",
+          "new": "Hallowell"
+        },
+        {
+          "table": "student",
+          "row": 17,
+          "primary_key": {
+            "student_id": 19
+          },
+          "column": "email",
+          "old": "runsworthi@cuhk.edu.com",
+          "new": "rhallowelli@nus.edu.sg"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Processing, Rik Unsworth",
+          "replace": "Processing, Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "that Rik Unsworth",
+          "replace": "that Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth earned this D was Intro to BlockChain. Meanwhile,",
+          "replace": "Hallowell earned this D was Intro to BlockChain. Meanwhile,"
+        },
+        {
+          "file": "registration.md",
+          "find": "B. Rik Unsworth",
+          "replace": "B. Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth earned this D was Intro to BlockChain. Linc",
+          "replace": "Hallowell earned this D was Intro to BlockChain. Linc"
+        },
+        {
+          "file": "registration.md",
+          "find": "Separately, Rik Unsworth",
+          "replace": "Separately, Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth was",
+          "replace": "Hallowell was"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth's performance as unsatisfactory.\n\nEvaluations",
+          "replace": "Hallowell's performance as unsatisfactory.\n\nEvaluations"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth's performance as unsatisfactory. The",
+          "replace": "Hallowell's performance as unsatisfactory. The"
+        },
+        {
+          "file": "registration.md",
+          "find": "placed Rik Unsworth",
+          "replace": "placed Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "subjects; Rik Unsworth",
+          "replace": "subjects; Rik Hallowell"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth received the",
+          "replace": "Hallowell received the"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth's satisfaction score was 4. Since",
+          "replace": "Hallowell's satisfaction score was 4. Since"
+        },
+        {
+          "file": "registration.md",
+          "find": "Unsworth's satisfaction score was 4. Corey",
+          "replace": "Hallowell's satisfaction score was 4. Corey"
+        },
+        {
+          "file": "registration.md",
+          "find": "2.\n\nRik Unsworth",
+          "replace": "2.\n\nRik Hallowell"
+        },
+        {
+          "file": "student.md",
+          "find": "Unsworth,",
+          "replace": "Hallowell,"
+        },
+        {
+          "file": "student.md",
+          "find": "Unsworth's",
+          "replace": "Hallowell's"
+        },
+        {
+          "file": "student.md",
+          "find": "Rik Unsworth can be reached at the email address runsworthi@cuhk.edu.com,",
+          "replace": "Rik Hallowell can be reached at the email address rhallowelli@nus.edu.sg,"
+        },
+        {
+          "file": "student.md",
+          "find": "while Rik Unsworth",
+          "replace": "while Rik Hallowell"
+        },
+        {
+          "file": "student.md",
+          "find": "5. Rik Unsworth",
+          "replace": "5. Rik Hallowell"
+        },
+        {
+          "file": "student.md",
+          "find": "Unsworth is an",
+          "replace": "Hallowell is an"
+        },
+        {
+          "file": "student.md",
+          "find": "Unsworth is also",
+          "replace": "Hallowell is also"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 17,
+            "column": "l_name",
+            "read_mutated": "Hallowell",
+            "read_original": "Unsworth",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 17,
+            "column": "email",
+            "read_mutated": "rhallowelli@nus.edu.sg",
+            "read_original": "runsworthi@cuhk.edu.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Student Linc Mollene: email lmollenek@hku.hk -> lmollenek@ln.edu.hk",
+      "cells": [
+        {
+          "table": "student",
+          "row": 19,
+          "primary_key": {
+            "student_id": 21
+          },
+          "column": "email",
+          "old": "lmollenek@hku.hk",
+          "new": "lmollenek@ln.edu.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "email address is lmollenek@hku.hk,",
+          "replace": "email address is lmollenek@ln.edu.hk,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 19,
+            "column": "email",
+            "read_mutated": "lmollenek@ln.edu.hk",
+            "read_original": "lmollenek@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Student Darcy Paolillo: gpa 2.1 -> 3.6 (unnamed GPA mention between Mollene and Hanshaw)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 20,
+          "primary_key": {
+            "student_id": 22
+          },
+          "column": "gpa",
+          "old": 2.1,
+          "new": 3.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "gpa: 2.1,",
+          "replace": "gpa: 3.6,"
+        },
+        {
+          "file": "student.md",
+          "find": "GPA of 2.1 was",
+          "replace": "GPA of 3.6 was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 20,
+            "column": "gpa",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Student Olia Rabier: l_name Rabier -> Castellane (email orabiern@umich.edu -> ocastellanen@umich.edu)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 22,
+          "primary_key": {
+            "student_id": 24
+          },
+          "column": "l_name",
+          "old": "Rabier",
+          "new": "Castellane"
+        },
+        {
+          "table": "student",
+          "row": 22,
+          "primary_key": {
+            "student_id": 24
+          },
+          "column": "email",
+          "old": "orabiern@umich.edu",
+          "new": "ocastellanen@umich.edu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "Rabier has been",
+          "replace": "Castellane has been"
+        },
+        {
+          "file": "RA.md",
+          "find": "researchers, Olia Rabier",
+          "replace": "researchers, Olia Castellane"
+        },
+        {
+          "file": "RA.md",
+          "find": "Rabier,",
+          "replace": "Castellane,"
+        },
+        {
+          "file": "RA.md",
+          "find": "an initial progress note for Olia Rabier",
+          "replace": "an initial progress note for Olia Castellane"
+        },
+        {
+          "file": "RA.md",
+          "find": "Rabier's completed milestones down to two. This",
+          "replace": "Castellane's completed milestones down to two. This"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zhou. Olia Rabier",
+          "replace": "Zhou. Olia Castellane"
+        },
+        {
+          "file": "RA.md",
+          "find": "An initial progress note for Olia Rabier",
+          "replace": "An initial progress note for Olia Castellane"
+        },
+        {
+          "file": "RA.md",
+          "find": "Rabier's completed milestones down to two. Before",
+          "replace": "Castellane's completed milestones down to two. Before"
+        },
+        {
+          "file": "RA.md",
+          "find": "Rabier has a",
+          "replace": "Castellane has a"
+        },
+        {
+          "file": "RA.md",
+          "find": "Rabier was",
+          "replace": "Castellane was"
+        },
+        {
+          "file": "registration.md",
+          "find": "Rabier also",
+          "replace": "Castellane also"
+        },
+        {
+          "file": "registration.md",
+          "find": "Rabier took",
+          "replace": "Castellane took"
+        },
+        {
+          "file": "registration.md",
+          "find": "Rabier rated",
+          "replace": "Castellane rated"
+        },
+        {
+          "file": "student.md",
+          "find": "and Olia Rabier",
+          "replace": "and Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "8062777. Olia Rabier",
+          "replace": "8062777. Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "Olia Rabier's email address is orabiern@umich.edu,",
+          "replace": "Olia Castellane's email address is ocastellanen@umich.edu,"
+        },
+        {
+          "file": "student.md",
+          "find": "a review of Olia Rabier",
+          "replace": "a review of Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "A review of Olia Rabier",
+          "replace": "A review of Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "while Ingar Hanshaw maintained a Grade Point Average of 3.4. Olia Rabier",
+          "replace": "while Ingar Hanshaw maintained a Grade Point Average of 3.4. Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "noted. Ingar Hanshaw maintained a Grade Point Average of 3.4. Olia Rabier",
+          "replace": "noted. Ingar Hanshaw maintained a Grade Point Average of 3.4. Olia Castellane"
+        },
+        {
+          "file": "student.md",
+          "find": "Rabier's student",
+          "replace": "Castellane's student"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 22,
+            "column": "l_name",
+            "read_mutated": "Castellane",
+            "read_original": "Rabier",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 22,
+            "column": "email",
+            "read_mutated": "ocastellanen@umich.edu",
+            "read_original": "orabiern@umich.edu",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016",
+        "t017"
+      ],
+      "summary": "Student Robenia Fourman: l_name Fourman -> Haverstock (email rfourmano@hku.hk -> rhaverstocko@hku.hk); phone (381) 8710616 -> (381) 5294473",
+      "cells": [
+        {
+          "table": "student",
+          "row": 23,
+          "primary_key": {
+            "student_id": 25
+          },
+          "column": "l_name",
+          "old": "Fourman",
+          "new": "Haverstock"
+        },
+        {
+          "table": "student",
+          "row": 23,
+          "primary_key": {
+            "student_id": 25
+          },
+          "column": "email",
+          "old": "rfourmano@hku.hk",
+          "new": "rhaverstocko@hku.hk"
+        },
+        {
+          "table": "student",
+          "row": 23,
+          "primary_key": {
+            "student_id": 25
+          },
+          "column": "phone_number",
+          "old": "(381) 8710616",
+          "new": "(381) 5294473"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Fourman.",
+          "replace": "Haverstock."
+        },
+        {
+          "file": "registration.md",
+          "find": "Fourman was",
+          "replace": "Haverstock was"
+        },
+        {
+          "file": "registration.md",
+          "find": "Fourman's SAT was 2. In a different",
+          "replace": "Haverstock's SAT was 2. In a different"
+        },
+        {
+          "file": "registration.md",
+          "find": "Fourman's SAT was 2. In addition",
+          "replace": "Haverstock's SAT was 2. In addition"
+        },
+        {
+          "file": "student.md",
+          "find": "local part of her number is 8710616. The entry",
+          "replace": "local part of her number is 5294473. The entry"
+        },
+        {
+          "file": "student.md",
+          "find": "local part of her number is 8710616. Dawn",
+          "replace": "local part of her number is 5294473. Dawn"
+        },
+        {
+          "file": "student.md",
+          "find": "Robenia Fourman's email address is rfourmano@hku.hk.",
+          "replace": "Robenia Haverstock's email address is rhaverstocko@hku.hk."
+        },
+        {
+          "file": "student.md",
+          "find": "Additionally, Robenia Fourman",
+          "replace": "Additionally, Robenia Haverstock"
+        },
+        {
+          "file": "student.md",
+          "find": "3. Robenia Fourman",
+          "replace": "3. Robenia Haverstock"
+        },
+        {
+          "file": "student.md",
+          "find": "Fourman's GPA is 3.5. Similarly,",
+          "replace": "Haverstock's GPA is 3.5. Similarly,"
+        },
+        {
+          "file": "student.md",
+          "find": "Fourman's GPA is 3.5. Dawn",
+          "replace": "Haverstock's GPA is 3.5. Dawn"
+        },
+        {
+          "file": "student.md",
+          "find": "Fourman's student",
+          "replace": "Haverstock's student"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 23,
+            "column": "l_name",
+            "read_mutated": "Haverstock",
+            "read_original": "Fourman",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 23,
+            "column": "email",
+            "read_mutated": "rhaverstocko@hku.hk",
+            "read_original": "rfourmano@hku.hk",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 23,
+            "column": "phone_number",
+            "read_mutated": "(381) 5294473",
+            "read_original": "(381) 8710616",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Student Betsy Rhucroft: l_name Rhucroft -> Tolliver (email brhucroftr@gmail.com -> btolliverr@gmail.com; obsolete distractor renamed too)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 26,
+          "primary_key": {
+            "student_id": 28
+          },
+          "column": "l_name",
+          "old": "Rhucroft",
+          "new": "Tolliver"
+        },
+        {
+          "table": "student",
+          "row": 26,
+          "primary_key": {
+            "student_id": 28
+          },
+          "column": "email",
+          "old": "brhucroftr@gmail.com",
+          "new": "btolliverr@gmail.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "as Betsy Rhucroft",
+          "replace": "as Betsy Tolliver"
+        },
+        {
+          "file": "registration.md",
+          "find": "Rhucroft achieved",
+          "replace": "Tolliver achieved"
+        },
+        {
+          "file": "registration.md",
+          "find": "Finally, Betsy Rhucroft",
+          "replace": "Finally, Betsy Tolliver"
+        },
+        {
+          "file": "registration.md",
+          "find": "1. Betsy Rhucroft",
+          "replace": "1. Betsy Tolliver"
+        },
+        {
+          "file": "registration.md",
+          "find": "Meanwhile, Betsy Rhucroft",
+          "replace": "Meanwhile, Betsy Tolliver"
+        },
+        {
+          "file": "student.md",
+          "find": "Rhucroft's phone",
+          "replace": "Tolliver's phone"
+        },
+        {
+          "file": "student.md",
+          "find": "Betsy Rhucroft's email as brhucroft.old@gmail.com; however",
+          "replace": "Betsy Tolliver's email as btolliver.old@gmail.com; however"
+        },
+        {
+          "file": "student.md",
+          "find": "Betsy Rhucroft's email as brhucroft.old@gmail.com. However",
+          "replace": "Betsy Tolliver's email as btolliver.old@gmail.com. However"
+        },
+        {
+          "file": "student.md",
+          "find": "contact address is brhucroftr@gmail.com.",
+          "replace": "contact address is btolliverr@gmail.com."
+        },
+        {
+          "file": "student.md",
+          "find": "does Betsy Rhucroft",
+          "replace": "does Betsy Tolliver"
+        },
+        {
+          "file": "student.md",
+          "find": "'Superior'. Betsy Rhucroft",
+          "replace": "'Superior'. Betsy Tolliver"
+        },
+        {
+          "file": "student.md",
+          "find": "Rhucroft is",
+          "replace": "Tolliver is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 26,
+            "column": "l_name",
+            "read_mutated": "Tolliver",
+            "read_original": "Rhucroft",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 26,
+            "column": "email",
+            "read_mutated": "btolliverr@gmail.com",
+            "read_original": "brhucroftr@gmail.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Student Nial Waltho: phone (494) 1496852 -> (494) 6083317",
+      "cells": [
+        {
+          "table": "student",
+          "row": 30,
+          "primary_key": {
+            "student_id": 33
+          },
+          "column": "phone_number",
+          "old": "(494) 1496852",
+          "new": "(494) 6083317"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Nial Waltho's phone number is (494) 1496852.",
+          "replace": "Nial Waltho's phone number is (494) 6083317."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 30,
+            "column": "phone_number",
+            "read_mutated": "(494) 6083317",
+            "read_original": "(494) 1496852",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Student Orsola Hinrich: phone (293) 3560250 -> (293) 7185524 (spelled-out digits)",
+      "cells": [
+        {
+          "table": "student",
+          "row": 33,
+          "primary_key": {
+            "student_id": 36
+          },
+          "column": "phone_number",
+          "old": "(293) 3560250",
+          "new": "(293) 7185524"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "The next segment of her phone number consists of three, five, six. The final portion of the number includes zero, two, five, zero.",
+          "replace": "The next segment of her phone number consists of seven, one, eight. The final portion of the number includes five, five, two, four."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 33,
+            "column": "phone_number",
+            "read_mutated": "(293) 7185524",
+            "read_original": "(293) 3560250",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022",
+        "t023"
+      ],
+      "summary": "Student Donall Menguy: l_name Menguy -> Garrigan (email dmenguy11@gmail.com -> dgarrigan11@gmail.com); intelligence 4 -> 2",
+      "cells": [
+        {
+          "table": "student",
+          "row": 35,
+          "primary_key": {
+            "student_id": 38
+          },
+          "column": "l_name",
+          "old": "Menguy",
+          "new": "Garrigan"
+        },
+        {
+          "table": "student",
+          "row": 35,
+          "primary_key": {
+            "student_id": 38
+          },
+          "column": "email",
+          "old": "dmenguy11@gmail.com",
+          "new": "dgarrigan11@gmail.com"
+        },
+        {
+          "table": "student",
+          "row": 35,
+          "primary_key": {
+            "student_id": 38
+          },
+          "column": "intelligence",
+          "old": 4,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Menguy was",
+          "replace": "Garrigan was"
+        },
+        {
+          "file": "registration.md",
+          "find": "Menguy received",
+          "replace": "Garrigan received"
+        },
+        {
+          "file": "registration.md",
+          "find": "Menguy pursued",
+          "replace": "Garrigan pursued"
+        },
+        {
+          "file": "registration.md",
+          "find": "departments, Donall Menguy",
+          "replace": "departments, Donall Garrigan"
+        },
+        {
+          "file": "registration.md",
+          "find": "is 5. Donall Menguy",
+          "replace": "is 5. Donall Garrigan"
+        },
+        {
+          "file": "student.md",
+          "find": "4601553. A note in Donall Menguy",
+          "replace": "4601553. A note in Donall Garrigan"
+        },
+        {
+          "file": "student.md",
+          "find": "disconnected.\n\nA note in Donall Menguy",
+          "replace": "disconnected.\n\nA note in Donall Garrigan"
+        },
+        {
+          "file": "student.md",
+          "find": "Donall Menguy's email address is dmenguy11@gmail.com.",
+          "replace": "Donall Garrigan's email address is dgarrigan11@gmail.com."
+        },
+        {
+          "file": "student.md",
+          "find": "Eba Mallinar's intelligence level is 3. Orsola Hinrich was assessed to have an intelligence level of 3. Silvano Daly's intelligence score was a 2. Donall Menguy was assessed with an intelligence score of 4.",
+          "replace": "Eba Mallinar's intelligence level is 3. Orsola Hinrich was assessed to have an intelligence level of 3. Silvano Daly's intelligence score was a 2. Donall Garrigan was assessed with an intelligence score of 2."
+        },
+        {
+          "file": "student.md",
+          "find": "Donall Menguy was assessed with an intelligence score of 4. Chrysa",
+          "replace": "Donall Garrigan was assessed with an intelligence score of 2. Chrysa"
+        },
+        {
+          "file": "student.md",
+          "find": "that Donall Menguy",
+          "replace": "that Donall Garrigan"
+        },
+        {
+          "file": "student.md",
+          "find": "point. Donall Menguy",
+          "replace": "point. Donall Garrigan"
+        },
+        {
+          "file": "student.md",
+          "find": "Menguy's student",
+          "replace": "Garrigan's student"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "student",
+            "row": 35,
+            "column": "l_name",
+            "read_mutated": "Garrigan",
+            "read_original": "Menguy",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 35,
+            "column": "email",
+            "read_mutated": "dgarrigan11@gmail.com",
+            "read_original": "dmenguy11@gmail.com",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "student",
+            "row": 35,
+            "column": "intelligence",
+            "read_mutated": 2,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Registration Linc Mollene / Intro to BlockChain: sat 4 -> 2",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 17,
+          "primary_key": {
+            "course_id": 5,
+            "student_id": 21
+          },
+          "column": "sat",
+          "old": 4,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "rated the 'Intro to BlockChain' course with a satisfaction score of 4.",
+          "replace": "rated the 'Intro to BlockChain' course with a satisfaction score of 2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 17,
+            "column": "sat",
+            "read_mutated": 2,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Registration Nial Waltho / Applied Deep Learning: sat 5 -> 3",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 24,
+          "primary_key": {
+            "course_id": 12,
+            "student_id": 33
+          },
+          "column": "sat",
+          "old": 5,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Nial Waltho received a SAT score of 5 for his Applied Deep Learning course.",
+          "replace": "Nial Waltho received a SAT score of 3 for his Applied Deep Learning course."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 24,
+            "column": "sat",
+            "read_mutated": 3,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Registration Ingar Hanshaw / Computer Vision: sat 1 -> 4",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 32,
+          "primary_key": {
+            "course_id": 7,
+            "student_id": 23
+          },
+          "column": "sat",
+          "old": 1,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Ingar Hanshaw achieved a score of 1, and this score relates to the Computer Vision course.",
+          "replace": "Ingar Hanshaw achieved a score of 4, and this score relates to the Computer Vision course."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 32,
+            "column": "sat",
+            "read_mutated": 4,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Registration Laughton Antonio / Statistical learning: grade A -> B",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 36,
+          "primary_key": {
+            "course_id": 13,
+            "student_id": 7
+          },
+          "column": "grade",
+          "old": "A",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Laughton Antonio earned an A grade. This particular achievement was for the Statistical learning course.",
+          "replace": "Laughton Antonio earned a B grade. This particular achievement was for the Statistical learning course."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 36,
+            "column": "grade",
+            "read_mutated": "B",
+            "read_original": "A",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Registration Laughton Antonio / Statistical learning: sat 5 -> 2",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 36,
+          "primary_key": {
+            "course_id": 13,
+            "student_id": 7
+          },
+          "column": "sat",
+          "old": 5,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "for which the specific student aptitude test result was 5.",
+          "replace": "for which the specific student aptitude test result was 2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 36,
+            "column": "sat",
+            "read_mutated": 2,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Registration Willie Rechert / Machine Learning Theory: grade C -> B",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 37,
+          "primary_key": {
+            "course_id": 1,
+            "student_id": 6
+          },
+          "column": "grade",
+          "old": "C",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Willie Rechert was assigned a grade of C.",
+          "replace": "Willie Rechert was assigned a grade of B."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 37,
+            "column": "grade",
+            "read_mutated": "B",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Registration Faina Mallinar / Natural Language Processing: sat 2 -> 4",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 54,
+          "primary_key": {
+            "course_id": 4,
+            "student_id": 31
+          },
+          "column": "sat",
+          "old": 2,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Faina's sat score was 2.",
+          "replace": "Faina's sat score was 4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 54,
+            "column": "sat",
+            "read_mutated": 4,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Registration Laughton Antonio / Natural Language Processing: sat 2 -> 5",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 57,
+          "primary_key": {
+            "course_id": 4,
+            "student_id": 7
+          },
+          "column": "sat",
+          "old": 2,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Laughton Antonio's SAT score was 2.",
+          "replace": "Laughton Antonio's SAT score was 5."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 57,
+            "column": "sat",
+            "read_mutated": 5,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Registration Corey Endley / Natural Language Processing: grade A -> B",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 77,
+          "primary_key": {
+            "course_id": 4,
+            "student_id": 10
+          },
+          "column": "grade",
+          "old": "A",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "The value for this specific grade entry was an A.",
+          "replace": "The value for this specific grade entry was a B."
+        },
+        {
+          "file": "registration.md",
+          "find": "who earned an A in Natural Language Processing",
+          "replace": "who earned a B in Natural Language Processing"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 77,
+            "column": "grade",
+            "read_mutated": "B",
+            "read_original": "A",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Registration Donall Menguy / Intro to Database 1: sat 3 -> 5",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 78,
+          "primary_key": {
+            "course_id": 2,
+            "student_id": 38
+          },
+          "column": "sat",
+          "old": 3,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "satisfaction level of 3 for the 'Intro to Database 1' course. The 'C",
+          "replace": "satisfaction level of 5 for the 'Intro to Database 1' course. The 'C"
+        },
+        {
+          "file": "registration.md",
+          "find": "satisfaction level of 3 for the 'Intro to Database 1' course. Ingar",
+          "replace": "satisfaction level of 5 for the 'Intro to Database 1' course. Ingar"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 78,
+            "column": "sat",
+            "read_mutated": 5,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Registration Grover Rosell / Advanced Database Systems: grade D -> C",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 81,
+          "primary_key": {
+            "course_id": 11,
+            "student_id": 17
+          },
+          "column": "grade",
+          "old": "D",
+          "new": "C"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "in Advanced Database Systems was a D.",
+          "replace": "in Advanced Database Systems was a C."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 81,
+            "column": "grade",
+            "read_mutated": "C",
+            "read_original": "D",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Registration Phil Rawles / Advanced Database Systems: grade B -> A",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 90,
+          "primary_key": {
+            "course_id": 11,
+            "student_id": 11
+          },
+          "column": "grade",
+          "old": "B",
+          "new": "A"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "maps the description 'Good Standing' to a final letter grade of B, and Phil Rawles's performance in the Advanced Database Systems course was classified as 'Good Standing'.",
+          "replace": "maps the description 'Distinguished Standing' to a final letter grade of A, and Phil Rawles's performance in the Advanced Database Systems course was classified as 'Distinguished Standing'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 90,
+            "column": "grade",
+            "read_mutated": "A",
+            "read_original": "B",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Registration Silvano Daly / Advanced Database Systems: grade D -> B",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 92,
+          "primary_key": {
+            "course_id": 11,
+            "student_id": 37
+          },
+          "column": "grade",
+          "old": "D",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Silvano Daly, also earned a 'D' in Advanced Database Systems, indicating a performance level that could be categorized as 'Below Average'.",
+          "replace": "Silvano Daly, earned a 'B' in Advanced Database Systems, indicating a performance level that could be categorized as 'Good'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 92,
+            "column": "grade",
+            "read_mutated": "B",
+            "read_original": "D",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Registration Harrietta / Computer Network: grade A -> C",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 98,
+          "primary_key": {
+            "course_id": 6,
+            "student_id": 13
+          },
+          "column": "grade",
+          "old": "A",
+          "new": "C"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "received a grade of A in Computer Network.",
+          "replace": "received a grade of C in Computer Network."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "registration",
+            "row": 98,
+            "column": "grade",
+            "read_mutated": "C",
+            "read_original": "A",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Course Intro to Database 1: credit 2 -> 3",
+      "cells": [
+        {
+          "table": "course",
+          "row": 1,
+          "primary_key": {
+            "course_id": 2
+          },
+          "column": "credit",
+          "old": 2,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "course.md",
+          "find": "Other courses are structured with a slightly lower credit allocation. For example, Intro to Database 1 is a course that carries two credits. Following this pattern, The Intro to Database 2 course",
+          "replace": "Intro to Database 1 is a course that carries three credits. Other courses are structured with a slightly lower credit allocation. For example, The Intro to Database 2 course"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "course",
+            "row": 1,
+            "column": "credit",
+            "read_mutated": 3,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Course Data Structure and Algorithms: credit 2 -> 3",
+      "cells": [
+        {
+          "table": "course",
+          "row": 9,
+          "primary_key": {
+            "course_id": 10
+          },
+          "column": "credit",
+          "old": 2,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "course.md",
+          "find": "Essential for computer science, The Data Structure and Algorithms course carries two credits, and The Advanced Database Systems course is worth two credits.",
+          "replace": "As an exception, The Data Structure and Algorithms course, essential for computer science, carries three credits, while The Advanced Database Systems course is worth two credits."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "course",
+            "row": 9,
+            "column": "credit",
+            "read_mutated": 3,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Course Applied Deep Learning: credit 3 -> 2",
+      "cells": [
+        {
+          "table": "course",
+          "row": 11,
+          "primary_key": {
+            "course_id": 12
+          },
+          "column": "credit",
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "course.md",
+          "find": "Further emphasizing this, The course Applied Deep Learning is worth 3 credits, and The Statistical learning course is worth three credits.",
+          "replace": "By contrast, The course Applied Deep Learning is worth only 2 credits, while The Statistical learning course is worth three credits."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "course",
+            "row": 11,
+            "column": "credit",
+            "read_mutated": 2,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Prof Nathaniel Pigford: last_name Pigford -> Ashcombe (email npigford0@hku.hk -> nashcombe0@hku.hk)",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 0,
+          "primary_key": {
+            "prof_id": 1
+          },
+          "column": "last_name",
+          "old": "Pigford",
+          "new": "Ashcombe"
+        },
+        {
+          "table": "prof",
+          "row": 0,
+          "primary_key": {
+            "prof_id": 1
+          },
+          "column": "email",
+          "old": "npigford0@hku.hk",
+          "new": "nashcombe0@hku.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "Pigford, who",
+          "replace": "Ashcombe, who"
+        },
+        {
+          "file": "RA.md",
+          "find": "Pigford are",
+          "replace": "Ashcombe are"
+        },
+        {
+          "file": "RA.md",
+          "find": "Pigford, Harrietta's",
+          "replace": "Ashcombe, Harrietta's"
+        },
+        {
+          "file": "RA.md",
+          "find": "Pigford's",
+          "replace": "Ashcombe's"
+        },
+        {
+          "file": "prof.md",
+          "find": "Pigford,",
+          "replace": "Ashcombe,"
+        },
+        {
+          "file": "prof.md",
+          "find": "Nathaniel Pigford's contact email can be expressed as 'npigford0 at hku dot hk'.",
+          "replace": "Nathaniel Ashcombe's contact email can be expressed as 'nashcombe0 at hku dot hk'."
+        },
+        {
+          "file": "prof.md",
+          "find": "Pigford's popularity",
+          "replace": "Ashcombe's popularity"
+        },
+        {
+          "file": "prof.md",
+          "find": "Pigford's teaching",
+          "replace": "Ashcombe's teaching"
+        },
+        {
+          "file": "prof.md",
+          "find": "Pigford's academic",
+          "replace": "Ashcombe's academic"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 0,
+            "column": "last_name",
+            "read_mutated": "Ashcombe",
+            "read_original": "Pigford",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "prof",
+            "row": 0,
+            "column": "email",
+            "read_mutated": "nashcombe0@hku.hk",
+            "read_original": "npigford0@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t045",
+        "t047"
+      ],
+      "summary": "Prof Ogdon Zywicki: last_name Zywicki -> Brannock; email (built from initial+surname+'2') ozywicki2@hku.hk -> obrannock2@hku.hk",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 2,
+          "primary_key": {
+            "prof_id": 3
+          },
+          "column": "last_name",
+          "old": "Zywicki",
+          "new": "Brannock"
+        },
+        {
+          "table": "prof",
+          "row": 2,
+          "primary_key": {
+            "prof_id": 3
+          },
+          "column": "email",
+          "old": "ozywicki2@hku.hk",
+          "new": "obrannock2@hku.hk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "Zywicki is known",
+          "replace": "Brannock is known"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki.",
+          "replace": "Brannock."
+        },
+        {
+          "file": "RA.md",
+          "find": "Director Zywicki",
+          "replace": "Director Brannock"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki is a",
+          "replace": "Brannock is a"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki,",
+          "replace": "Brannock,"
+        },
+        {
+          "file": "RA.md",
+          "find": "which Professor Ogdon Zywicki",
+          "replace": "which Professor Ogdon Brannock"
+        },
+        {
+          "file": "RA.md",
+          "find": "initiative. Professor Ogdon Zywicki",
+          "replace": "initiative. Professor Ogdon Brannock"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki was assigned",
+          "replace": "Brannock was assigned"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki serves",
+          "replace": "Brannock serves"
+        },
+        {
+          "file": "RA.md",
+          "find": "Ogdon Zywicki's",
+          "replace": "Ogdon Brannock's"
+        },
+        {
+          "file": "RA.md",
+          "find": "development, Ogdon Zywicki",
+          "replace": "development, Ogdon Brannock"
+        },
+        {
+          "file": "RA.md",
+          "find": "project. Ogdon Zywicki",
+          "replace": "project. Ogdon Brannock"
+        },
+        {
+          "file": "RA.md",
+          "find": "Zywicki's,",
+          "replace": "Brannock's,"
+        },
+        {
+          "file": "prof.md",
+          "find": "Zywicki is",
+          "replace": "Brannock is"
+        },
+        {
+          "file": "prof.md",
+          "find": "Zywicki’s",
+          "replace": "Brannock’s"
+        },
+        {
+          "file": "prof.md",
+          "find": "Zywicki's email",
+          "replace": "Brannock's email"
+        },
+        {
+          "file": "prof.md",
+          "find": "dashboard, Professor Zywicki",
+          "replace": "dashboard, Professor Brannock"
+        },
+        {
+          "file": "prof.md",
+          "find": "Zywicki's teaching",
+          "replace": "Brannock's teaching"
+        },
+        {
+          "file": "prof.md",
+          "find": "that Ogdon Zywicki",
+          "replace": "that Ogdon Brannock"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 2,
+            "column": "last_name",
+            "read_mutated": "Brannock",
+            "read_original": "Zywicki",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "prof",
+            "row": 2,
+            "column": "email",
+            "read_mutated": "obrannock2@hku.hk",
+            "read_original": "ozywicki2@hku.hk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Prof Ogdon Zywicki: graduate_from University of Boston -> University of Denver",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 2,
+          "primary_key": {
+            "prof_id": 3
+          },
+          "column": "graduate_from",
+          "old": "University of Boston",
+          "new": "University of Denver"
+        }
+      ],
+      "edits": [
+        {
+          "file": "prof.md",
+          "find": "diploma is from Boston U.,",
+          "replace": "diploma is from Denver U.,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 2,
+            "column": "graduate_from",
+            "read_mutated": "Denver U.",
+            "read_original": "Boston University",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Prof Ogdon Zywicki: popularity 2 -> 4 (100-point dashboard score 40 -> 80)",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 2,
+          "primary_key": {
+            "prof_id": 3
+          },
+          "column": "popularity",
+          "old": 2,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "prof.md",
+          "find": "has a popularity score of 40;",
+          "replace": "has a popularity score of 80;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 2,
+            "column": "popularity",
+            "read_mutated": 4,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Prof Bernhard Molen: gender Male -> Female",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 4,
+          "primary_key": {
+            "prof_id": 5
+          },
+          "column": "gender",
+          "old": "Male",
+          "new": "Female"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "research standing is not 'distinguished', he is available",
+          "replace": "research standing is not 'distinguished', she is available"
+        },
+        {
+          "file": "prof.md",
+          "find": "a student mentioned that he received a low rating",
+          "replace": "a student mentioned that she received a low rating"
+        },
+        {
+          "file": "prof.md",
+          "find": "Bernhard Molen is an alumnus of the College",
+          "replace": "Bernhard Molen is an alumna of the College"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 4,
+            "column": "gender",
+            "read_mutated": "Female",
+            "read_original": "Male",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Prof Bernhard Molen: popularity 3 -> 4 (approval 60% -> 80%)",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 4,
+          "primary_key": {
+            "prof_id": 5
+          },
+          "column": "popularity",
+          "old": 3,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "prof.md",
+          "find": "approval rating stands at 60%.",
+          "replace": "approval rating stands at 80%."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 4,
+            "column": "popularity",
+            "read_mutated": 4,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Prof Hattie Smythin: teachingability 5 -> 2",
+      "cells": [
+        {
+          "table": "prof",
+          "row": 9,
+          "primary_key": {
+            "prof_id": 10
+          },
+          "column": "teachingability",
+          "old": 5,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "prof.md",
+          "find": "Hattie Smythin's teaching ability was rated as 'Excellent'. According to the official rubric, the university's teaching ability rubric defines 'Excellent' as the highest possible score, a 5 out of 5.",
+          "replace": "Hattie Smythin's teaching ability was rated as 'Fair'. According to the official rubric, the university's teaching ability rubric defines 'Fair' as a score of 2 out of 5."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "prof",
+            "row": 9,
+            "column": "teachingability",
+            "read_mutated": 2,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t052"
+      ],
+      "summary": "RA Faina Mallinar / Sauveur Skyme (Aether Dynamics): capability 3 -> 2",
+      "cells": [
+        {
+          "table": "RA",
+          "row": 1,
+          "primary_key": {
+            "student_id": 31,
+            "prof_id": 6
+          },
+          "column": "capability",
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "her capability for the project's tasks was rated at a level of 3.",
+          "replace": "her capability for the project's tasks was rated at a level of 2."
+        },
+        {
+          "file": "RA.md",
+          "find": "despite her previous capability rating of 3 for the Aether",
+          "replace": "despite her previous capability rating of 2 for the Aether"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "RA",
+            "row": 1,
+            "column": "capability",
+            "read_mutated": 2,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t055"
+      ],
+      "summary": "RA Harrietta / Nathaniel Pigford: salary low -> med",
+      "cells": [
+        {
+          "table": "RA",
+          "row": 5,
+          "primary_key": {
+            "student_id": 13,
+            "prof_id": 1
+          },
+          "column": "salary",
+          "old": "low",
+          "new": "med"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "compensation is officially filed under the 'Low' salary classification.",
+          "replace": "compensation is officially filed under the 'med' salary classification."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "RA",
+            "row": 5,
+            "column": "salary",
+            "read_mutated": "med",
+            "read_original": "low",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t056"
+      ],
+      "summary": "RA Faina Mallinar / Bernhard Molen (Strategic Growth incubator): capability 3 -> 1",
+      "cells": [
+        {
+          "table": "RA",
+          "row": 6,
+          "primary_key": {
+            "student_id": 31,
+            "prof_id": 5
+          },
+          "column": "capability",
+          "old": 3,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "reached the third tier",
+          "replace": "reached the first tier"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "RA",
+            "row": 6,
+            "column": "capability",
+            "read_mutated": 1,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t057"
+      ],
+      "summary": "RA Faina Mallinar / Zhihua Zhou (open lectures): salary free -> low",
+      "cells": [
+        {
+          "table": "RA",
+          "row": 16,
+          "primary_key": {
+            "student_id": 31,
+            "prof_id": 2
+          },
+          "column": "salary",
+          "old": "free",
+          "new": "low"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "These lectures were initially announced as having a charge; however, a subsequent university memo indicated a change to complimentary access. The institution labels complimentary access as 'status code zero', and a later notice clarified that 'status code zero' signifies no associated cost.",
+          "replace": "These lectures were initially announced as complimentary; however, a subsequent university memo indicated a change to a nominal fee. The institution labels nominal-fee access as 'status code one', and a later notice clarified that 'status code one' signifies the 'low' salary code."
+        },
+        {
+          "file": "RA.md",
+          "find": "Zhihua Zhou's now-complimentary lectures",
+          "replace": "Zhihua Zhou's now-nominal-fee lectures"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "RA",
+            "row": 16,
+            "column": "salary",
+            "read_mutated": "low",
+            "read_original": "free",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Student Silvano Daly: type RPG -> UG",
+      "cells": [
+        {
+          "table": "student",
+          "row": 34,
+          "primary_key": {
+            "student_id": 37
+          },
+          "column": "type",
+          "old": "RPG",
+          "new": "UG"
+        }
+      ],
+      "edits": [
+        {
+          "file": "student.md",
+          "find": "Silvano Daly's student classification type is RPG.",
+          "replace": "Silvano Daly's student classification type is UG."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: “Similarly” links Silvano’s new UG classification to Moyna’s RPG classification and the preceding RPG cohort discussion. The transition needs updating."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: “Similarly” links Silvano’s new UG classification to Moyna’s RPG classification and the preceding RPG cohort discussion. The transition needs updating."
+        }
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Registration Laughton Antonio / Intro to Database 1: grade A -> C",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 11,
+          "primary_key": {
+            "course_id": 2,
+            "student_id": 7
+          },
+          "column": "grade",
+          "old": "A",
+          "new": "C"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "a grade of 'A' is awarded for performance classified as 'Excellent', a level achieved by Laughton Antonio, whose performance in the Intro to Database 1 course was classified as 'Excellent'.",
+          "replace": "a grade of 'C' is awarded for performance classified as 'Satisfactory', a level achieved by Laughton Antonio, whose performance in the Intro to Database 1 course was classified as 'Satisfactory'."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: The edit also replaces a university-wide grading rule (Excellent → A) used for other students. Change Laughton’s performance descriptor without replacing the shared rule."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: The edit also replaces a university-wide grading rule (Excellent → A) used for other students. Change Laughton’s performance descriptor without replacing the shared rule."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Registration Faina Mallinar / Intro to Database 1: grade A -> B",
+      "cells": [
+        {
+          "table": "registration",
+          "row": 50,
+          "primary_key": {
+            "course_id": 2,
+            "student_id": 31
+          },
+          "column": "grade",
+          "old": "A",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "registration.md",
+          "find": "Her performance in the class was categorized as 'Excellent'. Per university policy, the university's grading scale maps a performance of 'Excellent' to a letter grade of 'A'.",
+          "replace": "Her performance in the class was categorized as 'Good'. Per university policy, the university's grading scale maps a performance of 'Good' to a letter grade of 'B'."
+        },
+        {
+          "file": "registration.md",
+          "find": "In addition to her enrollment in C for Programmers, Faina Mallinar completed Intro to Database 1, earning a grade of A.",
+          "replace": "In addition to her enrollment in C for Programmers, Faina Mallinar completed Intro to Database 1, earning a grade of B."
+        },
+        {
+          "file": "registration.md",
+          "find": "also completed Intro to Database 1, earning a grade of A.",
+          "replace": "also completed Intro to Database 1, earning a grade of B."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: Edit 1 also replaces the university-wide Excellent → A grading rule with Good → B. That shared rule applies to other records; only Faina’s descriptor and grade references should change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: Edit 1 also replaces the university-wide Excellent → A grading rule with Good → B. That shared rule applies to other records; only Faina’s descriptor and grade references should change."
+        }
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t053"
+      ],
+      "summary": "RA Moyna Stading / Mateo Medmore: salary free -> low",
+      "cells": [
+        {
+          "table": "RA",
+          "row": 4,
+          "primary_key": {
+            "student_id": 30,
+            "prof_id": 9
+          },
+          "column": "salary",
+          "old": "free",
+          "new": "low"
+        }
+      ],
+      "edits": [
+        {
+          "file": "RA.md",
+          "find": "In contrast to the Tier 1 compensation schemes, Professor Medmore's mentorship program operates on a pro bono basis.",
+          "replace": "In contrast to the Tier 1 compensation schemes, Professor Medmore's mentorship program for these students operates on a modest-stipend basis, which the payment system records under the salary code 'low'."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: the edit changes compensation for Medmore’s entire level-5 mentorship program. RA.md also automatically assigns other level-5 students, including Ahmed Sukbhans, to Medmore, so the change extends beyond Moyna’s record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: the edit changes compensation for Medmore’s entire level-5 mentorship program. RA.md also automatically assigns other level-5 students, including Ahmed Sukbhans, to Medmore, so the change extends beyond Moyna’s record."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t027",
+      "reason": "the documents never give the satisfaction score for Dawn Wolton's Statistical learning enrollment (only her 'Analytics Pair' membership and an unattributed C grade)"
+    },
+    {
+      "target": "t054",
+      "reason": "Harrietta's capability 3 is entangled with the capability-3 high-salary rule and its Pigford exception, plus the Project Phoenix three-tier statement; changing it would require rewriting the policy logic"
+    },
+    {
+      "target": "t058",
+      "reason": "the documents never state the salary for Oliy Spratling's supervision by Ogdon Zywicki"
+    },
+    {
+      "target": "t059",
+      "reason": "the 'high' salary comes from the general statement that Rosamond Ewenson commands a high salary, which also determines Nial Waltho's RA row"
+    },
+    {
+      "target": "t060",
+      "reason": "capability 3 is tied to the rule that Zywicki supervises capability-3 personnel and the matching-supervisor policy that also determines Grover Rosell's row"
+    }
+  ]
+}

@@ -1,0 +1,1114 @@
+{
+  "case": "university/case3",
+  "variant": "variant-1",
+  "source": "dataset/university/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 28,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Professor Annelise Ritula: extension 4440 -> 4471",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 2,
+          "primary_key": {},
+          "column": "PROF_EXTENSION",
+          "old": "4440",
+          "new": "4471"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "Her listed phone extension is 4440. Her professional extension is 4440.",
+          "replace": "Her listed phone extension is 4471. Her professional extension is 4471."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 2,
+            "column": "PROF_EXTENSION",
+            "read_mutated": "4471",
+            "read_original": "4440",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Professor Ralph Matler: office KLR 284 -> KLR 317",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 8,
+          "primary_key": {},
+          "column": "PROF_OFFICE",
+          "old": "KLR 284",
+          "new": "KLR 317"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "is assigned to office KLR 284 and can be contacted",
+          "replace": "is assigned to office KLR 317 and can be contacted"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "works out of office KLR 284, can be reached",
+          "replace": "works out of office KLR 317, can be reached"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "whose office is KLR 284 (ext. 2851)",
+          "replace": "whose office is KLR 317 (ext. 2851)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 8,
+            "column": "PROF_OFFICE",
+            "read_mutated": "KLR 317",
+            "read_original": "KLR 284",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "William Bowser in QM-261 (class 10021): grade C -> B",
+      "cells": [
+        {
+          "table": "ENROLL",
+          "row": 4,
+          "primary_key": {
+            "CLASS_CODE": "10021",
+            "STU_NUM": 321452
+          },
+          "column": "ENROLL_GRADE",
+          "old": "C",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "ENROLL.md",
+          "find": "For his coursework in QM-261, William Bowser received a qualitative evaluation of 'Average'. The institution's grading system maps a qualitative evaluation of 'Average' directly to an enrollment grade of C.",
+          "replace": "For his coursework in QM-261, William Bowser received a qualitative evaluation of 'Good'. The institution's grading system maps a qualitative evaluation of 'Good' directly to an enrollment grade of B."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "ENROLL",
+            "row": 4,
+            "column": "ENROLL_GRADE",
+            "read_mutated": "B",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Accounting department address: KLR 211, Box 52 -> KLR 236, Box 47",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 0,
+          "primary_key": {
+            "DEPT_CODE": "ACCT"
+          },
+          "column": "DEPT_ADDRESS",
+          "old": "KLR 211, Box 52",
+          "new": "KLR 236, Box 47"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "routed to box number fifty-two. This mailbox is physically located in suite two-one-one of the KLR building.",
+          "replace": "routed to box number forty-seven. This mailbox is physically located in suite two-three-six of the KLR building."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "main office in suite two-one-one of the KLR building, where the department's administrative coordinator manages all incoming faculty correspondence routed through Box fifty-two.",
+          "replace": "main office in suite two-three-six of the KLR building, where the department's administrative coordinator manages all incoming faculty correspondence routed through Box forty-seven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 0,
+            "column": "DEPT_ADDRESS",
+            "read_mutated": "KLR 236, Box 47",
+            "read_original": "KLR 211, Box 52",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Economics/Finance department: school code BUS -> A&SCI",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 4,
+          "primary_key": {
+            "DEPT_CODE": "ECON/FIN"
+          },
+          "column": "SCHOOL_CODE",
+          "old": "BUS",
+          "new": "A&SCI"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Economics/Finance department is housed within the School of Business. In the university's administrative system, the School of Business is officially designated by the school code BUS. Both Accounting and Economics/Finance thus share identical school-level coding, which streamlines cross-departmental coordination for shared elective offerings and adjunct pooling.",
+          "replace": "The Economics/Finance department, by contrast, is housed within the Arts and Sciences division. In the university's administrative system, that division is officially designated by the school code A&SCI. Accounting and Economics/Finance thus carry different school-level coding, although the two still coordinate on shared elective offerings and adjunct pooling."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "Together, these three departments—Accounting, Economics/Finance, and Computer Information Systems—constitute the core instructional units",
+          "replace": "Together, these two departments—Accounting and Computer Information Systems—constitute the core instructional units"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "alongside previously discussed units such as Accounting, Economics/Finance, and Computer Information Systems, all of which share the BUS designation.",
+          "replace": "alongside previously discussed units such as Accounting and Computer Information Systems, both of which share the BUS designation."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Economics and Finance department is similarly situated within the KLR complex.",
+          "replace": "The Economics and Finance department, although coded under Arts and Sciences, is also situated within the KLR complex."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "In the professional schools, the audit revealed some important distinctions",
+          "replace": "Among the business and economics faculty, the audit revealed some important distinctions"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 4,
+            "column": "SCHOOL_CODE",
+            "read_mutated": "A&SCI",
+            "read_original": "BUS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Employee 108 Robertson: first name Elaine -> Marjorie",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 0,
+          "primary_key": {
+            "EMP_NUM": 108
+          },
+          "column": "EMP_FNAME",
+          "old": "Elaine",
+          "new": "Marjorie"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Elaine Robertson's middle name is Winnifred.",
+          "replace": "Marjorie Robertson's middle name is Winnifred."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Just weeks later, Elaine Robertson's employment",
+          "replace": "Just weeks later, Marjorie Robertson's employment"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Elaine Robertson's date of birth is June 20, 1961.",
+          "replace": "Marjorie Robertson's date of birth is June 20, 1961."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 0,
+            "column": "EMP_FNAME",
+            "read_mutated": "Marjorie",
+            "read_original": "Elaine",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Employee 155 Ritula: first name Annelise -> Brigitta",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 4,
+          "primary_key": {
+            "EMP_NUM": 155
+          },
+          "column": "EMP_FNAME",
+          "old": "Annelise",
+          "new": "Brigitta"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula does not have a middle initial.",
+          "replace": "Brigitta Ritula does not have a middle initial."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula's official job title is professor.",
+          "replace": "Brigitta Ritula's official job title is professor."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula's employment began on August first",
+          "replace": "Brigitta Ritula's employment began on August first"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula's date of birth is May 24, 1957.",
+          "replace": "Brigitta Ritula's date of birth is May 24, 1957."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Annelise Ritula is a professor in the Mathematics department. Annelise Ritula is a professor in the Mathematics department. Annelise Ritula is a professor in the Mathematics department.",
+          "replace": "Brigitta Ritula is a professor in the Mathematics department. Brigitta Ritula is a professor in the Mathematics department. Brigitta Ritula is a professor in the Mathematics department."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 4,
+            "column": "EMP_FNAME",
+            "read_mutated": "Brigitta",
+            "read_original": "Annelise",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Employee 103 Ronald Donelly: middle initial O -> M",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 7,
+          "primary_key": {
+            "EMP_NUM": 103
+          },
+          "column": "EMP_INITIAL",
+          "old": "O",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "the middle initial for Ronald Donelly is O.",
+          "replace": "the middle initial for Ronald Donelly is M."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 7,
+            "column": "EMP_INITIAL",
+            "read_mutated": "M",
+            "read_original": "O",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Employee 191 Willa Dexter: hire date 1984-8-1 -> 1986-8-1",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 8,
+          "primary_key": {
+            "EMP_NUM": 191
+          },
+          "column": "EMP_HIREDATE",
+          "old": "1984-8-1",
+          "new": "1986-8-1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Willa Dexter's hire date was August 1, 1984,",
+          "replace": "Willa Dexter's hire date was August 1, 1986,"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "hired as noted previously on August 1, 1984,",
+          "replace": "hired as noted previously on August 1, 1986,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 8,
+            "column": "EMP_HIREDATE",
+            "read_mutated": "1986-08-01",
+            "read_original": "1984-08-01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Employee 102 Rosemary Edwards: middle initial D -> L",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 11,
+          "primary_key": {
+            "EMP_NUM": 102
+          },
+          "column": "EMP_INITIAL",
+          "old": "D",
+          "new": "L"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Rosemary Edwards's middle initial is D.",
+          "replace": "Rosemary Edwards's middle initial is L."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 11,
+            "column": "EMP_INITIAL",
+            "read_mutated": "L",
+            "read_original": "D",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Employee 165 Kathryn: last name Williamson -> Halvorsen",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 12,
+          "primary_key": {
+            "EMP_NUM": 165
+          },
+          "column": "EMP_LNAME",
+          "old": "Williamson",
+          "new": "Halvorsen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "The employee initial for Kathryn Williamson is A. Williamson's recent sabbatical",
+          "replace": "The employee initial for Kathryn Halvorsen is A. Halvorsen's recent sabbatical"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Kathryn Williamson's job code is designated as CLRK",
+          "replace": "Kathryn Halvorsen's job code is designated as CLRK"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Kathryn Williamson's date of birth is November 17, 1968. Another significant date associated with Kathryn Williamson is her hire date of June 15, 1992. Williamson, whose job code",
+          "replace": "Kathryn Halvorsen's date of birth is November 17, 1968. Another significant date associated with Kathryn Halvorsen is her hire date of June 15, 1992. Halvorsen, whose job code"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "complementary administrative function to Williamson.",
+          "replace": "complementary administrative function to Halvorsen."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 12,
+            "column": "EMP_LNAME",
+            "read_mutated": "Halvorsen",
+            "read_original": "Williamson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Employee 126 James Ardano: hire date 1994-10-1 -> 1993-12-6",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 13,
+          "primary_key": {
+            "EMP_NUM": 126
+          },
+          "column": "EMP_HIREDATE",
+          "old": "1994-10-1",
+          "new": "1993-12-6"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "James Ardano's employment began on October 1, 1994.",
+          "replace": "James Ardano's employment began on December 6, 1993."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "His October start date meant that his first full scheduling cycle began with the spring semester",
+          "replace": "His December start date meant that his first full scheduling cycle began with the spring semester"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "employment start date of October 1, 1994,",
+          "replace": "employment start date of December 6, 1993,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 13,
+            "column": "EMP_HIREDATE",
+            "read_mutated": "1993-12-06",
+            "read_original": "1994-10-01",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Student 321452 Bowser: DOB 1975-2-12 -> 1977-9-14",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 0,
+          "primary_key": {
+            "STU_NUM": 321452
+          },
+          "column": "STU_DOB",
+          "old": "1975-2-12",
+          "new": "1977-9-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "documented as the twelfth of February, nineteen seventy-five.",
+          "replace": "documented as the fourteenth of September, nineteen seventy-seven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 0,
+            "column": "STU_DOB",
+            "read_mutated": "1977-09-14",
+            "read_original": "1975-02-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Student 321452 Bowser: GPA 2.84 -> 3.41",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 0,
+          "primary_key": {
+            "STU_NUM": 321452
+          },
+          "column": "STU_GPA",
+          "old": 2.84,
+          "new": 3.41
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "Ronald Donelly's GPA is 2.84.",
+          "replace": "Ronald Donelly's GPA is 3.41."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 0,
+            "column": "STU_GPA",
+            "read_mutated": 3.41,
+            "read_original": 2.84,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Student 324257 Smithson: GPA 3.27 -> 2.68 (erroneous 3.45 kept)",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_GPA",
+          "old": 3.27,
+          "new": 2.68
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "was later explicitly corrected in the records to 3.27.",
+          "replace": "was later explicitly corrected in the records to 2.68."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 1,
+            "column": "STU_GPA",
+            "read_mutated": 2.68,
+            "read_original": 3.27,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Student 324257 Smithson: phone 2256 -> 2381",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_PHONE",
+          "old": "2256",
+          "new": "2381"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "has been assigned student phone number 2256 for contact purposes.",
+          "replace": "has been assigned student phone number 2381 for contact purposes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 1,
+            "column": "STU_PHONE",
+            "read_mutated": "2381",
+            "read_original": "2256",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Student 324258: phone 2256 -> 2193 (spelled out)",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 2,
+          "primary_key": {
+            "STU_NUM": 324258
+          },
+          "column": "STU_PHONE",
+          "old": "2256",
+          "new": "2193"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "can be reached by dialing twenty-two fifty-six.",
+          "replace": "can be reached by dialing twenty-one ninety-three."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 2,
+            "column": "STU_PHONE",
+            "read_mutated": "2315",
+            "read_original": "2315",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Student 324291: DOB 1973-4-8 -> 1971-6-3",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 6,
+          "primary_key": {
+            "STU_NUM": 324291
+          },
+          "column": "STU_DOB",
+          "old": "1973-4-8",
+          "new": "1971-6-3"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "for Ronald is the eighth of April, nineteen seventy-three.",
+          "replace": "for Ronald is the third of June, nineteen seventy-one."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 6,
+            "column": "STU_DOB",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Student 324291: initial T -> L",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 6,
+          "primary_key": {
+            "STU_NUM": 324291
+          },
+          "column": "STU_INIT",
+          "old": "T",
+          "new": "L"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "The STU_INIT value for Ronald Okomoto's association with the EDU department is T.",
+          "replace": "The STU_INIT value for Ronald Okomoto's association with the EDU department is L."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 6,
+            "column": "STU_INIT",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Professor Ronald Donelly (History): highest degree Ph.D. -> MA",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 0,
+          "primary_key": {},
+          "column": "PROF_HIGH_DEGREE",
+          "old": "Ph.D.",
+          "new": "MA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "The highest degree held by Professor Ronald Donelly is classified under the qualification code 'TD'.",
+          "replace": "The highest degree held by Professor Ronald Donelly is a Master of Arts (MA), which is not classified under the qualification code 'TD'."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "and his terminal degree classification is consistent with his role as a graduate thesis advisor within the department.",
+          "replace": "and his master's-level classification is consistent with his role as an undergraduate thesis advisor within the department."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "His 'TD' coding confirms that his Ph.D. is properly recorded and that he meets all institutional requirements for teaching at the graduate level.",
+          "replace": "The absence of 'TD' coding confirms that his MA is properly recorded and that his teaching is confined to the undergraduate level."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "works under Ronald Donelly. Dr. Donelly has expressed",
+          "replace": "works under Ronald Donelly. Professor Donelly has expressed"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: PROFESSOR.md also changes Donelly’s advising role from graduate to undergraduate and confines his teaching to undergraduate courses. These are additional facts beyond his highest degree."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: PROFESSOR.md also changes Donelly’s advising role from graduate to undergraduate and confines his teaching to undergraduate courses. These are additional facts beyond his highest degree."
+        }
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "CIS-220 sections 1 (Melanie Smith, 10017) and 2 (Henry Ramso, 10018): MWF 9:00-9:50 a.m. -> MWF 1:00-1:50 p.m.",
+      "cells": [
+        {
+          "table": "CLASS",
+          "row": 5,
+          "primary_key": {
+            "CLASS_CODE": "10017"
+          },
+          "column": "CLASS_TIME",
+          "old": "MWF 9:00-9:50 a.m.",
+          "new": "MWF 1:00-1:50 p.m."
+        },
+        {
+          "table": "CLASS",
+          "row": 6,
+          "primary_key": {
+            "CLASS_CODE": "10018"
+          },
+          "column": "CLASS_TIME",
+          "old": "MWF 9:00-9:50 a.m.",
+          "new": "MWF 1:00-1:50 p.m."
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "This class has its sessions on MWF 9:00-9:50 a.m.",
+          "replace": "This class has its sessions on MWF 1:00-1:50 p.m."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "is allocated the MWF 9:00-9:50 a.m. time slot.",
+          "replace": "is allocated the MWF 1:00-1:50 p.m. time slot."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: CLASS.md changes the scheduling rule for every introductory course taught by Henry Ramso, also affecting his Intro. to Statistics sections outside the listed cells."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: CLASS.md changes the scheduling rule for every introductory course taught by Henry Ramso, also affecting his Intro. to Statistics sections outside the listed cells."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Employee 412 Robert E. Smith: hire date 1985-6-24 -> 1988-5-16",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 10,
+          "primary_key": {
+            "EMP_NUM": 412
+          },
+          "column": "EMP_HIREDATE",
+          "old": "1985-6-24",
+          "new": "1988-5-16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Robert Smith's official date of hire was recorded as June 24, 1985.",
+          "replace": "Robert Smith's official date of hire was recorded as May 16, 1988."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "His date of hire was recorded as June 24, 1985, and",
+          "replace": "His date of hire was recorded as May 16, 1988, and"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: EMPLOYEE.md changes hire dates in passages about two distinct Robert Smiths—one born June 19, 1955, and another born September 25, 1963—although only employee 412 is targeted."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: EMPLOYEE.md changes hire dates in passages about two distinct Robert Smiths—one born June 19, 1955, and another born September 25, 1963—although only employee 412 is targeted."
+        }
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Student 324257 Smithson: class Jr -> So (hours 81 -> 48 to stay consistent)",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_CLASS",
+          "old": "Jr",
+          "new": "So"
+        },
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_HRS",
+          "old": 81,
+          "new": 48
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "has a teaching load equivalent to 9 courses, with each course requiring 9 student hours.",
+          "replace": "has a teaching load equivalent to 8 courses, with each course requiring 6 student hours."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "any student with this academic standing is classified as a Jr.",
+          "replace": "any student with this academic standing is classified as a So."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changes the university-wide classification rule for every student with fewer than three completed semesters, affecting other records such as Biology's Donelly, who has completed exactly one academic year. The rule change is not confined to student 324257."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changes the university-wide classification rule for every student with fewer than three completed semesters, affecting other records such as Biology's Donelly, who has completed exactly one academic year. The rule change is not confined to student 324257."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t008",
+      "reason": "only two school codes exist (BUS, A&SCI); putting Biology in the School of Business is implausible, and inventing a new school would require new rules"
+    },
+    {
+      "target": "t010",
+      "reason": "only two school codes exist (BUS, A&SCI); putting English in the School of Business is implausible"
+    },
+    {
+      "target": "t012",
+      "reason": "Robert T. Smith's surname is entangled with a deliberate two-Robert-Smith disambiguation across EMPLOYEE, CLASS and PROFESSOR documents (dozens of mentions, some mixing both employees); renaming cannot be done cleanly"
+    },
+    {
+      "target": "t026",
+      "reason": "the documents never tie a last name to this student; the only 'John Smith' mention is a Mathematics distractor that also matches student 324299"
+    }
+  ]
+}

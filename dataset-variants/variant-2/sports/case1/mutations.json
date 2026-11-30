@@ -1,0 +1,733 @@
+{
+  "case": "sports/case1",
+  "variant": "variant-2",
+  "source": "dataset/sports/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 15,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Colbertaldo 400m split 3:55.37 -> 3:54.86",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 2,
+          "primary_key": {
+            "ID": 5
+          },
+          "column": "meter_400",
+          "old": "3:55.37",
+          "new": "3:54.86"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "recorded time in the 400-meter event is 3:55.37.",
+          "replace": "recorded time in the 400-meter event is 3:54.86."
+        },
+        {
+          "file": "swimmer.md",
+          "find": "Federico Colbertaldo's 3:55.37 at the 400 wall",
+          "replace": "Federico Colbertaldo's 3:54.86 at the 400 wall"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 2,
+            "column": "meter_400",
+            "read_mutated": "3:54.86",
+            "read_original": "3:55.37",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Rouault 100m split 55.67 -> 56.18",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 3,
+          "primary_key": {
+            "ID": 8
+          },
+          "column": "meter_100",
+          "old": 55.67,
+          "new": 56.18
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "posted a time of 55.67 for the 100-meter event",
+          "replace": "posted a time of 56.18 for the 100-meter event"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 3,
+            "column": "meter_100",
+            "read_mutated": 56.18,
+            "read_original": 55.67,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Fesenko 700m split 6:55.07 -> 6:54.21 (4:01.50 + 2:52.71)",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 4,
+          "primary_key": {
+            "ID": 1
+          },
+          "column": "meter_700",
+          "old": "6:55.07",
+          "new": "6:54.21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "remaining 300 meters of the same event in 2 minutes and 53.57 seconds",
+          "replace": "remaining 300 meters of the same event in 2 minutes and 52.71 seconds"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 4,
+            "column": "meter_700",
+            "read_mutated": "6:54.21",
+            "read_original": "6:55.07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Mellouli 600m split 5:52.92 -> 5:51.15 (2:54.10 + 2:57.05)",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 7,
+          "primary_key": {
+            "ID": 3
+          },
+          "column": "meter_600",
+          "old": "5:52.92",
+          "new": "5:51.15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "recorded as 2 minutes and 55.00 seconds. He completed the second half of that same race in 2 minutes and 57.92 seconds.",
+          "replace": "recorded as 2 minutes and 54.10 seconds. He completed the second half of that same race in 2 minutes and 57.05 seconds."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 7,
+            "column": "meter_600",
+            "read_mutated": "5:51.15",
+            "read_original": "5:52.92",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006",
+        "t007",
+        "t008"
+      ],
+      "summary": "Gazprom Arena: Saint Petersburg, Russia, opened 2005 -> Minsk, Belarus, opened 2008",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 1,
+          "primary_key": {
+            "ID": 2
+          },
+          "column": "City",
+          "old": "Saint Petersburg",
+          "new": "Minsk"
+        },
+        {
+          "table": "stadium",
+          "row": 1,
+          "primary_key": {
+            "ID": 2
+          },
+          "column": "Country",
+          "old": "Russia",
+          "new": "Belarus"
+        },
+        {
+          "table": "stadium",
+          "row": 1,
+          "primary_key": {
+            "ID": 2
+          },
+          "column": "Opening_year",
+          "old": 2005,
+          "new": 2008
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "measured in thousands. | Saint Petersburg |",
+          "replace": "measured in thousands. | Minsk |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The Gazprom Arena is located in St. Petersburg. | The Gazprom Arena is officially registered under the international country code RU.",
+          "replace": "The Gazprom Arena is located in Minsk. | The Gazprom Arena is officially registered under the international country code BY."
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 2 | Gazprom Arena | St. Petersburg | RU |",
+          "replace": "| 2 | Gazprom Arena | Minsk | BY |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The stadium's grand opening took place a half-decade after the project was initiated.",
+          "replace": "The stadium's grand opening took place eight years after the project was initiated."
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 3 | Gazprom Arena | St. Petersburg | RU | 2005 |",
+          "replace": "| 3 | Gazprom Arena | Minsk | BY | 2008 |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "Gazprom Arena in St. Petersburg, producing a notable clustering",
+          "replace": "Estadio La Peineta in Madrid, producing a notable clustering"
+        },
+        {
+          "file": "event.md",
+          "find": "along the western shore of Krestovsky Island",
+          "replace": "along the western shore of the Drazdy reservoir"
+        },
+        {
+          "file": "event.md",
+          "find": "| Gazprom Arena | St. Petersburg | A significant milestone",
+          "replace": "| Gazprom Arena | Minsk | A significant milestone"
+        },
+        {
+          "file": "event.md",
+          "find": "| Gazprom Arena | St. Petersburg | The Gazprom Arena was constructed",
+          "replace": "| Gazprom Arena | Minsk | The Gazprom Arena was constructed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "stadium",
+            "row": 1,
+            "column": "City",
+            "read_mutated": "Minsk",
+            "read_original": "Saint Petersburg",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "stadium",
+            "row": 1,
+            "column": "Country",
+            "read_mutated": "Belarus",
+            "read_original": "Russia",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "stadium",
+            "row": 1,
+            "column": "Opening_year",
+            "read_mutated": 2008,
+            "read_original": 2005,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Record 1 (Fesenko, FINA): NC -> Loss (non-podium finish)",
+      "cells": [
+        {
+          "table": "record",
+          "row": 0,
+          "primary_key": {
+            "ID": 1
+          },
+          "column": "Result",
+          "old": "NC",
+          "new": "Loss"
+        }
+      ],
+      "edits": [
+        {
+          "file": "record.md",
+          "find": "Sergiy Fesenko's official status was recorded as 'Not Classified'. The NC designation was applied following a post-race technical review that identified a procedural irregularity unrelated to his in-water performance.",
+          "replace": "Sergiy Fesenko's official status was recorded as 'Non-Podium Finish'. The non-podium designation was confirmed following a post-race technical review of the finishing order."
+        },
+        {
+          "file": "record.md",
+          "find": "| 4 | Sergiy | FESENKO | | NC | | | | 0 |",
+          "replace": "| 4 | Sergiy | FESENKO | | 0 | | | | 0 |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "record",
+            "row": 0,
+            "column": "Result",
+            "read_mutated": "Loss",
+            "read_original": "NC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Record 8 (Hackett, FINA): Win -> Loss (clerical error reversed)",
+      "cells": [
+        {
+          "table": "record",
+          "row": 7,
+          "primary_key": {
+            "ID": 8
+          },
+          "column": "Result",
+          "old": "Win",
+          "new": "Loss"
+        }
+      ],
+      "edits": [
+        {
+          "file": "record.md",
+          "find": "A clerical error initially posted his result as a loss.",
+          "replace": "A clerical error initially posted his result as a win."
+        },
+        {
+          "file": "record.md",
+          "find": "The corrected and official result for his performance was a win.",
+          "replace": "The corrected and official result for his performance was a loss."
+        },
+        {
+          "file": "record.md",
+          "find": "| FINA Event | Grant HACKETT | 0 | 1 | Clerical error corrected |",
+          "replace": "| FINA Event | Grant HACKETT | 1 | 0 | Clerical error corrected |"
+        },
+        {
+          "file": "record.md",
+          "find": "| 4 | Grant | HACKETT | 1 | | 0 | | | 1 |",
+          "replace": "| 4 | Grant | HACKETT | 0 | | 0 | | | 0 |"
+        },
+        {
+          "file": "record.md",
+          "find": "| 2 | Grant | HACKETT | | 1 | | | | 1 |",
+          "replace": "| 2 | Grant | HACKETT | | 0 | | | | 0 |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "record",
+            "row": 7,
+            "column": "Result",
+            "read_mutated": "Loss",
+            "read_original": "Win",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Record 10 (Stevens, FINA): Win -> Loss",
+      "cells": [
+        {
+          "table": "record",
+          "row": 9,
+          "primary_key": {
+            "ID": 10
+          },
+          "column": "Result",
+          "old": "Win",
+          "new": "Loss"
+        }
+      ],
+      "edits": [
+        {
+          "file": "record.md",
+          "find": "the performance by Craig Stevens at the FINA event secured him a win.",
+          "replace": "the performance by Craig Stevens at the FINA event left him off the podium."
+        },
+        {
+          "file": "record.md",
+          "find": "Craig Stevens subsequently competed at the FINA event, where his ledger was updated to reflect the outcome code STATUS_WIN.",
+          "replace": "Craig Stevens subsequently competed at the FINA event, where he finished outside the medal positions and was entered in the non-podium registry."
+        },
+        {
+          "file": "record.md",
+          "find": "a distinction he shared briefly with Stevens before tiebreak procedures were applied.",
+          "replace": "a distinction he held a full code clear of Stevens once tiebreak procedures were applied."
+        },
+        {
+          "file": "record.md",
+          "find": "| 2 | Craig | STEVENS | 1 | 0 | 1 | | 0 | 2 |",
+          "replace": "| 2 | Craig | STEVENS | 0 | 0 | 1 | | 0 | 1 |"
+        },
+        {
+          "file": "record.md",
+          "find": "| 3 | Craig | STEVENS | 1 | 1 | 0 | | 0 | 2 |",
+          "replace": "| 3 | Craig | STEVENS | 1 | 0 | 0 | | 0 | 1 |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "record",
+            "row": 9,
+            "column": "Result",
+            "read_mutated": "Loss",
+            "read_original": "STATUS_WIN",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Swimmer Federico Colbertaldo: nationality Italy -> Switzerland",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 2,
+          "primary_key": {
+            "ID": 5
+          },
+          "column": "Nationality",
+          "old": "Italy",
+          "new": "Switzerland"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "Federico Colbertaldo, an Italian swimmer known",
+          "replace": "Federico Colbertaldo, a Swiss swimmer known"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "demonstrated the Italian's characteristically smooth",
+          "replace": "demonstrated the Swiss swimmer's characteristically smooth"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "renowned Italian national team coaches in Verona",
+          "replace": "renowned Swiss national team coaches in Tenero"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Italian, who had trained under Marco Pedoja at the Livorno aquatics center since relocating from Padova in 2005",
+          "replace": "The Swiss swimmer, who had trained under Marco Pedoja at the Livorno aquatics center since relocating from Lugano in 2005"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Italian's even pacing strategy",
+          "replace": "The Swiss swimmer's even pacing strategy"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "though the Italian's lead was razor-thin",
+          "replace": "though the Swiss swimmer's lead was razor-thin"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "with the Italian national coaching staff in Verona",
+          "replace": "with the Swiss national coaching staff in Tenero"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "who had previously represented Italy at multiple European Championships",
+          "replace": "who had previously represented Switzerland at multiple European Championships"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "Colbertaldo, the Italian veteran who",
+          "replace": "Colbertaldo, the Swiss veteran who"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Italian veteran, representing",
+          "replace": "The Swiss veteran, representing"
+        },
+        {
+          "file": "record.md",
+          "find": "a new Italian national record",
+          "replace": "a new Swiss national record"
+        },
+        {
+          "file": "record.md",
+          "find": "who had represented Italy at multiple European championships",
+          "replace": "who had represented Switzerland at multiple European championships"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Also changes Colbertaldo’s training location from Verona to Tenero, his coaches’ affiliation, and his former residence from Padova to Lugano. These are separate from nationality."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Also changes Colbertaldo’s training location from Verona to Tenero, his coaches’ affiliation, and his former residence from Padova to Lugano. These are separate from nationality."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009",
+        "t010",
+        "t011"
+      ],
+      "summary": "Stadium 3: Baku Olympic Stadium, Baku, Azerbaijan -> Tbilisi National Arena, Tbilisi, Georgia",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 2,
+          "primary_key": {
+            "ID": 3
+          },
+          "column": "name",
+          "old": "Baku Olympic Stadium",
+          "new": "Tbilisi National Arena"
+        },
+        {
+          "table": "stadium",
+          "row": 2,
+          "primary_key": {
+            "ID": 3
+          },
+          "column": "City",
+          "old": "Baku",
+          "new": "Tbilisi"
+        },
+        {
+          "table": "stadium",
+          "row": 2,
+          "primary_key": {
+            "ID": 3
+          },
+          "column": "Country",
+          "old": "Azerbaijan",
+          "new": "Georgia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "| 3 | Baku Olympic Stadium | The official seating capacity of the Baku Olympic Stadium is 68,000. | Baku |",
+          "replace": "| 3 | Tbilisi National Arena | The official seating capacity of the Tbilisi National Arena is 68,000. | Tbilisi |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The Baku Olympic Stadium notably hosted the opening and closing ceremonies of the 2015 European Games",
+          "replace": "The Tbilisi National Arena notably hosted the opening and closing ceremonies of the 2015 European Youth Olympic Festival"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 3 | Baku Olympic Stadium | The Baku Olympic Stadium is situated in the city of Baku. | The Baku Olympic Stadium is the home ground for the national football team. This team competes internationally under the official IOC and FIFA country code AZE. |",
+          "replace": "| 3 | Tbilisi National Arena | The Tbilisi National Arena is situated in the city of Tbilisi. | The Tbilisi National Arena is the home ground for the national football team. This team competes internationally under the official IOC and FIFA country code GEO. |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The official seating capacity of the Baku Olympic Stadium stands at 68,000",
+          "replace": "The official seating capacity of the Tbilisi National Arena stands at 68,000"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 3 | Baku Olympic Stadium | Baku | AZE | The Baku Olympic Stadium officially opened in 2005. |",
+          "replace": "| 3 | Tbilisi National Arena | Tbilisi | GEO | The Tbilisi National Arena officially opened in 2005. |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "the Baku Olympic Stadium's 68,000-seat configuration",
+          "replace": "the Tbilisi National Arena's 68,000-seat configuration"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 5 | Baku Olympic Stadium | Baku | AZE | 2005 |",
+          "replace": "| 5 | Tbilisi National Arena | Tbilisi | GEO | 2005 |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "with the Baku Olympic Stadium and the ",
+          "replace": "with the Tbilisi National Arena and the "
+        },
+        {
+          "file": "event.md",
+          "find": "held concurrently in two host cities: Baku and Istanbul. The premier venue for the events taking place in Azerbaijan's capital was the Baku Olympic Stadium. The Baku Olympic Stadium, with a permanent seating capacity of 68,700, was originally constructed for the inaugural European Games in 2015",
+          "replace": "held concurrently in two host cities: Tbilisi and Istanbul. The premier venue for the events taking place in Georgia's capital was the Tbilisi National Arena. The Tbilisi National Arena, with a permanent seating capacity of 68,700, was originally constructed for the 2015 European Youth Olympic Festival"
+        },
+        {
+          "file": "event.md",
+          "find": "| Baku Olympic Stadium / Istanbul |",
+          "replace": "| Tbilisi National Arena / Istanbul |"
+        },
+        {
+          "file": "event.md",
+          "find": "| Baku Olympic Stadium | Baku | A major infrastructure project in Baku began",
+          "replace": "| Tbilisi National Arena | Tbilisi | A major infrastructure project in Tbilisi began"
+        },
+        {
+          "file": "event.md",
+          "find": "The venue resulting from this construction effort is the Baku Olympic Stadium.",
+          "replace": "The venue resulting from this construction effort is the Tbilisi National Arena."
+        },
+        {
+          "file": "event.md",
+          "find": "across Baku and Istanbul required coordination between the Baku Olympic Stadium operations team",
+          "replace": "across Tbilisi and Istanbul required coordination between the Tbilisi National Arena operations team"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Also replaces the 2015 European Games with the European Youth Olympic Festival in the stadium’s hosting and construction history, changing facts beyond its name and location."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Also replaces the 2015 European Games with the European Youth Olympic Festival in the stadium’s hosting and construction history, changing facts beyond its name and location."
+        }
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Fisht Olympic Stadium capacity 47,659 -> 51,842",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 7,
+          "primary_key": {
+            "ID": 8
+          },
+          "column": "Capacity",
+          "old": 47659,
+          "new": 51842
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "| 8 | Stadium (Row 7 Entry) | The stadium's seating chart accounts for a total of forty-seven thousand, six hundred and fifty-nine spectators.",
+          "replace": "| 8 | Stadium (Row 7 Entry) | The stadium's seating chart accounts for a total of fifty-one thousand, eight hundred and forty-two spectators."
+        },
+        {
+          "file": "stadium.md",
+          "find": "| RU | 47,659 | Completed |",
+          "replace": "| RU | 51,842 | Completed |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "bringing the stadium's seating chart to account for a total of forty-seven thousand, six hundred and fifty-nine spectators.",
+          "replace": "bringing the stadium's seating chart to account for a total of fifty-one thousand, eight hundred and forty-two spectators."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3 and 4: Edit 3 changes Arena Baltika’s stated capacity, not Fisht’s. Its new total of 51,842 also contradicts the accompanying calculation: 44,500 + 515 = 45,015 (docs/stadium.md:41)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3 and 4: Edit 3 changes Arena Baltika’s stated capacity, not Fisht’s. Its new total of 51,842 also contradicts the accompanying calculation: 44,500 + 515 = 45,015 (docs/stadium.md:41)."
+        }
+      }
+    }
+  ],
+  "declined": []
+}

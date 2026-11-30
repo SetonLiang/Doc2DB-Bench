@@ -1,0 +1,2082 @@
+{
+  "case": "sports/case5",
+  "variant": "variant-1",
+  "source": "dataset/sports/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 53,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "City id 34 (1980 Summer host): 'Moskva' -> 'Leningrad'",
+      "cells": [
+        {
+          "table": "city",
+          "row": 11,
+          "primary_key": {
+            "id": 34
+          },
+          "column": "city_name",
+          "old": "Moskva",
+          "new": "Leningrad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "Among these host cities are Montreal and Moscow. Among these host cities are Montreal and Moscow.",
+          "replace": "Among these host cities are Montreal and Leningrad. Among these host cities are Montreal and Leningrad."
+        },
+        {
+          "file": "games_city.md",
+          "find": "The capital of the Soviet Union was Moskva. The capital of the Soviet Union was Moskva. The decision to award those Games to Moskva",
+          "replace": "The second city of the Soviet Union was Leningrad. The second city of the Soviet Union was Leningrad. The decision to award those Games to Leningrad"
+        },
+        {
+          "file": "games_city.md",
+          "find": "along the Moskva River corridor",
+          "replace": "along the Neva River corridor"
+        },
+        {
+          "file": "games.md",
+          "find": "held in the year 1980 in Moscow and",
+          "replace": "held in the year 1980 in Leningrad and"
+        },
+        {
+          "file": "games.md",
+          "find": "However, the Moscow edition of that same year",
+          "replace": "However, the Leningrad edition of that same year"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "a Moscow-edition record",
+          "replace": "a Leningrad-edition record"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 11,
+            "column": "city_name",
+            "read_mutated": "Leningrad",
+            "read_original": "Moskva",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "City id 23 (1984 Winter host): 'Sarajevo' -> 'Ljubljana'",
+      "cells": [
+        {
+          "table": "city",
+          "row": 24,
+          "primary_key": {
+            "id": 23
+          },
+          "column": "city_name",
+          "old": "Sarajevo",
+          "new": "Ljubljana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "held in the year 1984, in Sarajevo,",
+          "replace": "held in the year 1984, in Ljubljana,"
+        },
+        {
+          "file": "games.md",
+          "find": "held in Sarajevo with a program centered",
+          "replace": "held in Ljubljana with a program centered"
+        },
+        {
+          "file": "games.md",
+          "find": "The Sarajevo Games were notably",
+          "replace": "The Ljubljana Games were notably"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the 1984 Winter Games were hosted by the city of Sarajevo, the 1984 Winter Games were hosted by the city of Sarajevo,",
+          "replace": "the 1984 Winter Games were hosted by the city of Ljubljana, the 1984 Winter Games were hosted by the city of Ljubljana,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 24,
+            "column": "city_name",
+            "read_mutated": "Ljubljana",
+            "read_original": "Sarajevo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t012",
+        "t013"
+      ],
+      "summary": "NOC id 26: 'BLR'/'Belarus' -> 'MDA'/'Moldova'",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 25,
+          "primary_key": {
+            "id": 26
+          },
+          "column": "noc",
+          "old": "BLR",
+          "new": "MDA"
+        },
+        {
+          "table": "noc_region",
+          "row": 25,
+          "primary_key": {
+            "id": 26
+          },
+          "column": "region_name",
+          "old": "Belarus",
+          "new": "Moldova"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "coded as BLR, represents a landlocked country in Eastern Europe. This nation's name is derived from the term 'White Rus'. It shares a border with Russia to the east and Poland to the west. The BLR committee's",
+          "replace": "coded as MDA, represents a landlocked country in Eastern Europe. This nation's name is derived from the Moldova River. It shares a border with Ukraine to the east and Romania to the west. The MDA committee's"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "representing the BLR and UKR committees",
+          "replace": "representing the MDA and UKR committees"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 25,
+            "column": "noc",
+            "read_mutated": "MDA",
+            "read_original": "BLR",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "noc_region",
+            "row": 25,
+            "column": "region_name",
+            "read_mutated": "Moldova",
+            "read_original": "Belarus",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t015"
+      ],
+      "summary": "NOC BUL region: 'Bulgaria' -> 'Albania'",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 31,
+          "primary_key": {
+            "id": 33
+          },
+          "column": "region_name",
+          "old": "Bulgaria",
+          "new": "Albania"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code BUL is assigned to the country of Bulgaria.",
+          "replace": "code BUL is assigned to the country of Albania."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "such as BUL for Bulgaria and CRO",
+          "replace": "such as BUL for Albania and CRO"
+        },
+        {
+          "file": "person_region.md",
+          "find": "under the Bulgarian delegation across",
+          "replace": "under the Albanian delegation across"
+        },
+        {
+          "file": "person_region.md",
+          "find": "The Bulgarian Olympic Committee underwent",
+          "replace": "The Albanian Olympic Committee underwent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 31,
+            "column": "region_name",
+            "read_mutated": "Albania",
+            "read_original": "Bulgaria",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t016"
+      ],
+      "summary": "NOC PER region: 'Peru' -> 'Paraguay'",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 43,
+          "primary_key": {
+            "id": 158
+          },
+          "column": "region_name",
+          "old": "Peru",
+          "new": "Paraguay"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "is that of Peru, a South American committee whose code follows the straightforward truncation convention",
+          "replace": "is that of Paraguay, a South American committee whose code departs from the straightforward truncation convention"
+        },
+        {
+          "file": "person_region.md",
+          "find": "review of Peruvian delegation records",
+          "replace": "review of Paraguayan delegation records"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 43,
+            "column": "region_name",
+            "read_mutated": "Paraguay",
+            "read_original": "Peru",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t017"
+      ],
+      "summary": "NOC id 191 (Switzerland): code 'SUI' -> 'CHE'",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 45,
+          "primary_key": {
+            "id": 191
+          },
+          "column": "noc",
+          "old": "SUI",
+          "new": "CHE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "with the code SUI represents the region of Switzerland",
+          "replace": "with the code CHE represents the region of Switzerland"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "The designation SUI for Switzerland",
+          "replace": "The designation CHE for Switzerland"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region for Paul Barth is SUI; the National Olympic Committee (NOC) region for Paul Barth is SUI,",
+          "replace": "region for Paul Barth is CHE; the National Olympic Committee (NOC) region for Paul Barth is CHE,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 45,
+            "column": "noc",
+            "read_mutated": "CHE",
+            "read_original": "SUI",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Person 87878 name: \"Mary Anne O'Connor\" -> 'Mary Beth Halloran'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 0,
+          "primary_key": {
+            "id": 87878
+          },
+          "column": "full_name",
+          "old": "Mary Anne O'Connor",
+          "new": "Mary Beth Halloran"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mary Anne O'Connor is an American former basketball player.",
+          "replace": "Mary Beth Halloran is an American former basketball player."
+        },
+        {
+          "file": "person.md",
+          "find": "For instance, Mary Anne O'Connor has a recorded height",
+          "replace": "For instance, Mary Beth Halloran has a recorded height"
+        },
+        {
+          "file": "person.md",
+          "find": "a health screening for Mary Anne O'Connor listed",
+          "replace": "a health screening for Mary Beth Halloran listed"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Mary Anne O'Connor was a member of the United States women's",
+          "replace": "Mary Beth Halloran was a member of the United States women's"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Mary Anne O'Connor was 22 years old",
+          "replace": "Mary Beth Halloran was 22 years old"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "- Mary Anne O'Connor was a member of the 2008 National Delegation",
+          "replace": "- Mary Beth Halloran was a member of the 2008 National Delegation"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Mary Anne O'Connor was 16 years old, placing",
+          "replace": "Mary Beth Halloran was 16 years old, placing"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "alongside O'Connor's within",
+          "replace": "alongside Halloran's within"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "and Mary Anne O'Connor (age 16",
+          "replace": "and Mary Beth Halloran (age 16"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "Mary Anne O'Connor was awarded the Bronze",
+          "replace": "Mary Beth Halloran was awarded the Bronze"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "O'Connor's record, by contrast",
+          "replace": "Halloran's record, by contrast"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 0,
+            "column": "full_name",
+            "read_mutated": "Mary Beth Halloran",
+            "read_original": "Mary Anne O'Connor",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Person 130784 name: 'Andrew Thomas Wilson' -> 'Gareth Thomas Pryde'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 1,
+          "primary_key": {
+            "id": 130784
+          },
+          "column": "full_name",
+          "old": "Andrew Thomas Wilson",
+          "new": "Gareth Thomas Pryde"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Andrew Thomas Wilson is male.",
+          "replace": "Gareth Thomas Pryde is male."
+        },
+        {
+          "file": "person.md",
+          "find": "Similarly, Andrew Thomas Wilson's height",
+          "replace": "Similarly, Gareth Thomas Pryde's height"
+        },
+        {
+          "file": "person.md",
+          "find": "personnel including Andrew Thomas Wilson and",
+          "replace": "personnel including Gareth Thomas Pryde and"
+        },
+        {
+          "file": "person.md",
+          "find": "Andrew Thomas Wilson has a weight of 75 kg",
+          "replace": "Gareth Thomas Pryde has a weight of 75 kg"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Andrew Thomas Wilson is an athlete",
+          "replace": "Gareth Thomas Pryde is an athlete"
+        },
+        {
+          "file": "person_region.md",
+          "find": "region for Andrew Thomas Wilson is SUD. The National Olympic Committee (NOC) region for Andrew Thomas Wilson is SUD.",
+          "replace": "region for Gareth Thomas Pryde is SUD. The National Olympic Committee (NOC) region for Gareth Thomas Pryde is SUD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 1,
+            "column": "full_name",
+            "read_mutated": "Gareth Thomas Pryde",
+            "read_original": "Andrew Thomas Wilson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Reidar Hjermstad height: 172 -> 168",
+      "cells": [
+        {
+          "table": "person",
+          "row": 2,
+          "primary_key": {
+            "id": 48883
+          },
+          "column": "height",
+          "old": 172,
+          "new": 168
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Reidar Hjermstad has a height of 172,",
+          "replace": "Reidar Hjermstad has a height of 168,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 2,
+            "column": "height",
+            "read_mutated": 168,
+            "read_original": 172,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Nanami Kino height: 166 (1.66 m) -> 171 (1.71 m)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 7,
+          "primary_key": {
+            "id": 60550
+          },
+          "column": "height",
+          "old": 166,
+          "new": 171
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "lists her height as 1.66 meters",
+          "replace": "lists her height as 1.71 meters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 7,
+            "column": "height",
+            "read_mutated": 171,
+            "read_original": 166,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Hans Schlecht height: 179 -> 185",
+      "cells": [
+        {
+          "table": "person",
+          "row": 8,
+          "primary_key": {
+            "id": 106945
+          },
+          "column": "height",
+          "old": 179,
+          "new": 185
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Hans Schlecht's height is 179,",
+          "replace": "Hans Schlecht's height is 185,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 8,
+            "column": "height",
+            "read_mutated": 185,
+            "read_original": 179,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Hans Schlecht weight: 71 kg (156.5 lb) -> 78 kg (171.9 lb)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 8,
+          "primary_key": {
+            "id": 106945
+          },
+          "column": "weight",
+          "old": 71,
+          "new": 78
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "recorded as 156.5 pounds, and this measurement is equivalent to 71 kilograms",
+          "replace": "recorded as 171.9 pounds, and this measurement is equivalent to 78 kilograms"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 8,
+            "column": "weight",
+            "read_mutated": 78,
+            "read_original": 71,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Mikul Konopka height: 193 -> 189",
+      "cells": [
+        {
+          "table": "person",
+          "row": 10,
+          "primary_key": {
+            "id": 62518
+          },
+          "column": "height",
+          "old": 193,
+          "new": 189
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mikul Konopka has a recorded height of 193",
+          "replace": "Mikul Konopka has a recorded height of 189"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 10,
+            "column": "height",
+            "read_mutated": 189,
+            "read_original": 193,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Mikul Konopka weight: 110 -> 103",
+      "cells": [
+        {
+          "table": "person",
+          "row": 10,
+          "primary_key": {
+            "id": 62518
+          },
+          "column": "weight",
+          "old": 110,
+          "new": 103
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mikul Konopka has a weight of 110 kg",
+          "replace": "Mikul Konopka has a weight of 103 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 10,
+            "column": "weight",
+            "read_mutated": 103,
+            "read_original": 110,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Person 62443 name: 'Erling Asbjrn Kongshaug' -> 'Torleif Arne Brekkestad'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 14,
+          "primary_key": {
+            "id": 62443
+          },
+          "column": "full_name",
+          "old": "Erling Asbjrn Kongshaug",
+          "new": "Torleif Arne Brekkestad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "for instance, Erling Asbjørn Kongshaug was a male athlete.",
+          "replace": "for instance, Torleif Arne Brekkestad was a male athlete."
+        },
+        {
+          "file": "person.md",
+          "find": "For instance, Erling Asbjørn Kongshaug's height",
+          "replace": "For instance, Torleif Arne Brekkestad's height"
+        },
+        {
+          "file": "person.md",
+          "find": "by the Kongshaug case conversion",
+          "replace": "by the Brekkestad case conversion"
+        },
+        {
+          "file": "person.md",
+          "find": "Erling Asbjørn Kongshaug's weight was 67 kg.",
+          "replace": "Torleif Arne Brekkestad's weight was 67 kg."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "illustrated by Erling Asbjrn Kongshaug was a participant",
+          "replace": "illustrated by Torleif Arne Brekkestad was a participant"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "places Kongshaug well above",
+          "replace": "places Brekkestad well above"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 14,
+            "column": "full_name",
+            "read_mutated": "Torleif Arne Brekkestad",
+            "read_original": "Erling Asbjrn Kongshaug",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Person 62443 height: 155 cm (5 ft 1 in) -> 168 cm (5 ft 6 in)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 14,
+          "primary_key": {
+            "id": 62443
+          },
+          "column": "height",
+          "old": 155,
+          "new": 168
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "as 5 feet 1 inch. For official records, this measurement was standardized to exactly 155 centimeters",
+          "replace": "as 5 feet 6 inches. For official records, this measurement was standardized to exactly 168 centimeters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 14,
+            "column": "height",
+            "read_mutated": 168,
+            "read_original": 155,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Person 116226 name: 'Takeshi Sugita' -> 'Hideo Matsukawa'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 15,
+          "primary_key": {
+            "id": 116226
+          },
+          "column": "full_name",
+          "old": "Takeshi Sugita",
+          "new": "Hideo Matsukawa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Similarly, Takeshi Sugita is male.",
+          "replace": "Similarly, Hideo Matsukawa is male."
+        },
+        {
+          "file": "person.md",
+          "find": "Takeshi Sugita has a recorded height of 165 cm.",
+          "replace": "Hideo Matsukawa has a recorded height of 165 cm."
+        },
+        {
+          "file": "person.md",
+          "find": "those for Takeshi Sugita (165 cm)",
+          "replace": "those for Hideo Matsukawa (165 cm)"
+        },
+        {
+          "file": "person.md",
+          "find": "like Takeshi Sugita, who was classified as having a sedentary desk job. Takeshi Sugita's role",
+          "replace": "like Hideo Matsukawa, who was classified as having a sedentary desk job. Hideo Matsukawa's role"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Takeshi Sugita was 24 years old",
+          "replace": "Hideo Matsukawa was 24 years old"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "for Schlecht and Sugita at",
+          "replace": "for Schlecht and Matsukawa at"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Takeshi Sugita was a participant in the 1924 Summer games, and however, there is no official record of Takeshi Sugita's age",
+          "replace": "Hideo Matsukawa was a participant in the 1924 Summer games, and however, there is no official record of Hideo Matsukawa's age"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "cases such as Sugita's",
+          "replace": "cases such as Matsukawa's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 15,
+            "column": "full_name",
+            "read_mutated": "Hideo Matsukawa",
+            "read_original": "Takeshi Sugita",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Person 39580 name: 'Corina Georgescu' -> 'Ileana Vasilescu'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 18,
+          "primary_key": {
+            "id": 39580
+          },
+          "column": "full_name",
+          "old": "Corina Georgescu",
+          "new": "Ileana Vasilescu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Corina Georgescu is a female.",
+          "replace": "Ileana Vasilescu is a female."
+        },
+        {
+          "file": "person.md",
+          "find": "Corina Georgescu is 169 cm tall.",
+          "replace": "Ileana Vasilescu is 169 cm tall."
+        },
+        {
+          "file": "person.md",
+          "find": "and Corina Georgescu (169 cm)",
+          "replace": "and Ileana Vasilescu (169 cm)"
+        },
+        {
+          "file": "person.md",
+          "find": "Corina Georgescu has a weight of 65,000 grams",
+          "replace": "Ileana Vasilescu has a weight of 65,000 grams"
+        },
+        {
+          "file": "person.md",
+          "find": "As with the Georgescu entry",
+          "replace": "As with the Vasilescu entry"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Corina Georgescu was 20 years old",
+          "replace": "Ileana Vasilescu was 20 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 18,
+            "column": "full_name",
+            "read_mutated": "Ileana Vasilescu",
+            "read_original": "Corina Georgescu",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Person 14140 (Bourque) weight: 97 kg (77 + 20) -> 92 kg (77 + 15)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 25,
+          "primary_key": {
+            "id": 14140
+          },
+          "column": "weight",
+          "old": 97,
+          "new": 92
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "plus an additional 20 points",
+          "replace": "plus an additional 15 points"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 25,
+            "column": "weight",
+            "read_mutated": 92,
+            "read_original": 97,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Barbara Chiu height: 158 -> 165",
+      "cells": [
+        {
+          "table": "person",
+          "row": 26,
+          "primary_key": {
+            "id": 20869
+          },
+          "column": "height",
+          "old": 158,
+          "new": 165
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Barbara Chiu has a recorded height of 158.",
+          "replace": "Barbara Chiu has a recorded height of 165."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 26,
+            "column": "height",
+            "read_mutated": 165,
+            "read_original": 158,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Person 31471 name: 'Alan Edwards' -> 'Colin Pettifer'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 27,
+          "primary_key": {
+            "id": 31471
+          },
+          "column": "full_name",
+          "old": "Alan Edwards",
+          "new": "Colin Pettifer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Similarly, Alan Edwards is a man,",
+          "replace": "Similarly, Colin Pettifer is a man,"
+        },
+        {
+          "file": "person.md",
+          "find": "Alan Edwards' height was just shy",
+          "replace": "Colin Pettifer's height was just shy"
+        },
+        {
+          "file": "person.md",
+          "find": "and Alan Edwards, who has a weight",
+          "replace": "and Colin Pettifer, who has a weight"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Alan Edwards is listed as a participant",
+          "replace": "Colin Pettifer is listed as a participant"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "with the Edwards case",
+          "replace": "with the Pettifer case"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Similarly, Alan Edwards is affiliated with the GBR National Olympic Committee (NOC) region, Alan Edwards is affiliated",
+          "replace": "Similarly, Colin Pettifer is affiliated with the GBR National Olympic Committee (NOC) region, Colin Pettifer is affiliated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 27,
+            "column": "full_name",
+            "read_mutated": "Colin Pettifer",
+            "read_original": "Alan Edwards",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Jill Horstead weight: 53 -> 60",
+      "cells": [
+        {
+          "table": "person",
+          "row": 29,
+          "primary_key": {
+            "id": 50033
+          },
+          "column": "weight",
+          "old": 53,
+          "new": 60
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Jill Horstead, whose weight is 53 kg",
+          "replace": "Jill Horstead, whose weight is 60 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 29,
+            "column": "weight",
+            "read_mutated": 60,
+            "read_original": 53,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Kim Yong-Gyu weight: 73 kg (160.9 lb) -> 79 kg (174.2 lb)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 31,
+          "primary_key": {
+            "id": 60358
+          },
+          "column": "weight",
+          "old": 73,
+          "new": 79
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "weight was listed as 160.9 pounds",
+          "replace": "weight was listed as 174.2 pounds"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 31,
+            "column": "weight",
+            "read_mutated": 79,
+            "read_original": 73,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Marissa Petra King weight: 53 -> 58",
+      "cells": [
+        {
+          "table": "person",
+          "row": 32,
+          "primary_key": {
+            "id": 60496
+          },
+          "column": "weight",
+          "old": 53,
+          "new": 58
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Marissa Petra King weighs 53 kg",
+          "replace": "Marissa Petra King weighs 58 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 32,
+            "column": "weight",
+            "read_mutated": 58,
+            "read_original": 53,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Person 61938 name: 'Gogi Murmanovich Koguashvili' -> 'Merab Otarovich Chkhenkeli'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 33,
+          "primary_key": {
+            "id": 61938
+          },
+          "column": "full_name",
+          "old": "Gogi Murmanovich Koguashvili",
+          "new": "Merab Otarovich Chkhenkeli"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Throughout his career, Gogi Murmanovich Koguashvili represented",
+          "replace": "Throughout his career, Merab Otarovich Chkhenkeli represented"
+        },
+        {
+          "file": "person.md",
+          "find": "The height of Gogi Murmanovich Koguashvili is 180.",
+          "replace": "The height of Merab Otarovich Chkhenkeli is 180."
+        },
+        {
+          "file": "person.md",
+          "find": "class, Gogi Murmanovich Koguashvili's previous division",
+          "replace": "class, Merab Otarovich Chkhenkeli's previous division"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Gogi Murmanovich Koguashvili participated in the 1924",
+          "replace": "Merab Otarovich Chkhenkeli participated in the 1924"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "entries such as Koguashvili's coexist",
+          "replace": "entries such as Chkhenkeli's coexist"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Gogi Murmanovich Koguashvili's birthplace is recorded as being within the Russian SFSR. Gogi Murmanovich Koguashvili's birthplace",
+          "replace": "Merab Otarovich Chkhenkeli's birthplace is recorded as being within the Russian SFSR. Merab Otarovich Chkhenkeli's birthplace"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 33,
+            "column": "full_name",
+            "read_mutated": "Merab Otarovich Chkhenkeli",
+            "read_original": "Gogi Murmanovich Koguashvili",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Jeannette Marianne Lewin weight: 63 -> 58",
+      "cells": [
+        {
+          "table": "person",
+          "row": 34,
+          "primary_key": {
+            "id": 69198
+          },
+          "column": "weight",
+          "old": 63,
+          "new": 58
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Lewin's weight is recorded as 63 kg",
+          "replace": "Lewin's weight is recorded as 58 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 34,
+            "column": "weight",
+            "read_mutated": 58,
+            "read_original": 63,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Ferenc Lorincz height: 175 (1.75 m) -> 183 (1.83 m)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 36,
+          "primary_key": {
+            "id": 71562
+          },
+          "column": "height",
+          "old": 175,
+          "new": 183
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "lists his stature as 1.75 meters",
+          "replace": "lists his stature as 1.83 meters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 36,
+            "column": "height",
+            "read_mutated": 183,
+            "read_original": 175,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Person 87670 name: \"Michael O'Brien\" -> 'Declan Furlong'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 39,
+          "primary_key": {
+            "id": 87670
+          },
+          "column": "full_name",
+          "old": "Michael O'Brien",
+          "new": "Declan Furlong"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Michael O'Brien is a male, and his",
+          "replace": "Declan Furlong is a male, and his"
+        },
+        {
+          "file": "person.md",
+          "find": "clerical error, Michael O'Brien's physical",
+          "replace": "clerical error, Declan Furlong's physical"
+        },
+        {
+          "file": "person.md",
+          "find": "In Michael O'Brien's file",
+          "replace": "In Declan Furlong's file"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Similarly, Michael O'Brien's national Olympic committee region is identified by the code IRL. Michael O'Brien's national",
+          "replace": "Similarly, Declan Furlong's national Olympic committee region is identified by the code IRL. Declan Furlong's national"
+        },
+        {
+          "file": "person_region.md",
+          "find": "for O'Brien's selection",
+          "replace": "for Furlong's selection"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 39,
+            "column": "full_name",
+            "read_mutated": "Declan Furlong",
+            "read_original": "Michael O'Brien",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Competitor 92690 (Lindahl, 2010 Winter) age: 39 -> 42",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 11,
+          "primary_key": {
+            "id": 92690
+          },
+          "column": "age",
+          "old": 39,
+          "new": 42
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "(Norberg-) was 39 years old",
+          "replace": "(Norberg-) was 42 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 11,
+            "column": "age",
+            "read_mutated": 42,
+            "read_original": 39,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Competitor 3498 (King, 2008 Summer) age: 23 -> 27",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 23,
+          "primary_key": {
+            "id": 3498
+          },
+          "column": "age",
+          "old": 23,
+          "new": 27
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "British national team at the age of 23",
+          "replace": "British national team at the age of 27"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 23,
+            "column": "age",
+            "read_mutated": 27,
+            "read_original": 23,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Competitor 35383 (Bondarenko, 2000 Summer) age: 19 -> 17",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 24,
+          "primary_key": {
+            "id": 35383
+          },
+          "column": "age",
+          "old": 19,
+          "new": 17
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "first at the age of 19 and later at 22",
+          "replace": "first at the age of 17 and later at 22"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 24,
+            "column": "age",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Competitor 61987 (Ratsey, 1928 Winter) age: 23 -> 31",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 27,
+          "primary_key": {
+            "id": 61987
+          },
+          "column": "age",
+          "old": 23,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "George Colin Ratsey was 23 years old.",
+          "replace": "George Colin Ratsey was 31 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 27,
+            "column": "age",
+            "read_mutated": 31,
+            "read_original": 23,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Competitor 107840 (Oxenstierna, 2008 Summer) age: 24 -> 33",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 36,
+          "primary_key": {
+            "id": 107840
+          },
+          "column": "age",
+          "old": 24,
+          "new": 33
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "och Wasa's age was 24;",
+          "replace": "och Wasa's age was 33;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 36,
+            "column": "age",
+            "read_mutated": 33,
+            "read_original": 24,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Sport 42: 'Rhythmic Gymnastics' -> 'Aesthetic Gymnastics' (and its event 205 name)",
+      "cells": [
+        {
+          "table": "sport",
+          "row": 11,
+          "primary_key": {
+            "id": 42
+          },
+          "column": "sport_name",
+          "old": "Rhythmic Gymnastics",
+          "new": "Aesthetic Gymnastics"
+        },
+        {
+          "table": "event",
+          "row": 27,
+          "primary_key": {
+            "id": 205
+          },
+          "column": "event_name",
+          "old": "Rhythmic Gymnastics Women's Group",
+          "new": "Aesthetic Gymnastics Women's Group"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "The sport of Rhythmic Gymnastics includes the event named Rhythmic Gymnastics Women's Group.",
+          "replace": "The sport of Aesthetic Gymnastics includes the event named Aesthetic Gymnastics Women's Group."
+        },
+        {
+          "file": "event.md",
+          "find": "Artistic Gymnastics, Rhythmic Gymnastics, and Trampoline",
+          "replace": "Artistic Gymnastics, Aesthetic Gymnastics, and Trampoline"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "in the Rhythmic Gymnastics Women's Group event",
+          "replace": "in the Aesthetic Gymnastics Women's Group event"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "The Rhythmic Gymnastics technical committee",
+          "replace": "The Aesthetic Gymnastics technical committee"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "protocols in rhythmic gymnastics were",
+          "replace": "protocols in aesthetic gymnastics were"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "sport",
+            "row": 11,
+            "column": "sport_name",
+            "read_mutated": "Aesthetic Gymnastics",
+            "read_original": "Rhythmic Gymnastics",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "event",
+            "row": 27,
+            "column": "event_name",
+            "read_mutated": "Aesthetic Gymnastics Women's Group",
+            "read_original": "Rhythmic Gymnastics Women's Group",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Event 44: 'Sailing Mixed Three Person Keelboat' -> 'Sailing Mixed Two Person Skiff'",
+      "cells": [
+        {
+          "table": "event",
+          "row": 16,
+          "primary_key": {
+            "id": 44
+          },
+          "column": "event_name",
+          "old": "Sailing Mixed Three Person Keelboat",
+          "new": "Sailing Mixed Two Person Skiff"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "an event named the Sailing Mixed Three Person Keelboat.",
+          "replace": "an event named the Sailing Mixed Two Person Skiff."
+        },
+        {
+          "file": "event.md",
+          "find": "the Sailing Mixed Three Person Keelboat, as a mixed-gender",
+          "replace": "the Sailing Mixed Two Person Skiff, as a mixed-gender"
+        },
+        {
+          "file": "event.md",
+          "find": "including the Sailing Mixed Three Person Keelboat, to confirm",
+          "replace": "including the Sailing Mixed Two Person Skiff, to confirm"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "in the Sailing Mixed Three Person Keelboat event during",
+          "replace": "in the Sailing Mixed Two Person Skiff event during"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "The Mixed Three Person Keelboat event, which",
+          "replace": "The Mixed Two Person Skiff event, which"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 16,
+            "column": "event_name",
+            "read_mutated": "Sailing Mixed Two Person Skiff",
+            "read_original": "Sailing Mixed Three Person Keelboat",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Event 266: \"Figure Skating Women's Singles\" -> \"Figure Skating Women's Free Skating\"",
+      "cells": [
+        {
+          "table": "event",
+          "row": 28,
+          "primary_key": {
+            "id": 266
+          },
+          "column": "event_name",
+          "old": "Figure Skating Women's Singles",
+          "new": "Figure Skating Women's Free Skating"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "known as Figure Skating Women's Singles.",
+          "replace": "known as Figure Skating Women's Free Skating."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 28,
+            "column": "event_name",
+            "read_mutated": "Figure Skating Women's Free Skating",
+            "read_original": "Figure Skating Women's Singles",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m018",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Person 116226 weight: 68 kg (70 - 2) -> 64 kg (70 - 6)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 15,
+          "primary_key": {
+            "id": 116226
+          },
+          "column": "weight",
+          "old": 68,
+          "new": 64
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "A 2 kg deduction from the standard",
+          "replace": "A 6 kg deduction from the standard"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changes the deduction for every sedentary employee from 2 kg to 6 kg, rather than limiting the change to this person's weight (docs/person.md:183)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changes the deduction for every sedentary employee from 2 kg to 6 kg, rather than limiting the change to this person's weight (docs/person.md:183)."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Person 77608 name: 'Judith McHale' -> 'Judith Carrow'",
+      "cells": [
+        {
+          "table": "person",
+          "row": 37,
+          "primary_key": {
+            "id": 77608
+          },
+          "column": "full_name",
+          "old": "Judith McHale",
+          "new": "Judith Carrow"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Judith McHale is a female whose",
+          "replace": "Judith Carrow is a female whose"
+        },
+        {
+          "file": "person.md",
+          "find": "Judith McHale is 174 centimeters tall.",
+          "replace": "Judith Carrow is 174 centimeters tall."
+        },
+        {
+          "file": "person.md",
+          "find": "and Judith McHale has a weight",
+          "replace": "and Judith Carrow has a weight"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Judith McHale's age was 20",
+          "replace": "Judith Carrow's age was 20"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "Judith McHale competed in the Cross Country",
+          "replace": "Judith Carrow competed in the Cross Country"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "Relay, Judith McHale's team placed",
+          "replace": "Relay, Judith Carrow's team placed"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "McHale's record therefore",
+          "replace": "Carrow's record therefore"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "like McHale's, demands",
+          "replace": "like Carrow's, demands"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Judith McHale, a notable figure in American public diplomacy, recently spoke at a conference. Judith McHale, a notable",
+          "replace": "Judith Carrow, a notable figure in American public diplomacy, recently spoke at a conference. Judith Carrow, a notable"
+        },
+        {
+          "file": "person_region.md",
+          "find": "also named Judith McHale, has been appointed as a team's chef de mission. A different public figure, also named Judith McHale,",
+          "replace": "also named Judith Carrow, has been appointed as a team's chef de mission. A different public figure, also named Judith Carrow,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also renames the chef de mission explicitly described as a different public figure, changing another person's name (docs/person_region.md:47)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also renames the chef de mission explicitly described as a different public figure, changing another person's name (docs/person_region.md:47)."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "1924 Winter year: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; also 'held concurrently in that same year' with 1924 Summer"
+    },
+    {
+      "target": "t004",
+      "reason": "1980 Summer year: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; 1980 Winter shares the year explicitly"
+    },
+    {
+      "target": "t005",
+      "reason": "games_name '2014 Winter' is derived from year and season; changing it alone would break that pattern"
+    },
+    {
+      "target": "t006",
+      "reason": "2008 season: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; a Winter Beijing 2008 would contradict many Summer-sport event mentions"
+    },
+    {
+      "target": "t007",
+      "reason": "1996 Summer year: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; the 'centennial' framing derives 1996 from 1896"
+    },
+    {
+      "target": "t008",
+      "reason": "1996 season: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions"
+    },
+    {
+      "target": "t009",
+      "reason": "1936 Summer year: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; 1932 Los Angeles is stated 'only four years' earlier"
+    },
+    {
+      "target": "t010",
+      "reason": "1968 season: games year/name/season are entangled: games_name embeds year and season, the same edition is restated across games.md, games_city.md, games_competitor.md and competitor_event.md, and rules (leap-year/same-calendar-year co-scheduling, centennial, four-year intervals) tie it to other editions; Grenoble 1968 Winter is restated in several docs"
+    },
+    {
+      "target": "t011",
+      "reason": "region name is the literal expansion of the 'U.A.E.' abbreviation used to identify the record"
+    },
+    {
+      "target": "t014",
+      "reason": "Bohemia is fixed by the BOH code and an exclusion rule over the Czech lands (not Moravia, not Silesia); no clean alternative"
+    },
+    {
+      "target": "t026",
+      "reason": "gender M is implied by the given name Arthur and male pronouns throughout several docs"
+    },
+    {
+      "target": "t040",
+      "reason": "gender M is implied by the given name Ferenc and male pronouns; changing it is implausible without renaming"
+    },
+    {
+      "target": "t043",
+      "reason": "gender F is implied by participation in a Women's relay event and female pronouns across docs"
+    },
+    {
+      "target": "t045",
+      "reason": "age 34 is tied to the other 1968 record's age 30 by an explicit 'four-year age increment' consistency statement"
+    }
+  ]
+}

@@ -1,0 +1,3718 @@
+{
+  "case": "finance/case2",
+  "variant": "variant-3",
+  "source": "dataset/finance/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 91,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Account 3924 district Karvina (NUTS CZ0803) -> Novy Jicin (NUTS CZ0804)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 3,
+          "primary_key": {
+            "account_id": 3924
+          },
+          "column": "district_id",
+          "old": "Karvina",
+          "new": "Novy Jicin"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "The specific classification code for this district is CZ0803.",
+          "replace": "The specific classification code for this district is CZ0804."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 3,
+            "column": "district_id",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Account 2276 created 1993-10-22 -> 1993-10-07",
+      "cells": [
+        {
+          "table": "account",
+          "row": 8,
+          "primary_key": {
+            "account_id": 2276
+          },
+          "column": "date",
+          "old": "1993-10-22",
+          "new": "1993-10-07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "was created on October twenty-second, and the year",
+          "replace": "was created on October seventh, and the year"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 8,
+            "column": "date",
+            "read_mutated": "1993-10-07",
+            "read_original": "1993-10-22",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Account 2276 frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 8,
+          "primary_key": {
+            "account_id": 2276
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "is classified as 'POPLATEK MESICNE', and the frequency of issuance for account 2276 is listed as 'POPLATEK MESICNE'.",
+          "replace": "is classified as 'POPLATEK MESICNE', while the frequency of issuance for account 2276 is listed as 'POPLATEK TYDNE'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 8,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Account 6289 district Zlin -> Hodonin",
+      "cells": [
+        {
+          "table": "account",
+          "row": 13,
+          "primary_key": {
+            "account_id": 6289
+          },
+          "column": "district_id",
+          "old": "Zlin",
+          "new": "Hodonin"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 6289 is registered in the Zlin district",
+          "replace": "account 6289 is registered in the Hodonin district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 13,
+            "column": "district_id",
+            "read_mutated": "Hodonin",
+            "read_original": "Zlin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Account 2829 frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 14,
+          "primary_key": {
+            "account_id": 2829
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Further examples of this standard arrangement include account 2829, where the statement for account 2829 is issued on a POPLATEK MESICNE basis, and account 6453, which also has",
+          "replace": "Further examples of this standard arrangement, apart from account 2829, where the statement for account 2829 is issued on a POPLATEK TYDNE basis, include account 6453, which has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 14,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Account 3536 created 1994-08-11 -> 1994-08-27",
+      "cells": [
+        {
+          "table": "account",
+          "row": 16,
+          "primary_key": {
+            "account_id": 3536
+          },
+          "column": "date",
+          "old": "1994-08-11",
+          "new": "1994-08-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 3536 was created on 1994-08-11.",
+          "replace": "Account 3536 was created on 1994-08-27."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 16,
+            "column": "date",
+            "read_mutated": "1994-08-27",
+            "read_original": "1994-08-11",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Account 3536 frequency POPLATEK MESICNE (monthly) -> POPLATEK TYDNE (weekly)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 16,
+          "primary_key": {
+            "account_id": 3536
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Similarly, the statement issuance for account 3536 is handled on a monthly basis, and for account 1473,",
+          "replace": "By contrast, the statement issuance for account 3536 is handled on a weekly basis, while for account 1473,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 16,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Account 7123 created 1993-04-14 -> 1993-04-28",
+      "cells": [
+        {
+          "table": "account",
+          "row": 20,
+          "primary_key": {
+            "account_id": 7123
+          },
+          "column": "date",
+          "old": "1993-04-14",
+          "new": "1993-04-28"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 7123, which was opened on April 14, 1993.",
+          "replace": "account 7123, which was opened on April 28, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 20,
+            "column": "date",
+            "read_mutated": "1993-04-28",
+            "read_original": "1993-04-14",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Account 7123 district Zlin -> Prerov",
+      "cells": [
+        {
+          "table": "account",
+          "row": 20,
+          "primary_key": {
+            "account_id": 7123
+          },
+          "column": "district_id",
+          "old": "Zlin",
+          "new": "Prerov"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 7123 is based in the Zlin district",
+          "replace": "Account 7123 is based in the Prerov district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 20,
+            "column": "district_id",
+            "read_mutated": "Prerov",
+            "read_original": "Zlin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Account 3248 frequency POPLATEK MESICNE -> POPLATEK PO OBRATU",
+      "cells": [
+        {
+          "table": "account",
+          "row": 23,
+          "primary_key": {
+            "account_id": 3248
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK PO OBRATU"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": ", and documentation confirms that for account number 3248, the frequency of issuance is listed as POPLATEK MESICNE.",
+          "replace": ", whereas documentation confirms that for account number 3248, the frequency of issuance is listed as POPLATEK PO OBRATU."
+        },
+        {
+          "file": "account.md",
+          "find": "For account number 3248, the frequency of issuance is listed as POPLATEK MESICNE.",
+          "replace": "For account number 3248, the frequency of issuance is listed as POPLATEK PO OBRATU."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 23,
+            "column": "frequency",
+            "read_mutated": "POPLATEK PO OBRATU",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Account 1831 created 1993-09-21 -> 1993-10-06",
+      "cells": [
+        {
+          "table": "account",
+          "row": 24,
+          "primary_key": {
+            "account_id": 1831
+          },
+          "column": "date",
+          "old": "1993-09-21",
+          "new": "1993-10-06"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 1831 created on September 21, 1993.",
+          "replace": "Account 1831 created on October 6, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 24,
+            "column": "date",
+            "read_mutated": "1993-10-06",
+            "read_original": "1993-09-21",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Account 10451 district Hl.m. Praha -> Praha - zapad",
+      "cells": [
+        {
+          "table": "account",
+          "row": 27,
+          "primary_key": {
+            "account_id": 10451
+          },
+          "column": "district_id",
+          "old": "Hl.m. Praha",
+          "new": "Praha - zapad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "the district for account 2644 is listed as Hl.m. Praha, and account 10451 is located within the Hl.m. Praha district.",
+          "replace": "and the district for account 2644 is listed as Hl.m. Praha, while account 10451 is located just outside the capital, within the Praha - zapad district."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 27,
+            "column": "district_id",
+            "read_mutated": "Praha - zapad",
+            "read_original": "Hl.m. Praha",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Account 2997 created 1997-09-09 -> 1997-09-16",
+      "cells": [
+        {
+          "table": "account",
+          "row": 29,
+          "primary_key": {
+            "account_id": 2997
+          },
+          "column": "date",
+          "old": "1997-09-09",
+          "new": "1997-09-16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 2997 listed as September 9th, 1997,",
+          "replace": "account 2997 listed as September 16th, 1997,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 29,
+            "column": "date",
+            "read_mutated": "1997-09-16",
+            "read_original": "1997-09-09",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Account 2997 district Teplice -> Litomerice",
+      "cells": [
+        {
+          "table": "account",
+          "row": 29,
+          "primary_key": {
+            "account_id": 2997
+          },
+          "column": "district_id",
+          "old": "Teplice",
+          "new": "Litomerice"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "the district associated with account 2997 is Teplice.",
+          "replace": "the district associated with account 2997 is Litomerice."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 29,
+            "column": "district_id",
+            "read_mutated": "Litomerice",
+            "read_original": "Teplice",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Account 2597 district Tachov -> Domazlice",
+      "cells": [
+        {
+          "table": "account",
+          "row": 46,
+          "primary_key": {
+            "account_id": 2597
+          },
+          "column": "district_id",
+          "old": "Tachov",
+          "new": "Domazlice"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 2597 is located in the city of Tachov",
+          "replace": "account 2597 is located in the city of Domazlice"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 46,
+            "column": "district_id",
+            "read_mutated": "Domazlice",
+            "read_original": "Tachov",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Account 2739 frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 47,
+          "primary_key": {
+            "account_id": 2739
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "The same monthly frequency was confirmed for account number 2739, the statement issuance frequency is set to POPLATEK MESICNE, and the frequency",
+          "replace": "Account number 2739 was an exception, as its statement issuance frequency is set to POPLATEK TYDNE, while the frequency"
+        },
+        {
+          "file": "account.md",
+          "find": "For account number 2739, the statement issuance frequency is set to POPLATEK MESICNE.",
+          "replace": "For account number 2739, the statement issuance frequency is set to POPLATEK TYDNE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 47,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Account 2811 district Kladno -> Rakovnik",
+      "cells": [
+        {
+          "table": "account",
+          "row": 48,
+          "primary_key": {
+            "account_id": 2811
+          },
+          "column": "district_id",
+          "old": "Kladno",
+          "new": "Rakovnik"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 2811 is based in the Kladno district",
+          "replace": "account 2811 is based in the Rakovnik district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 48,
+            "column": "district_id",
+            "read_mutated": "Rakovnik",
+            "read_original": "Kladno",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Account 3618 created 1993-09-29 -> 1993-09-22 (day written out)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 53,
+          "primary_key": {
+            "account_id": 3618
+          },
+          "column": "date",
+          "old": "1993-09-29",
+          "new": "1993-09-22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 3618 was established on the twenty-ninth day of the month;",
+          "replace": "Account 3618 was established on the twenty-second day of the month;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 53,
+            "column": "date",
+            "read_mutated": "1993-09-22",
+            "read_original": "1993-09-29",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Account 8982 district Zlin -> Vsetin (still in the Zlín Region)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 56,
+          "primary_key": {
+            "account_id": 8982
+          },
+          "column": "district_id",
+          "old": "Zlin",
+          "new": "Vsetin"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 8982 is based in the Zlin district",
+          "replace": "account 8982 is based in the Vsetin district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 56,
+            "column": "district_id",
+            "read_mutated": "Vsetin",
+            "read_original": "Zlin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Account 8982 frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 56,
+          "primary_key": {
+            "account_id": 8982
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 8982 has a frequency designated as 'POPLATEK MESICNE'.",
+          "replace": "Account 8982 has a frequency designated as 'POPLATEK TYDNE'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 56,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Account 9138 district Plzen - mesto -> Plzen - sever (Plzen - jih distractor kept)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 58,
+          "primary_key": {
+            "account_id": 9138
+          },
+          "column": "district_id",
+          "old": "Plzen - mesto",
+          "new": "Plzen - sever"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "with the account's correct district officially listed as Plzen - mesto.",
+          "replace": "with the account's correct district officially listed as Plzen - sever."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 58,
+            "column": "district_id",
+            "read_mutated": "Plzen - sever",
+            "read_original": "Plzen - mesto",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Account 9548 created 1996-06-07 -> 1996-06-24",
+      "cells": [
+        {
+          "table": "account",
+          "row": 59,
+          "primary_key": {
+            "account_id": 9548
+          },
+          "column": "date",
+          "old": "1996-06-07",
+          "new": "1996-06-24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Account 9548 was created on 1996-06-07.",
+          "replace": "Account 9548 was created on 1996-06-24."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 59,
+            "column": "date",
+            "read_mutated": "1996-06-24",
+            "read_original": "1996-06-07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Account 226 created 1997-02-23 -> 1997-02-26 (five days after account 4746's 1997-02-21)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 60,
+          "primary_key": {
+            "account_id": 226
+          },
+          "column": "date",
+          "old": "1997-02-23",
+          "new": "1997-02-26"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "and just two days later, the official creation date listed for account 226 is February twenty-third, nineteen ninety-seven.",
+          "replace": "and just five days later, the official creation date listed for account 226 is February twenty-sixth, nineteen ninety-seven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 60,
+            "column": "date",
+            "read_mutated": "1997-02-26",
+            "read_original": "1997-02-23",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Account 3021 created 1996-04-20 -> 1996-04-03",
+      "cells": [
+        {
+          "table": "account",
+          "row": 66,
+          "primary_key": {
+            "account_id": 3021
+          },
+          "column": "date",
+          "old": "1996-04-20",
+          "new": "1996-04-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 3021 was established on April 20, 1996.",
+          "replace": "account 3021 was established on April 3, 1996."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 66,
+            "column": "date",
+            "read_mutated": "1996-04-03",
+            "read_original": "1996-04-20",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Account 4774 created 1994-01-14 -> 1994-01-03 (40 days before 1994-02-12)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 70,
+          "primary_key": {
+            "account_id": 4774
+          },
+          "column": "date",
+          "old": "1994-01-14",
+          "new": "1994-01-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 4774 was established exactly 29 days prior to that event.",
+          "replace": "account 4774 was established exactly 40 days prior to that event."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 70,
+            "column": "date",
+            "read_mutated": "1994-01-03",
+            "read_original": "1994-01-14",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Account 4863 created 1996-03-12 -> 1996-03-19",
+      "cells": [
+        {
+          "table": "account",
+          "row": 71,
+          "primary_key": {
+            "account_id": 4863
+          },
+          "column": "date",
+          "old": "1996-03-12",
+          "new": "1996-03-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 4863 was established on March 12, 1996,",
+          "replace": "account 4863 was established on March 19, 1996,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 71,
+            "column": "date",
+            "read_mutated": "1996-03-19",
+            "read_original": "1996-03-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Account 4863 district Kolin -> Nymburk (Praha distractor kept)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 71,
+          "primary_key": {
+            "account_id": 4863
+          },
+          "column": "district_id",
+          "old": "Kolin",
+          "new": "Nymburk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "proper district, which is Kolin. This correction aligns it with other regional assets,",
+          "replace": "proper district, which is Nymburk. This correction places it alongside other Central Bohemian assets,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 71,
+            "column": "district_id",
+            "read_mutated": "Nymburk",
+            "read_original": "Kolin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Account 5632 created 1994-11-15 -> 1994-10-28 (written out)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 74,
+          "primary_key": {
+            "account_id": 5632
+          },
+          "column": "date",
+          "old": "1994-11-15",
+          "new": "1994-10-28"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 5632 is listed as the fifteenth of November, nineteen ninety-four,",
+          "replace": "account 5632 is listed as the twenty-eighth of October, nineteen ninety-four,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 74,
+            "column": "date",
+            "read_mutated": "1994-10-28",
+            "read_original": "1994-11-15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Account 8411 district Strakonice -> Pisek",
+      "cells": [
+        {
+          "table": "account",
+          "row": 82,
+          "primary_key": {
+            "account_id": 8411
+          },
+          "column": "district_id",
+          "old": "Strakonice",
+          "new": "Pisek"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 8411 is based in the Strakonice district",
+          "replace": "account 8411 is based in the Pisek district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 82,
+            "column": "district_id",
+            "read_mutated": "Pisek",
+            "read_original": "Strakonice",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Account 8625 frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 83,
+          "primary_key": {
+            "account_id": 8625
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "This classification extends to other accounts from the same period, where the statement issuance frequency associated with account number 8625 is classified as 'POPLATEK MESICNE'.",
+          "replace": "This classification does not extend to every account from the same period, as the statement issuance frequency associated with account number 8625 is classified as 'POPLATEK TYDNE'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 83,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Client 3496 district Zlin -> Kromeriz",
+      "cells": [
+        {
+          "table": "client",
+          "row": 3,
+          "primary_key": {
+            "client_id": 3496
+          },
+          "column": "district_name",
+          "old": "Zlin",
+          "new": "Kromeriz"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "Client 3496 is associated with the Zlin district",
+          "replace": "Client 3496 is associated with the Kromeriz district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 3,
+            "column": "district_name",
+            "read_mutated": "Kromeriz",
+            "read_original": "Zlin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Client 3704 birth date 1962-04-11 -> 1962-04-24 (father's job April 1 + 23 days)",
+      "cells": [
+        {
+          "table": "client",
+          "row": 7,
+          "primary_key": {
+            "client_id": 3704
+          },
+          "column": "birth_date",
+          "old": "1962-04-11",
+          "new": "1962-04-24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the family celebrated this milestone ten days after he began his new job",
+          "replace": "the family celebrated this milestone twenty-three days after he began his new job"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 7,
+            "column": "birth_date",
+            "read_mutated": "1962-04-24",
+            "read_original": "1962-04-11",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Client 1247 district Karvina -> Bruntal",
+      "cells": [
+        {
+          "table": "client",
+          "row": 13,
+          "primary_key": {
+            "client_id": 1247
+          },
+          "column": "district_name",
+          "old": "Karvina",
+          "new": "Bruntal"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "Client ID 1247 is associated with the Karvina district",
+          "replace": "Client ID 1247 is associated with the Bruntal district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 13,
+            "column": "district_name",
+            "read_mutated": "Bruntal",
+            "read_original": "Karvina",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Client 106 birth date 1968-12-30 -> 1968-12-09 (Apollo 8 Christmas Eve broadcast - 15 days)",
+      "cells": [
+        {
+          "table": "client",
+          "row": 30,
+          "primary_key": {
+            "client_id": 106
+          },
+          "column": "birth_date",
+          "old": "1968-12-30",
+          "new": "1968-12-09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the client was born exactly six days after that historic transmission.",
+          "replace": "the client was born exactly fifteen days before that historic transmission."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 30,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Client 1148 gender M -> F",
+      "cells": [
+        {
+          "table": "client",
+          "row": 37,
+          "primary_key": {
+            "client_id": 1148
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the records for client 1148 is male were found",
+          "replace": "the records for client 1148 is female were found"
+        },
+        {
+          "file": "client.md",
+          "find": "Client 1148 was born in the year 1941, his birth date",
+          "replace": "Client 1148 was born in the year 1941, her birth date"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 37,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Client 1731 gender F -> M",
+      "cells": [
+        {
+          "table": "client",
+          "row": 39,
+          "primary_key": {
+            "client_id": 1731
+          },
+          "column": "gender",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "subsequently her case history was examined",
+          "replace": "subsequently his case history was examined"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 39,
+            "column": "gender",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t047",
+        "t048"
+      ],
+      "summary": "Loan 6887 (account 9263) amount 39576 -> 44220, payments 3298 (3150+148) -> 3685 (3600+85), 12 months",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 1,
+          "primary_key": {
+            "loan_id": 6887
+          },
+          "column": "amount",
+          "old": 39576,
+          "new": 44220
+        },
+        {
+          "table": "loan",
+          "row": 1,
+          "primary_key": {
+            "loan_id": 6887
+          },
+          "column": "payments",
+          "old": 3298.0,
+          "new": 3685.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the final approved amount for account 9263 as 39,576 US dollars.",
+          "replace": "the final approved amount for account 9263 as 44,220 US dollars."
+        },
+        {
+          "file": "loan.md",
+          "find": "composed of a base service fee of $3150.",
+          "replace": "composed of a base service fee of $3600."
+        },
+        {
+          "file": "loan.md",
+          "find": "long-term client surcharge of $148 per month",
+          "replace": "long-term client surcharge of $85 per month"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 1,
+            "column": "amount",
+            "read_mutated": 44220,
+            "read_original": 39576,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 1,
+            "column": "payments",
+            "read_mutated": 3685.0,
+            "read_original": 3298.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Loan 6992 (account 9790) payments 2791 -> 2350; amount 133968 -> 112800 (48 months); joint total 153,012 -> 131,844",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 2,
+          "primary_key": {
+            "loan_id": 6992
+          },
+          "column": "payments",
+          "old": 2791.0,
+          "new": 2350.0
+        },
+        {
+          "table": "loan",
+          "row": 2,
+          "primary_key": {
+            "loan_id": 6992
+          },
+          "column": "amount",
+          "old": 133968,
+          "new": 112800
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "requires a monthly payment of 2791.0.",
+          "replace": "requires a monthly payment of 2350.0."
+        },
+        {
+          "file": "loan.md",
+          "find": "set at one hundred thirty-three thousand, nine hundred sixty-eight dollars",
+          "replace": "set at one hundred twelve thousand, eight hundred dollars"
+        },
+        {
+          "file": "loan.md",
+          "find": "a total of $153,012 in funding was approved across two accounts",
+          "replace": "a total of $131,844 in funding was approved across two accounts"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 2,
+            "column": "payments",
+            "read_mutated": 2350.0,
+            "read_original": 2791.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 2,
+            "column": "amount",
+            "read_mutated": 112800,
+            "read_original": 133968,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Loan 5992 (account 4863) date 1997-03-18 -> 1997-04-22",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 3,
+          "primary_key": {
+            "loan_id": 5992
+          },
+          "column": "date",
+          "old": "1997-03-18",
+          "new": "1997-04-22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "Subsequently, on March 18, 1997, the status",
+          "replace": "Subsequently, on April 22, 1997, the status"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 3,
+            "column": "date",
+            "read_mutated": "1997-04-22",
+            "read_original": "1997-03-18",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Loan 6297 (account 6363) payments 1459 (1400+59) -> 1346 (1300+46); amount 17508 -> 16152 (12 months)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 6,
+          "primary_key": {
+            "loan_id": 6297
+          },
+          "column": "payments",
+          "old": 1459.0,
+          "new": 1346.0
+        },
+        {
+          "table": "loan",
+          "row": 6,
+          "primary_key": {
+            "loan_id": 6297
+          },
+          "column": "amount",
+          "old": 17508,
+          "new": 16152
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "calculated from a base amount of 1400, to which an additional service charge of 59 is added",
+          "replace": "calculated from a base amount of 1300, to which an additional service charge of 46 is added"
+        },
+        {
+          "file": "loan.md",
+          "find": "granted an approved amount of 17,508 US dollars.",
+          "replace": "granted an approved amount of 16,152 US dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 6,
+            "column": "payments",
+            "read_mutated": 1346.0,
+            "read_original": 1459.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 6,
+            "column": "amount",
+            "read_mutated": 16152,
+            "read_original": 17508,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Loan 5221 (account 1284) duration 12 -> 24 (only derivable as amount/payments); amount 52512 -> 105024, payments 4376 kept",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 14,
+          "primary_key": {
+            "loan_id": 5221
+          },
+          "column": "duration",
+          "old": 12,
+          "new": 24
+        },
+        {
+          "table": "loan",
+          "row": 14,
+          "primary_key": {
+            "loan_id": 5221
+          },
+          "column": "amount",
+          "old": 52512,
+          "new": 105024
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "for the account with ID 1284, the approved amount is 52,512 US dollars.",
+          "replace": "for the account with ID 1284, the approved amount is 105,024 US dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 14,
+            "column": "duration",
+            "read_mutated": 24,
+            "read_original": null,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 14,
+            "column": "amount",
+            "read_mutated": 105024,
+            "read_original": 52512,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Loan 5398 (account 2187) payments 4456 -> 3870; amount 53472 -> 46440 (12 months)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 16,
+          "primary_key": {
+            "loan_id": 5398
+          },
+          "column": "payments",
+          "old": 4456.0,
+          "new": 3870.0
+        },
+        {
+          "table": "loan",
+          "row": 16,
+          "primary_key": {
+            "loan_id": 5398
+          },
+          "column": "amount",
+          "old": 53472,
+          "new": 46440
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the new monthly payment amount for the account was established at 4456.0.",
+          "replace": "the new monthly payment amount for the account was established at 3870.0."
+        },
+        {
+          "file": "loan.md",
+          "find": "the final approved amount for account 2187 was updated to 53472 US dollars.",
+          "replace": "the final approved amount for account 2187 was updated to 46440 US dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 16,
+            "column": "payments",
+            "read_mutated": 3870.0,
+            "read_original": 4456.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 16,
+            "column": "amount",
+            "read_mutated": 46440,
+            "read_original": 53472,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Loan 6153 (account 5632) amount 285600 -> 251400; payments 4760 -> 4190 (60 months)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 19,
+          "primary_key": {
+            "loan_id": 6153
+          },
+          "column": "amount",
+          "old": 285600,
+          "new": 251400
+        },
+        {
+          "table": "loan",
+          "row": 19,
+          "primary_key": {
+            "loan_id": 6153
+          },
+          "column": "payments",
+          "old": 4760.0,
+          "new": 4190.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "which was finalized at \\(285,600 US dollars\\). The approved amount for account 5632 was 285,600 US dollars.",
+          "replace": "which was finalized at \\(251,400 US dollars\\). The approved amount for account 5632 was 251,400 US dollars."
+        },
+        {
+          "file": "loan.md",
+          "find": "the monthly payments for account 5632 are 4760.0.",
+          "replace": "the monthly payments for account 5632 are 4190.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 19,
+            "column": "amount",
+            "read_mutated": 251400,
+            "read_original": 285600,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 19,
+            "column": "payments",
+            "read_mutated": 4190.0,
+            "read_original": 4760.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Loan 6745 (account 8625) status A -> B (finished, loan not paid), described in words",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 20,
+          "primary_key": {
+            "loan_id": 6745
+          },
+          "column": "status",
+          "old": "A",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "This outcome was also observed for account 8625, where account 8625",
+          "replace": "A different outcome was recorded for account 8625, where account 8625"
+        },
+        {
+          "file": "loan.md",
+          "find": "The records confirm that account 8625 was not assigned this special status, having been concluded with no problems.",
+          "replace": "The records confirm that account 8625 was assigned this special status, having been concluded with its loan not fully paid off."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 20,
+            "column": "status",
+            "read_mutated": "B",
+            "read_original": "A",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Loan 5591 (account 3021) duration 48 -> 36; amount 155616 -> 116712 (payments 3242 kept)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 22,
+          "primary_key": {
+            "loan_id": 5591
+          },
+          "column": "duration",
+          "old": 48,
+          "new": 36
+        },
+        {
+          "table": "loan",
+          "row": 22,
+          "primary_key": {
+            "loan_id": 5591
+          },
+          "column": "amount",
+          "old": 155616,
+          "new": 116712
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the loan for account ID 3021 has a duration of 48 months",
+          "replace": "the loan for account ID 3021 has a duration of 36 months"
+        },
+        {
+          "file": "loan.md",
+          "find": "the approved amount for account 3021 was $155.616K.",
+          "replace": "the approved amount for account 3021 was $116.712K."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 22,
+            "column": "duration",
+            "read_mutated": 36,
+            "read_original": 48,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 22,
+            "column": "amount",
+            "read_mutated": 116712,
+            "read_original": 155616,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t058"
+      ],
+      "summary": "Loan 6202 (account 5891) date 1994-04-18 -> 1994-05-26 (spelled out)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 23,
+          "primary_key": {
+            "loan_id": 6202
+          },
+          "column": "date",
+          "old": "1994-04-18",
+          "new": "1994-05-26"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "officially timestamped on the eighteenth of April, nineteen ninety-four.",
+          "replace": "officially timestamped on the twenty-sixth of May, nineteen ninety-four."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 23,
+            "column": "date",
+            "read_mutated": "1994-05-26",
+            "read_original": "1994-04-18",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Loan 6715 (account 8411) payments 3677 -> 3215 (annual 44124 -> 38580); amount 220620 -> 192900 (60 months)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 25,
+          "primary_key": {
+            "loan_id": 6715
+          },
+          "column": "payments",
+          "old": 3677.0,
+          "new": 3215.0
+        },
+        {
+          "table": "loan",
+          "row": 25,
+          "primary_key": {
+            "loan_id": 6715
+          },
+          "column": "amount",
+          "old": 220620,
+          "new": 192900
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the annual payments associated with account 8411 amount to 44124.0.",
+          "replace": "the annual payments associated with account 8411 amount to 38580.0."
+        },
+        {
+          "file": "loan.md",
+          "find": "the approved amount for account 8411 is 220,620 US dollars",
+          "replace": "the approved amount for account 8411 is 192,900 US dollars"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 25,
+            "column": "payments",
+            "read_mutated": 3215.0,
+            "read_original": 3677.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 25,
+            "column": "amount",
+            "read_mutated": 192900,
+            "read_original": 220620,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Loan 5245 (account 1407) duration 24 -> 12 (March 1, 1995 to March 1, 1996); amount 125472 -> 62736 (payments 5228 kept)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 27,
+          "primary_key": {
+            "loan_id": 5245
+          },
+          "column": "duration",
+          "old": 24,
+          "new": 12
+        },
+        {
+          "table": "loan",
+          "row": 27,
+          "primary_key": {
+            "loan_id": 5245
+          },
+          "column": "amount",
+          "old": 125472,
+          "new": 62736
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the same loan reached its maturity date on March 1, 1997.",
+          "replace": "the same loan reached its maturity date on March 1, 1996."
+        },
+        {
+          "file": "loan.md",
+          "find": "the approved amount for account 1407 is 125,472 US dollars",
+          "replace": "the approved amount for account 1407 is 62,736 US dollars"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 27,
+            "column": "duration",
+            "read_mutated": 12,
+            "read_original": 24,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 27,
+            "column": "amount",
+            "read_mutated": 62736,
+            "read_original": 125472,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Loan 5970 (account 4774) status C -> D (running, client in debt)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 29,
+          "primary_key": {
+            "loan_id": 5970
+          },
+          "column": "status",
+          "old": "C",
+          "new": "D"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "Similarly, the contract associated with account 4774 is currently running and is considered 'OK so far', and the repayment status for account 1407 is 'C'.",
+          "replace": "By contrast, the contract associated with account 4774 is currently running but its client has fallen into debt, while the repayment status for account 1407 is 'C'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 29,
+            "column": "status",
+            "read_mutated": "D",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t063",
+        "t064"
+      ],
+      "summary": "Orders 32748 (account 2276) amount 1615 = 2000-385 -> 2347 = 2500-153 and 29556 (account 96) amount 2140 -> 3726 (in words); four-account total 17,888.4 -> 20,206.4",
+      "cells": [
+        {
+          "table": "order",
+          "row": 0,
+          "primary_key": {
+            "order_id": 32748
+          },
+          "column": "amount",
+          "old": 1615.0,
+          "new": 2347.0
+        },
+        {
+          "table": "order",
+          "row": 2,
+          "primary_key": {
+            "order_id": 29556
+          },
+          "column": "amount",
+          "old": 2140.0,
+          "new": 3726.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "revealed a total of 17,888.4 processed",
+          "replace": "revealed a total of 20,206.4 processed"
+        },
+        {
+          "file": "order.md",
+          "find": "a charge of two thousand one hundred and forty linked to account 96",
+          "replace": "a charge of three thousand seven hundred and twenty-six linked to account 96"
+        },
+        {
+          "file": "order.md",
+          "find": "based on a calculation of 2000 minus 385",
+          "replace": "based on a calculation of 2500 minus 153"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 0,
+            "column": "amount",
+            "read_mutated": 2347.0,
+            "read_original": 1615.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "order",
+            "row": 2,
+            "column": "amount",
+            "read_mutated": 3726.0,
+            "read_original": 2140.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Order 29581 (account 107) account_to 9999049 -> 7350862",
+      "cells": [
+        {
+          "table": "order",
+          "row": 6,
+          "primary_key": {
+            "order_id": 29581
+          },
+          "column": "account_to",
+          "old": 9999049,
+          "new": 7350862
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "were directed to recipient accounts 9999049 and 40625691",
+          "replace": "were directed to recipient accounts 7350862 and 40625691"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 6,
+            "column": "account_to",
+            "read_mutated": 7350862,
+            "read_original": 9999049,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Order 29825 (account 281) amount 5578 -> 4163 ($5.578k -> $4.163k)",
+      "cells": [
+        {
+          "table": "order",
+          "row": 14,
+          "primary_key": {
+            "order_id": 29825
+          },
+          "column": "amount",
+          "old": 5578.0,
+          "new": 4163.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "was calculated to be $5.578k.",
+          "replace": "was calculated to be $4.163k."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 14,
+            "column": "amount",
+            "read_mutated": 4163.0,
+            "read_original": 5578.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Order 33451 (account 2739) account_to 92235922 -> 35872214",
+      "cells": [
+        {
+          "table": "order",
+          "row": 15,
+          "primary_key": {
+            "order_id": 33451
+          },
+          "column": "account_to",
+          "old": 92235922,
+          "new": 35872214
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "the transfer made to account number 92235922.",
+          "replace": "the transfer made to account number 35872214."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 15,
+            "column": "account_to",
+            "read_mutated": 35872214,
+            "read_original": 92235922,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Order 30549 (account 787) k_symbol SIPO (household) -> LEASING",
+      "cells": [
+        {
+          "table": "order",
+          "row": 19,
+          "primary_key": {
+            "order_id": 30549
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "LEASING"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "among the designated purposes for transactions on account 787 is the category for household payments",
+          "replace": "among the designated purposes for transactions on account 787 is the category for leasing payments"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 19,
+            "column": "k_symbol",
+            "read_mutated": "LEASING",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t071"
+      ],
+      "summary": "Order 40816 (account 7713) k_symbol SIPO (household) -> UVER (loan); insurance stays the superseded initial purpose",
+      "cells": [
+        {
+          "table": "order",
+          "row": 27,
+          "primary_key": {
+            "order_id": 40816
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "UVER"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "this account is now used to settle all household payments.",
+          "replace": "this account is now used to settle all loan payments."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 27,
+            "column": "k_symbol",
+            "read_mutated": "UVER",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Trans 420916 (account 1427) amount 3240 -> 4170 ($4.17k; group total 46,344 -> 47,274)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 3,
+          "primary_key": {
+            "trans_id": 420916
+          },
+          "column": "amount",
+          "old": 3240,
+          "new": 4170
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "identified a combined total of $46,344.",
+          "replace": "identified a combined total of $47,274."
+        },
+        {
+          "file": "trans.md",
+          "find": "account 1427 with a holding of $3.24k",
+          "replace": "account 1427 with a holding of $4.17k"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 3,
+            "column": "amount",
+            "read_mutated": 4170,
+            "read_original": 3240,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Trans 420916 (account 1427) operation VYBER -> VYBER KARTOU",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 3,
+          "primary_key": {
+            "trans_id": 420916
+          },
+          "column": "operation",
+          "old": "VYBER",
+          "new": "VYBER KARTOU"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "revealed a common pattern for three accounts (1427, 6363, and 212), all of which involved a 'VYBER' operation, while the fourth account, 363, was credited following a cash deposit.",
+          "replace": "revealed a common pattern for two accounts (6363 and 212), both of which involved a 'VYBER' operation, while account 1427 involved a credit card withdrawal ('VYBER KARTOU') and the fourth account, 363, was credited following a cash deposit."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 3,
+            "column": "operation",
+            "read_mutated": "VYBER KARTOU",
+            "read_original": "VYBER",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Trans 1879567 (account 6363) balance 72883 -> 68412 ($65,000 + $3,412)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 4,
+          "primary_key": {
+            "trans_id": 1879567
+          },
+          "column": "balance",
+          "old": 72883,
+          "new": 68412
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "the final account's total of $72,883 was the sum of its primary holding ($70,000) and an interest-bearing deposit ($2,883)",
+          "replace": "the final account's total of $68,412 was the sum of its primary holding ($65,000) and an interest-bearing deposit ($3,412)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 4,
+            "column": "balance",
+            "read_mutated": 68412,
+            "read_original": 72883,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Trans 1057737 (account 3617) balance 119244 -> 127506 (127.506k)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 5,
+          "primary_key": {
+            "trans_id": 1057737
+          },
+          "column": "balance",
+          "old": 119244,
+          "new": 127506
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "one documented as 119.244k USD",
+          "replace": "one documented as 127.506k USD"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 5,
+            "column": "balance",
+            "read_mutated": 127506,
+            "read_original": 119244,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t076"
+      ],
+      "summary": "Trans 1466756 (account 4995) amount 30 -> 45 (voided $35 distractor kept)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 6,
+          "primary_key": {
+            "trans_id": 1466756
+          },
+          "column": "amount",
+          "old": 30,
+          "new": 45
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "initially showed a value of $35, which was later voided and corrected to $30.",
+          "replace": "initially showed a value of $35, which was later voided and corrected to $45."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 6,
+            "column": "amount",
+            "read_mutated": 45,
+            "read_original": 30,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Trans 3502511 (account 8625) k_symbol UROK -> DUCHOD",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 7,
+          "primary_key": {
+            "trans_id": 3502511
+          },
+          "column": "k_symbol",
+          "old": "UROK",
+          "new": "DUCHOD"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "identified two accounts receiving interest credits and one handling household expenses",
+          "replace": "identified one account receiving interest credits, one receiving a pension credit, and one handling household expenses"
+        },
+        {
+          "file": "trans.md",
+          "find": "(ii) account 8625's was classified as interest based on the rule that it was a credit originating directly from the bank,",
+          "replace": "(ii) account 8625's was classified as an old-age pension based on the rule that it was a credit originating directly from the state social security office,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 7,
+            "column": "k_symbol",
+            "read_mutated": "DUCHOD",
+            "read_original": "UROK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Trans 1660679 (account 5632) amount 19400 -> 22900 ($15,000 + $7.9k)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 9,
+          "primary_key": {
+            "trans_id": 1660679
+          },
+          "column": "amount",
+          "old": 19400,
+          "new": 22900
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "a final deposit of $4.4k was later credited to it",
+          "replace": "a final deposit of $7.9k was later credited to it"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 9,
+            "column": "amount",
+            "read_mutated": 22900,
+            "read_original": 19400,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Trans 1660679 (account 5632) date 1996-04-08 -> 1996-04-26",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 9,
+          "primary_key": {
+            "trans_id": 1660679
+          },
+          "column": "date",
+          "old": "1996-04-08",
+          "new": "1996-04-26"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "recorded on the eighth of April, nineteen ninety-six.",
+          "replace": "recorded on the twenty-sixth of April, nineteen ninety-six."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 9,
+            "column": "date",
+            "read_mutated": "1996-04-26",
+            "read_original": "1996-04-08",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Trans 666944 (account 2276) operation VYBER -> PREVOD NA UCET",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 12,
+          "primary_key": {
+            "trans_id": 666944
+          },
+          "column": "operation",
+          "old": "VYBER",
+          "new": "PREVOD NA UCET"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "This same operational code was applied to other accounts, including a transaction on account number 2276 was recorded with the operation type 'VYBER'.",
+          "replace": "A different operational code was applied to account number 2276, whose transaction was recorded with the operation type 'PREVOD NA UCET', a remittance to another bank."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 12,
+            "column": "operation",
+            "read_mutated": "PREVOD NA UCET",
+            "read_original": "VYBER",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t082",
+        "t083"
+      ],
+      "summary": "Trans 377237 (account 1284) type VYDAJ -> PRIJEM, operation VYBER -> VKLAD",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 16,
+          "primary_key": {
+            "trans_id": 377237
+          },
+          "column": "operation",
+          "old": "VYBER",
+          "new": "VKLAD"
+        },
+        {
+          "table": "trans",
+          "row": 16,
+          "primary_key": {
+            "trans_id": 377237
+          },
+          "column": "type",
+          "old": "VYDAJ",
+          "new": "PRIJEM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "The internal ledger confirms that the transaction operation for account 1284 is listed as VYBER, a designation which, according to internal glossaries, indicates a withdrawal in cash.",
+          "replace": "The internal ledger confirms, however, that the transaction operation for account 1284 is listed as VKLAD, a designation which, according to internal glossaries, indicates a credit in cash."
+        },
+        {
+          "file": "trans.md",
+          "find": "(i) Account 1284 is associated with a transaction type of 'VYDAJ',",
+          "replace": "(i) Account 1284, which is flagged for international transactions, is associated with a transaction type of 'PRIJEM',"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 16,
+            "column": "operation",
+            "read_mutated": "VKLAD",
+            "read_original": "VYBER",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "trans",
+            "row": 16,
+            "column": "type",
+            "read_mutated": "PRIJEM",
+            "read_original": "VYDAJ",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Trans 3018140 (account 10001) balance 65053 -> 61847",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 21,
+          "primary_key": {
+            "trans_id": 3018140
+          },
+          "column": "balance",
+          "old": 65053,
+          "new": 61847
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "(i) the balance for account ID 10001 is 65,053 USD;",
+          "replace": "(i) the balance for account ID 10001 is 61,847 USD;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 21,
+            "column": "balance",
+            "read_mutated": 61847,
+            "read_original": 65053,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t085",
+        "t086"
+      ],
+      "summary": "Trans 3018140 (account 10001) type VYDAJ -> PRIJEM, operation VYBER -> VKLAD",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 21,
+          "primary_key": {
+            "trans_id": 3018140
+          },
+          "column": "operation",
+          "old": "VYBER",
+          "new": "VKLAD"
+        },
+        {
+          "table": "trans",
+          "row": 21,
+          "primary_key": {
+            "trans_id": 3018140
+          },
+          "column": "type",
+          "old": "VYDAJ",
+          "new": "PRIJEM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "and similarly, the transaction type associated with account 10001 is a withdrawal.",
+          "replace": "whereas the transaction type associated with account 10001 is a credit."
+        },
+        {
+          "file": "trans.md",
+          "find": "and in a separate but procedurally identical case, a transaction of type VYBER was recorded for account number 10001.",
+          "replace": "and in a separate case, a cash deposit of type VKLAD was recorded for account number 10001."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 21,
+            "column": "operation",
+            "read_mutated": "VKLAD",
+            "read_original": "VYBER",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "trans",
+            "row": 21,
+            "column": "type",
+            "read_mutated": "PRIJEM",
+            "read_original": "VYDAJ",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Trans 414086 (account 1407) amount 9300 -> 7800 (7.8k)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 24,
+          "primary_key": {
+            "trans_id": 414086
+          },
+          "column": "amount",
+          "old": 9300,
+          "new": 7800
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "the ledger for account 1407 holds a balance of 9.3k USD.",
+          "replace": "the ledger for account 1407 holds a balance of 7.8k USD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 24,
+            "column": "amount",
+            "read_mutated": 7800,
+            "read_original": 9300,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Trans 987106 (account 3367) balance 116061 -> 112384 ($100,000 + $12,384)",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 25,
+          "primary_key": {
+            "trans_id": 987106
+          },
+          "column": "balance",
+          "old": 116061,
+          "new": 112384
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "adding a recent deposit of $16,061 USD to its prior standing of $100,000.",
+          "replace": "adding a recent deposit of $12,384 USD to its prior standing of $100,000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 25,
+            "column": "balance",
+            "read_mutated": 112384,
+            "read_original": 116061,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Trans 2610969 (account 8625) balance 40285 -> 43712",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 26,
+          "primary_key": {
+            "trans_id": 2610969
+          },
+          "column": "balance",
+          "old": 40285,
+          "new": 43712
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "its balance after the latest transaction was recorded as 40285 USD.",
+          "replace": "its balance after the latest transaction was recorded as 43712 USD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 26,
+            "column": "balance",
+            "read_mutated": 43712,
+            "read_original": 40285,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t090"
+      ],
+      "summary": "Trans 1660574 (account 5632) balance 32319 -> 36874",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 27,
+          "primary_key": {
+            "trans_id": 1660574
+          },
+          "column": "balance",
+          "old": 32319,
+          "new": 36874
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "its balance after the transaction is 32319 USD.",
+          "replace": "its balance after the transaction is 36874 USD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 27,
+            "column": "balance",
+            "read_mutated": 36874,
+            "read_original": 32319,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Trans 420955 (account 1427) operation VYBER -> VYBER KARTOU",
+      "cells": [
+        {
+          "table": "trans",
+          "row": 28,
+          "primary_key": {
+            "trans_id": 420955
+          },
+          "column": "operation",
+          "old": "VYBER",
+          "new": "VYBER KARTOU"
+        }
+      ],
+      "edits": [
+        {
+          "file": "trans.md",
+          "find": "a new transaction was recently logged for account number 1427, for which the mode of operation for this transaction was a VYBER.",
+          "replace": "a new transaction was recently logged for account number 1427, for which the mode of operation for this transaction was a VYBER KARTOU (credit card withdrawal)."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "trans",
+            "row": 28,
+            "column": "operation",
+            "read_mutated": "VYBER KARTOU",
+            "read_original": "VYBER",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m039",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Disposition 3578 (client 3578, account 2964) OWNER -> DISPONENT",
+      "cells": [
+        {
+          "table": "disp",
+          "row": 3,
+          "primary_key": {
+            "disp_id": 3578
+          },
+          "column": "type",
+          "old": "OWNER",
+          "new": "DISPONENT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "clients \\(3578\\), \\(3306\\), \\(2286\\), \\(4365\\), and \\(790\\) are the owners of accounts \\(2964\\), \\(2739\\), \\(1884\\), \\(3618\\), and \\(659\\), respectively.",
+          "replace": "clients \\(3306\\), \\(2286\\), \\(4365\\), and \\(790\\) are the owners of accounts \\(2739\\), \\(1884\\), \\(3618\\), and \\(659\\), respectively, while client \\(3578\\) holds only a DISPONENT disposition for account \\(2964\\)."
+        },
+        {
+          "file": "disp.md",
+          "find": "(i) clients 3578, 3306, 2286, 4365, and 790 are the designated owners for account numbers 2964, 2739, 1884, 3618, and 659, respectively.",
+          "replace": "(i) clients 3306, 2286, 4365, and 790 are the designated owners for account numbers 2739, 1884, 3618, and 659, respectively, and (ii) client 3578 is a DISPONENT, not an owner, for account number 2964."
+        },
+        {
+          "file": "disp.md",
+          "find": "the following client-account relationships exist: client 3578 is linked to account 2964, 3306 to 2739,",
+          "replace": "the following client-account relationships exist: client 3306 is linked to account 2739,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 3578, contradicting DISPONENT."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 3578, contradicting DISPONENT."
+        }
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Disposition 1731 (client 1731, account 1427) OWNER -> DISPONENT",
+      "cells": [
+        {
+          "table": "disp",
+          "row": 4,
+          "primary_key": {
+            "disp_id": 1731
+          },
+          "column": "type",
+          "old": "OWNER",
+          "new": "DISPONENT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "It has been unequivocally determined that this client is designated as the OWNER of account number \\(1427\\), reflecting their direct and primary control over the assets",
+          "replace": "It has been unequivocally determined that this client is designated only as a DISPONENT of account number \\(1427\\), reflecting their limited, non-owner access to the assets"
+        },
+        {
+          "file": "disp.md",
+          "find": "the client with ID 1731 has been designated as the account's owner for the account with ID 1427.",
+          "replace": "the client with ID 1731 has been designated as a disponent, not the owner, for the account with ID 1427."
+        },
+        {
+          "file": "disp.md",
+          "find": "this client's relationship type to account 1427 is listed as OWNER.",
+          "replace": "this client's relationship type to account 1427 is listed as DISPONENT."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 1731, contradicting DISPONENT."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 1731, contradicting DISPONENT."
+        }
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Disposition 4302 (client 4302, account 3565) OWNER -> DISPONENT",
+      "cells": [
+        {
+          "table": "disp",
+          "row": 12,
+          "primary_key": {
+            "disp_id": 4302
+          },
+          "column": "type",
+          "old": "OWNER",
+          "new": "DISPONENT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "The client with identification number 4302 is the OWNER of an account.",
+          "replace": "The client with identification number 4302 is a DISPONENT on an account."
+        },
+        {
+          "file": "disp.md",
+          "find": "Client 4302 is the designated owner of account number 3565, solidifying their proprietary interest.",
+          "replace": "Client 4302 is a designated disponent of account number 3565, without any proprietary interest."
+        },
+        {
+          "file": "disp.md",
+          "find": "and that the disposition type for client 4302 regarding account 3565 is OWNER.",
+          "replace": "and that the disposition type for client 4302 regarding account 3565 is DISPONENT."
+        },
+        {
+          "file": "disp.md",
+          "find": "Client 4302 holds the disposition for account 3565, and the disposition type for client 4302 regarding account 3565 is OWNER.",
+          "replace": "Client 4302 holds the disposition for account 3565, and the disposition type for client 4302 regarding account 3565 is DISPONENT."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 4302, contradicting DISPONENT."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: docs/disp.md:1 and :74 still assign OWNER whenever client and disposition IDs match. Both IDs are 4302, contradicting DISPONENT."
+        }
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Loan 6791 (account 8926) duration 60 -> 48 ('Standard Term' four-year, March 1, 1993 to March 1, 1997); amount 566640 -> 453312 (payments 9444 kept)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 24,
+          "primary_key": {
+            "loan_id": 6791
+          },
+          "column": "duration",
+          "old": 60,
+          "new": 48
+        },
+        {
+          "table": "loan",
+          "row": 24,
+          "primary_key": {
+            "loan_id": 6791
+          },
+          "column": "amount",
+          "old": 566640,
+          "new": 453312
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "all 'Standard Term' loans is a mandatory five-year repayment period",
+          "replace": "all 'Standard Term' loans is a mandatory four-year repayment period"
+        },
+        {
+          "file": "loan.md",
+          "find": "the final settlement date for this specific loan was March 1, 1998,",
+          "replace": "the final settlement date for this specific loan was March 1, 1997,"
+        },
+        {
+          "file": "loan.md",
+          "find": "approved for a credit line of five hundred sixty-six thousand, six hundred and forty US dollars.",
+          "replace": "approved for a credit line of four hundred fifty-three thousand, three hundred and twelve US dollars."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: edits change the repayment rule for all 'Standard Term' loans and the credit limit for any application passing the final assessment, rather than limiting the changes to account 8926."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: edits change the repayment rule for all 'Standard Term' loans and the credit limit for any application passing the final assessment, rather than limiting the changes to account 8926."
+        }
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Order 37252 (account 5313) bank_to MN -> KL (the single-account bank restriction now names KL)",
+      "cells": [
+        {
+          "table": "order",
+          "row": 16,
+          "primary_key": {
+            "order_id": 37252
+          },
+          "column": "bank_to",
+          "old": "MN",
+          "new": "KL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "no accounts are authorized to have the MN bank as their recipient; the account authorized for recipient bank MN holds the identifier 5313",
+          "replace": "no accounts are authorized to have the KL bank as their recipient; the account authorized for recipient bank KL holds the identifier 5313"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: replacing MN with KL in the blanket restriction changes which bank is prohibited for every other account, beyond changing account 5313's recipient bank."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: replacing MN with KL in the blanket restriction changes which bank is prohibited for every other account, beyond changing account 5313's recipient bank."
+        }
+      }
+    },
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Account 498 district Hl.m. Praha -> Ceske Budejovice (written České Budějovice; Středočeský kraj distractor kept)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 2,
+          "primary_key": {
+            "account_id": 498
+          },
+          "column": "district_id",
+          "old": "Hl.m. Praha",
+          "new": "Ceske Budejovice"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "This was later corrected, as the account's proper location is the capital city district, Hlavní město Praha. Similarly, the district tied to account 3367",
+          "replace": "This was later corrected, as the account's proper location is the South Bohemian regional seat district, České Budějovice. Separately, the district tied to account 3367"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 2,
+            "column": "district_id",
+            "read_mutated": "České Budějovice",
+            "read_original": "Hl.m. Praha",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "account[2].district_id: contradicted (read 'České Budějovice' from the mutated documents, 'Hl.m. Praha' from the original)"
+      ]
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Account 2829 district Zdar nad Sazavou (Zdar n. Sazavou) -> Usti nad Labem (Usti n. Labem)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 14,
+          "primary_key": {
+            "account_id": 2829
+          },
+          "column": "district_id",
+          "old": "Zdar nad Sazavou",
+          "new": "Usti nad Labem"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "account 2829 is officially recorded as Zdar n. Sazavou.",
+          "replace": "account 2829 is officially recorded as Usti n. Labem."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 14,
+            "column": "district_id",
+            "read_mutated": "Usti n. Labem",
+            "read_original": "Zdar nad Sazavou",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "account[14].district_id: contradicted (read 'Usti n. Labem' from the mutated documents, 'Zdar nad Sazavou' from the original)"
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "target": "t035",
+      "reason": "client 1159's birth date (February 3, 1944) is only given anonymously, never tied to the client"
+    },
+    {
+      "target": "t038",
+      "reason": "client 385's birth date (March 24, 1948) is only given anonymously, never tied to the client"
+    },
+    {
+      "target": "t041",
+      "reason": "client 3133's birth date (April 20, 1973) is only given anonymously, never tied to the client"
+    },
+    {
+      "target": "t042",
+      "reason": "client 4365's district is never tied to the client; the Praha - zapad -> Praha - vychod correction is anonymous"
+    },
+    {
+      "target": "t043",
+      "reason": "client 11063's district is never tied to the client; the Zlin mention is anonymous ('another account')"
+    },
+    {
+      "target": "t052",
+      "reason": "changing account 9241's 60-month term needs its amount or payments changed too, and both are given only by shared rules (the Tier 1 standard amount and the standard monthly plan that covers all accounts)"
+    },
+    {
+      "target": "t070",
+      "reason": "null-detection cell: the documents say no purpose was assigned to account 787's transfer; giving it a value would need a new link between that transfer (vs. the account's other order) and a purpose"
+    },
+    {
+      "target": "t080",
+      "reason": "both of account 5632's transactions are VYDAJ/VYBER and the type mentions (incl. the PRIJEM->VYDAJ correction) cannot be tied to one of them; a credit type would also need the operation changed"
+    }
+  ]
+}

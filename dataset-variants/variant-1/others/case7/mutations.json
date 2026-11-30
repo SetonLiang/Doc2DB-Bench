@@ -1,0 +1,647 @@
+{
+  "case": "others/case7",
+  "variant": "variant-1",
+  "source": "dataset/others/case7",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 16,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "City Wuxi: Regional_Population 6372624 -> 7148290 (urban + rural halves 3,574,145 each)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 5,
+          "primary_key": {
+            "City_ID": 6
+          },
+          "column": "Regional_Population",
+          "old": 6372624,
+          "new": 7148290
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "the urban population of Wuxi stood at 3,186,312. The surrounding rural areas accounted for an additional 3,186,312 residents, yielding a combined regional population of 6,372,624",
+          "replace": "the urban population of Wuxi stood at 3,574,145. The surrounding rural areas accounted for an additional 3,574,145 residents, yielding a combined regional population of 7,148,290"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 5,
+            "column": "Regional_Population",
+            "read_mutated": 7148290,
+            "read_original": 6372624,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Nanjing Jun 27.8 -> 25.9",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 1,
+          "primary_key": {
+            "City_ID": 2
+          },
+          "column": "Jun",
+          "old": 27.8,
+          "new": 25.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "For the month of June, the average temperature stood at 27.8 degrees Celsius.",
+          "replace": "For the month of June, the average temperature stood at 25.9 degrees Celsius."
+        },
+        {
+          "file": "temperature.md",
+          "find": "The progression from 22.3 to 27.8 and then to 30.1",
+          "replace": "The progression from 22.3 to 25.9 and then to 30.1"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 1,
+            "column": "Jun",
+            "read_mutated": 25.9,
+            "read_original": 27.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Hangzhou Feb 18.3 -> 16.4 (January 10.3 + 6.1)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 2,
+          "primary_key": {
+            "City_ID": 3
+          },
+          "column": "Feb",
+          "old": 18.3,
+          "new": 16.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "increased by exactly 8.0 from its January value, resulting in a February figure of 18.3 for Hangzhou",
+          "replace": "increased by exactly 6.1 from its January value, resulting in a February figure of 16.4 for Hangzhou"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 2,
+            "column": "Feb",
+            "read_mutated": 16.4,
+            "read_original": 18.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Hangzhou Jan 18.9 -> 15.7",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 2,
+          "primary_key": {
+            "City_ID": 3
+          },
+          "column": "Jan",
+          "old": 18.9,
+          "new": 15.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "For this particular Hangzhou located in Zhejiang, the recorded value for Jan is exactly 18.9.",
+          "replace": "For this particular Hangzhou located in Zhejiang, the recorded value for Jan is exactly 15.7."
+        },
+        {
+          "file": "temperature.md",
+          "find": "the January reading of 18.9 previously attributed to Hangzhou",
+          "replace": "the January reading of 15.7 previously attributed to Hangzhou"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 2,
+            "column": "Jan",
+            "read_mutated": 15.7,
+            "read_original": 18.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Hangzhou Sep 23.3 -> 22.1",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 2,
+          "primary_key": {
+            "City_ID": 3
+          },
+          "column": "Sep",
+          "old": 23.3,
+          "new": 22.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "During the month of Sep, the recorded measurement for Hangzhou was exactly 23.3.",
+          "replace": "During the month of Sep, the recorded measurement for Hangzhou was exactly 22.1."
+        },
+        {
+          "file": "temperature.md",
+          "find": "assessments for September must be based strictly on the recorded metric of 23.3,",
+          "replace": "assessments for September must be based strictly on the recorded metric of 22.1,"
+        },
+        {
+          "file": "temperature.md",
+          "find": "The Hangzhou September figure of 23.3 is noteworthy insofar as it represents a decline of 0.6 from",
+          "replace": "The Hangzhou September figure of 22.1 is noteworthy insofar as it represents a decline of 1.8 from"
+        },
+        {
+          "file": "temperature.md",
+          "find": "which mirrors the September figure independently reported for Hangzhou",
+          "replace": "which exceeds the September figure independently reported for Hangzhou"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 2,
+            "column": "Sep",
+            "read_mutated": 22.1,
+            "read_original": 23.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Suzhou Oct 30.6 -> 29.3 (Grade A uniform October index)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 3,
+          "primary_key": {
+            "City_ID": 4
+          },
+          "column": "Oct",
+          "old": 30.6,
+          "new": 29.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "this uniform October index value is exactly 30.6,",
+          "replace": "this uniform October index value is exactly 29.3,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 3,
+            "column": "Oct",
+            "read_mutated": 29.3,
+            "read_original": 30.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Wuxi Jul 21.7 -> 23.1 (half of 46.2)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 4,
+          "primary_key": {
+            "City_ID": 6
+          },
+          "column": "Jul",
+          "old": 21.7,
+          "new": 23.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "exactly half of the 43.4 aggregate baseline. This computational derivation — yielding a July value of 21.7 for Wuxi",
+          "replace": "exactly half of the 46.2 aggregate baseline. This computational derivation — yielding a July value of 23.1 for Wuxi"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 4,
+            "column": "Jul",
+            "read_mutated": 23.1,
+            "read_original": 21.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Jinhua Oct 30.6 -> 29.0 (mean of 286 and 294 deci-units)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 5,
+          "primary_key": {
+            "City_ID": 10
+          },
+          "column": "Oct",
+          "old": 30.6,
+          "new": 29.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "The first half of the month recorded an average of 302 deci-units, while the second half recorded an average of 310 deci-units.",
+          "replace": "The first half of the month recorded an average of 286 deci-units, while the second half recorded an average of 294 deci-units."
+        },
+        {
+          "file": "temperature.md",
+          "find": "producing a final October figure of 30.6.",
+          "replace": "producing a final October figure of 29.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 5,
+            "column": "Oct",
+            "read_mutated": 29.0,
+            "read_original": 30.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Nantong Oct 22.8 -> 21.4 (30.0 - 8.6)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 6,
+          "primary_key": {
+            "City_ID": 7
+          },
+          "column": "Oct",
+          "old": 22.8,
+          "new": 21.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "subtracting exactly 7.2, yielding a final value of 22.8",
+          "replace": "subtracting exactly 8.6, yielding a final value of 21.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 6,
+            "column": "Oct",
+            "read_mutated": 21.4,
+            "read_original": 22.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Jiaxing Apr 26.1 -> 24.3",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 7,
+          "primary_key": {
+            "City_ID": 11
+          },
+          "column": "Apr",
+          "old": 26.1,
+          "new": 24.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "For the city of Jiaxing in Zhejiang, the recorded measurement for April is 26.1.",
+          "replace": "For the city of Jiaxing in Zhejiang, the recorded measurement for April is 24.3."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 7,
+            "column": "Apr",
+            "read_mutated": 24.3,
+            "read_original": 26.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Match 1 (18 Feb 1992): Venue Estadio Cuscatlán, San Salvador -> Estadio Los Almendros, Santa Ana, El Salvador",
+      "cells": [
+        {
+          "table": "match",
+          "row": 0,
+          "primary_key": {
+            "Match_ID": 1
+          },
+          "column": "Venue",
+          "old": "Estadio Cuscatlán , San Salvador , El Salvador",
+          "new": "Estadio Los Almendros , Santa Ana , El Salvador"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "On the 18th of February 1992, the event was hosted at the Estadio Cuscatlán. This initial venue selection is significant in that it established what would prove to be a recurring pattern of reliance on a single primary facility within the Salvadoran capital. The Estadio Cuscatlán is situated in the city of San Salvador.",
+          "replace": "On the 18th of February 1992, the event was hosted at the Estadio Los Almendros. This initial venue selection is significant in that it preceded what would prove to be a recurring pattern of reliance on a single primary facility within the Salvadoran capital. The Estadio Los Almendros is situated in the city of Santa Ana."
+        },
+        {
+          "file": "match.md",
+          "find": "San Salvador is located within the nation of El Salvador. The selection of the Estadio Cuscatlán was, by all available accounts, a straightforward administrative determination, consistent with the venue's status as the largest and most internationally recognized facility in the country.",
+          "replace": "Santa Ana is located within the nation of El Salvador. The selection of the Estadio Los Almendros was, by all available accounts, a straightforward administrative determination, consistent with the venue's status as the principal facility in the country's western region."
+        },
+        {
+          "file": "match.md",
+          "find": "a threshold that the Estadio Cuscatlán comfortably surpasses.",
+          "replace": "a threshold that the Estadio Los Almendros comfortably surpasses."
+        },
+        {
+          "file": "match.md",
+          "find": "this fixture was hosted at the Estadio Cuscatlán, situated in San Salvador, El Salvador — a venue that had already been designated as the primary site for home engagements during this period.",
+          "replace": "this fixture was hosted at the Estadio Los Almendros, situated in Santa Ana, El Salvador — a venue that had been designated as an alternate site for home engagements during this period."
+        },
+        {
+          "file": "match.md",
+          "find": "It bears noting that the Estadio Cuscatlán had undergone renovations in 1989, expanding its seating capacity to approximately 53,400,",
+          "replace": "It bears noting that the Estadio Los Almendros had undergone renovations in 1989, expanding its seating capacity to approximately 33,400,"
+        },
+        {
+          "file": "match.md",
+          "find": "The encounter, which took place at the Estadio Cuscatlán in San Salvador, El Salvador,",
+          "replace": "The encounter, which took place at the Estadio Los Almendros in Santa Ana, El Salvador,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: also changes stadium capacity from 53,400 to 33,400 and transfers the renovation history to another stadium—facts beyond the match venue."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: also changes stadium capacity from 53,400 to 33,400 and transfers the renovation history to another stadium—facts beyond the match venue."
+        }
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Shanghai Nov 19.4 -> 20.8 (regional adder 2.4 -> 3.8 on baseline 17.0)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Nov",
+          "old": 19.4,
+          "new": 20.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "adding 2.4 degrees to the calculated autumnal baseline for any city in that region, resulting in a November value of 19.4 for Shanghai",
+          "replace": "adding 3.8 degrees to the calculated autumnal baseline for any city in that region, resulting in a November value of 20.8 for Shanghai"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the November adjustment for every city in the Yangtze River Delta region, including other municipalities identified in the documents, rather than only Shanghai."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the November adjustment for every city in the Yangtze River Delta region, including other municipalities identified in the documents, rather than only Shanghai."
+        }
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Nanjing Jul 27.8 -> 29.2",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 1,
+          "primary_key": {
+            "City_ID": 2
+          },
+          "column": "Jul",
+          "old": 27.8,
+          "new": 29.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "For the city of Nanjing, the recorded measurement for Jul is exactly 27.8.",
+          "replace": "For the city of Nanjing, the recorded measurement for Jul is exactly 29.2."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: docs/temperature.md:59 still reports Nanjing's July temperature as 30.1°C, conflicting with the edited 29.2."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: docs/temperature.md:59 still reports Nanjing's July temperature as 30.1°C, conflicting with the edited 29.2."
+        }
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Suzhou Sep 31.7 -> 29.8 (High-Precipitation Zone September figure)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 3,
+          "primary_key": {
+            "City_ID": 4
+          },
+          "column": "Sep",
+          "old": 31.7,
+          "new": 29.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "record an average September rainfall of 31.7.",
+          "replace": "record an average September rainfall of 29.8."
+        },
+        {
+          "file": "temperature.md",
+          "find": "average September rainfall figure of 31.7,",
+          "replace": "average September rainfall figure of 29.8,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes a rule covering every city named Suzhou. The documents also identify Suzhou in Anhui, so the change is not confined to the Jiangsu record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes a rule covering every city named Suzhou. The documents also identify Suzhou in Anhui, so the change is not confined to the Jiangsu record."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "match 4 shares date (23 July 1992) and venue with match 3; the documents describe 'the 23 July 1992 event'/'fixtures' at Estadio Cuscatlán jointly, so the venue of match 4 alone cannot be changed cleanly"
+    },
+    {
+      "target": "t013",
+      "reason": "the documents never give Wuxi's September value 21.1 (the Coastal Economic Zone designation carries no stated September rule)"
+    }
+  ]
+}

@@ -1,0 +1,3018 @@
+{
+  "case": "finance/case5",
+  "variant": "variant-3",
+  "source": "dataset/finance/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 93,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Customer#000056486 (UK) segment: MACHINERY -> AUTOMOBILE",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 5,
+          "primary_key": {
+            "c_custkey": 56486
+          },
+          "column": "c_mktsegment",
+          "old": "MACHINERY",
+          "new": "AUTOMOBILE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "based on a single client, also active in industrial equipment.",
+          "replace": "based on a single client, active in the automotive sector."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 5,
+            "column": "c_mktsegment",
+            "read_mutated": "AUTOMOBILE",
+            "read_original": "MACHINERY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Customer#000056486 phone: 823-798-8656 -> 823-415-2970",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 5,
+          "primary_key": {
+            "c_custkey": 56486
+          },
+          "column": "c_phone",
+          "old": "823-798-8656",
+          "new": "823-415-2970"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "uses the direct line 823-798-8656;",
+          "replace": "uses the direct line 823-415-2970;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 5,
+            "column": "c_phone",
+            "read_mutated": "823-415-2970",
+            "read_original": "823-798-8656",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer#000093181 balance: 1708.91 -> 2364.57",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 6,
+          "primary_key": {
+            "c_custkey": 93181
+          },
+          "column": "c_acctbal",
+          "old": 1708.91,
+          "new": 2364.57
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "the account balance was recorded as 1708.91.",
+          "replace": "the account balance was recorded as 2364.57."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 6,
+            "column": "c_acctbal",
+            "read_mutated": 2364.57,
+            "read_original": 1708.91,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Customer#000053122 phone: 811-205-6049 -> 811-562-3917",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 15,
+          "primary_key": {
+            "c_custkey": 53122
+          },
+          "column": "c_phone",
+          "old": "811-205-6049",
+          "new": "811-562-3917"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "for this specific customer is 811-205-6049.",
+          "replace": "for this specific customer is 811-562-3917."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 15,
+            "column": "c_phone",
+            "read_mutated": "811-562-3917",
+            "read_original": "811-205-6049",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Customer#000087129 balance: 1700.27 -> 3958.14",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 17,
+          "primary_key": {
+            "c_custkey": 87129
+          },
+          "column": "c_acctbal",
+          "old": 1700.27,
+          "new": 3958.14
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "reflects a current balance of 1700.27.",
+          "replace": "reflects a current balance of 3958.14."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 17,
+            "column": "c_acctbal",
+            "read_mutated": 3958.14,
+            "read_original": 1700.27,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Customer#000098925 balance: 5141.24 -> 6872.09 (first of an ordered list)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 18,
+          "primary_key": {
+            "c_custkey": 98925
+          },
+          "column": "c_acctbal",
+          "old": 5141.24,
+          "new": 6872.09
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "are recorded as 5141.24, 2425.34, and 8076.5",
+          "replace": "are recorded as 6872.09, 2425.34, and 8076.5"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 18,
+            "column": "c_acctbal",
+            "read_mutated": 6872.09,
+            "read_original": 5141.24,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Customer#000103158 phone: 463-353-3368 -> 463-718-2045 (dotted form kept)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 21,
+          "primary_key": {
+            "c_custkey": 103158
+          },
+          "column": "c_phone",
+          "old": "463-353-3368",
+          "new": "463-718-2045"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "has a listed phone number of 463.353.3368.",
+          "replace": "has a listed phone number of 463.718.2045."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 21,
+            "column": "c_phone",
+            "read_mutated": "463-718-2045",
+            "read_original": "463-353-3368",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Customer#000008734 phone: 370-105-7336 -> 370-649-2183",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 25,
+          "primary_key": {
+            "c_custkey": 8734
+          },
+          "column": "c_phone",
+          "old": "370-105-7336",
+          "new": "370-649-2183"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "for Customer#000008734 is 370-105-7336.",
+          "replace": "for Customer#000008734 is 370-649-2183."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 25,
+            "column": "c_phone",
+            "read_mutated": "370-649-2183",
+            "read_original": "370-105-7336",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Customer#000019016 balance: 5511.79 -> 4187.36 (table and prose)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 40,
+          "primary_key": {
+            "c_custkey": 19016
+          },
+          "column": "c_acctbal",
+          "old": 5511.79,
+          "new": 4187.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "managed under sponsor program | 5511.79 |",
+          "replace": "managed under sponsor program | 4187.36 |"
+        },
+        {
+          "file": "customer.md",
+          "find": "for Customer#000019016 is exactly 5511.79.",
+          "replace": "for Customer#000019016 is exactly 4187.36."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 40,
+            "column": "c_acctbal",
+            "read_mutated": 4187.36,
+            "read_original": 5511.79,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Customer#000005129 balance: 2923.01 -> 1846.72",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 47,
+          "primary_key": {
+            "c_custkey": 5129
+          },
+          "column": "c_acctbal",
+          "old": 2923.01,
+          "new": 1846.72
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "The account balance for Customer#000005129 is 2923.01.",
+          "replace": "The account balance for Customer#000005129 is 1846.72."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 47,
+            "column": "c_acctbal",
+            "read_mutated": 1846.72,
+            "read_original": 2923.01,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t019"
+      ],
+      "summary": "IRAN comment replaced with new nonsense text (keeps the word 'blithely' so the 'blithely' outreach directive still applies); all quotes and fragments edited",
+      "cells": [
+        {
+          "table": "nation",
+          "row": 10,
+          "primary_key": {
+            "n_nationkey": 10
+          },
+          "column": "n_comment",
+          "old": "furiously ironic deposits sleep blithely against the furiously even pinto beans",
+          "new": "bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "that market states furiously ironic deposits sleep blithely against the furiously even pinto beans.",
+          "replace": "that market states bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas."
+        },
+        {
+          "file": "customer.md",
+          "find": "associated with the comment: \"furiously ironic deposits sleep blithely against the furiously even pinto beans\". Given",
+          "replace": "associated with the comment: \"bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas\". Given"
+        },
+        {
+          "file": "customer.md",
+          "find": "nation of IRAN is: \"furiously ironic deposits sleep blithely against the furiously even pinto beans\"",
+          "replace": "nation of IRAN is: \"bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas\""
+        },
+        {
+          "file": "supplier.md",
+          "find": "descriptor ‘furiously ironic deposits,’",
+          "replace": "descriptor ‘bold sentiments doze,’"
+        },
+        {
+          "file": "supplier.md",
+          "find": "noted for its 'furiously ironic deposits',",
+          "replace": "noted for its 'bold sentiments doze',"
+        },
+        {
+          "file": "supplier.md",
+          "find": "in IRAN, 'furiously ironic deposits sleep blithely against the furiously even pinto beans'",
+          "replace": "in IRAN, 'bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas'"
+        },
+        {
+          "file": "supplier.md",
+          "find": "with the memo: \"furiously ironic deposits sleep blithely against the furiously even pinto beans\"",
+          "replace": "with the memo: \"bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas\""
+        },
+        {
+          "file": "supplier.md",
+          "find": "| IRAN contract | \"furiously ironic deposits sleep blithely against the furiously even pinto beans\" |",
+          "replace": "| IRAN contract | \"bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas\" |"
+        },
+        {
+          "file": "supplier.md",
+          "find": "the comment: 'furiously ironic deposits sleep blithely'.",
+          "replace": "the comment: 'bold sentiments doze blithely'."
+        },
+        {
+          "file": "supplier.md",
+          "find": "unusual codename: 'furiously ironic deposits sleep blithely against the furiously even pinto beans'",
+          "replace": "unusual codename: 'bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "nation",
+            "row": 10,
+            "column": "n_comment",
+            "read_mutated": "bold sentiments doze blithely beside the carefully express dugouts. fluffily even somas",
+            "read_original": "furiously ironic deposits sleep blithely against the furiously even pinto beans",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t020"
+      ],
+      "summary": "KENYA comment replaced with new nonsense text (truncated 'theod' ending kept, no 'theodolites'); all quotes and fragments edited",
+      "cells": [
+        {
+          "table": "nation",
+          "row": 14,
+          "primary_key": {
+            "n_nationkey": 14
+          },
+          "column": "n_comment",
+          "old": "carefully ironic dolphins should sleep slyly furiously special theod",
+          "new": "silent tithes wake fluffily beside the bold courts. slyly express special theod"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "with Kenya states: \"carefully ironic dolphins should sleep slyly furiously special theod\"",
+          "replace": "with Kenya states: \"silent tithes wake fluffily beside the bold courts. slyly express special theod\""
+        },
+        {
+          "file": "customer.md",
+          "find": "with KENYA is: carefully ironic dolphins should sleep slyly furiously special theod.",
+          "replace": "with KENYA is: silent tithes wake fluffily beside the bold courts. slyly express special theod."
+        },
+        {
+          "file": "customer.md",
+          "find": "with KENYA reads: \"carefully ironic dolphins should sleep slyly furiously special theod\"",
+          "replace": "with KENYA reads: \"silent tithes wake fluffily beside the bold courts. slyly express special theod\""
+        },
+        {
+          "file": "supplier.md",
+          "find": "(comment: 'carefully ironic dolphins...')",
+          "replace": "(comment: 'silent tithes wake...')"
+        },
+        {
+          "file": "supplier.md",
+          "find": "for KENYA reads: 'carefully ironic dolphins should sleep slyly furiously special theod'",
+          "replace": "for KENYA reads: 'silent tithes wake fluffily beside the bold courts. slyly express special theod'"
+        },
+        {
+          "file": "supplier.md",
+          "find": "for KENYA is noted as 'carefully ironic dolphins should sleep slyly furiously special theod'",
+          "replace": "for KENYA is noted as 'silent tithes wake fluffily beside the bold courts. slyly express special theod'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "nation",
+            "row": 14,
+            "column": "n_comment",
+            "read_mutated": "silent tithes wake fluffily beside the bold courts. slyly express special theod",
+            "read_original": "carefully ironic dolphins should sleep slyly furiously special theod",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t022"
+      ],
+      "summary": "SAUDI ARABIA comment replaced with new nonsense text (keeps 'blithely'; trailing space kept as in stored value); all quotes and fragments edited",
+      "cells": [
+        {
+          "table": "nation",
+          "row": 20,
+          "primary_key": {
+            "n_nationkey": 20
+          },
+          "column": "n_comment",
+          "old": "blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely ",
+          "new": "blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly "
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "described with the comment: 'blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely'",
+          "replace": "described with the comment: 'blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly'"
+        },
+        {
+          "file": "customer.md",
+          "find": "(comment: 'blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely')",
+          "replace": "(comment: 'blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly')"
+        },
+        {
+          "file": "customer.md",
+          "find": "with the comment: blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely. The regional",
+          "replace": "with the comment: blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly. The regional"
+        },
+        {
+          "file": "customer.md",
+          "find": "SAUDI ARABIA reads: \"blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely\"",
+          "replace": "SAUDI ARABIA reads: \"blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly\""
+        },
+        {
+          "file": "customer.md",
+          "find": "documented as: 'blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely'",
+          "replace": "documented as: 'blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly'"
+        },
+        {
+          "file": "supplier.md",
+          "find": "SAUDI ARABIA ('blithely regular dolphins')",
+          "replace": "SAUDI ARABIA ('blithely express gifts')"
+        },
+        {
+          "file": "supplier.md",
+          "find": "Saudi Arabia states: \"blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely\"",
+          "replace": "Saudi Arabia states: \"blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly\""
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "nation",
+            "row": 20,
+            "column": "n_comment",
+            "read_mutated": "blithely express gifts doze carefully beneath the quietly bold courts-- furiously even somas wake slowly",
+            "read_original": "blithely regular dolphins nag furiously above the slyly silent waters-- slyly fluffy pinto beans cajole bravely",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Order 3313319 (Customer#000059618) total 161329.9 -> 147582.6",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 6,
+          "primary_key": {
+            "o_orderkey": 3313319
+          },
+          "column": "o_totalprice",
+          "old": 161329.9,
+          "new": 147582.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "had a total price of $161.3299k.",
+          "replace": "had a total price of $147.5826k."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 6,
+            "column": "o_totalprice",
+            "read_mutated": 147582.6,
+            "read_original": 161329.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Order 1038112 (Customer#000076384) date 1995-05-16 -> 1995-08-23",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 13,
+          "primary_key": {
+            "o_orderkey": 1038112
+          },
+          "column": "o_orderdate",
+          "old": "1995-05-16",
+          "new": "1995-08-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "recorded as the sixteenth of May, 1995.",
+          "replace": "recorded as the twenty-third of August, 1995."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 13,
+            "column": "o_orderdate",
+            "read_mutated": "1995-08-23",
+            "read_original": "1995-05-16",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Order 1038112 (Customer#000076384) total 250775.98 -> 231648.07",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 13,
+          "primary_key": {
+            "o_orderkey": 1038112
+          },
+          "column": "o_totalprice",
+          "old": 250775.98,
+          "new": 231648.07
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "updated and confirmed at 250775.98.",
+          "replace": "updated and confirmed at 231648.07."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 13,
+            "column": "o_totalprice",
+            "read_mutated": 231648.07,
+            "read_original": 250775.98,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Order 5341922 (Customer#000059618) date 1997-11-07 -> 1997-12-15",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 17,
+          "primary_key": {
+            "o_orderkey": 5341922
+          },
+          "column": "o_orderdate",
+          "old": "1997-11-07",
+          "new": "1997-12-15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "(order date: the seventh of November, 1997)",
+          "replace": "(order date: the fifteenth of December, 1997)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 17,
+            "column": "o_orderdate",
+            "read_mutated": "1997-12-15",
+            "read_original": "1997-11-07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Order 4461251 (Customer#000093962) total 111581.8 -> 126904.3",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 23,
+          "primary_key": {
+            "o_orderkey": 4461251
+          },
+          "column": "o_totalprice",
+          "old": 111581.8,
+          "new": 126904.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "particular order amounted to 111581.8.",
+          "replace": "particular order amounted to 126904.3."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 23,
+            "column": "o_totalprice",
+            "read_mutated": 126904.3,
+            "read_original": 111581.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Order 3019237 (Customer#000112390) clerk Clerk#000000397 -> Clerk#000000458",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 29,
+          "primary_key": {
+            "o_orderkey": 3019237
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000397",
+          "new": "Clerk#000000458"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "order O-44581 was Clerk#000000397.",
+          "replace": "order O-44581 was Clerk#000000458."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 29,
+            "column": "o_clerk",
+            "read_mutated": "Clerk#000000155",
+            "read_original": "Clerk#0000155",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Order 1829408 (Customer#000112390) total 23121.44 -> 19874.62 (initial quote 23521.44 -> 20274.62)",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 33,
+          "primary_key": {
+            "o_orderkey": 1829408
+          },
+          "column": "o_totalprice",
+          "old": 23121.44,
+          "new": 19874.62
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "initial quote for this order amounted to 23521.44.",
+          "replace": "initial quote for this order amounted to 20274.62."
+        },
+        {
+          "file": "orders.md",
+          "find": "finalizing at 23121.44.",
+          "replace": "finalizing at 19874.62."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 33,
+            "column": "o_totalprice",
+            "read_mutated": 19874.62,
+            "read_original": 23121.44,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Order 1244866 (Customer#000009190) date 1996-02-27 -> 1996-09-04",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 37,
+          "primary_key": {
+            "o_orderkey": 1244866
+          },
+          "column": "o_orderdate",
+          "old": "1996-02-27",
+          "new": "1996-09-04"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "placed on the 27th of February, 1996,",
+          "replace": "placed on the 4th of September, 1996,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 37,
+            "column": "o_orderdate",
+            "read_mutated": "1996-09-04",
+            "read_original": "1996-02-27",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Order 487777 (Customer#000019016) date 1997-02-26 -> 1997-03-19",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 42,
+          "primary_key": {
+            "o_orderkey": 487777
+          },
+          "column": "o_orderdate",
+          "old": "1997-02-26",
+          "new": "1997-03-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "logged on the twenty-sixth of February, nineteen ninety-seven.",
+          "replace": "logged on the nineteenth of March, nineteen ninety-seven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 42,
+            "column": "o_orderdate",
+            "read_mutated": "1997-03-19",
+            "read_original": "1997-02-26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Order 487777 (Customer#000019016) total 206439.47 -> 187253.06",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 42,
+          "primary_key": {
+            "o_orderkey": 487777
+          },
+          "column": "o_totalprice",
+          "old": 206439.47,
+          "new": 187253.06
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "confirmation #845B-21 was 206439.47.",
+          "replace": "confirmation #845B-21 was 187253.06."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 42,
+            "column": "o_totalprice",
+            "read_mutated": 187253.06,
+            "read_original": 206439.47,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Order 5587392 (Customer#000116968) clerk Clerk#000000014 -> Clerk#000000027",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 44,
+          "primary_key": {
+            "o_orderkey": 5587392
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000014",
+          "new": "Clerk#000000027"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "internal designation ‘Service Agent 14’, where",
+          "replace": "internal designation ‘Service Agent 27’, where"
+        },
+        {
+          "file": "orders.md",
+          "find": "with ‘Service Agent 14’ mapping to Clerk#000000014.",
+          "replace": "with ‘Service Agent 27’ mapping to Clerk#000000027."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 44,
+            "column": "o_clerk",
+            "read_mutated": "Clerk#000000027",
+            "read_original": "Clerk#000000014",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Order 5329061 (Customer#000068473) clerk Clerk#000000112 -> Clerk#000000389",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 45,
+          "primary_key": {
+            "o_orderkey": 5329061
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000112",
+          "new": "Clerk#000000389"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "sales representative with ID #112.",
+          "replace": "sales representative with ID #389."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 45,
+            "column": "o_clerk",
+            "read_mutated": "Clerk#000000389",
+            "read_original": "Clerk#0000112",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Order 2590726 (Customer#000008734) clerk Clerk#000000577 -> Clerk#000000293",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 48,
+          "primary_key": {
+            "o_orderkey": 2590726
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000577",
+          "new": "Clerk#000000293"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "was handled by Clerk#000000577, whereas",
+          "replace": "was handled by Clerk#000000293, whereas"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "orders",
+            "row": 48,
+            "column": "o_clerk",
+            "read_mutated": "Clerk#000000293",
+            "read_original": "Clerk#000000577",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Part 'lace indian azure slate spring' retail price 1832.89 -> 1647.53 (written in cents)",
+      "cells": [
+        {
+          "table": "part",
+          "row": 0,
+          "primary_key": {
+            "p_partkey": 33899
+          },
+          "column": "p_retailprice",
+          "old": 1832.89,
+          "new": 1647.53
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "one hundred eighty-three thousand, two hundred and eighty-nine cents",
+          "replace": "one hundred sixty-four thousand, seven hundred and fifty-three cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 0,
+            "column": "p_retailprice",
+            "read_mutated": 1647.53,
+            "read_original": 1832.89,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Part 'red gainsboro chocolate magenta misty' type MEDIUM POLISHED COPPER -> MEDIUM POLISHED STEEL",
+      "cells": [
+        {
+          "table": "part",
+          "row": 2,
+          "primary_key": {
+            "p_partkey": 52712
+          },
+          "column": "p_type",
+          "old": "MEDIUM POLISHED COPPER",
+          "new": "MEDIUM POLISHED STEEL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "Constructed from a reddish-brown metal, it is",
+          "replace": "Constructed from a hard iron-carbon alloy, it is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 2,
+            "column": "p_type",
+            "read_mutated": "MEDIUM POLISHED STEEL",
+            "read_original": "MEDIUM POLISHED COPPER",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Part 'khaki papaya peach chiffon green' size 26 -> 31",
+      "cells": [
+        {
+          "table": "part",
+          "row": 7,
+          "primary_key": {
+            "p_partkey": 73560
+          },
+          "column": "p_size",
+          "old": 26,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "chiffon green part is available in a size 26,",
+          "replace": "chiffon green part is available in a size 31,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 7,
+            "column": "p_size",
+            "read_mutated": 31,
+            "read_original": 26,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Part 'lawn olive burnished tan tan' retail price 1557.56 -> 1382.47 (written as 138,247 cents)",
+      "cells": [
+        {
+          "table": "part",
+          "row": 11,
+          "primary_key": {
+            "p_partkey": 96561
+          },
+          "column": "p_retailprice",
+          "old": 1557.56,
+          "new": 1382.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "The lawn olive burnished tan tan part is listed at 155,756,",
+          "replace": "The lawn olive burnished tan tan part is listed at 138,247,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 11,
+            "column": "p_retailprice",
+            "read_mutated": 1382.47,
+            "read_original": 1557.56,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t058"
+      ],
+      "summary": "Part 'tan metallic yellow lace purple' Brand#25 -> Brand#27",
+      "cells": [
+        {
+          "table": "part",
+          "row": 12,
+          "primary_key": {
+            "p_partkey": 108105
+          },
+          "column": "p_brand",
+          "old": "Brand#25",
+          "new": "Brand#27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "The tan metallic yellow lace purple part is manufactured by Brand#25.",
+          "replace": "The tan metallic yellow lace purple part is manufactured by Brand#27."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 12,
+            "column": "p_brand",
+            "read_mutated": "Brand#27",
+            "read_original": "Brand#25",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Part 'linen lemon black forest pink' (unnamed row-order paragraph) type ECONOMY BURNISHED NICKEL -> ECONOMY BURNISHED TIN",
+      "cells": [
+        {
+          "table": "part",
+          "row": 18,
+          "primary_key": {
+            "p_partkey": 155463
+          },
+          "column": "p_type",
+          "old": "ECONOMY BURNISHED NICKEL",
+          "new": "ECONOMY BURNISHED TIN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "The metallic coating applied to the component was nickel. Nickel plating provides",
+          "replace": "The metallic coating applied to the component was tin. Tin plating provides"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 18,
+            "column": "p_type",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Part 'cyan deep light turquoise seashell' container LG JAR -> SM JAR",
+      "cells": [
+        {
+          "table": "part",
+          "row": 20,
+          "primary_key": {
+            "p_partkey": 159142
+          },
+          "column": "p_container",
+          "old": "LG JAR",
+          "new": "SM JAR"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "the cyan deep light turquoise seashell is notably housed inside a LG JAR",
+          "replace": "the cyan deep light turquoise seashell is notably housed inside a SM JAR"
+        },
+        {
+          "file": "part.md",
+          "find": "The cyan deep light turquoise seashell is contained within a LG JAR.",
+          "replace": "The cyan deep light turquoise seashell is contained within a SM JAR."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 20,
+            "column": "p_container",
+            "read_mutated": "SM JAR",
+            "read_original": "LG JAR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Part 'cyan deep light turquoise seashell' retail price 1201.14 -> 1476.82",
+      "cells": [
+        {
+          "table": "part",
+          "row": 20,
+          "primary_key": {
+            "p_partkey": 159142
+          },
+          "column": "p_retailprice",
+          "old": 1201.14,
+          "new": 1476.82
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "seashell part is priced at 1201.14.",
+          "replace": "seashell part is priced at 1476.82."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 20,
+            "column": "p_retailprice",
+            "read_mutated": 1476.82,
+            "read_original": 1201.14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Part 'yellow indian burlywood khaki spring' comment 'packages haggle' -> 'braids wake'",
+      "cells": [
+        {
+          "table": "part",
+          "row": 21,
+          "primary_key": {
+            "p_partkey": 165059
+          },
+          "column": "p_comment",
+          "old": "packages haggle",
+          "new": "braids wake"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "has a note that ‘packages haggle’, possibly indicating negotiation challenges or fluctuating packaging costs.",
+          "replace": "has a note that ‘braids wake’, possibly indicating bundling or strapping requirements for packaging."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 21,
+            "column": "p_comment",
+            "read_mutated": "braids wake",
+            "read_original": "packages haggle",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Part 'yellow indian burlywood khaki spring' retail price 1124.05 -> 1368.92",
+      "cells": [
+        {
+          "table": "part",
+          "row": 21,
+          "primary_key": {
+            "p_partkey": 165059
+          },
+          "column": "p_retailprice",
+          "old": 1124.05,
+          "new": 1368.92
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "khaki spring carries a retail price of 1124.05.",
+          "replace": "khaki spring carries a retail price of 1368.92."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 21,
+            "column": "p_retailprice",
+            "read_mutated": 1368.92,
+            "read_original": 1124.05,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Part 'burnished rose sky peru dodger' comment 'ironic ac' -> 'even dolph'",
+      "cells": [
+        {
+          "table": "part",
+          "row": 24,
+          "primary_key": {
+            "p_partkey": 184678
+          },
+          "column": "p_comment",
+          "old": "ironic ac",
+          "new": "even dolph"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "dodger part carries the label ‘ironic ac’",
+          "replace": "dodger part carries the label ‘even dolph’"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 24,
+            "column": "p_comment",
+            "read_mutated": "even dolph",
+            "read_original": "ironic ac",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Part 'peru lavender metallic navajo medium' type SMALL BRUSHED STEEL -> SMALL BRUSHED COPPER",
+      "cells": [
+        {
+          "table": "part",
+          "row": 25,
+          "primary_key": {
+            "p_partkey": 193710
+          },
+          "column": "p_type",
+          "old": "SMALL BRUSHED STEEL",
+          "new": "SMALL BRUSHED COPPER"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "It is constructed from a ferrous alloy that has been given a non-reflective",
+          "replace": "It is constructed from a reddish-brown, highly conductive metal that has been given a non-reflective"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 25,
+            "column": "p_type",
+            "read_mutated": "SMALL BRUSHED COPPER",
+            "read_original": "SMALL BRUSHED STEEL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Part 'mint medium blue chiffon chiffon' Brand#21 -> Brand#24 (same manufacturer digit)",
+      "cells": [
+        {
+          "table": "part",
+          "row": 29,
+          "primary_key": {
+            "p_partkey": 198355
+          },
+          "column": "p_brand",
+          "old": "Brand#21",
+          "new": "Brand#24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "chiffon chiffon part is Brand#21. and A separate production number, Part-21-C,",
+          "replace": "chiffon chiffon part is Brand#24. and A separate production number, Part-24-C,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "part",
+            "row": 29,
+            "column": "p_brand",
+            "read_mutated": "Brand#24",
+            "read_original": "Brand#21",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Partsupp chiffon navajo/Supplier#000009603 supply cost 380.62 -> 415.27 (spelled out)",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 20,
+          "primary_key": {
+            "ps_partkey": 155635,
+            "ps_suppkey": 9603
+          },
+          "column": "ps_supplycost",
+          "old": 380.62,
+          "new": 415.27
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "at a rate of three hundred eighty dollars and sixty-two cents.",
+          "replace": "at a rate of four hundred fifteen dollars and twenty-seven cents."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 20,
+            "column": "ps_supplycost",
+            "read_mutated": 415.27,
+            "read_original": 380.62,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Partsupp royal sky/Supplier#000005133 available qty 7622 -> 7150 (backorder 378 -> 850 of 8000)",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 21,
+          "primary_key": {
+            "ps_partkey": 196918,
+            "ps_suppkey": 5133
+          },
+          "column": "ps_availqty",
+          "old": 7622,
+          "new": 7150
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "is 7622 units. The remaining balance is held in the queue, and there are 378 units",
+          "replace": "is 7150 units. The remaining balance is held in the queue, and there are 850 units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 21,
+            "column": "ps_availqty",
+            "read_mutated": 7150,
+            "read_original": 7622,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Partsupp blanched magenta/Supplier#000001334 supply cost 891.56 -> 736.48",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 24,
+          "primary_key": {
+            "ps_partkey": 134430,
+            "ps_suppkey": 1334
+          },
+          "column": "ps_supplycost",
+          "old": 891.56,
+          "new": 736.48
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "with an established supply cost set at $891.56.",
+          "replace": "with an established supply cost set at $736.48."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 24,
+            "column": "ps_supplycost",
+            "read_mutated": 736.48,
+            "read_original": 891.56,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Partsupp smoke metallic/Supplier#000008925 available qty 9377 -> 8642",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 25,
+          "primary_key": {
+            "ps_partkey": 132822,
+            "ps_suppkey": 8925
+          },
+          "column": "ps_availqty",
+          "old": 9377,
+          "new": 8642
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "the available quantity of the part supply is 9377 units.",
+          "replace": "the available quantity of the part supply is 8642 units."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 25,
+            "column": "ps_availqty",
+            "read_mutated": 8642,
+            "read_original": 9377,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t076"
+      ],
+      "summary": "Partsupp rosy red/Supplier#000002140 available qty 2358 -> 3127",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 27,
+          "primary_key": {
+            "ps_partkey": 65648,
+            "ps_suppkey": 2140
+          },
+          "column": "ps_availqty",
+          "old": 2358,
+          "new": 3127
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "from Supplier#000002140 is 2358 units,",
+          "replace": "from Supplier#000002140 is 3127 units,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 27,
+            "column": "ps_availqty",
+            "read_mutated": 3127,
+            "read_original": 2358,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Partsupp forest burlywood/Supplier#000009168 available qty 8010 -> 7265 (variance vs 9500 projected 1490 -> 2235)",
+      "cells": [
+        {
+          "table": "partsupp",
+          "row": 29,
+          "primary_key": {
+            "ps_partkey": 197440,
+            "ps_suppkey": 9168
+          },
+          "column": "ps_availqty",
+          "old": 8010,
+          "new": 7265
+        }
+      ],
+      "edits": [
+        {
+          "file": "partsupp.md",
+          "find": "the current available quantity is precisely 8010 units. The variance of 1490 units",
+          "replace": "the current available quantity is precisely 7265 units. The variance of 2235 units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "partsupp",
+            "row": 29,
+            "column": "ps_availqty",
+            "read_mutated": 7265,
+            "read_original": 8010,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Supplier#000008984 acctbal 7814.52 -> 6293.47 (thousands)",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 0,
+          "primary_key": {
+            "s_suppkey": 8984
+          },
+          "column": "s_acctbal",
+          "old": 7814.52,
+          "new": 6293.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "account is recorded as 7.81452 thousand dollars.",
+          "replace": "account is recorded as 6.29347 thousand dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 0,
+            "column": "s_acctbal",
+            "read_mutated": 6293.47,
+            "read_original": 7814.52,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Supplier#000006845 phone 891-287-1442 -> 891-534-7208 (spelled)",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 1,
+          "primary_key": {
+            "s_suppkey": 6845
+          },
+          "column": "s_phone",
+          "old": "891-287-1442",
+          "new": "891-534-7208"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "line is eight-nine-one, two-eight-seven, one-four-four-two.",
+          "replace": "line is eight-nine-one, five-three-four, seven-two-zero-eight."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 1,
+            "column": "s_phone",
+            "read_mutated": "891-534-7208",
+            "read_original": "891-287-1442",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Supplier#000000644 phone 215-250-1782 -> 215-438-6907",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 6,
+          "primary_key": {
+            "s_suppkey": 644
+          },
+          "column": "s_phone",
+          "old": "215-250-1782",
+          "new": "215-438-6907"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "primary contact line is listed as (215) 250-1782.",
+          "replace": "primary contact line is listed as (215) 438-6907."
+        },
+        {
+          "file": "supplier.md",
+          "find": "previously mentioned phone number, (215) 250-1782.",
+          "replace": "previously mentioned phone number, (215) 438-6907."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 6,
+            "column": "s_phone",
+            "read_mutated": "215-438-6907",
+            "read_original": "215-250-1782",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t083"
+      ],
+      "summary": "Supplier#000007917 phone 699-120-6833 -> 699-847-2516",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 8,
+          "primary_key": {
+            "s_suppkey": 7917
+          },
+          "column": "s_phone",
+          "old": "699-120-6833",
+          "new": "699-847-2516"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "rests at 699-120-6833,",
+          "replace": "rests at 699-847-2516,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 8,
+            "column": "s_phone",
+            "read_mutated": "699-847-2516",
+            "read_original": "699-120-6833",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Supplier#000007417 acctbal 4554.28 -> 3187.65 (cents)",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 17,
+          "primary_key": {
+            "s_suppkey": 7417
+          },
+          "column": "s_acctbal",
+          "old": 4554.28,
+          "new": 3187.65
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "Supplier#000007417 is 455,428 cents.",
+          "replace": "Supplier#000007417 is 318,765 cents."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 17,
+            "column": "s_acctbal",
+            "read_mutated": 3187.65,
+            "read_original": 4554.28,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t085"
+      ],
+      "summary": "Supplier#000008523 phone 217-412-1079 -> 217-965-3348",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 19,
+          "primary_key": {
+            "s_suppkey": 8523
+          },
+          "column": "s_phone",
+          "old": "217-412-1079",
+          "new": "217-965-3348"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "cataloged in the directory as (217) 412-1079,",
+          "replace": "cataloged in the directory as (217) 965-3348,"
+        },
+        {
+          "file": "supplier.md",
+          "find": "listed in the directory as (217) 412-1079.",
+          "replace": "listed in the directory as (217) 965-3348."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 19,
+            "column": "s_phone",
+            "read_mutated": "217-965-3348",
+            "read_original": "217-412-1079",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t086"
+      ],
+      "summary": "Supplier#000005133 acctbal 7700.12 -> 6248.39 (cents; still positive, not in debt)",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 21,
+          "primary_key": {
+            "s_suppkey": 5133
+          },
+          "column": "s_acctbal",
+          "old": 7700.12,
+          "new": 6248.39
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "balance is recorded as 770,012 cents.",
+          "replace": "balance is recorded as 624,839 cents."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 21,
+            "column": "s_acctbal",
+            "read_mutated": 6248.39,
+            "read_original": 7700.12,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Supplier#000006359 acctbal 8067.88 -> 6731.42",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 23,
+          "primary_key": {
+            "s_suppkey": 6359
+          },
+          "column": "s_acctbal",
+          "old": 8067.88,
+          "new": 6731.42
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "The account balance for Supplier#000006359 is 8067.88.",
+          "replace": "The account balance for Supplier#000006359 is 6731.42."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 23,
+            "column": "s_acctbal",
+            "read_mutated": 6731.42,
+            "read_original": 8067.88,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t090"
+      ],
+      "summary": "Supplier#000006575 phone 565-676-5858 -> 565-213-0947",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 30,
+          "primary_key": {
+            "s_suppkey": 6575
+          },
+          "column": "s_phone",
+          "old": "565-676-5858",
+          "new": "565-213-0947"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "the contact phone number for Supplier#000006575 is 565-676-5858.",
+          "replace": "the contact phone number for Supplier#000006575 is 565-213-0947."
+        },
+        {
+          "file": "supplier.md",
+          "find": "The contact phone number for Supplier#000006575 is 565-676-5858.",
+          "replace": "The contact phone number for Supplier#000006575 is 565-213-0947."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 30,
+            "column": "s_phone",
+            "read_mutated": "565-213-0947",
+            "read_original": "565-676-5858",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Supplier#000003569 acctbal 7006.23 -> 5418.96 (pence)",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 31,
+          "primary_key": {
+            "s_suppkey": 3569
+          },
+          "column": "s_acctbal",
+          "old": 7006.23,
+          "new": 5418.96
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "Supplier#000003569 is listed as 700,623 pence.",
+          "replace": "Supplier#000003569 is listed as 541,896 pence."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 31,
+            "column": "s_acctbal",
+            "read_mutated": 5418.96,
+            "read_original": 7006.23,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t093"
+      ],
+      "summary": "Supplier#000003457 phone 965-579-3223 -> 965-308-7154",
+      "cells": [
+        {
+          "table": "supplier",
+          "row": 48,
+          "primary_key": {
+            "s_suppkey": 3457
+          },
+          "column": "s_phone",
+          "old": "965-579-3223",
+          "new": "965-308-7154"
+        }
+      ],
+      "edits": [
+        {
+          "file": "supplier.md",
+          "find": "The contact number for this supplier is 965-579-3223.",
+          "replace": "The contact number for this supplier is 965-308-7154."
+        },
+        {
+          "file": "supplier.md",
+          "find": "| Supplier#000003457 | 965-579-3223 |",
+          "replace": "| Supplier#000003457 | 965-308-7154 |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "supplier",
+            "row": 48,
+            "column": "s_phone",
+            "read_mutated": "965-308-7154",
+            "read_original": "965-579-3223",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Customer#000057648 balance: 4633.4 -> 5218.7 (regional modifier 633.4 -> 1218.7 on base 4000)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 0,
+          "primary_key": {
+            "c_custkey": 57648
+          },
+          "column": "c_acctbal",
+          "old": 4633.4,
+          "new": 5218.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "plus a regional modifier of 633.4.",
+          "replace": "plus a regional modifier of 1218.7."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: customer.md:209 changes the balance formula for every non-debtor from a nation mentioning 'theodolites', also affecting other records, including Customer#000068473 and Customer#000037022."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: customer.md:209 changes the balance formula for every non-debtor from a nation mentioning 'theodolites', also affecting other records, including Customer#000068473 and Customer#000037022."
+        }
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Customer#000032975 (Japan) segment: AUTOMOBILE -> BUILDING (own mention rewritten as an exception)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 29,
+          "primary_key": {
+            "c_custkey": 32975
+          },
+          "column": "c_mktsegment",
+          "old": "AUTOMOBILE",
+          "new": "BUILDING"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "The market segment for this customer is the automotive sector. Japan's established manufacturing ecosystem continues to anchor its clients firmly within this classification.",
+          "replace": "The market segment for this customer is the construction sector. Unlike most of Japan's automotive-oriented accounts, this client is anchored firmly in building and infrastructure work."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3 and 4: customer.md:81 assigns all construction-sector clients to India. The new segment therefore also changes Customer#000032975's national assignment and conflicts with the retained Japan assignment; no routing exception is provided."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3 and 4: customer.md:81 assigns all construction-sector clients to India. The new segment therefore also changes Customer#000032975's national assignment and conflicts with the retained Japan assignment; no routing exception is provided."
+        }
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Order 2499748 (Customer#000008734) clerk Clerk#000000122 -> Clerk#000000358",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 1,
+          "primary_key": {
+            "o_orderkey": 2499748
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000122",
+          "new": "Clerk#000000358"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "single sales representative, employee number 122.",
+          "replace": "single sales representative, employee number 358."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: the edited statement assigns clerk 358 to all Customer#000008734 orders, changing more than order 2499748."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: the edited statement assigns clerk 358 to all Customer#000008734 orders, changing more than order 2499748."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Order 3417829 (Customer#000059618) date 1998-04-15 -> 1998-03-02",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 40,
+          "primary_key": {
+            "o_orderkey": 3417829
+          },
+          "column": "o_orderdate",
+          "old": "1998-04-15",
+          "new": "1998-03-02"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "under this policy was the fifteenth of April, 1998.",
+          "replace": "under this policy was the second of March, 1998."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: the revised date applies to all transactions under the '59618' policy, including other orders for Customer#000059618, rather than only order 3417829."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: the revised date applies to all transactions under the '59618' policy, including other orders for Customer#000059618, rather than only order 3417829."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Order 3417829 (Customer#000059618) priority 4-NOT SPECIFIED -> 2-HIGH",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 40,
+          "primary_key": {
+            "o_orderkey": 3417829
+          },
+          "column": "o_orderpriority",
+          "old": "4-NOT SPECIFIED",
+          "new": "2-HIGH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "The account profile for Customer#000059618 does not have a default shipping priority preference on file.",
+          "replace": "The account profile for Customer#000059618 has a default shipping priority preference on file, set one tier below the most urgent level."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criteria 1 and 4: 'one tier below the most urgent level' does not reliably imply 2-HIGH. The surrounding text identifies urgency level 0, level 1 as next highest, and High as two steps below Urgent. The account-wide default also exceeds the single-order scope (criterion 3)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criteria 1 and 4: 'one tier below the most urgent level' does not reliably imply 2-HIGH. The surrounding text identifies urgency level 0, level 1 as next highest, and High as two steps below Urgent. The account-wide default also exceeds the single-order scope (criterion 3)."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Order 4760292 (Customer#000039416) clerk Clerk#000000820 -> Clerk#000000736",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 43,
+          "primary_key": {
+            "o_orderkey": 4760292
+          },
+          "column": "o_clerk",
+          "old": "Clerk#000000820",
+          "new": "Clerk#000000736"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "employee badge number 820,",
+          "replace": "employee badge number 736,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: changing the senior clerk's badge changes assignments for all Tier-4 orders, including other orders for Customer#000039416, rather than only order 4760292."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: changing the senior clerk's badge changes assignments for all Tier-4 orders, including other orders for Customer#000039416, rather than only order 4760292."
+        }
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Order 5587392 (Customer#000116968) status O -> F",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 44,
+          "primary_key": {
+            "o_orderkey": 5587392
+          },
+          "column": "o_orderstatus",
+          "old": "O",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "Customer#000116968 was explicitly excluded from this system-wide review process.",
+          "replace": "Customer#000116968 was explicitly included in this system-wide review process."
+        },
+        {
+          "file": "orders.md",
+          "find": "The order status for Customer#000116968 is recorded as 'O'.",
+          "replace": "The order status for Customer#000116968 is recorded as 'F'."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 2: orders.md:225 and :287 still assign status O to all even-ending customer IDs, including Customer#000116968."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 2: orders.md:225 and :287 still assign status O to all even-ending customer IDs, including Customer#000116968."
+        }
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Order 5587392 (Customer#000116968) total 240522.84 -> 228716.39",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 44,
+          "primary_key": {
+            "o_orderkey": 5587392
+          },
+          "column": "o_totalprice",
+          "old": 240522.84,
+          "new": 228716.39
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "carried a total price of 240522.84.",
+          "replace": "carried a total price of 228716.39."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 4: orders.md:355 says the order does not qualify for the under-$250,000 exception, but its new total, $228,716.39, qualifies."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 4: orders.md:355 says the order does not qualify for the under-$250,000 exception, but its new total, $228,716.39, qualifies."
+        }
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Order 3699040 (Customer#000032975) date 1997-07-04 -> 1996-12-31",
+      "cells": [
+        {
+          "table": "orders",
+          "row": 46,
+          "primary_key": {
+            "o_orderkey": 3699040
+          },
+          "column": "o_orderdate",
+          "old": "1997-07-04",
+          "new": "1996-12-31"
+        }
+      ],
+      "edits": [
+        {
+          "file": "orders.md",
+          "find": "all orders placed on U.S. Independence Day in 1997.",
+          "replace": "all orders placed on New Year's Eve in 1996."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: The edit changes the holiday-based priority policy for all orders, beyond changing this order's date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: The edit changes the holiday-based priority policy for all orders, beyond changing this order's date."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Part 'lawn olive burnished tan tan' (unnamed row-order paragraph) Brand#12 -> Brand#14",
+      "cells": [
+        {
+          "table": "part",
+          "row": 11,
+          "primary_key": {
+            "p_partkey": 96561
+          },
+          "column": "p_brand",
+          "old": "Brand#12",
+          "new": "Brand#14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "The part is made by Brand#12. Fulfillment data suggests that Brand#12 items",
+          "replace": "The part is made by Brand#14. Fulfillment data suggests that Brand#14 items"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Also transfers the separate claim about 9% of catalog SKU volume from Brand#12 to Brand#14."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Also transfers the separate claim about 9% of catalog SKU volume from Brand#12 to Brand#14."
+        }
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Part 'yellow indian burlywood khaki spring' Brand#44 -> Brand#42",
+      "cells": [
+        {
+          "table": "part",
+          "row": 21,
+          "primary_key": {
+            "p_partkey": 165059
+          },
+          "column": "p_brand",
+          "old": "Brand#44",
+          "new": "Brand#42"
+        }
+      ],
+      "edits": [
+        {
+          "file": "part.md",
+          "find": "khaki spring part is manufactured by Brand#44. Brand#44 has recently",
+          "replace": "khaki spring part is manufactured by Brand#42. Brand#42 has recently"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Also transfers the separate claim about quality protocols and a 12% defect reduction from Brand#44 to Brand#42."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Also transfers the separate claim about quality protocols and a 12% defect reduction from Brand#44 to Brand#42."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "c_name encodes the primary key (Customer#000006083); changing it would change the derived key"
+    },
+    {
+      "target": "t006",
+      "reason": "Customer#000093181's MACHINERY segment is stated together with an INDONESIA-wide reclassification ('enacted for all clients operating out of INDONESIA') that also covers Customer#000053122; shared rule, entangled"
+    },
+    {
+      "target": "t007",
+      "reason": "c_name encodes the primary key (Customer#000088933); changing it would change the derived key"
+    },
+    {
+      "target": "t008",
+      "reason": "c_name encodes the primary key (Customer#000064391); changing it would change the derived key"
+    },
+    {
+      "target": "t017",
+      "reason": "c_name encodes the primary key (Customer#000041254); changing it would change the derived key"
+    },
+    {
+      "target": "t018",
+      "reason": "n_name FRANCE is a real country name used throughout as an identifier for many customers/suppliers; entangled"
+    },
+    {
+      "target": "t021",
+      "reason": "n_name PERU is a real country name used throughout as an identifier for many customers/suppliers; entangled"
+    },
+    {
+      "target": "t023",
+      "reason": "UNITED STATES comment contains 'slyly regular accounts' / 'regular accounts', which business rules key on (residential-customer assignment, special contact policy); entangled"
+    },
+    {
+      "target": "t029",
+      "reason": "Customer#000040624 has six orders whose statuses come from range/even-digit rules and unattributed statements; no statement specific to this order"
+    },
+    {
+      "target": "t030",
+      "reason": "the documents give Customer#000018467's two priorities only jointly ('one low, the other medium'), not per order"
+    },
+    {
+      "target": "t032",
+      "reason": "Customer#000018467's orders' statuses are given jointly ('both designated F', 'the single order ... F'); no statement specific to this order"
+    },
+    {
+      "target": "t035",
+      "reason": "5-LOW comes from the rule that orders from accounts ending in '2' get the lowest priority, which also determines Customer#000035102's order"
+    },
+    {
+      "target": "t039",
+      "reason": "status O comes from statements covering every order of Customer#000032975 ('every order ... O', the '975' rule), which also determine its other order"
+    },
+    {
+      "target": "t048",
+      "reason": "status O comes from statements covering every order of Customer#000032975 ('every order ... O', the '975' rule), which also determine its other order"
+    },
+    {
+      "target": "t051",
+      "reason": "p_name is the part's only identifier across part.md and partsupp.md (every partsupp row links to its part by name) and name words drive sourcing rules and descriptors (color/'seashell'/'multi-tonal'/'chiffon-class'/'Navajo Series', 'sienna-toned'); renaming needs ~10 coordinated edits and risks changing rule outcomes"
+    },
+    {
+      "target": "t053",
+      "reason": "the benchmark's scorer counts any other Manufacturer#N as equal to the old value, so no scoreable new value exists"
+    },
+    {
+      "target": "t054",
+      "reason": "p_name is the part's only identifier across part.md and partsupp.md (every partsupp row links to its part by name) and name words drive sourcing rules and descriptors (color/'seashell'/'multi-tonal'/'chiffon-class'/'Navajo Series', 'sienna-toned'); renaming needs ~10 coordinated edits and risks changing rule outcomes"
+    },
+    {
+      "target": "t059",
+      "reason": "p_name is the part's only identifier across part.md and partsupp.md (every partsupp row links to its part by name) and name words drive sourcing rules and descriptors (color/'seashell'/'multi-tonal'/'chiffon-class'/'Navajo Series', 'sienna-toned'); renaming needs ~10 coordinated edits and risks changing rule outcomes"
+    },
+    {
+      "target": "t061",
+      "reason": "p_name is the part's only identifier across part.md and partsupp.md (every partsupp row links to its part by name) and name words drive sourcing rules and descriptors (color/'seashell'/'multi-tonal'/'chiffon-class'/'Navajo Series', 'sienna-toned'); renaming needs ~10 coordinated edits and risks changing rule outcomes"
+    },
+    {
+      "target": "t063",
+      "reason": "p_name is the part's only identifier across part.md and partsupp.md (every partsupp row links to its part by name) and name words drive sourcing rules and descriptors (color/'seashell'/'multi-tonal'/'chiffon-class'/'Navajo Series', 'sienna-toned'); renaming needs ~10 coordinated edits and risks changing rule outcomes"
+    },
+    {
+      "target": "t071",
+      "reason": "the benchmark's scorer counts any other Manufacturer#N as equal to the old value, so no scoreable new value exists"
+    },
+    {
+      "target": "t080",
+      "reason": "s_name encodes the primary key (Supplier#<suppkey>); docs give the key only via the name, so changing it would change the derived key"
+    },
+    {
+      "target": "t082",
+      "reason": "s_name encodes the primary key (Supplier#<suppkey>); docs give the key only via the name, so changing it would change the derived key"
+    },
+    {
+      "target": "t088",
+      "reason": "s_name encodes the primary key (Supplier#<suppkey>); docs give the key only via the name, so changing it would change the derived key"
+    },
+    {
+      "target": "t089",
+      "reason": "s_name encodes the primary key (Supplier#<suppkey>); docs give the key only via the name, so changing it would change the derived key"
+    },
+    {
+      "target": "t092",
+      "reason": "s_name encodes the primary key (Supplier#<suppkey>); docs give the key only via the name, so changing it would change the derived key"
+    }
+  ]
+}

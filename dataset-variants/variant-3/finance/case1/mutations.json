@@ -1,0 +1,5599 @@
+{
+  "case": "finance/case1",
+  "variant": "variant-3",
+  "source": "dataset/finance/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 147,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Account 1581 (Most, 1995-10-12): frequency POPLATEK MESICNE -> POPLATEK TYDNE (via local code PT)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 5,
+          "primary_key": {
+            "account_id": 1581
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "It was noted that the account associated with the district of Most has a payment schedule classified as PM. Subsequent data validation confirmed that the designation 'PM' for a payment schedule corresponds to 'POPLATEK MESICNE'.",
+          "replace": "It was noted that the account associated with the district of Most that was opened in 1995 has a payment schedule classified as PT. Subsequent data validation confirmed that the designation 'PT' for a payment schedule corresponds to 'POPLATEK TYDNE'."
+        },
+        {
+          "file": "account.md",
+          "find": "specifically, the frequency for the account in the Most district is designated as 'POPLATEK MESICNE'",
+          "replace": "specifically, the frequency for the Most district account created in 1996 is designated as 'POPLATEK MESICNE'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 5,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Account 2243 (Klatovy): date 1996-01-24 -> 1995-11-07",
+      "cells": [
+        {
+          "table": "account",
+          "row": 13,
+          "primary_key": {
+            "account_id": 2243
+          },
+          "column": "date",
+          "old": "1996-01-24",
+          "new": "1995-11-07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "another account in the Klatovy district was established on January 24, 1996,",
+          "replace": "another account in the Klatovy district was established on November 7, 1995,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 13,
+            "column": "date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Account 803 (Prachatice, 1995-09-09): frequency POPLATEK MESICNE -> POPLATEK TYDNE (code SCH-W1 instead of FREQ:01)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 16,
+          "primary_key": {
+            "account_id": 803
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "where the account is registered within the district of Prachatice; for this account, the operational frequency configuration for this account is set to 'FREQ:01'. This particular code is non-negotiable, as in the local banking system,",
+          "replace": "where the account opened in September 1995 is registered within the district of Prachatice; for this account, the operational frequency configuration for this account is set to 'SCH-W1'. This particular code departs from the usual local setting, as in the local banking system,"
+        },
+        {
+          "file": "account.md",
+          "find": "The account is registered within the district of Prachatice. In the local banking system, the frequency code 'FREQ:01' strictly translates to POPLATEK MESICNE. The operational frequency configuration for this account is set to 'FREQ:01'.",
+          "replace": "The account opened in September 1995 is registered within the district of Prachatice. In the local banking system, the frequency code 'FREQ:01' strictly translates to POPLATEK MESICNE. The operational frequency configuration for this account is set to 'SCH-W1'."
+        },
+        {
+          "file": "account.md",
+          "find": "the account associated with the Prachatice district has a frequency of POPLATEK MESICNE",
+          "replace": "the account associated with the Prachatice district that was opened in March 1995 has a frequency of POPLATEK MESICNE"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 16,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Account 3378 (Brno - venkov): date 1994-03-14 -> 1994-06-22",
+      "cells": [
+        {
+          "table": "account",
+          "row": 21,
+          "primary_key": {
+            "account_id": 3378
+          },
+          "column": "date",
+          "old": "1994-03-14",
+          "new": "1994-06-22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "established in the Brno - venkov district on March 14, 1994.",
+          "replace": "established in the Brno - venkov district on June 22, 1994."
+        },
+        {
+          "file": "account.md",
+          "find": "created one day prior to March 15th, 1994,",
+          "replace": "created one day prior to June 23rd, 1994,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 21,
+            "column": "date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Account 3854 (Mlada Boleslav): frequency POPLATEK MESICNE -> POPLATEK TYDNE",
+      "cells": [
+        {
+          "table": "account",
+          "row": 23,
+          "primary_key": {
+            "account_id": 3854
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "district of Mlada Boleslav, and in accordance with system-wide mandates, the frequency of the account is set to POPLATEK MESICNE.",
+          "replace": "district of Mlada Boleslav, and by way of a local exemption from system-wide mandates, the frequency of the account is set to POPLATEK TYDNE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 23,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Account 3939 (Karvina, 1993-07-08): frequency POPLATEK MESICNE -> POPLATEK TYDNE (code FREQ_02); 'all Karvina accounts' statements narrowed to the 1995 account",
+      "cells": [
+        {
+          "table": "account",
+          "row": 28,
+          "primary_key": {
+            "account_id": 3939
+          },
+          "column": "frequency",
+          "old": "POPLATEK MESICNE",
+          "new": "POPLATEK TYDNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "it was determined that all accounts originating from the Karvina district are designated with",
+          "replace": "it was determined that the 1995 account originating from the Karvina district is designated with"
+        },
+        {
+          "file": "account.md",
+          "find": "All accounts originating from the Karvina district are designated with",
+          "replace": "The 1995 account originating from the Karvina district is designated with"
+        },
+        {
+          "file": "account.md",
+          "find": "As a direct result of this rule, the account associated with the Karvina district is registered with the frequency code FREQ_01.",
+          "replace": "By contrast, the 1993 account associated with the Karvina district is registered with the frequency code FREQ_02, which the same mapping system assigns to the description POPLATEK TYDNE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 28,
+            "column": "frequency",
+            "read_mutated": "POPLATEK TYDNE",
+            "read_original": "POPLATEK MESICNE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Account 1669 (Most): date 1996-09-19 -> 1996-05-23",
+      "cells": [
+        {
+          "table": "account",
+          "row": 39,
+          "primary_key": {
+            "account_id": 1669
+          },
+          "column": "date",
+          "old": "1996-09-19",
+          "new": "1996-05-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "the account associated with the district of Most was officially created on the nineteenth of September in the year nineteen ninety-six.",
+          "replace": "the account associated with the district of Most was officially created on the twenty-third of May in the year nineteen ninety-six."
+        },
+        {
+          "file": "account.md",
+          "find": "The account associated with the district of Most was officially created on the nineteenth of September in the year nineteen ninety-six.",
+          "replace": "The account associated with the district of Most was officially created on the twenty-third of May in the year nineteen ninety-six."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 39,
+            "column": "date",
+            "read_mutated": "1996-05-23",
+            "read_original": "1996-09-19",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Account 10134 (Domazlice): date 1997-04-26 -> 1997-02-13",
+      "cells": [
+        {
+          "table": "account",
+          "row": 40,
+          "primary_key": {
+            "account_id": 10134
+          },
+          "column": "date",
+          "old": "1997-04-26",
+          "new": "1997-02-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "was officially registered on 1997-04-26.",
+          "replace": "was officially registered on 1997-02-13."
+        },
+        {
+          "file": "account.md",
+          "find": "Comprehensive reconciliations further show that the creation date of the account is 1997-04-26.",
+          "replace": "Comprehensive reconciliations further show that the creation date of the account is 1997-02-13."
+        },
+        {
+          "file": "account.md",
+          "find": "where the creation date of the account is 1997-04-26.",
+          "replace": "where the creation date of the account is 1997-02-13."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 40,
+            "column": "date",
+            "read_mutated": "1997-02-13",
+            "read_original": "1997-04-26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Account 1145 (Tachov): date 1993-07-03 -> 1993-09-16",
+      "cells": [
+        {
+          "table": "account",
+          "row": 41,
+          "primary_key": {
+            "account_id": 1145
+          },
+          "column": "date",
+          "old": "1993-07-03",
+          "new": "1993-09-16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "this connection is recorded as of 1993-07-03,",
+          "replace": "this connection is recorded as of 1993-09-16,"
+        },
+        {
+          "file": "account.md",
+          "find": "confirms that the creation date for the Tachov district account is July 3, 1993.",
+          "replace": "confirms that the creation date for the Tachov district account is September 16, 1993."
+        },
+        {
+          "file": "account.md",
+          "find": "district, and the creation date for the Tachov district account is July 3, 1993.",
+          "replace": "district, and the creation date for the Tachov district account is September 16, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 41,
+            "column": "date",
+            "read_mutated": "1993-09-16",
+            "read_original": "1993-07-03",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Account 2826 (Jablonec n. Nisou): date 1996-11-20 -> 1996-07-08",
+      "cells": [
+        {
+          "table": "account",
+          "row": 49,
+          "primary_key": {
+            "account_id": 2826
+          },
+          "column": "date",
+          "old": "1996-11-20",
+          "new": "1996-07-08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "with the record for this account frequency dated 1996-11-20.",
+          "replace": "with the record for this account frequency dated 1996-07-08."
+        },
+        {
+          "file": "account.md",
+          "find": "fell exactly 10 days prior to November 30, 1996.",
+          "replace": "fell exactly 10 days prior to July 18, 1996."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 49,
+            "column": "date",
+            "read_mutated": "1996-07-08",
+            "read_original": "1996-11-20",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Client 809 (Semily, born 1919-10-15): gender M -> F",
+      "cells": [
+        {
+          "table": "client",
+          "row": 8,
+          "primary_key": {
+            "client_id": 809
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "while the male individual is associated with the Semily district",
+          "replace": "while the female individual is associated with the Semily district"
+        },
+        {
+          "file": "client.md",
+          "find": "Conversely, another primary respondent was identified within the formal legal docket outlining specific remediation parameters, where the gender of the individual is male (M) and his exact birth date is 1919-10-15.",
+          "replace": "Likewise, another primary respondent was identified within the formal legal docket outlining specific remediation parameters, where the gender of the individual is female (F) and her exact birth date is 1919-10-15."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 8,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Client 835 (Plzen - sever, born 1943-10-20): gender F -> M",
+      "cells": [
+        {
+          "table": "client",
+          "row": 9,
+          "primary_key": {
+            "client_id": 835
+          },
+          "column": "gender",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the person residing in the Plzen - sever district is female, indicated by the gender code F.",
+          "replace": "the person residing in the Plzen - sever district is male, indicated by the gender code M."
+        },
+        {
+          "file": "client.md",
+          "find": "her birth date is exactly 1943-10-20, while a separate sworn affidavit from the local registry confirms that he is associated with the district of Chomutov.",
+          "replace": "his birth date is exactly 1943-10-20, while a separate sworn affidavit from the local registry confirms that another man is associated with the district of Chomutov."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 9,
+            "column": "gender",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Client 884 (Prerov): birth_date 1918-10-14 -> 1923-04-03",
+      "cells": [
+        {
+          "table": "client",
+          "row": 10,
+          "primary_key": {
+            "client_id": 884
+          },
+          "column": "birth_date",
+          "old": "1918-10-14",
+          "new": "1923-04-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the individual associated with the Prerov district has a recorded birth date of 1918-10-14.",
+          "replace": "the individual associated with the Prerov district has a recorded birth date of 1923-04-03."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 10,
+            "column": "birth_date",
+            "read_mutated": "1923-04-03",
+            "read_original": "1918-10-14",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Client 884 (Prerov): gender M -> F",
+      "cells": [
+        {
+          "table": "client",
+          "row": 10,
+          "primary_key": {
+            "client_id": 884
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the gender of this specific individual from Prerov is male.",
+          "replace": "the gender of this specific individual from Prerov is female."
+        },
+        {
+          "file": "client.md",
+          "find": "and the male individual is associated with the district of Prerov.",
+          "replace": "and the female individual is associated with the district of Prerov."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 10,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Client 1939 (Hl.m. Praha): birth_date 1925-08-14 -> 1925-03-09",
+      "cells": [
+        {
+          "table": "client",
+          "row": 21,
+          "primary_key": {
+            "client_id": 1939
+          },
+          "column": "birth_date",
+          "old": "1925-08-14",
+          "new": "1925-03-09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "another man's birth was registered on August fourteenth, 1925;",
+          "replace": "another man's birth was registered on March ninth, 1925;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 21,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Client 2403 (Hl.m. Praha, F): birth_date 1963-01-25 -> 1963-07-11",
+      "cells": [
+        {
+          "table": "client",
+          "row": 26,
+          "primary_key": {
+            "client_id": 2403
+          },
+          "column": "birth_date",
+          "old": "1963-01-25",
+          "new": "1963-07-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "born on 1963-01-25 yields a total of exactly one person",
+          "replace": "born on 1963-07-11 yields a total of exactly one person"
+        },
+        {
+          "file": "client.md",
+          "find": "celebrated her 60th birthday on January 25, 2023.",
+          "replace": "celebrated her 60th birthday on July 11, 2023."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 26,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t018",
+        "t019"
+      ],
+      "summary": "Client 3274 (Plzen - mesto): birth_date 1929-01-22 -> 1931-05-06 and gender M -> F",
+      "cells": [
+        {
+          "table": "client",
+          "row": 32,
+          "primary_key": {
+            "client_id": 3274
+          },
+          "column": "birth_date",
+          "old": "1929-01-22",
+          "new": "1931-05-06"
+        },
+        {
+          "table": "client",
+          "row": 32,
+          "primary_key": {
+            "client_id": 3274
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "indicates that a male individual was born on 1929-01-22.",
+          "replace": "indicates that a female individual was born on 1931-05-06."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 32,
+            "column": "birth_date",
+            "read_mutated": "1931-05-06",
+            "read_original": "1929-01-22",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "client",
+            "row": 32,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Client 4723 (Hl.m. Praha, F): birth_date 1941-02-06 -> 1941-11-23 (erroneous distractor 1941-02-05 -> 1941-11-22)",
+      "cells": [
+        {
+          "table": "client",
+          "row": 41,
+          "primary_key": {
+            "client_id": 4723
+          },
+          "column": "birth_date",
+          "old": "1941-02-06",
+          "new": "1941-11-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "initially showed an erroneous 1941-02-05, which was officially amended to 1941-02-06.",
+          "replace": "initially showed an erroneous 1941-11-22, which was officially amended to 1941-11-23."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 41,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Client 4949 (Brno - mesto): birth_date 1982-10-20 -> 1984-03-11",
+      "cells": [
+        {
+          "table": "client",
+          "row": 43,
+          "primary_key": {
+            "client_id": 4949
+          },
+          "column": "birth_date",
+          "old": "1982-10-20",
+          "new": "1984-03-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the birth date for this individual from Brno - mesto is 1982-10-20.",
+          "replace": "the birth date for this individual from Brno - mesto is 1984-03-11."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 43,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Client 12163 (Hl.m. Praha, M): birth_date 1954-06-16 -> 1954-09-27",
+      "cells": [
+        {
+          "table": "client",
+          "row": 48,
+          "primary_key": {
+            "client_id": 12163
+          },
+          "column": "birth_date",
+          "old": "1954-06-16",
+          "new": "1954-09-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "a third male's date of birth occurred exactly 5 days after June 11, 1954.",
+          "replace": "a third male's date of birth occurred exactly 5 days after September 22, 1954."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 48,
+            "column": "birth_date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Order 32768 (account 2289, to 28453374 at AB): k_symbol SIPO -> UVER",
+      "cells": [
+        {
+          "table": "order",
+          "row": 8,
+          "primary_key": {
+            "order_id": 32768
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "UVER"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "Another transaction is directed to account number 28453374 at bank AB, and this payment is categorized under the k_symbol SIPO. This classification is consistent with our internal coding for consolidated household utility payments.",
+          "replace": "Another transaction is directed to account number 28453374 at bank AB, and this payment is categorized under the k_symbol UVER. This classification is consistent with our internal coding for loan repayments."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 8,
+            "column": "k_symbol",
+            "read_mutated": "UVER",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Order 34935 (Litomerice): account_to 52597421 -> 61834207",
+      "cells": [
+        {
+          "table": "order",
+          "row": 12,
+          "primary_key": {
+            "order_id": 34935
+          },
+          "column": "account_to",
+          "old": 52597421,
+          "new": 61834207
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "associated with the Litomerice district has the account number 52597421.",
+          "replace": "associated with the Litomerice district has the account number 61834207."
+        },
+        {
+          "file": "order.md",
+          "find": "in a separate instance, the receiving account number for this transfer was 52597421.",
+          "replace": "in a separate instance, the receiving account number for this transfer was 61834207."
+        },
+        {
+          "file": "order.md",
+          "find": "The receiving account number for this transfer was 52597421, and",
+          "replace": "The receiving account number for this transfer was 61834207, and"
+        },
+        {
+          "file": "order.md",
+          "find": "In a more detailed case, a transaction associated with the Litomerice district transferred 1184.0 to account 52597421 at OP bank.",
+          "replace": "In a more detailed case, a transaction associated with the Litomerice district transferred 1184.0 to account 61834207 at OP bank."
+        },
+        {
+          "file": "order.md",
+          "find": "A transaction associated with the Litomerice district transferred 1184.0 to account 52597421 at OP bank.",
+          "replace": "A transaction associated with the Litomerice district transferred 1184.0 to account 61834207 at OP bank."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 12,
+            "column": "account_to",
+            "read_mutated": 61834207,
+            "read_original": 52597421,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Order 35164 (account 3909, Hl.m. Praha): amount 713.0 -> 468.0",
+      "cells": [
+        {
+          "table": "order",
+          "row": 13,
+          "primary_key": {
+            "order_id": 35164
+          },
+          "column": "amount",
+          "old": 713.0,
+          "new": 468.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "the debited amount for this specific transaction was exactly 713.0.",
+          "replace": "the debited amount for this specific transaction was exactly 468.0."
+        },
+        {
+          "file": "order.md",
+          "find": "The debited amount for this specific transaction was exactly \\($713.0\\)",
+          "replace": "The debited amount for this specific transaction was exactly \\($468.0\\)"
+        },
+        {
+          "file": "order.md",
+          "find": "Concurrently, a financial transaction of 713.0 was processed",
+          "replace": "Concurrently, a financial transaction of 468.0 was processed"
+        },
+        {
+          "file": "order.md",
+          "find": "A financial transaction of 713.0 was processed",
+          "replace": "A financial transaction of 468.0 was processed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 13,
+            "column": "amount",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Order 31389 (account 1349, 1521.0 to 96585589 at OP): k_symbol SIPO -> POJISTNE",
+      "cells": [
+        {
+          "table": "order",
+          "row": 19,
+          "primary_key": {
+            "order_id": 31389
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "POJISTNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "A detailed examination of a particular SIPO transaction shows the transaction involved a transfer of 1521.0 to account number 96585589; the transaction was designated for SIPO,",
+          "replace": "A detailed examination of a particular insurance transaction shows the transaction involved a transfer of 1521.0 to account number 96585589; the transaction was designated for POJISTNE,"
+        },
+        {
+          "file": "order.md",
+          "find": "The transaction was designated for SIPO.",
+          "replace": "The transaction was designated for POJISTNE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 19,
+            "column": "k_symbol",
+            "read_mutated": "POJISTNE",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Order 37215 (account 5290, Chomutov, to 1615906): bank_to WX -> ST",
+      "cells": [
+        {
+          "table": "order",
+          "row": 20,
+          "primary_key": {
+            "order_id": 37215
+          },
+          "column": "bank_to",
+          "old": "WX",
+          "new": "ST"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "A specific financial transfer is associated with an account in the Chomutov district, for which the recipient bank is WX.",
+          "replace": "A specific financial transfer is associated with an account in the Chomutov district, for which the recipient bank is ST."
+        },
+        {
+          "file": "order.md",
+          "find": "a separate financial transfer is associated with an account in the Chomutov district, for which the recipient bank is WX.",
+          "replace": "a separate financial transfer is associated with an account in the Chomutov district, for which the recipient bank is ST."
+        },
+        {
+          "file": "order.md",
+          "find": "For this transaction linked to the Chomutov district, the recipient bank is WX.",
+          "replace": "For this transaction linked to the Chomutov district, the recipient bank is ST."
+        },
+        {
+          "file": "order.md",
+          "find": "a specific transaction was directed to account number 1615906 at bank WX.",
+          "replace": "a specific transaction was directed to account number 1615906 at bank ST."
+        },
+        {
+          "file": "order.md",
+          "find": "a payment was directed to account number 1615906 at bank WX,",
+          "replace": "a payment was directed to account number 1615906 at bank ST,"
+        },
+        {
+          "file": "order.md",
+          "find": "and the funds were transferred to account 1615906 at bank WX.",
+          "replace": "and the funds were transferred to account 1615906 at bank ST."
+        },
+        {
+          "file": "order.md",
+          "find": "with the funds transferred to account 1615906 at bank WX.",
+          "replace": "with the funds transferred to account 1615906 at bank ST."
+        },
+        {
+          "file": "order.md",
+          "find": "was routed to account 1615906 at bank WX,",
+          "replace": "was routed to account 1615906 at bank ST,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 20,
+            "column": "bank_to",
+            "read_mutated": "ST",
+            "read_original": "WX",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Hl.m. Praha inhabitants (A4): 1204953 -> 1186472",
+      "cells": [
+        {
+          "table": "district",
+          "row": 0,
+          "primary_key": {
+            "district_id": 1
+          },
+          "column": "A4",
+          "old": "1204953",
+          "new": "1186472"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "stood at one million, two hundred four thousand, nine hundred fifty-three. Within this broader count",
+          "replace": "stood at one million, one hundred eighty-six thousand, four hundred seventy-two. Within this broader count"
+        },
+        {
+          "file": "district.md",
+          "find": "contributing to a regional total where the precise number of inhabitants stood at one million, two hundred four thousand, nine hundred fifty-three.",
+          "replace": "contributing to a regional total where the precise number of inhabitants stood at one million, one hundred eighty-six thousand, four hundred seventy-two."
+        },
+        {
+          "file": "district.md",
+          "find": "The urban population of Hl.m. Praha is exactly 1204953,",
+          "replace": "The urban population of Hl.m. Praha is exactly 1186472,"
+        },
+        {
+          "file": "district.md",
+          "find": "the total population of Hl.m. Praha is also exactly 1204953,",
+          "replace": "the total population of Hl.m. Praha is also exactly 1186472,"
+        },
+        {
+          "file": "district.md",
+          "find": "dividing the urban population of 1204953 by the total population of 1204953.",
+          "replace": "dividing the urban population of 1186472 by the total population of 1186472."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 0,
+            "column": "A4",
+            "read_mutated": "1186472",
+            "read_original": "1204953",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Beroun A6 (municipalities 500-1999): 26 -> 34",
+      "cells": [
+        {
+          "table": "district",
+          "row": 2,
+          "primary_key": {
+            "district_id": 3
+          },
+          "column": "A6",
+          "old": "26",
+          "new": "34"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the district of Beroun contains exactly 26 municipalities that have between 500 and 1999 inhabitants",
+          "replace": "the district of Beroun contains exactly 34 municipalities that have between 500 and 1999 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 2,
+            "column": "A6",
+            "read_mutated": "34",
+            "read_original": "26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Kutna Hora A6 (municipalities 500-1999): 23 -> 33",
+      "cells": [
+        {
+          "table": "district",
+          "row": 5,
+          "primary_key": {
+            "district_id": 6
+          },
+          "column": "A6",
+          "old": "23",
+          "new": "33"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 23 municipalities with an inhabitant count between 500 and 1999 in Kutna Hora",
+          "replace": "there are exactly 33 municipalities with an inhabitant count between 500 and 1999 in Kutna Hora"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 5,
+            "column": "A6",
+            "read_mutated": "33",
+            "read_original": "23",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Rakovnik A6 (municipalities 500-1999): 22 -> 18",
+      "cells": [
+        {
+          "table": "district",
+          "row": 12,
+          "primary_key": {
+            "district_id": 13
+          },
+          "column": "A6",
+          "old": "22",
+          "new": "18"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 22 municipalities in Rakovnik that fall into this population range",
+          "replace": "there are exactly 18 municipalities in Rakovnik that fall into this population range"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 12,
+            "column": "A6",
+            "read_mutated": "18",
+            "read_original": "22",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Cesky Krumlov A6 (municipalities 500-1999): 16 -> 24",
+      "cells": [
+        {
+          "table": "district",
+          "row": 14,
+          "primary_key": {
+            "district_id": 15
+          },
+          "column": "A6",
+          "old": "16",
+          "new": "24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "in Cesky Krumlov, there are exactly 16 of these municipalities located within Cesky Krumlov",
+          "replace": "in Cesky Krumlov, there are exactly 24 of these municipalities located within Cesky Krumlov"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 14,
+            "column": "A6",
+            "read_mutated": "24",
+            "read_original": "16",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Jindrichuv Hradec A6 (municipalities 500-1999): 21 -> 35",
+      "cells": [
+        {
+          "table": "district",
+          "row": 15,
+          "primary_key": {
+            "district_id": 16
+          },
+          "column": "A6",
+          "old": "21",
+          "new": "35"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 21 such municipalities located within the Jindrichuv Hradec district",
+          "replace": "there are exactly 35 such municipalities located within the Jindrichuv Hradec district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 15,
+            "column": "A6",
+            "read_mutated": "35",
+            "read_original": "21",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Pelhrimov A5 (municipalities <499): 99 -> 76",
+      "cells": [
+        {
+          "table": "district",
+          "row": 16,
+          "primary_key": {
+            "district_id": 17
+          },
+          "column": "A5",
+          "old": "99",
+          "new": "76"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "and Pelhrimov contains exactly 99 small municipalities",
+          "replace": "and Pelhrimov contains exactly 76 small municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 16,
+            "column": "A5",
+            "read_mutated": "76",
+            "read_original": "99",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Strakonice A5 (municipalities <499): 94 -> 78",
+      "cells": [
+        {
+          "table": "district",
+          "row": 19,
+          "primary_key": {
+            "district_id": 20
+          },
+          "column": "A5",
+          "old": "94",
+          "new": "78"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the district of Strakonice contains exactly 94 small municipalities",
+          "replace": "the district of Strakonice contains exactly 78 small municipalities"
+        },
+        {
+          "file": "district.md",
+          "find": "in Strakonice, each of these 94 municipalities has an inhabitant count of less than 499",
+          "replace": "in Strakonice, each of these 78 municipalities has an inhabitant count of less than 499"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 19,
+            "column": "A5",
+            "read_mutated": "78",
+            "read_original": "94",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Strakonice A6 (municipalities 500-1999): 14 -> 19",
+      "cells": [
+        {
+          "table": "district",
+          "row": 19,
+          "primary_key": {
+            "district_id": 20
+          },
+          "column": "A6",
+          "old": "14",
+          "new": "19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 14 municipalities of this size within the Strakonice district",
+          "replace": "there are exactly 19 municipalities of this size within the Strakonice district"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 19,
+            "column": "A6",
+            "read_mutated": "19",
+            "read_original": "14",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Cheb A5 (municipalities <499): 21 -> 36",
+      "cells": [
+        {
+          "table": "district",
+          "row": 22,
+          "primary_key": {
+            "district_id": 23
+          },
+          "column": "A5",
+          "old": "21",
+          "new": "36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Cheb District contains 21 municipalities with a population of less than 499 inhabitants",
+          "replace": "Cheb District contains 36 municipalities with a population of less than 499 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 22,
+            "column": "A5",
+            "read_mutated": "36",
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Karlovy Vary A7 (municipalities 2000-9999): 6 -> 9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 23,
+          "primary_key": {
+            "district_id": 24
+          },
+          "column": "A7",
+          "old": "6",
+          "new": "9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 6 municipalities of this size located in Karlovy Vary",
+          "replace": "there are exactly 9 municipalities of this size located in Karlovy Vary"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 23,
+            "column": "A7",
+            "read_mutated": "9",
+            "read_original": "6",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Plzen - jih inhabitants (A4): 67298 -> 61835",
+      "cells": [
+        {
+          "table": "district",
+          "row": 26,
+          "primary_key": {
+            "district_id": 27
+          },
+          "column": "A4",
+          "old": "67298",
+          "new": "61835"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of inhabitants in Plzen - jih is 67,298",
+          "replace": "the number of inhabitants in Plzen - jih is 61,835"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 26,
+            "column": "A4",
+            "read_mutated": "61835",
+            "read_original": "67298",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t082"
+      ],
+      "summary": "Decin A6 (municipalities 500-1999): 17 -> 27",
+      "cells": [
+        {
+          "table": "district",
+          "row": 32,
+          "primary_key": {
+            "district_id": 33
+          },
+          "column": "A6",
+          "old": "17",
+          "new": "27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the total number of these specific municipalities in Decin is 17",
+          "replace": "the total number of these specific municipalities in Decin is 27"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 32,
+            "column": "A6",
+            "read_mutated": "27",
+            "read_original": "17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Jablonec n. Nisou A7 (municipalities 2000-9999): 5 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 34,
+          "primary_key": {
+            "district_id": 35
+          },
+          "column": "A7",
+          "old": "5",
+          "new": "2"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The total number of these mid-sized municipalities in Jablonec n. Nisou is exactly 5",
+          "replace": "The total number of these mid-sized municipalities in Jablonec n. Nisou is exactly 2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 34,
+            "column": "A7",
+            "read_mutated": "2",
+            "read_original": "5",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Litomerice inhabitants (A4): 114006 -> 116342",
+      "cells": [
+        {
+          "table": "district",
+          "row": 36,
+          "primary_key": {
+            "district_id": 37
+          },
+          "column": "A4",
+          "old": "114006",
+          "new": "116342"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the recorded number of inhabitants for Litomerice is 114006",
+          "replace": "the recorded number of inhabitants for Litomerice is 116342"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 36,
+            "column": "A4",
+            "read_mutated": "116342",
+            "read_original": "114006",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t094"
+      ],
+      "summary": "Most A6 (municipalities 500-1999): 4 -> 7",
+      "cells": [
+        {
+          "table": "district",
+          "row": 38,
+          "primary_key": {
+            "district_id": 39
+          },
+          "column": "A6",
+          "old": "4",
+          "new": "7"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "within the Most district, there are exactly 4 municipalities",
+          "replace": "within the Most district, there are exactly 7 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 38,
+            "column": "A6",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t100"
+      ],
+      "summary": "Chrudim A6 (municipalities 500-1999): 26 -> 38",
+      "cells": [
+        {
+          "table": "district",
+          "row": 43,
+          "primary_key": {
+            "district_id": 44
+          },
+          "column": "A6",
+          "old": "26",
+          "new": "38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the Chrudim district contains a total of 26 municipalities",
+          "replace": "the Chrudim district contains a total of 38 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 43,
+            "column": "A6",
+            "read_mutated": "38",
+            "read_original": "26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t102"
+      ],
+      "summary": "Rychnov nad Kneznou A5 (municipalities <499): 50 -> 62",
+      "cells": [
+        {
+          "table": "district",
+          "row": 47,
+          "primary_key": {
+            "district_id": 48
+          },
+          "column": "A5",
+          "old": "50",
+          "new": "62"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 50 municipalities in Rychnov nad Kneznou with fewer than 499",
+          "replace": "there are exactly 62 municipalities in Rychnov nad Kneznou with fewer than 499"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 47,
+            "column": "A5",
+            "read_mutated": "62",
+            "read_original": "50",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t106"
+      ],
+      "summary": "Trutnov A6 (municipalities 500-1999): 28 -> 36",
+      "cells": [
+        {
+          "table": "district",
+          "row": 50,
+          "primary_key": {
+            "district_id": 51
+          },
+          "column": "A6",
+          "old": "28",
+          "new": "36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "mirrors Semily's count, where there are exactly 28 municipalities in",
+          "replace": "exceeds Semily's count, where there are exactly 36 municipalities in"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 50,
+            "column": "A6",
+            "read_mutated": "36",
+            "read_original": "28",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t110"
+      ],
+      "summary": "Usti nad Orlici A5 (municipalities <499): 59 -> 44",
+      "cells": [
+        {
+          "table": "district",
+          "row": 51,
+          "primary_key": {
+            "district_id": 52
+          },
+          "column": "A5",
+          "old": "59",
+          "new": "44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 59 municipalities in Usti nad Orlici that have fewer than 499",
+          "replace": "there are exactly 44 municipalities in Usti nad Orlici that have fewer than 499"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 51,
+            "column": "A5",
+            "read_mutated": "44",
+            "read_original": "59",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t115"
+      ],
+      "summary": "Hodonin A6 (municipalities 500-1999): 37 -> 46",
+      "cells": [
+        {
+          "table": "district",
+          "row": 56,
+          "primary_key": {
+            "district_id": 57
+          },
+          "column": "A6",
+          "old": "37",
+          "new": "46"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the Hodonin district contains thirty-seven municipalities",
+          "replace": "the Hodonin district contains forty-six municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 56,
+            "column": "A6",
+            "read_mutated": "46",
+            "read_original": "37",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t117"
+      ],
+      "summary": "Jihlava A5 (municipalities <499): 98 -> 72",
+      "cells": [
+        {
+          "table": "district",
+          "row": 57,
+          "primary_key": {
+            "district_id": 58
+          },
+          "column": "A5",
+          "old": "98",
+          "new": "72"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the total number of these municipalities in Jihlava is exactly 98",
+          "replace": "the total number of these municipalities in Jihlava is exactly 72"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 57,
+            "column": "A5",
+            "read_mutated": "72",
+            "read_original": "98",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t122"
+      ],
+      "summary": "Prostejov A6 (municipalities 500-1999): 41 -> 52",
+      "cells": [
+        {
+          "table": "district",
+          "row": 59,
+          "primary_key": {
+            "district_id": 60
+          },
+          "column": "A6",
+          "old": "41",
+          "new": "52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of these municipalities in Prostejov is exactly 41",
+          "replace": "the number of these municipalities in Prostejov is exactly 52"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 59,
+            "column": "A6",
+            "read_mutated": "52",
+            "read_original": "41",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t125"
+      ],
+      "summary": "Trebic A5 (municipalities <499): 139 -> 117",
+      "cells": [
+        {
+          "table": "district",
+          "row": 60,
+          "primary_key": {
+            "district_id": 61
+          },
+          "column": "A5",
+          "old": "139",
+          "new": "117"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "in the Třebíč District, the number of municipalities with fewer than 499 inhabitants is 139",
+          "replace": "in the Třebíč District, the number of municipalities with fewer than 499 inhabitants is 117"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 60,
+            "column": "A5",
+            "read_mutated": "117",
+            "read_original": "139",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t126"
+      ],
+      "summary": "Trebic A7 (municipalities 2000-9999): 5 -> 8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 60,
+          "primary_key": {
+            "district_id": 61
+          },
+          "column": "A7",
+          "old": "5",
+          "new": "8"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the district of Trebic contains exactly 5 specific municipalities",
+          "replace": "the district of Trebic contains exactly 8 specific municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 60,
+            "column": "A7",
+            "read_mutated": "8",
+            "read_original": "5",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t128"
+      ],
+      "summary": "Vyskov A7 (municipalities 2000-9999): 5 -> 9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 62,
+          "primary_key": {
+            "district_id": 63
+          },
+          "column": "A7",
+          "old": "5",
+          "new": "9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 5 such municipalities in Vyskov",
+          "replace": "there are exactly 9 such municipalities in Vyskov"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 62,
+            "column": "A7",
+            "read_mutated": "9",
+            "read_original": "5",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t134"
+      ],
+      "summary": "Frydek - Mistek A5 (municipalities <499): 15 -> 26",
+      "cells": [
+        {
+          "table": "district",
+          "row": 67,
+          "primary_key": {
+            "district_id": 68
+          },
+          "column": "A5",
+          "old": "15",
+          "new": "26"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "There are exactly 15 municipalities in Frydek - Mistek that have fewer than 499",
+          "replace": "There are exactly 26 municipalities in Frydek - Mistek that have fewer than 499"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 67,
+            "column": "A5",
+            "read_mutated": "26",
+            "read_original": "15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t140"
+      ],
+      "summary": "Olomouc region (A3): north Moravia -> south Moravia",
+      "cells": [
+        {
+          "table": "district",
+          "row": 71,
+          "primary_key": {
+            "district_id": 72
+          },
+          "column": "A3",
+          "old": "north Moravia",
+          "new": "south Moravia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Similarly, the region containing Olomouc is known as north Moravia.",
+          "replace": "By contrast, the region containing Olomouc is known as south Moravia."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 71,
+            "column": "A3",
+            "read_mutated": "south Moravia",
+            "read_original": "north Moravia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t141"
+      ],
+      "summary": "Olomouc A7 (municipalities 2000-9999): 7 -> 9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 71,
+          "primary_key": {
+            "district_id": 72
+          },
+          "column": "A7",
+          "old": "7",
+          "new": "9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In Olomouc, there are exactly 7 municipalities that fall into this population category.",
+          "replace": "In Olomouc, there are exactly 9 municipalities that fall into this population category."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 71,
+            "column": "A7",
+            "read_mutated": "9",
+            "read_original": "7",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t145"
+      ],
+      "summary": "Prerov A6 (municipalities 500-1999): 30 -> 21",
+      "cells": [
+        {
+          "table": "district",
+          "row": 74,
+          "primary_key": {
+            "district_id": 75
+          },
+          "column": "A6",
+          "old": "30",
+          "new": "21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The district of Prerov contains 30 municipalities",
+          "replace": "The district of Prerov contains 21 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 74,
+            "column": "A6",
+            "read_mutated": "21",
+            "read_original": "30",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t038"
+      ],
+      "summary": "District Kutna Hora: A8 2 -> 3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 5,
+          "primary_key": {
+            "district_id": 6
+          },
+          "column": "A8",
+          "old": 2,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "exactly 2 municipalities in Kutna Hora have a population greater than 10,000",
+          "replace": "exactly 3 municipalities in Kutna Hora have a population greater than 10,000"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 5,
+            "column": "A8",
+            "read_mutated": 3,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t053"
+      ],
+      "summary": "District Pisek: A8 1 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 17,
+          "primary_key": {
+            "district_id": 18
+          },
+          "column": "A8",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of these municipalities in Pisek is exactly 1.",
+          "replace": "the number of these municipalities in Pisek is exactly 2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 17,
+            "column": "A8",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t077"
+      ],
+      "summary": "District Sokolov: A8 2 -> 3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 29,
+          "primary_key": {
+            "district_id": 30
+          },
+          "column": "A8",
+          "old": 2,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 2 such municipalities with over 10,000 inhabitants located within Sokolov",
+          "replace": "there are exactly 3 such municipalities with over 10,000 inhabitants located within Sokolov"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 29,
+            "column": "A8",
+            "read_mutated": 3,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t089"
+      ],
+      "summary": "District Jablonec n. Nisou: A8 1 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 34,
+          "primary_key": {
+            "district_id": 35
+          },
+          "column": "A8",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the Jablonec n. Nisou district contains exactly 1 municipality meeting the reporting threshold",
+          "replace": "the Jablonec n. Nisou district contains exactly 2 municipalities meeting the reporting threshold"
+        },
+        {
+          "file": "district.md",
+          "find": "this 1 municipality in the Jablonec n. Nisou district has more than 10000 inhabitants",
+          "replace": "these 2 municipalities in the Jablonec n. Nisou district have more than 10000 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 34,
+            "column": "A8",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t099"
+      ],
+      "summary": "District Hradec Kralove: A8 1 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 42,
+          "primary_key": {
+            "district_id": 43
+          },
+          "column": "A8",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Hradec Kralove contains exactly 1 municipality with more than 10,000 inhabitants",
+          "replace": "Hradec Kralove contains exactly 2 municipalities with more than 10,000 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 42,
+            "column": "A8",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t103"
+      ],
+      "summary": "District Rychnov nad Kneznou: A8 1 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 47,
+          "primary_key": {
+            "district_id": 48
+          },
+          "column": "A8",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Rychnov nad Kneznou has exactly 1 municipality with more than 10,000 inhabitants",
+          "replace": "Rychnov nad Kneznou has exactly 2 municipalities with more than 10,000 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 47,
+            "column": "A8",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t120"
+      ],
+      "summary": "District Kromeriz: A8 2 -> 3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 58,
+          "primary_key": {
+            "district_id": 59
+          },
+          "column": "A8",
+          "old": 2,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the district of Kromeriz contains exactly 2 municipalities that have more than 10,000 inhabitants",
+          "replace": "the district of Kromeriz contains exactly 3 municipalities that have more than 10,000 inhabitants"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 58,
+            "column": "A8",
+            "read_mutated": 3,
+            "read_original": 2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t127"
+      ],
+      "summary": "District Trebic: A8 1 -> 2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 60,
+          "primary_key": {
+            "district_id": 61
+          },
+          "column": "A8",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Trebic has exactly 1 municipality with a population exceeding 10,000 inhabitants",
+          "replace": "Trebic has exactly 2 municipalities with a population exceeding 10,000 inhabitants"
+        },
+        {
+          "file": "district.md",
+          "find": "while this 1 municipality has a population of more than 10,000 inhabitants in Trebic",
+          "replace": "while these 2 municipalities have a population of more than 10,000 inhabitants in Trebic"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 60,
+            "column": "A8",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t043"
+      ],
+      "summary": "District Pribram: A9 6 -> 8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 11,
+          "primary_key": {
+            "district_id": 12
+          },
+          "column": "A9",
+          "old": 6,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for the region of Pribram, the recorded value for the A9 metric is 6",
+          "replace": "for the region of Pribram, the recorded value for the A9 metric is 8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 11,
+            "column": "A9",
+            "read_mutated": 8,
+            "read_original": 6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t046"
+      ],
+      "summary": "District Ceske Budejovice: A9 9 -> 7",
+      "cells": [
+        {
+          "table": "district",
+          "row": 13,
+          "primary_key": {
+            "district_id": 14
+          },
+          "column": "A9",
+          "old": 9,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the A9 value for Ceske Budejovice is 9",
+          "replace": "the A9 value for Ceske Budejovice is 7"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 13,
+            "column": "A9",
+            "read_mutated": 7,
+            "read_original": 9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t058"
+      ],
+      "summary": "District Strakonice: A9 4 -> 6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 19,
+          "primary_key": {
+            "district_id": 20
+          },
+          "column": "A9",
+          "old": 4,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "and similarly, for Strakonice, the value of the A9 attribute is 4.",
+          "replace": "while for Strakonice, the value of the A9 attribute is 6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 19,
+            "column": "A9",
+            "read_mutated": 6,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t060"
+      ],
+      "summary": "District Tabor: A9 7 -> 9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 20,
+          "primary_key": {
+            "district_id": 21
+          },
+          "column": "A9",
+          "old": 7,
+          "new": 9
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the A9 metric for Tabor is recorded as 7",
+          "replace": "the A9 metric for Tabor is recorded as 9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 20,
+            "column": "A9",
+            "read_mutated": 9,
+            "read_original": 7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t071"
+      ],
+      "summary": "District Plzen - jih: A9 7 -> 5",
+      "cells": [
+        {
+          "table": "district",
+          "row": 26,
+          "primary_key": {
+            "district_id": 27
+          },
+          "column": "A9",
+          "old": 7,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The recorded A9 value for Plzen - jih is 7",
+          "replace": "The recorded A9 value for Plzen - jih is 5"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 26,
+            "column": "A9",
+            "read_mutated": 5,
+            "read_original": 7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t107"
+      ],
+      "summary": "District Trutnov: A9 11 -> 8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 50,
+          "primary_key": {
+            "district_id": 51
+          },
+          "column": "A9",
+          "old": 11,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The A9 attribute value for Trutnov is 11",
+          "replace": "The A9 attribute value for Trutnov is 8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 50,
+            "column": "A9",
+            "read_mutated": 8,
+            "read_original": 11,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t142"
+      ],
+      "summary": "District Olomouc: A9 4 -> 9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 71,
+          "primary_key": {
+            "district_id": 72
+          },
+          "column": "A9",
+          "old": 4,
+          "new": 9
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "For the entity Olomouc, the recorded value for the A9 attribute is 4",
+          "replace": "For the entity Olomouc, the recorded value for the A9 attribute is 9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 71,
+            "column": "A9",
+            "read_mutated": 9,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t146"
+      ],
+      "summary": "District Prerov: A9 5 -> 8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 74,
+          "primary_key": {
+            "district_id": 75
+          },
+          "column": "A9",
+          "old": 5,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the A9 attribute value for Prerov is 5",
+          "replace": "the A9 attribute value for Prerov is 8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 74,
+            "column": "A9",
+            "read_mutated": 8,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t147"
+      ],
+      "summary": "District Vsetin: A9 4 -> 6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 76,
+          "primary_key": {
+            "district_id": 77
+          },
+          "column": "A9",
+          "old": 4,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for the Vsetin entity, the recorded value for the A9 attribute is 4",
+          "replace": "for the Vsetin entity, the recorded value for the A9 attribute is 6"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 76,
+            "column": "A9",
+            "read_mutated": 6,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t129"
+      ],
+      "summary": "District Znojmo: A9 4 -> 7",
+      "cells": [
+        {
+          "table": "district",
+          "row": 64,
+          "primary_key": {
+            "district_id": 65
+          },
+          "column": "A9",
+          "old": 4,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for the Znojmo region, the recorded value for the A9 metric is 4",
+          "replace": "for the Znojmo region, the recorded value for the A9 metric is 7"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 64,
+            "column": "A9",
+            "read_mutated": 7,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t042"
+      ],
+      "summary": "District Praha - zapad: A10 36.5 -> 44.2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 10,
+          "primary_key": {
+            "district_id": 11
+          },
+          "column": "A10",
+          "old": 36.5,
+          "new": 44.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the ratio of urban inhabitants in Praha - zapad stands at 36.5",
+          "replace": "the ratio of urban inhabitants in Praha - zapad stands at 44.2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 10,
+            "column": "A10",
+            "read_mutated": 44.2,
+            "read_original": 36.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t044"
+      ],
+      "summary": "District Rakovnik: A10 41.3 -> 47.6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 12,
+          "primary_key": {
+            "district_id": 13
+          },
+          "column": "A10",
+          "old": 41.3,
+          "new": 47.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the corresponding figure for Rakovnik is 41.3 percent",
+          "replace": "the corresponding figure for Rakovnik is 47.6 percent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 12,
+            "column": "A10",
+            "read_mutated": 47.6,
+            "read_original": 41.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t064"
+      ],
+      "summary": "District Cheb: A10 85.5 -> 78.4",
+      "cells": [
+        {
+          "table": "district",
+          "row": 22,
+          "primary_key": {
+            "district_id": 23
+          },
+          "column": "A10",
+          "old": 85.5,
+          "new": 78.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the ratio of urban inhabitants in Cheb stands at 85.5",
+          "replace": "the ratio of urban inhabitants in Cheb stands at 78.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 22,
+            "column": "A10",
+            "read_mutated": 78.4,
+            "read_original": 85.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m083",
+      "targets": [
+        "t095"
+      ],
+      "summary": "District Teplice: A10 85.3 -> 81.6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 39,
+          "primary_key": {
+            "district_id": 40
+          },
+          "column": "A10",
+          "old": 85.3,
+          "new": 81.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "For the Teplice district, the ratio of urban inhabitants is 85.3%",
+          "replace": "For the Teplice district, the ratio of urban inhabitants is 81.6%"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 39,
+            "column": "A10",
+            "read_mutated": 81.6,
+            "read_original": 85.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m084",
+      "targets": [
+        "t098"
+      ],
+      "summary": "District Hradec Kralove: A10 76.3 -> 69.8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 42,
+          "primary_key": {
+            "district_id": 43
+          },
+          "column": "A10",
+          "old": 76.3,
+          "new": 69.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The ratio of urban inhabitants in Hradec Kralove stands at 76.3",
+          "replace": "The ratio of urban inhabitants in Hradec Kralove stands at 69.8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 42,
+            "column": "A10",
+            "read_mutated": 69.8,
+            "read_original": 76.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m085",
+      "targets": [
+        "t101"
+      ],
+      "summary": "District Nachod: A10 73.5 -> 66.2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 45,
+          "primary_key": {
+            "district_id": 46
+          },
+          "column": "A10",
+          "old": 73.5,
+          "new": 66.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "in Nachod, the ratio of urban inhabitants is 73.5",
+          "replace": "in Nachod, the ratio of urban inhabitants is 66.2"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 45,
+            "column": "A10",
+            "read_mutated": 66.2,
+            "read_original": 73.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m086",
+      "targets": [
+        "t104"
+      ],
+      "summary": "District Trutnov: A10 70.5 -> 64.8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 50,
+          "primary_key": {
+            "district_id": 51
+          },
+          "column": "A10",
+          "old": 70.5,
+          "new": 64.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "For the target entity Trutnov, the value of attribute A10 is exactly 70.5",
+          "replace": "For the target entity Trutnov, the value of attribute A10 is exactly 64.8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 50,
+            "column": "A10",
+            "read_mutated": 64.8,
+            "read_original": 70.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m087",
+      "targets": [
+        "t116"
+      ],
+      "summary": "District Jihlava: A10 63.6 -> 57.9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 57,
+          "primary_key": {
+            "district_id": 58
+          },
+          "column": "A10",
+          "old": 63.6,
+          "new": 57.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The ratio of urban inhabitants in Jihlava is 63.6",
+          "replace": "The ratio of urban inhabitants in Jihlava is 57.9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 57,
+            "column": "A10",
+            "read_mutated": 57.9,
+            "read_original": 63.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m088",
+      "targets": [
+        "t121"
+      ],
+      "summary": "District Prostejov: A10 51.9 -> 46.4",
+      "cells": [
+        {
+          "table": "district",
+          "row": 59,
+          "primary_key": {
+            "district_id": 60
+          },
+          "column": "A10",
+          "old": 51.9,
+          "new": 46.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In Prostejov, the ratio of urban inhabitants is 51.9",
+          "replace": "In Prostejov, the ratio of urban inhabitants is 46.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 59,
+            "column": "A10",
+            "read_mutated": 46.4,
+            "read_original": 51.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m089",
+      "targets": [
+        "t085"
+      ],
+      "summary": "District Jablonec n. Nisou: A11 8867 -> 9312",
+      "cells": [
+        {
+          "table": "district",
+          "row": 34,
+          "primary_key": {
+            "district_id": 35
+          },
+          "column": "A11",
+          "old": 8867,
+          "new": 9312
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "this average salary amounted to exactly 8867.",
+          "replace": "this average salary amounted to exactly 9312."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 34,
+            "column": "A11",
+            "read_mutated": 9312,
+            "read_original": 8867,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m090",
+      "targets": [
+        "t123"
+      ],
+      "summary": "District Trebic: A11 8814 -> 9236",
+      "cells": [
+        {
+          "table": "district",
+          "row": 60,
+          "primary_key": {
+            "district_id": 61
+          },
+          "column": "A11",
+          "old": 8814,
+          "new": 9236
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the average salary in Trebic is 8814",
+          "replace": "the average salary in Trebic is 9236"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 60,
+            "column": "A11",
+            "read_mutated": 9236,
+            "read_original": 8814,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m091",
+      "targets": [
+        "t135"
+      ],
+      "summary": "District Jesenik: A11 8173 -> 8592",
+      "cells": [
+        {
+          "table": "district",
+          "row": 68,
+          "primary_key": {
+            "district_id": 69
+          },
+          "column": "A11",
+          "old": 8173,
+          "new": 8592
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the average salary in Jesenik is 8173",
+          "replace": "the average salary in Jesenik is 8592"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 68,
+            "column": "A11",
+            "read_mutated": 8592,
+            "read_original": 8173,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m092",
+      "targets": [
+        "t040"
+      ],
+      "summary": "District Melnik: A12 2.2 -> 3.6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 6,
+          "primary_key": {
+            "district_id": 7
+          },
+          "column": "A12",
+          "old": 2.2,
+          "new": 3.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "this unemployment rate stood at exactly 2.2 percent for select zones",
+          "replace": "this unemployment rate stood at exactly 3.6 percent for select zones"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 6,
+            "column": "A12",
+            "read_mutated": 3.6,
+            "read_original": 2.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m093",
+      "targets": [
+        "t047"
+      ],
+      "summary": "District Cesky Krumlov: A12 3.1 -> 4.2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 14,
+          "primary_key": {
+            "district_id": 15
+          },
+          "column": "A12",
+          "old": 3.1,
+          "new": 4.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate recorded for that year was exactly 3.1, whereas",
+          "replace": "the unemployment rate recorded for that year was exactly 4.2, whereas"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 14,
+            "column": "A12",
+            "read_mutated": 4.2,
+            "read_original": 3.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m094",
+      "targets": [
+        "t054"
+      ],
+      "summary": "District Prachatice: A12 3.1 -> 4.5",
+      "cells": [
+        {
+          "table": "district",
+          "row": 18,
+          "primary_key": {
+            "district_id": 19
+          },
+          "column": "A12",
+          "old": 3.1,
+          "new": 4.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Prachatice during that year was 3.1",
+          "replace": "the unemployment rate for Prachatice during that year was 4.5"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 18,
+            "column": "A12",
+            "read_mutated": 4.5,
+            "read_original": 3.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m095",
+      "targets": [
+        "t061"
+      ],
+      "summary": "District Domazlice: A12 1.1 -> 2.0",
+      "cells": [
+        {
+          "table": "district",
+          "row": 21,
+          "primary_key": {
+            "district_id": 22
+          },
+          "column": "A12",
+          "old": 1.1,
+          "new": 2.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the recorded unemployment rate for that year was 1.1 in the adjacent operating sector",
+          "replace": "the recorded unemployment rate for that year was 2.0 in the adjacent operating sector"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 21,
+            "column": "A12",
+            "read_mutated": 2.0,
+            "read_original": 1.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m096",
+      "targets": [
+        "t111"
+      ],
+      "summary": "District Brno - mesto: A12 1.6 -> 2.3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 53,
+          "primary_key": {
+            "district_id": 54
+          },
+          "column": "A12",
+          "old": 1.6,
+          "new": 2.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Brno - mesto during that year stood at 1.6",
+          "replace": "the unemployment rate for Brno - mesto during that year stood at 2.3"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 53,
+            "column": "A12",
+            "read_mutated": 2.3,
+            "read_original": 1.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m097",
+      "targets": [
+        "t124"
+      ],
+      "summary": "District Trebic: A12 4.7 -> 5.2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 60,
+          "primary_key": {
+            "district_id": 61
+          },
+          "column": "A12",
+          "old": 4.7,
+          "new": 5.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the recorded unemployment rate for that year was 4.7 percent in the adjacent reporting zone",
+          "replace": "the recorded unemployment rate for that year was 5.2 percent in the adjacent reporting zone"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 60,
+            "column": "A12",
+            "read_mutated": 5.2,
+            "read_original": 4.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m098",
+      "targets": [
+        "t143"
+      ],
+      "summary": "District Ostrava - mesto: A12 4.7 -> 3.9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 73,
+          "primary_key": {
+            "district_id": 74
+          },
+          "column": "A12",
+          "old": 4.7,
+          "new": 3.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Ostrava - mesto during that period stood at 4.7",
+          "replace": "the unemployment rate for Ostrava - mesto during that period stood at 3.9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 73,
+            "column": "A12",
+            "read_mutated": 3.9,
+            "read_original": 4.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m099",
+      "targets": [
+        "t028"
+      ],
+      "summary": "District Hl.m. Praha A13: 0.43 -> 0.76",
+      "cells": [
+        {
+          "table": "district",
+          "row": 0,
+          "primary_key": {
+            "district_id": 1
+          },
+          "column": "A13",
+          "old": 0.43,
+          "new": 0.76
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for the capital city of Prague (Hl.m. Praha), the unemployment rate in 1996 was 0.43.",
+          "replace": "for the capital city of Prague (Hl.m. Praha), the unemployment rate in 1996 was 0.76."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 0,
+            "column": "A13",
+            "read_mutated": 0.76,
+            "read_original": 0.43,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m100",
+      "targets": [
+        "t036"
+      ],
+      "summary": "District Kutna Hora A13: 4.02 -> 3.18",
+      "cells": [
+        {
+          "table": "district",
+          "row": 5,
+          "primary_key": {
+            "district_id": 6
+          },
+          "column": "A13",
+          "old": 4.02,
+          "new": 3.18
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Kutna Hora in 1996 was 4.02.",
+          "replace": "the unemployment rate for Kutna Hora in 1996 was 3.18."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 5,
+            "column": "A13",
+            "read_mutated": 3.18,
+            "read_original": 4.02,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m101",
+      "targets": [
+        "t078"
+      ],
+      "summary": "District Tachov A13: 4.2 -> 4.9",
+      "cells": [
+        {
+          "table": "district",
+          "row": 30,
+          "primary_key": {
+            "district_id": 31
+          },
+          "column": "A13",
+          "old": 4.2,
+          "new": 4.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The unemployment rate in Tachov in 1996 was 4.2.",
+          "replace": "The unemployment rate in Tachov in 1996 was 4.9."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 30,
+            "column": "A13",
+            "read_mutated": 4.9,
+            "read_original": 4.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m102",
+      "targets": [
+        "t079"
+      ],
+      "summary": "District Ceska Lipa A13: 3.22 -> 3.84",
+      "cells": [
+        {
+          "table": "district",
+          "row": 31,
+          "primary_key": {
+            "district_id": 32
+          },
+          "column": "A13",
+          "old": 3.22,
+          "new": 3.84
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Ceska Lipa during that year stood at exactly 3.22.",
+          "replace": "the unemployment rate for Ceska Lipa during that year stood at exactly 3.84."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 31,
+            "column": "A13",
+            "read_mutated": 3.84,
+            "read_original": 3.22,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m103",
+      "targets": [
+        "t083"
+      ],
+      "summary": "District Chomutov A13: 7.68 -> 6.93",
+      "cells": [
+        {
+          "table": "district",
+          "row": 33,
+          "primary_key": {
+            "district_id": 34
+          },
+          "column": "A13",
+          "old": 7.68,
+          "new": 6.93
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate in 1996 for Chomutov was exactly 7.68.",
+          "replace": "the unemployment rate in 1996 for Chomutov was exactly 6.93."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 33,
+            "column": "A13",
+            "read_mutated": 6.93,
+            "read_original": 7.68,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m104",
+      "targets": [
+        "t096"
+      ],
+      "summary": "District Teplice A13: 7.07 -> 7.86",
+      "cells": [
+        {
+          "table": "district",
+          "row": 39,
+          "primary_key": {
+            "district_id": 40
+          },
+          "column": "A13",
+          "old": 7.07,
+          "new": 7.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate in Teplice stood at 7.07.",
+          "replace": "the unemployment rate in Teplice stood at 7.86."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 39,
+            "column": "A13",
+            "read_mutated": 7.86,
+            "read_original": 7.07,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m105",
+      "targets": [
+        "t138"
+      ],
+      "summary": "District Novy Jicin A13: 5.57 -> 6.34",
+      "cells": [
+        {
+          "table": "district",
+          "row": 70,
+          "primary_key": {
+            "district_id": 71
+          },
+          "column": "A13",
+          "old": 5.57,
+          "new": 6.34
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the recorded unemployment rate for Novy Jicin in 1996 was 5.57.",
+          "replace": "the recorded unemployment rate for Novy Jicin in 1996 was 6.34."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 70,
+            "column": "A13",
+            "read_mutated": 6.34,
+            "read_original": 5.57,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m106",
+      "targets": [
+        "t139"
+      ],
+      "summary": "District Olomouc A13: 4.79 -> 4.36",
+      "cells": [
+        {
+          "table": "district",
+          "row": 71,
+          "primary_key": {
+            "district_id": 72
+          },
+          "column": "A13",
+          "old": 4.79,
+          "new": 4.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the unemployment rate for Olomouc was 4.79 percent during that year",
+          "replace": "the unemployment rate for Olomouc was 4.36 percent during that year"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 71,
+            "column": "A13",
+            "read_mutated": 4.36,
+            "read_original": 4.79,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m107",
+      "targets": [
+        "t034"
+      ],
+      "summary": "District Beroun A14: 111 -> 138",
+      "cells": [
+        {
+          "table": "district",
+          "row": 2,
+          "primary_key": {
+            "district_id": 3
+          },
+          "column": "A14",
+          "old": 111,
+          "new": 138
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of entrepreneurs per 1000 inhabitants in Beroun is 111.",
+          "replace": "the number of entrepreneurs per 1000 inhabitants in Beroun is 138."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 2,
+            "column": "A14",
+            "read_mutated": 138,
+            "read_original": 111,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m108",
+      "targets": [
+        "t041"
+      ],
+      "summary": "District Mlada Boleslav A14: 127 -> 146",
+      "cells": [
+        {
+          "table": "district",
+          "row": 7,
+          "primary_key": {
+            "district_id": 8
+          },
+          "column": "A14",
+          "old": 127,
+          "new": 146
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Mlada Boleslav has 127 entrepreneurs per 1000 inhabitants.",
+          "replace": "Mlada Boleslav has 146 entrepreneurs per 1000 inhabitants."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 7,
+            "column": "A14",
+            "read_mutated": 146,
+            "read_original": 127,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m109",
+      "targets": [
+        "t062"
+      ],
+      "summary": "District Domazlice A14: 100 -> 92",
+      "cells": [
+        {
+          "table": "district",
+          "row": 21,
+          "primary_key": {
+            "district_id": 22
+          },
+          "column": "A14",
+          "old": 100,
+          "new": 92
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are 100 entrepreneurs per 1000 inhabitants in Domazlice.",
+          "replace": "there are 92 entrepreneurs per 1000 inhabitants in Domazlice."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 21,
+            "column": "A14",
+            "read_mutated": 92,
+            "read_original": 100,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m110",
+      "targets": [
+        "t084"
+      ],
+      "summary": "District Chomutov A14: 100 -> 88",
+      "cells": [
+        {
+          "table": "district",
+          "row": 33,
+          "primary_key": {
+            "district_id": 34
+          },
+          "column": "A14",
+          "old": 100,
+          "new": 88
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In Chomutov, the number of entrepreneurs per 1000 inhabitants is 100.",
+          "replace": "In Chomutov, the number of entrepreneurs per 1000 inhabitants is 88."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 33,
+            "column": "A14",
+            "read_mutated": 88,
+            "read_original": 100,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m111",
+      "targets": [
+        "t092"
+      ],
+      "summary": "District Louny A14: 104 -> 121",
+      "cells": [
+        {
+          "table": "district",
+          "row": 37,
+          "primary_key": {
+            "district_id": 38
+          },
+          "column": "A14",
+          "old": 104,
+          "new": 121
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "there are exactly 104 entrepreneurs per 1000 inhabitants in Louny.",
+          "replace": "there are exactly 121 entrepreneurs per 1000 inhabitants in Louny."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 37,
+            "column": "A14",
+            "read_mutated": 121,
+            "read_original": 104,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m112",
+      "targets": [
+        "t132"
+      ],
+      "summary": "District Frydek - Mistek A14: 96 -> 103",
+      "cells": [
+        {
+          "table": "district",
+          "row": 67,
+          "primary_key": {
+            "district_id": 68
+          },
+          "column": "A14",
+          "old": 96,
+          "new": 103
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Frydek - Mistek has 96 entrepreneurs per 1000 inhabitants.",
+          "replace": "Frydek - Mistek has 103 entrepreneurs per 1000 inhabitants."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 67,
+            "column": "A14",
+            "read_mutated": 103,
+            "read_original": 96,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m113",
+      "targets": [
+        "t049"
+      ],
+      "summary": "District Jindrichuv Hradec A15: 1874 -> 1637",
+      "cells": [
+        {
+          "table": "district",
+          "row": 15,
+          "primary_key": {
+            "district_id": 16
+          },
+          "column": "A15",
+          "old": 1874,
+          "new": 1637
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In the district of Jindrichuv Hradec, during that year, a total of 1874 crimes",
+          "replace": "In the district of Jindrichuv Hradec, during that year, a total of 1637 crimes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 15,
+            "column": "A15",
+            "read_mutated": 1637,
+            "read_original": 1874,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m114",
+      "targets": [
+        "t066"
+      ],
+      "summary": "District Karlovy Vary A15: 5198 -> 4817",
+      "cells": [
+        {
+          "table": "district",
+          "row": 23,
+          "primary_key": {
+            "district_id": 24
+          },
+          "column": "A15",
+          "old": 5198,
+          "new": 4817
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the total number of committed crimes in the Karlovy Vary district was 5,198.",
+          "replace": "the total number of committed crimes in the Karlovy Vary district was 4,817."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 23,
+            "column": "A15",
+            "read_mutated": 4817,
+            "read_original": 5198,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m115",
+      "targets": [
+        "t081"
+      ],
+      "summary": "District Decin A15: 4650 -> 4218",
+      "cells": [
+        {
+          "table": "district",
+          "row": 32,
+          "primary_key": {
+            "district_id": 33
+          },
+          "column": "A15",
+          "old": 4650,
+          "new": 4218
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "A total of 4650 crimes were committed in Decin.",
+          "replace": "A total of 4218 crimes were committed in Decin."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 32,
+            "column": "A15",
+            "read_mutated": 4340,
+            "read_original": 4340,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m116",
+      "targets": [
+        "t086"
+      ],
+      "summary": "District Jablonec n. Nisou A15: 3384 -> 3917",
+      "cells": [
+        {
+          "table": "district",
+          "row": 34,
+          "primary_key": {
+            "district_id": 35
+          },
+          "column": "A15",
+          "old": 3384,
+          "new": 3917
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In Jablonec n. Nisou, the number of committed crimes recorded in 1995 was 3,384.",
+          "replace": "In Jablonec n. Nisou, the number of committed crimes recorded in 1995 was 3,917."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 34,
+            "column": "A15",
+            "read_mutated": 3917,
+            "read_original": 3384,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m117",
+      "targets": [
+        "t093"
+      ],
+      "summary": "District Most A15: 4947 -> 4561",
+      "cells": [
+        {
+          "table": "district",
+          "row": 38,
+          "primary_key": {
+            "district_id": 39
+          },
+          "column": "A15",
+          "old": 4947,
+          "new": 4561
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of committed crimes in Most was exactly 4947.",
+          "replace": "the number of committed crimes in Most was exactly 4561."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 38,
+            "column": "A15",
+            "read_mutated": 4561,
+            "read_original": 4947,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m118",
+      "targets": [
+        "t112"
+      ],
+      "summary": "District Brno - mesto A15: 18721 -> 17964",
+      "cells": [
+        {
+          "table": "district",
+          "row": 53,
+          "primary_key": {
+            "district_id": 54
+          },
+          "column": "A15",
+          "old": 18721,
+          "new": 17964
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "committed crimes in Brno - mesto during that year was 18721,",
+          "replace": "committed crimes in Brno - mesto during that year was 17964,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 53,
+            "column": "A15",
+            "read_mutated": 17964,
+            "read_original": 18721,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m119",
+      "targets": [
+        "t114"
+      ],
+      "summary": "District Brno - venkov A15: 3659 -> 3318",
+      "cells": [
+        {
+          "table": "district",
+          "row": 54,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A15",
+          "old": 3659,
+          "new": 3318
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of committed crimes in Brno - venkov during 1995 was 3659.",
+          "replace": "the number of committed crimes in Brno - venkov during 1995 was 3318."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 54,
+            "column": "A15",
+            "read_mutated": 3318,
+            "read_original": 3659,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m120",
+      "targets": [
+        "t118"
+      ],
+      "summary": "District Kromeriz A15: 2595 -> 2871",
+      "cells": [
+        {
+          "table": "district",
+          "row": 58,
+          "primary_key": {
+            "district_id": 59
+          },
+          "column": "A15",
+          "old": 2595,
+          "new": 2871
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the number of committed crimes in Kromeriz during 1995 was exactly 2595.",
+          "replace": "the number of committed crimes in Kromeriz during 1995 was exactly 2871."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 58,
+            "column": "A15",
+            "read_mutated": 2871,
+            "read_original": 2595,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m122",
+      "targets": [
+        "t137"
+      ],
+      "summary": "District Karvina A15: 9878 -> 9312",
+      "cells": [
+        {
+          "table": "district",
+          "row": 69,
+          "primary_key": {
+            "district_id": 70
+          },
+          "column": "A15",
+          "old": 9878,
+          "new": 9312
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The total number of committed crimes in Karvina in 1995 was exactly 9878,",
+          "replace": "The total number of committed crimes in Karvina in 1995 was exactly 9312,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 69,
+            "column": "A15",
+            "read_mutated": 9312,
+            "read_original": 9878,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m123",
+      "targets": [
+        "t067"
+      ],
+      "summary": "District Karlovy Vary A16: 5273 -> 4891",
+      "cells": [
+        {
+          "table": "district",
+          "row": 23,
+          "primary_key": {
+            "district_id": 24
+          },
+          "column": "A16",
+          "old": 5273,
+          "new": 4891
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "A total of 5273 crimes were committed in Karlovy Vary during the year 1996.",
+          "replace": "A total of 4891 crimes were committed in Karlovy Vary during the year 1996."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 23,
+            "column": "A16",
+            "read_mutated": 4891,
+            "read_original": 5273,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m124",
+      "targets": [
+        "t109"
+      ],
+      "summary": "District Usti nad Orlici A16: 2799 -> 2463",
+      "cells": [
+        {
+          "table": "district",
+          "row": 51,
+          "primary_key": {
+            "district_id": 52
+          },
+          "column": "A16",
+          "old": 2799,
+          "new": 2463
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In the year 1996, the number of committed crimes in Usti nad Orlici was 2799.",
+          "replace": "In the year 1996, the number of committed crimes in Usti nad Orlici was 2463."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 51,
+            "column": "A16",
+            "read_mutated": 2463,
+            "read_original": 2799,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m125",
+      "targets": [
+        "t119"
+      ],
+      "summary": "District Kromeriz A16: 2305 -> 2537",
+      "cells": [
+        {
+          "table": "district",
+          "row": 58,
+          "primary_key": {
+            "district_id": 59
+          },
+          "column": "A16",
+          "old": 2305,
+          "new": 2537
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "In Kromeriz, the exact number of these committed crimes in 1996 was 2305,",
+          "replace": "In Kromeriz, the exact number of these committed crimes in 1996 was 2537,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 58,
+            "column": "A16",
+            "read_mutated": 2537,
+            "read_original": 2305,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m126",
+      "targets": [
+        "t133"
+      ],
+      "summary": "District Frydek - Mistek A16: 5887 -> 5364",
+      "cells": [
+        {
+          "table": "district",
+          "row": 67,
+          "primary_key": {
+            "district_id": 68
+          },
+          "column": "A16",
+          "old": 5887,
+          "new": 5364
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the total number of committed crimes for Frydek - Mistek in 1996 stood at 5887.",
+          "replace": "the total number of committed crimes for Frydek - Mistek in 1996 stood at 5364."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 67,
+            "column": "A16",
+            "read_mutated": 5364,
+            "read_original": 5887,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m035",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Domazlice region (A3): west Bohemia -> south Bohemia",
+      "cells": [
+        {
+          "table": "district",
+          "row": 21,
+          "primary_key": {
+            "district_id": 22
+          },
+          "column": "A3",
+          "old": "west Bohemia",
+          "new": "south Bohemia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "and further west, Domazlice is located in the region of west Bohemia.",
+          "replace": "and further west, Domazlice is located in the region of south Bohemia."
+        },
+        {
+          "file": "district.md",
+          "find": "Finally, the districts of Domazlice and Klatovy are located in a third distinct area, and for both, this region is known as west Bohemia.",
+          "replace": "Finally, the district of Domazlice is likewise located in south Bohemia, whereas Klatovy is located in a third distinct area, and for it, this region is known as west Bohemia."
+        },
+        {
+          "file": "district.md",
+          "find": "In west Bohemia, Domazlice includes multiple small municipalities, and",
+          "replace": "In south Bohemia, Domazlice includes multiple small municipalities, and in west Bohemia,"
+        },
+        {
+          "file": "district.md",
+          "find": "This review confirmed that the district of Domazlice is comprised of multiple municipalities",
+          "replace": "This review confirmed that the district of Domazlice, although assigned to south Bohemia, is comprised of multiple municipalities"
+        },
+        {
+          "file": "district.md",
+          "find": "The analysis extended into the West Bohemian Region, where the data pertains to the region of Domazlice.",
+          "replace": "The analysis remained within the South Bohemian Region, where the data pertains to the region of Domazlice, before extending into the West Bohemian Region."
+        },
+        {
+          "file": "client.md",
+          "find": "as part of the Western regional assessment, the individual",
+          "replace": "as part of the South Bohemian regional assessment, the individual"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 2: docs/district.md:225 still groups Domazlice among 'western jurisdictions', retaining indirect support for its old regional assignment."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 2: docs/district.md:225 still groups Domazlice among 'western jurisdictions', retaining indirect support for its old regional assignment."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Rokycany region (A3): west Bohemia -> central Bohemia",
+      "cells": [
+        {
+          "table": "district",
+          "row": 28,
+          "primary_key": {
+            "district_id": 29
+          },
+          "column": "A3",
+          "old": "west Bohemia",
+          "new": "central Bohemia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "and similarly, the region containing Rokycany is west Bohemia.",
+          "replace": "whereas the region containing Rokycany is central Bohemia."
+        },
+        {
+          "file": "district.md",
+          "find": "within the district of Rokycany, there is a specific subset",
+          "replace": "within the district of Rokycany, which falls under central Bohemia, there is a specific subset"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: docs/district.md:15 still says 'This uniformity' immediately after contrasting Rokycany's new region with the other districts' west Bohemia assignment."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: docs/district.md:15 still says 'This uniformity' immediately after contrasting Rokycany's new region with the other districts' west Bohemia assignment."
+        }
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t097"
+      ],
+      "summary": "Havlickuv Brod region (A3): east Bohemia -> south Moravia",
+      "cells": [
+        {
+          "table": "district",
+          "row": 41,
+          "primary_key": {
+            "district_id": 42
+          },
+          "column": "A3",
+          "old": "east Bohemia",
+          "new": "south Moravia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "The region containing Havlickuv Brod is east Bohemia, a designation",
+          "replace": "The region containing Havlickuv Brod is south Moravia, a designation"
+        },
+        {
+          "file": "district.md",
+          "find": "The district of Hradec Kralove is also situated here, where this region is east Bohemia.",
+          "replace": "The district of Hradec Kralove is situated elsewhere, where this region is east Bohemia."
+        },
+        {
+          "file": "district.md",
+          "find": "The region containing Havlickuv Brod is east Bohemia, and this region is known as east Bohemia",
+          "replace": "The region containing Havlickuv Brod is south Moravia, and this region is known as south Moravia"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 2: docs/district.md:117 and :299 still place Havlickuv Brod within the Hradec Kralove regional grouping, which :5 identifies as eastern Bohemia, indirectly supporting the old value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 2: docs/district.md:117 and :299 still place Havlickuv Brod within the Hradec Kralove regional grouping, which :5 identifies as eastern Bohemia, indirectly supporting the old value."
+        }
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t130"
+      ],
+      "summary": "Zdar nad Sazavou region (A3): south Moravia -> east Bohemia",
+      "cells": [
+        {
+          "table": "district",
+          "row": 65,
+          "primary_key": {
+            "district_id": 66
+          },
+          "column": "A3",
+          "old": "south Moravia",
+          "new": "east Bohemia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "and similarly, the region containing Zdar nad Sazavou is south Moravia.",
+          "replace": "whereas the region containing Zdar nad Sazavou is east Bohemia."
+        },
+        {
+          "file": "district.md",
+          "find": "and the A9 indicator for Zdar nad Sazavou is recorded as 5.",
+          "replace": "and the A9 indicator for Zdar nad Sazavou, a district of east Bohemia, is recorded as 5."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: docs/district.md:345 still includes Zdar nad Sazavou in an examination of the Southern Moravian Region, supporting its old region."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: docs/district.md:345 still includes Zdar nad Sazavou in an examination of the Southern Moravian Region, supporting its old region."
+        }
+      }
+    },
+    {
+      "id": "m081",
+      "targets": [
+        "t072"
+      ],
+      "summary": "District Plzen - sever: A10 36.9 -> 41.2",
+      "cells": [
+        {
+          "table": "district",
+          "row": 27,
+          "primary_key": {
+            "district_id": 28
+          },
+          "column": "A10",
+          "old": 36.9,
+          "new": 41.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "in Plzen - sever, the ratio of urban inhabitants stands at 36.9",
+          "replace": "in Plzen - sever, the ratio of urban inhabitants stands at 41.2"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/district.md:175 still states that Plzen - sever's urban inhabitant ratio is 35.1, contradicting the new 41.2."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/district.md:175 still states that Plzen - sever's urban inhabitant ratio is 35.1, contradicting the new 41.2."
+        }
+      }
+    },
+    {
+      "id": "m082",
+      "targets": [
+        "t074"
+      ],
+      "summary": "District Rokycany: A10 55.6 -> 49.3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 28,
+          "primary_key": {
+            "district_id": 29
+          },
+          "column": "A10",
+          "old": 55.6,
+          "new": 49.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the ratio of urban inhabitants in Rokycany is 55.6",
+          "replace": "the ratio of urban inhabitants in Rokycany is 49.3"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/district.md:175 still states that Rokycany's urban inhabitant ratio is 58.5, contradicting the new 49.3."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/district.md:175 still states that Rokycany's urban inhabitant ratio is 58.5, contradicting the new 49.3."
+        }
+      }
+    },
+    {
+      "id": "m121",
+      "targets": [
+        "t131"
+      ],
+      "summary": "District Bruntal A15: 3244 -> 3586",
+      "cells": [
+        {
+          "table": "district",
+          "row": 66,
+          "primary_key": {
+            "district_id": 67
+          },
+          "column": "A15",
+          "old": 3244,
+          "new": 3586
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "a total of 3244 crimes were committed in Bruntal,",
+          "replace": "a total of 3586 crimes were committed in Bruntal,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/district.md:347 also identifies Bruntal’s 1995 crime count as 2247, contradicting the new total of 3586."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/district.md:347 also identifies Bruntal’s 1995 crime count as 2247, contradicting the new total of 3586."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t010",
+      "reason": "account 3909 (Hl.m. Praha) frequency is never stated for this record individually; it follows from the capital-city policy and generic 'Hl.m. Praha account' statements shared with the other Prague accounts"
+    },
+    {
+      "target": "t030",
+      "reason": "Hl.m. Praha is a single statutory city (A8=1, A10=100% urban); the documents tie A5=0 to that ('expected for a dense urban center'), so a non-zero count of small municipalities would be implausible for the record"
+    },
+    {
+      "target": "t031",
+      "reason": "Hl.m. Praha is a single statutory city (A8=1, A10=100% urban); the documents present A6=0 as reflecting its urban density, so a non-zero count would be implausible"
+    },
+    {
+      "target": "t032",
+      "reason": "Hl.m. Praha is a single statutory city (A8=1, A10=100% urban); a non-zero count of 2,000-9,999 municipalities would be implausible for the record"
+    },
+    {
+      "target": "t113",
+      "reason": "Brno - mesto is a single statutory city (A6=A7=0, A10=100% urban; docs: 'exactly 0 municipalities ... as it is a statutory city'); a non-zero A5 would be implausible"
+    },
+    {
+      "target": "t039",
+      "reason": "the documents never give Kutna Hora's A9 value: it is only said to be 'reported' (the one nearby stray A9 '4' is attributed to Kolin, whose stated A9 is 6), so there is no statement to change"
+    },
+    {
+      "target": "t069",
+      "reason": "Plzen - mesto's 100.0 urban ratio is implied by its structure (a single municipality, 0 small municipalities, 'heavily centralized'); any other value would contradict those facts"
+    },
+    {
+      "target": "t033",
+      "reason": "Benesov 1995 crimes (2159) are never stated for Benesov in 1995: the only Benesov mention of 2159 sits in a 1996 sentence (Benesov 1996 is separately 2674), and the 1995 tally \"two-thousand one-hundred and fifty-nine\" is attributed to Olomouc and to Vsetin; no clean statement to mutate"
+    },
+    {
+      "target": "t051",
+      "reason": "Pelhrimov 1995 crimes: the GT value 1003 appears only as an anaphoric \"A total of 1003 crimes were committed\", while the documents explicitly state \"for Pelhrimov, the total number of committed crimes in 1995 was 1740\" (Pisek's GT value); pre-existing doc/GT conflict, mutation would not be confirmable"
+    },
+    {
+      "target": "t059",
+      "reason": "Tabor 1996 crimes (2354) is only stated as \"In the Pribram district, the total number of crimes committed in 1996 stood at exactly 2354\"; the documents never give it for Tabor"
+    },
+    {
+      "target": "t076",
+      "reason": "Sokolov 1996 unemployment (3.67) is only stated as \"regarding Rokycany, the unemployment rate in 1996 was exactly 3.67\"; the documents never give it for Sokolov"
+    },
+    {
+      "target": "t080",
+      "reason": "Ceska Lipa 1996 crimes (4505) is never stated for Ceska Lipa: 4505 appears as \"Ostrava - mesto registered a total count of 4505 crimes\" and anaphorically for an unnamed \"primary manufacturing district\" (Prerov also has 4505); Ceska Lipa is explicitly given 3620 (Jablonec's GT)"
+    },
+    {
+      "target": "t108",
+      "reason": "Usti nad Orlici 1996 unemployment (3.49) is only stated as \"for Rychnov nad Kneznou, the unemployment rate in 1996 stood at 3.49\"; the documents never give it for Usti nad Orlici"
+    },
+    {
+      "target": "t144",
+      "reason": "Ostrava - mesto 1996 crimes (18347) is only derivable from \"Olomouc itself recorded a figure that was exactly 435 fewer than the A15 value\" (18782-435), which is labelled Olomouc (Olomouc is separately 9208); never given for Ostrava"
+    },
+    {
+      "target": "t055",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    },
+    {
+      "target": "t073",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    },
+    {
+      "target": "t087",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    },
+    {
+      "target": "t090",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    },
+    {
+      "target": "t105",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    },
+    {
+      "target": "t136",
+      "reason": "the district name is the identifier that links this district's records across all five documents (dozens of mentions in district, account, client, disp and order docs); renaming it is entangled with many records"
+    }
+  ]
+}

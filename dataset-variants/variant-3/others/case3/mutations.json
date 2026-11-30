@@ -1,0 +1,4630 @@
+{
+  "case": "others/case3",
+  "variant": "variant-3",
+  "source": "dataset/others/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 108,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "lean American lamb category: meat/poultry -> frozen meat/poultry/seafood",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 12,
+          "primary_key": {
+            "ingredient_id": 1996
+          },
+          "column": "category",
+          "old": "meat/poultry",
+          "new": "frozen meat/poultry/seafood"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "lamb is classified under the meat/poultry category",
+          "replace": "lamb, which arrives frozen, is classified under the frozen meat/poultry/seafood category"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 12,
+            "column": "category",
+            "read_mutated": "frozen meat/poultry/seafood",
+            "read_original": "meat/poultry",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "giblets category: meat/poultry -> frozen meat/poultry/seafood",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 13,
+          "primary_key": {
+            "ingredient_id": 1591
+          },
+          "column": "category",
+          "old": "meat/poultry",
+          "new": "frozen meat/poultry/seafood"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "giblets are classified under the meat/poultry category",
+          "replace": "giblets, which we receive frozen, are classified under the frozen meat/poultry/seafood category"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 13,
+            "column": "category",
+            "read_mutated": "frozen meat/poultry/seafood",
+            "read_original": "meat/poultry",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "boysenberry preserves category: jams and jellies -> condiments/sauces",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 20,
+          "primary_key": {
+            "ingredient_id": 319
+          },
+          "column": "category",
+          "old": "jams and jellies",
+          "new": "condiments/sauces"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "classified within the 'jams and jellies' product category",
+          "replace": "classified within the 'condiments/sauces' product category"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 20,
+            "column": "category",
+            "read_mutated": "condiments/sauces",
+            "read_original": "jams and jellies",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Ingredient name: yellow hot pepper -> amber wax pepper",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 21,
+          "primary_key": {
+            "ingredient_id": 3803
+          },
+          "column": "name",
+          "old": "yellow hot pepper",
+          "new": "amber wax pepper"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "the yellow hot peppers are",
+          "replace": "the amber wax peppers are"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 21,
+            "column": "name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "scallion category: fresh vegetables -> fresh herbs",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 45,
+          "primary_key": {
+            "ingredient_id": 2293
+          },
+          "column": "category",
+          "old": "fresh vegetables",
+          "new": "fresh herbs"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "scallions are classified under the category of fresh vegetables",
+          "replace": "scallions are classified under the category of fresh herbs"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 45,
+            "column": "category",
+            "read_mutated": "fresh herbs",
+            "read_original": "fresh vegetables",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Freeze and Bake Pie Crust servings 8 -> 12 (two -> three families of four)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 1359
+          },
+          "column": "servings",
+          "old": 8,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "The recipe is sufficient for two families",
+          "replace": "The recipe is sufficient for three families"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 6,
+            "column": "servings",
+            "read_mutated": 12,
+            "read_original": 8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Recipe 638 title 'California Sunshine Salad' -> 'Golden Coast Harvest Salad'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 638
+          },
+          "column": "title",
+          "old": "California Sunshine Salad",
+          "new": "Golden Coast Harvest Salad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "CALIFORNIA SUNSHINE SALAD\nA vibrant mix of garden",
+          "replace": "GOLDEN COAST HARVEST SALAD\nA vibrant mix of garden"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "CALIFORNIA SUNSHINE SALAD\nA vibrant mix of fresh",
+          "replace": "GOLDEN COAST HARVEST SALAD\nA vibrant mix of fresh"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for the California Sunshine Salad requires",
+          "replace": "for the Golden Coast Harvest Salad requires"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "toasted almonds. An early draft of the California Sunshine Salad",
+          "replace": "toasted almonds. An early draft of the Golden Coast Harvest Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "\n\nAn early draft of the California Sunshine Salad",
+          "replace": "\n\nAn early draft of the Golden Coast Harvest Salad"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 11,
+            "column": "title",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Citrus Salad with California Avocado prep 30 -> 38 (20 + 18)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 21,
+          "primary_key": {
+            "recipe_id": 450
+          },
+          "column": "prep_min",
+          "old": 30,
+          "new": 38
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "An additional 10 minutes are required to arrange",
+          "replace": "An additional 18 minutes are required to arrange"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 21,
+            "column": "prep_min",
+            "read_mutated": 38,
+            "read_original": 30,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t016"
+      ],
+      "summary": "-Spinach- stand time 0 -> 10 (total 35 = prep+cook 25 + stand)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 23,
+          "primary_key": {
+            "recipe_id": 743
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Our signature spinach side is a perfect example, where the total time required for the spinach recipe, from initial prep to final plating, is 25 minutes. This is because when summed,",
+          "replace": "Our signature spinach side is a notable exception, where the total time required for the spinach recipe, from initial prep to final plating, is 35 minutes. Of this, when summed,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Unlike some dishes that need to rest, this one has no required stand time after being removed from the heat. Similarly,",
+          "replace": "Like some dishes that need to rest, this one has a required stand time after being removed from the heat, which makes up the remaining minutes. By contrast,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "For these dishes, the concept of a 'standing time'",
+          "replace": "For that dish, the concept of a 'standing time'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 23,
+            "column": "stnd_min",
+            "read_mutated": 10,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Apple Bean Cake prep 30 -> 45 (25 + 20 rest; three quarters of an hour)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 24,
+          "primary_key": {
+            "recipe_id": 232
+          },
+          "column": "prep_min",
+          "old": 30,
+          "new": 45
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "takes a total of ten minutes. We use only locally sourced apples",
+          "replace": "takes a total of twenty-five minutes. We use only locally sourced apples"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "distinct from the cooking duration, is half an hour.",
+          "replace": "distinct from the cooking duration, is three quarters of an hour."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 24,
+            "column": "prep_min",
+            "read_mutated": 45,
+            "read_original": 30,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Apple Bean Cake stand 10 -> 16 (two equal intervals of eight minutes)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 24,
+          "primary_key": {
+            "recipe_id": 232
+          },
+          "column": "stnd_min",
+          "old": 10,
+          "new": 16
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Each interval has a duration of five minutes.",
+          "replace": "Each interval has a duration of eight minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 24,
+            "column": "stnd_min",
+            "read_mutated": 16,
+            "read_original": 10,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t019"
+      ],
+      "summary": "-Sliced Ham- cook 0 -> 6 (11-minute searing reduced by 5; total 9 with 6 cooking)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 27,
+          "primary_key": {
+            "recipe_id": 948
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "suggested a 5-minute pan-searing step",
+          "replace": "suggested an 11-minute pan-searing step"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Ultimately, the searing was deemed unnecessary, reducing",
+          "replace": "Ultimately, part of the searing was deemed unnecessary, reducing"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "from start to finish, is five minutes. It's a perfect example",
+          "replace": "from start to finish, is nine minutes. It's a perfect example"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "cooking duration is exactly two minutes",
+          "replace": "cooking duration is exactly six minutes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 27,
+            "column": "cook_min",
+            "read_mutated": 6,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Brussels Sprouts with Peppers and Potatoes stand 0 -> 10",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 32,
+          "primary_key": {
+            "recipe_id": 419
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "is fully accounted for by the sum of its preparation time and its cooking time. A light drizzle of balsamic glaze finishes the dish, which is why this dish is intended to be served immediately after it is removed from the heat, without any period for resting.",
+          "replace": "is the sum of its preparation time and its cooking time plus 10 minutes. A light drizzle of balsamic glaze finishes the dish, which is why this dish is intended to rest for those 10 minutes after it is removed from the heat, letting the glaze set."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 32,
+            "column": "stnd_min",
+            "read_mutated": 10,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Vegetable Pork Stir-Fry prep 20 -> 27 (15 + 12)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 38,
+          "primary_key": {
+            "recipe_id": 575
+          },
+          "column": "prep_min",
+          "old": 20,
+          "new": 27
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "an additional 5 minutes of prep work is needed to slice and marinate",
+          "replace": "an additional 12 minutes of prep work is needed to slice and marinate"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 38,
+            "column": "prep_min",
+            "read_mutated": 27,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t028"
+      ],
+      "summary": "-Steamed or Sauteed Zucchini- prep 10 -> 16",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 41,
+          "primary_key": {
+            "recipe_id": 717
+          },
+          "column": "prep_min",
+          "old": 10,
+          "new": 16
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "an additional 5 minutes are required to prep the other ingredients",
+          "replace": "an additional 11 minutes are required to prep the other ingredients"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "locally-sourced zucchini. The total preparation time for the zucchini is 10 minutes.",
+          "replace": "locally-sourced zucchini. The total preparation time for the zucchini is 16 minutes."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "The total preparation time for the zucchini is 10 minutes. Begin by",
+          "replace": "The total preparation time for the zucchini is 16 minutes. Begin by"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 41,
+            "column": "prep_min",
+            "read_mutated": 16,
+            "read_original": 10,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t029"
+      ],
+      "summary": "-Celery Sticks- cook 0 -> 6 (blanched 6 minutes; totals 15 -> 21)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 42,
+          "primary_key": {
+            "recipe_id": 749
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "is a no-cook preparation. The preparation time for this snack",
+          "replace": "is a quick-blanch preparation with 6 minutes of cooking. The preparation time for this snack"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "light accompaniment. The total time required from start to finish is 15 minutes.",
+          "replace": "light accompaniment. The total time required from start to finish is 21 minutes."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "is a no-cook preparation. The total time required from start to finish is 15 minutes.",
+          "replace": "is a quick-blanch preparation with 6 minutes of cooking. The total time required from start to finish is 21 minutes."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "from beginning to end, is 15 minutes. In this case, the hands-on work, including preparation and actual cooking, consumes the entire 15-minute duration.",
+          "replace": "from beginning to end, is 21 minutes. In this case, the hands-on work, including preparation and actual cooking, consumes the entire 21-minute duration."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 42,
+            "column": "cook_min",
+            "read_mutated": 6,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t030"
+      ],
+      "summary": "-Tangerines- stand 0 -> 7 (12-minute standing time reduced by 5)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 43,
+          "primary_key": {
+            "recipe_id": 781
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "initially recommended a 5-minute standing time",
+          "replace": "initially recommended a 12-minute standing time"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "reducing the required standing time by a full 5 minutes for immediate serving.",
+          "replace": "reducing the required standing time by a full 5 minutes for quicker serving."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 43,
+            "column": "stnd_min",
+            "read_mutated": 7,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Recipe 781 title '-Tangerines-' -> '-Clementine Wedges-'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 43,
+          "primary_key": {
+            "recipe_id": 781
+          },
+          "column": "title",
+          "old": "-Tangerines-",
+          "new": "-Clementine Wedges-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "area.\nTANGERINES",
+          "replace": "area.\nCLEMENTINE WEDGES"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "tangerines,",
+          "replace": "clementines,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-Tangerines- is",
+          "replace": "-Clementine Wedges- is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "value for the -Tangerines-",
+          "replace": "value for the -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for -Tangerines-,",
+          "replace": "for -Clementine Wedges-,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-Tangerines- has a total",
+          "replace": "-Clementine Wedges- has a total"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "TANGERINES - A",
+          "replace": "CLEMENTINE WEDGES - A"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "content for the -Tangerines-",
+          "replace": "content for the -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-Tangerines- has a cholesterol",
+          "replace": "-Clementine Wedges- has a cholesterol"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-TANGERINES-",
+          "replace": "-CLEMENTINE WEDGES-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of the -Tangerines-",
+          "replace": "of the -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "items, the -Tangerines-",
+          "replace": "items, the -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "fresh -Tangerines-",
+          "replace": "fresh -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "include -Tangerines-",
+          "replace": "include -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "tangerines at",
+          "replace": "clementines at"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-Tangerines- recipe shows",
+          "replace": "-Clementine Wedges- recipe shows"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "our tangerines",
+          "replace": "our clementines"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "FRUIT\n\nTANGERINES",
+          "replace": "FRUIT\n\nCLEMENTINE WEDGES"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "For the -Tangerines-",
+          "replace": "For the -Clementine Wedges-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "-Tangerines-, the",
+          "replace": "-Clementine Wedges-, the"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "ginger.\n\nTANGERINES\nThe recipe for -Tangerines-",
+          "replace": "ginger.\n\nCLEMENTINE WEDGES\nThe recipe for -Clementine Wedges-"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "TANGERINE ZEST",
+          "replace": "CLEMENTINE ZEST"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "tangerines. Our",
+          "replace": "clementines. Our"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "tangerines. To",
+          "replace": "clementines. To"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "tangerine dish",
+          "replace": "clementine dish"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 43,
+            "column": "title",
+            "read_mutated": "-Clementine Wedges-",
+            "read_original": "-Tangerines-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Recipe 788 title '-Steamed Bok Choy-' -> '-Sesame Pak Choi-'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 44,
+          "primary_key": {
+            "recipe_id": 788
+          },
+          "column": "title",
+          "old": "-Steamed Bok Choy-",
+          "new": "-Sesame Pak Choi-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content for the Steamed Bok Choy",
+          "replace": "content for the Sesame Pak Choi"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy has a carbohydrate",
+          "replace": "Sesame Pak Choi has a carbohydrate"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "STEAMED BOK CHOY-\nThe",
+          "replace": "SESAME PAK CHOI-\nThe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy- has an",
+          "replace": "Sesame Pak Choi- has an"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "confirm that the recipe for Steamed Bok Choy has a",
+          "replace": "confirm that the recipe for Sesame Pak Choi has a"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy recipe lists",
+          "replace": "Sesame Pak Choi recipe lists"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "STEAMED BOK CHOY -",
+          "replace": "SESAME PAK CHOI -"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "cholesterol content for the -Steamed Bok Choy",
+          "replace": "cholesterol content for the -Sesame Pak Choi"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy also",
+          "replace": "Sesame Pak Choi also"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy has an",
+          "replace": "Sesame Pak Choi has an"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy-,",
+          "replace": "Sesame Pak Choi-,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy- has a vitamin",
+          "replace": "Sesame Pak Choi- has a vitamin"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "fiber content for the -Steamed Bok Choy",
+          "replace": "fiber content for the -Sesame Pak Choi"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "For the Steamed Bok Choy",
+          "replace": "For the Sesame Pak Choi"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "in the Steamed Bok Choy",
+          "replace": "in the Sesame Pak Choi"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "SIDES\n\nSTEAMED BOK CHOY",
+          "replace": "SIDES\n\nSESAME PAK CHOI"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Steamed Bok Choy,",
+          "replace": "Sesame Pak Choi,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of Steamed Bok Choy",
+          "replace": "of Sesame Pak Choi"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Steamed Bok Choy,",
+          "replace": "Sesame Pak Choi,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "STEAMED BOK CHOY",
+          "replace": "SESAME PAK CHOI"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Steamed Bok Choy",
+          "replace": "the Sesame Pak Choi"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 44,
+            "column": "title",
+            "read_mutated": "-Sesame Pak Choi-",
+            "read_original": "-Steamed Bok Choy-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Recipe 796 prep_min 3 -> 7 (nine-minute standard minus two; the 10-minute statement now 7)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 45,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "prep_min",
+          "old": 3,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "requires about five minutes of initial work",
+          "replace": "requires about nine minutes of initial work"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "mixing them with other ingredients, is 10 minutes. Since this is a no-cook recipe, the total time it needs to spend on the stove is exactly 10 minutes less",
+          "replace": "mixing them with other ingredients, is 7 minutes. Since this is a no-cook recipe, the total time it needs to spend on the stove is exactly 7 minutes less"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 45,
+            "column": "prep_min",
+            "read_mutated": 7,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Recipe 796 title '-Canned Mandarin Oranges-' -> '-Canned Satsuma Segments-'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 45,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "title",
+          "old": "-Canned Mandarin Oranges-",
+          "new": "-Canned Satsuma Segments-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "intake, the recipe for -Canned Mandarin Oranges",
+          "replace": "intake, the recipe for -Canned Satsuma Segments"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges contains",
+          "replace": "Canned Satsuma Segments contains"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "CANNED MANDARIN ORANGES\nThe",
+          "replace": "CANNED SATSUMA SEGMENTS\nThe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges is",
+          "replace": "Canned Satsuma Segments is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "recipe -Canned Mandarin Oranges",
+          "replace": "recipe -Canned Satsuma Segments"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- has a saturated",
+          "replace": "Canned Satsuma Segments- has a saturated"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "CANNED MANDARIN ORANGES -",
+          "replace": "CANNED SATSUMA SEGMENTS -"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "titled -Canned Mandarin Oranges",
+          "replace": "titled -Canned Satsuma Segments"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges,",
+          "replace": "Canned Satsuma Segments,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- has an",
+          "replace": "Canned Satsuma Segments- has an"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- was",
+          "replace": "Canned Satsuma Segments- was"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "shows that the recipe for -Canned Mandarin Oranges",
+          "replace": "shows that the recipe for -Canned Satsuma Segments"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- has a fiber",
+          "replace": "Canned Satsuma Segments- has a fiber"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- has a nutritional",
+          "replace": "Canned Satsuma Segments- has a nutritional"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- has a specific",
+          "replace": "Canned Satsuma Segments- has a specific"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "CANNED MANDARIN ORANGES\nA",
+          "replace": "CANNED SATSUMA SEGMENTS\nA"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges- derives",
+          "replace": "Canned Satsuma Segments- derives"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Canned Mandarin Oranges has",
+          "replace": "Canned Satsuma Segments has"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "every can of mandarin oranges",
+          "replace": "every can of satsuma segments"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 45,
+            "column": "title",
+            "read_mutated": "-Canned Satsuma Segments-",
+            "read_original": "-Canned Mandarin Oranges-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Recipe 928 cook_min 0 -> 6 (standard bake eleven minutes reduced by five)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 49,
+          "primary_key": {
+            "recipe_id": 928
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "bake time for this type of snack is five minutes.",
+          "replace": "bake time for this type of snack is eleven minutes."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "For this no-bake recipe variation of",
+          "replace": "For this quick-bake recipe variation of"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 49,
+            "column": "cook_min",
+            "read_mutated": 6,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Recipe 1138 stnd_min 180 -> 300 (3 hours -> 5 hours; 30-minute chilling distractor kept)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 52,
+          "primary_key": {
+            "recipe_id": 1138
+          },
+          "column": "stnd_min",
+          "old": 180,
+          "new": 300
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "The specified stand time is exactly 3 hours",
+          "replace": "The specified stand time is exactly 5 hours"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 52,
+            "column": "stnd_min",
+            "read_mutated": 300,
+            "read_original": 180,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Recipe 1149 cook_min 20 -> 26 (10 + 16)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 53,
+          "primary_key": {
+            "recipe_id": 1149
+          },
+          "column": "cook_min",
+          "old": 20,
+          "new": 26
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the scallops need an additional 10 minutes on the heat",
+          "replace": "the scallops need an additional 16 minutes on the heat"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 53,
+            "column": "cook_min",
+            "read_mutated": 26,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Recipe 1410 cook_min 0 -> 6 (stovetop chocolate melting, 14 minutes less than the 20-minute hands-on prep)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 58,
+          "primary_key": {
+            "recipe_id": 1410
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "As a no-bake recipe, there is no cooking time involved.",
+          "replace": "As a no-bake recipe, there is no oven time involved, although the chocolate is first melted on the stove."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "As this is a no-bake dessert, the required time in the oven is exactly 20 minutes less than the hands-on preparation time.",
+          "replace": "Although this is a no-bake dessert, melting the chocolate on the stove takes exactly 14 minutes less than the hands-on preparation time."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 58,
+            "column": "cook_min",
+            "read_mutated": 6,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Recipe 279 prep_min 20 -> 25 (quarter hour + ten minutes)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 61,
+          "primary_key": {
+            "recipe_id": 279
+          },
+          "column": "prep_min",
+          "old": 20,
+          "new": 25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "An additional five minutes of active time is then needed to blend",
+          "replace": "An additional ten minutes of active time is then needed to blend"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 61,
+            "column": "prep_min",
+            "read_mutated": 25,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Recipe 517 title 'Beef and Two Pepper Stew' -> 'Ranchero Beef and Poblano Stew'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 63,
+          "primary_key": {
+            "recipe_id": 517
+          },
+          "column": "title",
+          "old": "Beef and Two Pepper Stew",
+          "new": "Ranchero Beef and Poblano Stew"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "noodles.\n\nBEEF AND TWO PEPPER STEW",
+          "replace": "noodles.\n\nRANCHERO BEEF AND POBLANO STEW"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for 'Beef and Two Pepper Stew",
+          "replace": "for 'Ranchero Beef and Poblano Stew"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "BEEF AND TWO PEPPER STEW\nThis",
+          "replace": "RANCHERO BEEF AND POBLANO STEW\nThis"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Beef and Two Pepper Stew requires",
+          "replace": "Ranchero Beef and Poblano Stew requires"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "flavor.\n\nBEEF AND TWO PEPPER STEW",
+          "replace": "flavor.\n\nRANCHERO BEEF AND POBLANO STEW"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the 'Beef and Two Pepper Stew",
+          "replace": "the 'Ranchero Beef and Poblano Stew"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "soup.\n\nBEEF AND TWO PEPPER STEW",
+          "replace": "soup.\n\nRANCHERO BEEF AND POBLANO STEW"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Beef and Two Pepper Stew",
+          "replace": "the Ranchero Beef and Poblano Stew"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "favorite.\n\nBEEF AND TWO PEPPER STEW",
+          "replace": "favorite.\n\nRANCHERO BEEF AND POBLANO STEW"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Beef and Two Pepper Stew calls",
+          "replace": "Ranchero Beef and Poblano Stew calls"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "BEEF AND TWO PEPPER STEW",
+          "replace": "RANCHERO BEEF AND POBLANO STEW"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Beef and Two Pepper Stew",
+          "replace": "for Ranchero Beef and Poblano Stew"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Beef and Two Pepper Stew begins",
+          "replace": "Ranchero Beef and Poblano Stew begins"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Beef and Two Pepper Stew,",
+          "replace": "Ranchero Beef and Poblano Stew,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 63,
+            "column": "title",
+            "read_mutated": "Ranchero Beef and Poblano Stew",
+            "read_original": "Beef and Two Pepper Stew",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Recipe 541 title 'Thai-Style Beef Salad' -> 'Lemongrass Grilled Steak Salad'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 66,
+          "primary_key": {
+            "recipe_id": 541
+          },
+          "column": "title",
+          "old": "Thai-Style Beef Salad",
+          "new": "Lemongrass Grilled Steak Salad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "FARE\n\nTHAI-STYLE BEEF SALAD",
+          "replace": "FARE\n\nLEMONGRASS GRILLED STEAK SALAD"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Thai-Style Beef Salad",
+          "replace": "the Lemongrass Grilled Steak Salad"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "THAI-STYLE BEEF SALAD\nTender",
+          "replace": "LEMONGRASS GRILLED STEAK SALAD\nTender"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "ENTREES\n\nTHAI-STYLE BEEF SALAD",
+          "replace": "ENTREES\n\nLEMONGRASS GRILLED STEAK SALAD"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Thai-Style Beef Salad",
+          "replace": "for Lemongrass Grilled Steak Salad"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "vibrant Thai-Style Beef Salad",
+          "replace": "vibrant Lemongrass Grilled Steak Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "THAI-STYLE BEEF SALAD",
+          "replace": "LEMONGRASS GRILLED STEAK SALAD"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Thai-Style Beef Salad is",
+          "replace": "Lemongrass Grilled Steak Salad is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Thai-Style Beef Salad differentiate",
+          "replace": "Lemongrass Grilled Steak Salad differentiate"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 66,
+            "column": "title",
+            "read_mutated": "Lemongrass Grilled Steak Salad",
+            "read_original": "Thai-Style Beef Salad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Recipe 597 cook_min 15 -> 20 (wok fifteen + five simmer; the 25-minute statement now 20)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 72,
+          "primary_key": {
+            "recipe_id": 597
+          },
+          "column": "cook_min",
+          "old": 15,
+          "new": 20
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the initial cooking stage in the wok lasts for ten minutes",
+          "replace": "the initial cooking stage in the wok lasts for fifteen minutes"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the actual cooking time for the dish is only 25 minutes",
+          "replace": "the actual cooking time for the dish is only 20 minutes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 72,
+            "column": "cook_min",
+            "read_mutated": 20,
+            "read_original": 15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Recipe 705 cook_min 25 -> 32 (20 + 12)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 77,
+          "primary_key": {
+            "recipe_id": 705
+          },
+          "column": "cook_min",
+          "old": 25,
+          "new": 32
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the soup needs an additional 5 minutes on the stove",
+          "replace": "the soup needs an additional 12 minutes on the stove"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 77,
+            "column": "cook_min",
+            "read_mutated": 32,
+            "read_original": 25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Recipe 705 stnd_min 0 -> 15 (five-minute stand extended by ten)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 77,
+          "primary_key": {
+            "recipe_id": 705
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "However, to ensure it is served immediately, this entire standing period was eliminated.",
+          "replace": "However, to let the broth settle, this standing period was later extended by a further 10 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 77,
+            "column": "stnd_min",
+            "read_mutated": 15,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Recipe 1080 stnd_min 0 -> 12",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 82,
+          "primary_key": {
+            "recipe_id": 1080
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "is composed solely of the time spent on preparation and the time spent on cooking. The sweetness of the plums",
+          "replace": "is composed of the time spent on preparation, the time spent on cooking, and a short standing period. The sweetness of the plums"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Once the dish is finished cooking, it does not require any additional standing or resting time before it can be plated.",
+          "replace": "Once the dish is finished cooking, it must stand for 12 minutes before it can be plated."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 82,
+            "column": "stnd_min",
+            "read_mutated": 12,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Canned Mandarin Oranges: fiber 0.49 -> 0.58",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "fiber",
+          "old": 0.49,
+          "new": 0.58
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content of 0.49.",
+          "replace": "content of 0.58."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 2,
+            "column": "fiber",
+            "read_mutated": 0.58,
+            "read_original": 0.49,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Brussels Sprouts with Peppers and Potatoes: iron 1.9 -> 2.5 mg (sprouts 0.0005g -> 0.0011g in the component sum)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 419
+          },
+          "column": "iron",
+          "old": 1.9,
+          "new": 2.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "sprouts (0.0005g)",
+          "replace": "sprouts (0.0011g)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 4,
+            "column": "iron",
+            "read_mutated": 2.5,
+            "read_original": 1.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Tuscan Bean Salad: vitamin_c 8.05 -> 9.55 mg (tomatoes 0.00505 g -> 0.00655 g)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 662
+          },
+          "column": "vitamin_c",
+          "old": 8.05,
+          "new": 9.55
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "combines 0.00505 grams of ascorbic acid",
+          "replace": "combines 0.00655 grams of ascorbic acid"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "results in a total of 8.05 mg",
+          "replace": "results in a total of 9.55 mg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 7,
+            "column": "vitamin_c",
+            "read_mutated": 9.55,
+            "read_original": 8.05,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t064"
+      ],
+      "summary": "No-Bake Chocolate Cheesecake: cholestrl 103.78 -> 124.36",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 1410
+          },
+          "column": "cholestrl",
+          "old": 103.78,
+          "new": 124.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe is listed as 103.78.",
+          "replace": "recipe is listed as 124.36."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 10,
+            "column": "cholestrl",
+            "read_mutated": 124.36,
+            "read_original": 103.78,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Light Beer: sodium 10.62 -> 14.85 mg",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 872
+          },
+          "column": "sodium",
+          "old": 10.62,
+          "new": 14.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "sodium content of 10.62 mg",
+          "replace": "sodium content of 14.85 mg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "sodium",
+            "read_mutated": 14.85,
+            "read_original": 10.62,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Vegetable Pork Stir-Fry: sodium 566.42 -> 472.86 mg (still above the 140 mg Low Sodium threshold)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 14,
+          "primary_key": {
+            "recipe_id": 575
+          },
+          "column": "sodium",
+          "old": 566.42,
+          "new": 472.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "sodium content is 566.42 milligrams",
+          "replace": "sodium content is 472.86 milligrams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 14,
+            "column": "sodium",
+            "read_mutated": 472.86,
+            "read_original": 566.42,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Vegetable Pork Stir-Fry: vitamin_c 37.49 -> 44.16 mg (37,490 -> 44,160 micrograms)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 14,
+          "primary_key": {
+            "recipe_id": 575
+          },
+          "column": "vitamin_c",
+          "old": 37.49,
+          "new": 44.16
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "providing 37,490 micrograms",
+          "replace": "providing 44,160 micrograms"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 14,
+            "column": "vitamin_c",
+            "read_mutated": 44.16,
+            "read_original": 37.49,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Old-Fashioned Peach Cobbler: sodium 279.58 -> 339.58 mg (baking soda 0.12958 g -> 0.18958 g)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 15,
+          "primary_key": {
+            "recipe_id": 285
+          },
+          "column": "sodium",
+          "old": 279.58,
+          "new": 339.58
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "another 0.12958 grams",
+          "replace": "another 0.18958 grams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 15,
+            "column": "sodium",
+            "read_mutated": 339.58,
+            "read_original": 279.58,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Sliced Ham iron 0.27 mg -> 0.58 mg",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 948
+          },
+          "column": "iron",
+          "old": 0.27,
+          "new": 0.58
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "contains 0.27 mg of iron",
+          "replace": "contains 0.58 mg of iron"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 19,
+            "column": "iron",
+            "read_mutated": 0.58,
+            "read_original": 0.27,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t080"
+      ],
+      "summary": "Acorn Squash and Apple Puree fiber 5.04 g (5040 mg) -> 3.86 g (3860 mg)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 21,
+          "primary_key": {
+            "recipe_id": 513
+          },
+          "column": "fiber",
+          "old": 5.04,
+          "new": 3.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "registered at 5040 milligrams",
+          "replace": "registered at 3860 milligrams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 21,
+            "column": "fiber",
+            "read_mutated": 3.86,
+            "read_original": 5.04,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t083"
+      ],
+      "summary": "Sandlapper Salad vitamin C 28.41 -> 19.63",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 23,
+          "primary_key": {
+            "recipe_id": 1138
+          },
+          "column": "vitamin_c",
+          "old": 28.41,
+          "new": 19.63
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "28.41. Both salads",
+          "replace": "19.63. Both salads"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 23,
+            "column": "vitamin_c",
+            "read_mutated": 19.63,
+            "read_original": 28.41,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t085",
+        "t087"
+      ],
+      "summary": "Mushrooms Oriental total fat 0.45 -> 0.74 and % calories from fat 9.81 -> 16.06 (pcnt_cal_carb is null, no sum constraint)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 25,
+          "primary_key": {
+            "recipe_id": 428
+          },
+          "column": "total_fat",
+          "old": 0.45,
+          "new": 0.74
+        },
+        {
+          "table": "Nutrition",
+          "row": 25,
+          "primary_key": {
+            "recipe_id": 428
+          },
+          "column": "pcnt_cal_fat",
+          "old": 9.81,
+          "new": 16.06
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "is 0.45. The",
+          "replace": "is 0.74. The"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "from fat is 9.81.",
+          "replace": "from fat is 16.06."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 25,
+            "column": "total_fat",
+            "read_mutated": 0.74,
+            "read_original": 0.45,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 25,
+            "column": "pcnt_cal_fat",
+            "read_mutated": 16.06,
+            "read_original": 9.81,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Celery Sticks iron 0.34 mg -> 0.47 mg",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 27,
+          "primary_key": {
+            "recipe_id": 749
+          },
+          "column": "iron",
+          "old": 0.34,
+          "new": 0.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content of 0.34 mg",
+          "replace": "content of 0.47 mg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 27,
+            "column": "iron",
+            "read_mutated": 0.47,
+            "read_original": 0.34,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t090"
+      ],
+      "summary": "Celery Sticks sodium 74.12 -> 98.36",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 27,
+          "primary_key": {
+            "recipe_id": 749
+          },
+          "column": "sodium",
+          "old": 74.12,
+          "new": 98.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "sodium content of 74.12.",
+          "replace": "sodium content of 98.36."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 27,
+            "column": "sodium",
+            "read_mutated": 98.36,
+            "read_original": 74.12,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t092"
+      ],
+      "summary": "Beef Brisket vitamin A 9734.82 IU -> 7618.45 IU",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 28,
+          "primary_key": {
+            "recipe_id": 516
+          },
+          "column": "vitamin_a",
+          "old": 9734.82,
+          "new": 7618.45
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "9734.82 IU",
+          "replace": "7618.45 IU"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 28,
+            "column": "vitamin_a",
+            "read_mutated": 7618.45,
+            "read_original": 9734.82,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t093"
+      ],
+      "summary": "Tortilla Chips vitamin A 0.0 -> 41.7",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 29,
+          "primary_key": {
+            "recipe_id": 928
+          },
+          "column": "vitamin_a",
+          "old": 0.0,
+          "new": 41.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "contains 0.0 units of vitamin A.\n",
+          "replace": "contains 41.7 units of vitamin A.\n"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 29,
+            "column": "vitamin_a",
+            "read_mutated": 41.7,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t096"
+      ],
+      "summary": "Native American Catfish pine nuts preparation: toasted, ground -> chopped, toasted",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 5308
+          },
+          "column": "preparation",
+          "old": "toasted, ground",
+          "new": "chopped, toasted"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "they must first be toasted and subsequently ground",
+          "replace": "they must first be chopped and subsequently toasted"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 3,
+            "column": "preparation",
+            "read_mutated": "chopped and toasted",
+            "read_original": "toasted and ground",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t097"
+      ],
+      "summary": "Native American Catfish pine nuts: 0.25 cup(s) -> 3.0 tablespoon(s) (max and min)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 5308
+          },
+          "column": "unit",
+          "old": "cup(s)",
+          "new": "tablespoon(s)"
+        },
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 5308
+          },
+          "column": "max_qty",
+          "old": 0.25,
+          "new": 3.0
+        },
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 5308
+          },
+          "column": "min_qty",
+          "old": 0.25,
+          "new": 3.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "should not exceed one-quarter of a unit",
+          "replace": "should not exceed three units"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "a minimum of 0.25 units of pine nuts",
+          "replace": "a minimum of 3.0 units of pine nuts"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "which are measured in cup(s) for our kitchen preparation",
+          "replace": "which are measured in tablespoon(s) for our kitchen preparation"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 3,
+            "column": "unit",
+            "read_mutated": "tablespoon(s)",
+            "read_original": "cup(s)",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 3,
+            "column": "max_qty",
+            "read_mutated": 3.0,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 3,
+            "column": "min_qty",
+            "read_mutated": 3.0,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t098"
+      ],
+      "summary": "Tomato, Pork and Pepper Kabob crushed red pepper max_qty 0.13 -> 0.25 (min stays 0.13)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 4,
+          "primary_key": {
+            "quantity_id": 2440
+          },
+          "column": "max_qty",
+          "old": 0.13,
+          "new": 0.25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "crushed red pepper is 0.13 to provide warmth",
+          "replace": "crushed red pepper is 0.25 to provide warmth"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 4,
+            "column": "max_qty",
+            "read_mutated": 0.25,
+            "read_original": 0.13,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t099"
+      ],
+      "summary": "Holiday Stuffed Pork Roast pork loin roast: 3.5 pound(s) -> 1.5 kilogram(s) (max and min)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 5,
+          "primary_key": {
+            "quantity_id": 2251
+          },
+          "column": "unit",
+          "old": "pound(s)",
+          "new": "kilogram(s)"
+        },
+        {
+          "table": "Quantity",
+          "row": 5,
+          "primary_key": {
+            "quantity_id": 2251
+          },
+          "column": "max_qty",
+          "old": 3.5,
+          "new": 1.5
+        },
+        {
+          "table": "Quantity",
+          "row": 5,
+          "primary_key": {
+            "quantity_id": 2251
+          },
+          "column": "min_qty",
+          "old": 3.5,
+          "new": 1.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "not be larger than three and a half pounds",
+          "replace": "not be larger than one and a half kilograms"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "a minimum of 3.5 pounds is necessary",
+          "replace": "a minimum of 1.5 kilograms is necessary"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "always measured in pound(s)",
+          "replace": "always measured in kilogram(s)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 5,
+            "column": "unit",
+            "read_mutated": "kilogram(s)",
+            "read_original": "pound(s)",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 5,
+            "column": "max_qty",
+            "read_mutated": 1.5,
+            "read_original": 3.5,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 5,
+            "column": "min_qty",
+            "read_mutated": 1.5,
+            "read_original": 3.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t100"
+      ],
+      "summary": "Grilled Chicken Salad salt optional: FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 6,
+          "primary_key": {
+            "quantity_id": 4480
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "salt is a mandatory ingredient and is not listed as optional, as it is essential for balancing the flavors of the fresh greens and vinaigrette.",
+          "replace": "salt is listed as an optional ingredient, as some guests prefer to balance the flavors of the fresh greens and vinaigrette to taste."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "units of salt is required to properly season",
+          "replace": "units of salt is used, when included, to properly season"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 6,
+            "column": "optional",
+            "read_mutated": "TRUE",
+            "read_original": "FALSE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m081",
+      "targets": [
+        "t101"
+      ],
+      "summary": "Grilled Chicken Salad salt unit: teaspoon(s) -> tablespoon(s)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 6,
+          "primary_key": {
+            "quantity_id": 4480
+          },
+          "column": "unit",
+          "old": "teaspoon(s)",
+          "new": "tablespoon(s)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "the salt is carefully measured in teaspoon(s)",
+          "replace": "the salt is carefully measured in tablespoon(s)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 6,
+            "column": "unit",
+            "read_mutated": "tablespoon(s)",
+            "read_original": "teaspoon(s)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m082",
+      "targets": [
+        "t102"
+      ],
+      "summary": "Apple Brown Rice Stuffing onion min_qty 0.5 -> 0.25 (max stays 0.5)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 10,
+          "primary_key": {
+            "quantity_id": 3132
+          },
+          "column": "min_qty",
+          "old": 0.5,
+          "new": 0.25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "at least 0.5 of an onion",
+          "replace": "at least 0.25 of an onion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 10,
+            "column": "min_qty",
+            "read_mutated": 0.25,
+            "read_original": 0.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m083",
+      "targets": [
+        "t103"
+      ],
+      "summary": "Oriental Pork cooked rice min_qty 4.0 -> 2.5 (max stays 4.0)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 18,
+          "primary_key": {
+            "quantity_id": 2452
+          },
+          "column": "min_qty",
+          "old": 4.0,
+          "new": 2.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "minimum quantity of 4.0 units of cooked rice per serving",
+          "replace": "minimum quantity of 2.5 units of cooked rice per serving"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 18,
+            "column": "min_qty",
+            "read_mutated": 2.5,
+            "read_original": 4.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m084",
+      "targets": [
+        "t104"
+      ],
+      "summary": "Thai-Style Beef Salad spaghetti optional: FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 19,
+          "primary_key": {
+            "quantity_id": 1878
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "Likewise, the foundation of our",
+          "replace": "By contrast, the foundation of our"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "is built upon a specific noodle, making the spaghetti ingredient not optional.",
+          "replace": "is usually built upon a specific noodle, but the spaghetti ingredient is optional."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "requires spaghetti that has been cooked",
+          "replace": "uses spaghetti that has been cooked"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 19,
+            "column": "optional",
+            "read_mutated": "TRUE",
+            "read_original": "FALSE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m085",
+      "targets": [
+        "t105"
+      ],
+      "summary": "Swordfish Skewers with Pears water: 0.25 cup(s) -> 4.0 tablespoon(s) (max and min)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 21,
+          "primary_key": {
+            "quantity_id": 5170
+          },
+          "column": "unit",
+          "old": "cup(s)",
+          "new": "tablespoon(s)"
+        },
+        {
+          "table": "Quantity",
+          "row": 21,
+          "primary_key": {
+            "quantity_id": 5170
+          },
+          "column": "max_qty",
+          "old": 0.25,
+          "new": 4.0
+        },
+        {
+          "table": "Quantity",
+          "row": 21,
+          "primary_key": {
+            "quantity_id": 5170
+          },
+          "column": "min_qty",
+          "old": 0.25,
+          "new": 4.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "maximum quantity of 0.25 for the ingredient water",
+          "replace": "maximum quantity of 4.0 for the ingredient water"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "minimum quantity of 0.25 units of water",
+          "replace": "minimum quantity of 4.0 units of water"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the ingredient water is cup(s)",
+          "replace": "the ingredient water is tablespoon(s)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 21,
+            "column": "unit",
+            "read_mutated": "tablespoon(s)",
+            "read_original": "cup(s)",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 21,
+            "column": "max_qty",
+            "read_mutated": 4.0,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 21,
+            "column": "min_qty",
+            "read_mutated": 4.0,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m086",
+      "targets": [
+        "t106"
+      ],
+      "summary": "Broiled Marinated Beef Top Loin scallion quantity 0.25 -> 0.33 (min and max)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 22,
+          "primary_key": {
+            "quantity_id": 2402
+          },
+          "column": "min_qty",
+          "old": 0.25,
+          "new": 0.33
+        },
+        {
+          "table": "Quantity",
+          "row": 22,
+          "primary_key": {
+            "quantity_id": 2402
+          },
+          "column": "max_qty",
+          "old": 0.25,
+          "new": 0.33
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "maximum quantity of 0.25 for the ingredient scallion",
+          "replace": "maximum quantity of 0.33 for the ingredient scallion"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "minimum of 0.25 of these crisp green onions",
+          "replace": "minimum of 0.33 of these crisp green onions"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 22,
+            "column": "min_qty",
+            "read_mutated": 0.33,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 22,
+            "column": "max_qty",
+            "read_mutated": 0.33,
+            "read_original": 0.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m088",
+      "targets": [
+        "t108"
+      ],
+      "summary": "Hazelnut Medley cooked rice max_qty 3.0 -> 4.5 (min stays 3.0)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 28,
+          "primary_key": {
+            "quantity_id": 3175
+          },
+          "column": "max_qty",
+          "old": 3.0,
+          "new": 4.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "forbids using more than 3.0 units of cooked rice",
+          "replace": "forbids using more than 4.5 units of cooked rice"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 28,
+            "column": "max_qty",
+            "read_mutated": 4.5,
+            "read_original": 3.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Granny Smith apple category: fresh fruit -> pickled fruit/vegetables",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 5,
+          "primary_key": {
+            "ingredient_id": 1616
+          },
+          "column": "category",
+          "old": "fresh fruit",
+          "new": "pickled fruit/vegetables"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "where the Granny Smith apple is classified as a fresh fruit.",
+          "replace": "where the Granny Smith apple, lightly pickled in-house, is classified under pickled fruit/vegetables."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Ingredient.md:17 still classifies any green apple as fresh fruit, contradicting the Granny Smith apple’s new category."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Ingredient.md:17 still classifies any green apple as fresh fruit, contradicting the Granny Smith apple’s new category."
+        }
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Ingredient name: baking powder -> cream of tartar",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 30,
+          "primary_key": {
+            "ingredient_id": 125
+          },
+          "column": "name",
+          "old": "baking powder",
+          "new": "cream of tartar"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "because baking powder is considered",
+          "replace": "because cream of tartar is considered"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "maximum quantity of baking powder",
+          "replace": "maximum quantity of cream of tartar"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "lists baking powder as an ingredient",
+          "replace": "lists cream of tartar as an ingredient"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "minimum quantity of baking powder",
+          "replace": "minimum quantity of cream of tartar"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the baking powder meticulously",
+          "replace": "the cream of tartar meticulously"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "includes baking powder as an ingredient",
+          "replace": "includes cream of tartar as an ingredient"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the baking powder requires no preprocessing",
+          "replace": "the cream of tartar requires no preprocessing"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "calls for baking powder to give",
+          "replace": "calls for cream of tartar to give"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "baking powder is not an optional ingredient",
+          "replace": "cream of tartar is not an optional ingredient"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Quantity.md also changes the cookie ingredient’s minimum and maximum from 2.0 to 1.0 and its unit from teaspoons to tablespoons. The surrounding catfish instructions also change pine-nut preparation from toasted then ground to chopped then toasted."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Quantity.md also changes the cookie ingredient’s minimum and maximum from 2.0 to 1.0 and its unit from teaspoons to tablespoons. The surrounding catfish instructions also change pine-nut preparation from toasted then ground to chopped then toasted."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Recipe 426 prep_min 15 -> 22 (ten + twelve minutes)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 62,
+          "primary_key": {
+            "recipe_id": 426
+          },
+          "column": "prep_min",
+          "old": 15,
+          "new": 22
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Whisking the dressing adds another five minutes to the preparation effort.",
+          "replace": "Whisking the dressing adds another twelve minutes to the preparation effort."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails conditions 2 and 4: docs/Recipe.md:590 still states that the spinach salad's total preparation time is approximately 15 minutes, contradicting the new 22-minute value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails conditions 2 and 4: docs/Recipe.md:590 still states that the spinach salad's total preparation time is approximately 15 minutes, contradicting the new 22-minute value."
+        }
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Recipe 549 title 'Sesame Potato Sticks with Oriental Beef and Peppers' -> 'Ginger Steak and Peppers over Crispy Potato Sticks'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 67,
+          "primary_key": {
+            "recipe_id": 549
+          },
+          "column": "title",
+          "old": "Sesame Potato Sticks with Oriental Beef and Peppers",
+          "new": "Ginger Steak and Peppers over Crispy Potato Sticks"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "SESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS\nTender",
+          "replace": "GINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS\nTender"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers, it",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks, it"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "SESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS\nA",
+          "replace": "GINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS\nA"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers lists",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks lists"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "dipping.\n\nSESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS",
+          "replace": "dipping.\n\nGINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers requires",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks requires"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "CREATIONS\n\nSESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS",
+          "replace": "CREATIONS\n\nGINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers, the",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks, the"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "dish.\n\nSESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS",
+          "replace": "dish.\n\nGINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "For the Sesame Potato Sticks with Oriental Beef and Peppers",
+          "replace": "For the Ginger Steak and Peppers over Crispy Potato Sticks"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers is",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers, the hands-on",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks, the hands-on"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "SESAME POTATO STICKS WITH ORIENTAL BEEF AND PEPPERS",
+          "replace": "GINGER STEAK AND PEPPERS OVER CRISPY POTATO STICKS"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Sesame Potato Sticks with Oriental Beef and Peppers",
+          "replace": "for Ginger Steak and Peppers over Crispy Potato Sticks"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Sesame Potato Sticks with Oriental Beef and Peppers, the total",
+          "replace": "Ginger Steak and Peppers over Crispy Potato Sticks, the total"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "\n\nORIENTAL BEEF\nEnjoy it",
+          "replace": "\n\nGINGER STEAK\nEnjoy it"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: Recipe.md:348–349 changes a shared heading from ORIENTAL BEEF to GINGER STEAK, also relabeling the separate chilled salad described beneath it."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: Recipe.md:348–349 changes a shared heading from ORIENTAL BEEF to GINGER STEAK, also relabeling the separate chilled salad described beneath it."
+        }
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t052",
+        "t053"
+      ],
+      "summary": "Strawberry-Pork Salad: pcnt_cal_carb 39.61 -> 46.21 (15.21%+24.4% -> 21.81%+24.4%), pcnt_cal_prot 19.54 -> 12.94 (half of 39.08% -> half of 25.88%); fat 40.85 unchanged, sum stays 100",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 569
+          },
+          "column": "pcnt_cal_carb",
+          "old": 39.61,
+          "new": 46.21
+        },
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 569
+          },
+          "column": "pcnt_cal_prot",
+          "old": 19.54,
+          "new": 12.94
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "contribute 15.21% and 24.4% respectively",
+          "replace": "contribute 21.81% and 24.4% respectively"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "from fats and carbohydrates is 39.08%",
+          "replace": "from fats and carbohydrates is 25.88%"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criteria 2 and 4: Unchanged 32.73 g carbohydrates, 16.15 g protein and 330.55 calories still imply 39.61% carbohydrates and 19.54% protein. The edited combined fat-and-carbohydrate figure, 25.88%, also contradicts 40.85% fat alone."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criteria 2 and 4: Unchanged 32.73 g carbohydrates, 16.15 g protein and 330.55 calories still imply 39.61% carbohydrates and 19.54% protein. The edited combined fat-and-carbohydrate figure, 25.88%, also contradicts 40.85% fat alone."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Canned Mandarin Oranges: pcnt_cal_prot 0.0 -> 2.53, with protein 0.0 g -> 0.6 g so the two stay consistent (0.6*4/94.68)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "pcnt_cal_prot",
+          "old": 0.0,
+          "new": 2.53
+        },
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "protein",
+          "old": 0.0,
+          "new": 0.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "0.0 percent of its total calories from protein",
+          "replace": "2.53 percent of its total calories from protein"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "contains 0.0g of protein",
+          "replace": "contains 0.6g of protein"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: Although 0.6 g protein matches 2.53%, the final Satsuma profile is inconsistent: 95.75% carbohydrate, 2.53% protein and 0.57 g fat at 94.68 calories imply approximately 103.70% total calories."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: Although 0.6 g protein matches 2.53%, the final Satsuma profile is inconsistent: 95.75% carbohydrate, 2.53% protein and 0.57 g fat at 94.68 calories imply approximately 103.70% total calories."
+        }
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Canned Mandarin Oranges: total_fat 0.45 -> 0.57",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 796
+          },
+          "column": "total_fat",
+          "old": 0.45,
+          "new": 0.57
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": " is 0.45. Other simple, alcohol-free sides",
+          "replace": " is 0.57. Other simple, alcohol-free sides"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: At 94.68 calories, 0.57 g fat contributes approximately 5.42%. Together with the retained 95.75% carbohydrate and edited 2.53% protein, the percentages exceed 100%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: At 94.68 calories, 0.57 g fat contributes approximately 5.42%. Together with the retained 95.75% carbohydrate and edited 2.53% protein, the percentages exceed 100%."
+        }
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Steamed Bok Choy: total_fat 0.28 -> 0.37",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 788
+          },
+          "column": "total_fat",
+          "old": 0.28,
+          "new": 0.37
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "total fat content of 0.28 and",
+          "replace": "total fat content of 0.37 and"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criteria 2 and 4: Sesame Pak Choi still has 23.46 calories and 10.9% calories from fat, implying approximately 0.28 g fat, the old value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criteria 2 and 4: Sesame Pak Choi still has 23.46 calories and 10.9% calories from fat, implying approximately 0.28 g fat, the old value."
+        }
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Canned Yams: protein 1.45 -> 1.95 g",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 806
+          },
+          "column": "protein",
+          "old": 1.45,
+          "new": 1.95
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": " is 1.45 grams. These yams",
+          "replace": " is 1.95 grams. These yams"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criteria 2 and 4: Canned Yams still has 124.32 calories and 4.68% calories from protein, implying approximately 1.45 g protein, the old value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criteria 2 and 4: Canned Yams still has 124.32 calories and 4.68% calories from protein, implying approximately 1.45 g protein, the old value."
+        }
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Tuscan Bean Salad: calories 326.99 -> 386.99 (beans 150 -> 210 calories in the component sum)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 662
+          },
+          "column": "calories",
+          "old": 326.99,
+          "new": 386.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "a base of beans providing 150 calories",
+          "replace": "a base of beans providing 210 calories"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: Tuscan Bean Salad retains 45.22 g carbohydrates and a carbohydrate share of 276.6/500 = 55.32%. At the new 386.99 calories, those carbohydrates contribute only 46.74%; the retained percentage remains consistent with the old calorie count."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: Tuscan Bean Salad retains 45.22 g carbohydrates and a carbohydrate share of 276.6/500 = 55.32%. At the new 386.99 calories, those carbohydrates contribute only 46.74%; the retained percentage remains consistent with the old calorie count."
+        }
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Tuscan Bean Salad: total_fat 9.95 -> 11.65 (beans 4500 mg -> 6200 mg in the component sum)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 662
+          },
+          "column": "total_fat",
+          "old": 9.95,
+          "new": 11.65
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "the beans contribute 4500 milligrams",
+          "replace": "the beans contribute 6200 milligrams"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: The component sum gives 11.65 g, but Nutrition.md:122 still explicitly states that Tuscan Bean Salad has 10 g total fat. Its retained fat-calorie percentage also disagrees with 11.65 g at the edited calorie count."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: The component sum gives 11.65 g, but Nutrition.md:122 still explicitly states that Tuscan Bean Salad has 10 g total fat. Its retained fat-calorie percentage also disagrees with 11.65 g at the edited calorie count."
+        }
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t065"
+      ],
+      "summary": "No-Bake Chocolate Cheesecake: pcnt_cal_fat 74.24 -> 68.04, with pcnt_cal_carb 21.01 -> 27.21 so the row total is unchanged",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 1410
+          },
+          "column": "pcnt_cal_fat",
+          "old": 74.24,
+          "new": 68.04
+        },
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 1410
+          },
+          "column": "pcnt_cal_carb",
+          "old": 21.01,
+          "new": 27.21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "calories from fat is 74.24",
+          "replace": "calories from fat is 68.04"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "calories from carbohydrates is 21.01",
+          "replace": "calories from carbohydrates is 27.21"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Nutrition.md still gives 28.81 g carbohydrate and 548.44 calories. Its 4 kcal/g rule yields 21.01% carbohydrate calories, preserving the old value rather than 27.21%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Nutrition.md still gives 28.81 g carbohydrate and 548.44 calories. Its 4 kcal/g rule yields 21.01% carbohydrate calories, preserving the old value rather than 27.21%."
+        }
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Low-Cal Thousand Island Salad Dressing: carbo 0.8 -> 1.35",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 12,
+          "primary_key": {
+            "recipe_id": 913
+          },
+          "column": "carbo",
+          "old": 0.8,
+          "new": 1.35
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "contains 0.8 carbs",
+          "replace": "contains 1.35 carbs"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Unchanged fat (86.28%) and protein (1.52%) leave 12.2% carbohydrate calories. At 26.07 calories and 4 kcal/g, this implies approximately 0.8 g, not 1.35 g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Unchanged fat (86.28%) and protein (1.52%) leave 12.2% carbohydrate calories. At 26.07 calories and 4 kcal/g, this implies approximately 0.8 g, not 1.35 g."
+        }
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t071"
+      ],
+      "summary": "Oregon Hazelnut Brittle: carbo 9.48 -> 7.85",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 16,
+          "primary_key": {
+            "recipe_id": 252
+          },
+          "column": "carbo",
+          "old": 9.48,
+          "new": 7.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "carbohydrate content of 9.48.",
+          "replace": "carbohydrate content of 7.85."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: The final document gives brittle 57.1% carbohydrate calories and 60.45 total calories, implying 8.63 g carbohydrate under its 4 kcal/g rule, inconsistent with 7.85 g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: The final document gives brittle 57.1% carbohydrate calories and 60.45 total calories, implying 8.63 g carbohydrate under its 4 kcal/g rule, inconsistent with 7.85 g."
+        }
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Oregon Hazelnut Brittle: pcnt_cal_fat 34.52 -> 40.12, with pcnt_cal_carb 62.7 -> 57.1 so the row total is unchanged",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 16,
+          "primary_key": {
+            "recipe_id": 252
+          },
+          "column": "pcnt_cal_fat",
+          "old": 34.52,
+          "new": 40.12
+        },
+        {
+          "table": "Nutrition",
+          "row": 16,
+          "primary_key": {
+            "recipe_id": 252
+          },
+          "column": "pcnt_cal_carb",
+          "old": 62.7,
+          "new": 57.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "calories from fat is 34.52",
+          "replace": "calories from fat is 40.12"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "calories from carbohydrates is 62.7.",
+          "replace": "calories from carbohydrates is 57.1."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Brittle's final 7.85 g carbohydrate and 60.45 calories imply 51.94% carbohydrate calories, not 57.1%. Its unchanged 2.32 g fat also conflicts with 40.12% fat calories."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Brittle's final 7.85 g carbohydrate and 60.45 calories imply 51.94% carbohydrate calories, not 57.1%. Its unchanged 2.32 g fat also conflicts with 40.12% fat calories."
+        }
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Iceberg Salad Athena calories 211.09 -> 246.73",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 17,
+          "primary_key": {
+            "recipe_id": 1347
+          },
+          "column": "calories",
+          "old": 211.09,
+          "new": 246.73
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "is 211.09.",
+          "replace": "is 246.73."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Athena's unchanged 4.2 g carbohydrate and 7.95% carbohydrate calories imply approximately 211 calories, inconsistent with the new 246.73."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Athena's unchanged 4.2 g carbohydrate and 7.95% carbohydrate calories imply approximately 211 calories, inconsistent with the new 246.73."
+        }
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t075",
+        "t076"
+      ],
+      "summary": "Sliced Ham % calories from carbs 0.0 -> 9.6 and from fat 47.28 -> 37.68 (protein 52.72 kept, sum 100); carbo 0.0 -> 0.82 g to stay consistent",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 948
+          },
+          "column": "pcnt_cal_carb",
+          "old": 0.0,
+          "new": 9.6
+        },
+        {
+          "table": "Nutrition",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 948
+          },
+          "column": "pcnt_cal_fat",
+          "old": 47.28,
+          "new": 37.68
+        },
+        {
+          "table": "Nutrition",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 948
+          },
+          "column": "carbo",
+          "old": 0.0,
+          "new": 0.82
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "derived from carbohydrates is 0.0.",
+          "replace": "derived from carbohydrates is 9.6."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "accounts for 47.28%",
+          "replace": "accounts for 37.68%"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "has a carbo content of 0.0.",
+          "replace": "has a carbo content of 0.82."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Sliced Ham still contains 1.79 g fat and 34.11 calories, implying approximately 47.23% fat calories, inconsistent with 37.68%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Sliced Ham still contains 1.79 g fat and 34.11 calories, implying approximately 47.23% fat calories, inconsistent with 37.68%."
+        }
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Steamed or Sauteed Zucchini alcohol 0.0 -> 2.4 (white-wine finish)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 20,
+          "primary_key": {
+            "recipe_id": 717
+          },
+          "column": "alcohol",
+          "old": 0.0,
+          "new": 2.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe, with an alcohol content of 0.0.",
+          "replace": "recipe, which is the exception: it is finished with a splash of white wine, leaving an alcohol content of 2.4."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Zucchini's unchanged carbohydrate, fat and protein calorie percentages total 100%, leaving no caloric share for the newly retained alcohol. Its calorie breakdown was not reconciled."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Zucchini's unchanged carbohydrate, fat and protein calorie percentages total 100%, leaving no caloric share for the newly retained alcohol. Its calorie breakdown was not reconciled."
+        }
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Acorn Squash and Apple Puree calories 192.44 -> 167.53",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 21,
+          "primary_key": {
+            "recipe_id": 513
+          },
+          "column": "calories",
+          "old": 192.44,
+          "new": 167.53
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "value of 192.44",
+          "replace": "value of 167.53"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: The puree's unchanged 1.97 g protein and 4.1% protein calories imply approximately 192 calories. At the new 167.53 calories, protein would contribute approximately 4.70%, contradicting that breakdown."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: The puree's unchanged 1.97 g protein and 4.1% protein calories imply approximately 192 calories. At the new 167.53 calories, protein would contribute approximately 4.70%, contradicting that breakdown."
+        }
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Acorn Squash and Apple Puree carbo 37.95 g (37,950 mg) -> 31.62 g (31,620 mg)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 21,
+          "primary_key": {
+            "recipe_id": 513
+          },
+          "column": "carbo",
+          "old": 37.95,
+          "new": 31.62
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "carbohydrate level of 37,950 milligrams",
+          "replace": "carbohydrate level of 31,620 milligrams"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Nutrition.md still gives 78.89% carbohydrate calories and 167.53 total calories, implying about 33.04 g carbohydrates, not 31.62 g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Nutrition.md still gives 78.89% carbohydrate calories and 167.53 total calories, implying about 33.04 g carbohydrates, not 31.62 g."
+        }
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Broiled Scallops carbo 24.05 g -> 21.45 g (marinade part 10.05 g -> 7.45 g; total 21,450 mg)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 22,
+          "primary_key": {
+            "recipe_id": 1214
+          },
+          "column": "carbo",
+          "old": 24.05,
+          "new": 21.45
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "marinade contributes 10.05 g",
+          "replace": "marinade contributes 7.45 g"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "count of 24,050 milligrams",
+          "replace": "count of 21,450 milligrams"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The remaining carbohydrate percentage (159.45/500 = 31.89%) and 301.72 total calories imply approximately the old 24.05 g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The remaining carbohydrate percentage (159.45/500 = 31.89%) and 301.72 total calories imply approximately the old 24.05 g."
+        }
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t082"
+      ],
+      "summary": "Sandlapper Salad % calories from carbs 29.37 -> 35.12; fat % 39.75 -> 34.00 to keep the sum 100",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 23,
+          "primary_key": {
+            "recipe_id": 1138
+          },
+          "column": "pcnt_cal_carb",
+          "old": 29.37,
+          "new": 35.12
+        },
+        {
+          "table": "Nutrition",
+          "row": 23,
+          "primary_key": {
+            "recipe_id": 1138
+          },
+          "column": "pcnt_cal_fat",
+          "old": 39.75,
+          "new": 34.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "29.37% of the total caloric",
+          "replace": "35.12% of the total caloric"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "where 39.75% of the total",
+          "replace": "where 34.00% of the total"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The unchanged 9.38 g carbohydrates and 127.79 calories imply about 29.36% carbohydrate calories, supporting the old percentage rather than 35.12%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The unchanged 9.38 g carbohydrates and 127.79 calories imply about 29.36% carbohydrate calories, supporting the old percentage rather than 35.12%."
+        }
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Tangerines saturated fat 0.02 -> 0.06",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 24,
+          "primary_key": {
+            "recipe_id": 781
+          },
+          "column": "sat_fat",
+          "old": 0.02,
+          "new": 0.06
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe is 0.02.",
+          "replace": "recipe is 0.06."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: Nutrition.md:157 assigns 0.06 to Clementine Wedges. The Tangerines record has been renamed beyond the listed saturated-fat change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: Nutrition.md:157 assigns 0.06 to Clementine Wedges. The Tangerines record has been renamed beyond the listed saturated-fat change."
+        }
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t086"
+      ],
+      "summary": "Mushrooms Oriental protein 2.46 -> 3.12",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 25,
+          "primary_key": {
+            "recipe_id": 428
+          },
+          "column": "protein",
+          "old": 2.46,
+          "new": 3.12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "Protein 2.46g",
+          "replace": "Protein 3.12g"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "has a protein content of 2.46.",
+          "replace": "has a protein content of 3.12."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The remaining 23.74% protein figure and 41.46 calories imply approximately the old 2.46 g protein, not 3.12 g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The remaining 23.74% protein figure and 41.46 calories imply approximately the old 2.46 g protein, not 3.12 g."
+        }
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Summer Seafood Salad % calories from fat 15.4 -> 18.8 (vinaigrette fat calories 35 -> 52 of 500); carb % 61.21 -> 57.82 (336.655 -> 318.01 of 550) to keep sum 100",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 26,
+          "primary_key": {
+            "recipe_id": 1149
+          },
+          "column": "pcnt_cal_fat",
+          "old": 15.4,
+          "new": 18.8
+        },
+        {
+          "table": "Nutrition",
+          "row": 26,
+          "primary_key": {
+            "recipe_id": 1149
+          },
+          "column": "pcnt_cal_carb",
+          "old": 61.21,
+          "new": 57.82
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "adds 35 fat-based calories",
+          "replace": "adds 52 fat-based calories"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "with 336.655 of those",
+          "replace": "with 318.01 of those"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The unchanged carbohydrate components total 41.2 g, and calorie components total 269.21 calories. These imply about 61.22% carbohydrate calories, supporting the old percentage rather than 57.82%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The unchanged carbohydrate components total 41.2 g, and calorie components total 269.21 calories. These imply about 61.22% carbohydrate calories, supporting the old percentage rather than 57.82%."
+        }
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Beef Brisket % calories from fat 59.28 -> 52.14; carb % 21.22 -> 28.36 to keep sum 100",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 28,
+          "primary_key": {
+            "recipe_id": 516
+          },
+          "column": "pcnt_cal_fat",
+          "old": 59.28,
+          "new": 52.14
+        },
+        {
+          "table": "Nutrition",
+          "row": 28,
+          "primary_key": {
+            "recipe_id": 516
+          },
+          "column": "pcnt_cal_carb",
+          "old": 21.22,
+          "new": 28.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "from fat is 59.28.",
+          "replace": "from fat is 52.14."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "carbohydrates is 21.22.",
+          "replace": "carbohydrates is 28.36."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The unchanged 21.47 g carbohydrates and 404.77 calories still calculate to the old 21.22% carbohydrate calories."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The unchanged 21.47 g carbohydrates and 404.77 calories still calculate to the old 21.22% carbohydrate calories."
+        }
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t094",
+        "t095"
+      ],
+      "summary": "Cayuga Cookies baking powder: 2.0 teaspoon(s) -> 1.0 tablespoon(s) (max and min)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 0,
+          "primary_key": {
+            "quantity_id": 193
+          },
+          "column": "max_qty",
+          "old": 2.0,
+          "new": 1.0
+        },
+        {
+          "table": "Quantity",
+          "row": 0,
+          "primary_key": {
+            "quantity_id": 193
+          },
+          "column": "min_qty",
+          "old": 2.0,
+          "new": 1.0
+        },
+        {
+          "table": "Quantity",
+          "row": 0,
+          "primary_key": {
+            "quantity_id": 193
+          },
+          "column": "unit",
+          "old": "teaspoon(s)",
+          "new": "tablespoon(s)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "allowed is 2.0 units to achieve",
+          "replace": "allowed is 1.0 unit to achieve"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "required is 2.0 units to ensure",
+          "replace": "required is 1.0 unit to ensure"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "measured in teaspoon(s) for a perfect rise",
+          "replace": "measured in tablespoon(s) for a perfect rise"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: Quantity.md:35,126,213 assigns the new quantities and tablespoon unit to cream of tartar, replacing baking powder beyond the listed quantity/unit changes."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: Quantity.md:35,126,213 assigns the new quantities and tablespoon unit to cream of tartar, replacing baking powder beyond the listed quantity/unit changes."
+        }
+      }
+    },
+    {
+      "id": "m087",
+      "targets": [
+        "t107"
+      ],
+      "summary": "Peruvian Chicken with Plums low sodium chicken stock optional: FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 24,
+          "primary_key": {
+            "quantity_id": 4272
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "low sodium chicken stock is a required ingredient to precisely control",
+          "replace": "low sodium chicken stock is an optional ingredient, added when we want to precisely control"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "requiring a minimum of 3.5 units of low sodium chicken stock",
+          "replace": "calling for a minimum of 3.5 units of low sodium chicken stock"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: docs/Quantity.md:270 still describes the chicken-stock quantity as essential for the broth, contradicting its new optional status. Line 193 also calls for a minimum amount without making it conditional on inclusion."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: docs/Quantity.md:270 still describes the chicken-stock quantity as essential for the broth, contradicting its new optional status. Line 193 also calls for a minimum amount without making it conditional on inclusion."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t007",
+      "reason": "'onion' is a common word used throughout the documents for many dishes and other ingredients (red onion, green onions, sweet onion, onion flavor); its mentions cannot be cleanly renamed for this record only"
+    },
+    {
+      "target": "t009",
+      "reason": "no other existing category value is plausible for plain water; the only statement of its category is the beverages one"
+    },
+    {
+      "target": "t012",
+      "reason": "The documents never state a time for ' -Dry Roasted, Unsalted Peanuts- ' (recipe 923): the only peanut dishes are unnamed menu items (Roasted Garlic Peanuts, Spiced Roasted Peanuts) with times that cannot be tied to this record, so its cook time of 0 is never given."
+    },
+    {
+      "target": "t013",
+      "reason": "The title ' -Dry Roasted, Unsalted Peanuts- ' never appears in any document, so there is no mention to rename."
+    },
+    {
+      "target": "t015",
+      "reason": "Summer Vegetable Paella's servings (6) are never stated with its name; the servings passages are anonymous menu items, several of them giving 6, so the statement for this record cannot be identified."
+    },
+    {
+      "target": "t020",
+      "reason": "-Sauteed Mushrooms- cook time 3 is only implied by an unnamed 'Pan-Seared Mushrooms' entry (8 total, 5 prep), whose prep conflicts with the ground truth (15), so it cannot be clearly tied to this record; the named Sauteed Mushrooms entry gives only the stand time."
+    },
+    {
+      "target": "t021",
+      "reason": "-Sauteed Mushrooms- prep 15 is never stated with the name; candidate passages (an unnamed 'house favorite' 10+5 minutes, 'Pan-Seared Mushrooms' 5 minutes) are ambiguous or conflicting."
+    },
+    {
+      "target": "t023",
+      "reason": "The documents give Beef Brisket a separate one-hour resting period before slicing, which conflicts with the ground-truth stand time 0; no statement supports the value 0 to change."
+    },
+    {
+      "target": "t024",
+      "reason": "The documents give the Strawberry-Pork Salad 15 minutes of prep and 30 of cooking (total 165, stand 120), which disagrees with the ground truth (prep 20, cook 0); the ground-truth value 20 is not stated."
+    },
+    {
+      "target": "t026",
+      "reason": "The only named passage for Western Beans and Rice gives a prep of 15 minutes (total 45), conflicting with the ground truth 10; the matching 10-minute passages are unnamed ('Savory Beans & Rice', 'Southwest Rice & Beans'), so a clean change is not possible."
+    },
+    {
+      "target": "t027",
+      "reason": "Western Beans and Rice's servings (6) are never stated with its name; the anonymous servings passages, several giving 6, cannot be tied to this record."
+    },
+    {
+      "target": "t036",
+      "reason": "Servings of Polynesian Pineapple Turkey are never stated for this recipe: the servings passages in Recipe.md are anonymous (several give 6) and none names or identifies this dish."
+    },
+    {
+      "target": "t046",
+      "reason": "No document attributes a preparation time to Apple Brown Rice Stuffing; the only candidate (unnamed 'Harvest Rice Bake', 10+5 min prep) also gives a 40-minute bake that contradicts the record's cook_min 15, so attribution is unsafe."
+    },
+    {
+      "target": "t049",
+      "reason": "The documents never give -Brown Sugar- prep 0: the only statement says its hands-on time is 15 minutes (cook 45), already disagreeing with the ground truth (prep 0, cook 0)."
+    },
+    {
+      "target": "t051",
+      "reason": "The only cook time for the catfish ('Blackened Catfish', prep 5+5) is 25 minutes, which contradicts the ground truth's 8; Native American Catfish's cook_min 8 is never stated."
+    },
+    {
+      "target": "t058",
+      "reason": "Brussels Sprouts with Peppers and Potatoes is a plain vegetable side whose alcohol 0.0 is stated as following from its ingredients (sprouts, peppers, potatoes); a non-zero value would be implausible and would break the row's calorie split (carb+fat+protein = 100%) without changing other cells"
+    }
+  ]
+}

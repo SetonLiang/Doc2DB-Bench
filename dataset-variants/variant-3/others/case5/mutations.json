@@ -1,0 +1,1937 @@
+{
+  "case": "others/case5",
+  "variant": "variant-3",
+  "source": "dataset/others/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 52,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Ingredient 3964 name: 'orange soda' -> 'cream soda'",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 6,
+          "primary_key": {
+            "ingredient_id": 3964
+          },
+          "column": "name",
+          "old": "orange soda",
+          "new": "cream soda"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "Similarly, for inventory purposes, Orange soda is classified",
+          "replace": "Similarly, for inventory purposes, Cream soda is classified"
+        },
+        {
+          "file": "Ingredient.md",
+          "find": "Beef kidney is classified within the meat/poultry category. Orange soda is",
+          "replace": "Beef kidney is classified within the meat/poultry category. Cream soda is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 6,
+            "column": "name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Ingredient 723 name: 'chrysanthemum' -> 'daylily'",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 10,
+          "primary_key": {
+            "ingredient_id": 723
+          },
+          "column": "name",
+          "old": "chrysanthemum",
+          "new": "daylily"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "it is important to note that Chrysanthemum is classified",
+          "replace": "it is important to note that Daylily is classified"
+        },
+        {
+          "file": "Ingredient.md",
+          "find": "category for fresh herbs. Chrysanthemum is classified",
+          "replace": "category for fresh herbs. Daylily is classified"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 10,
+            "column": "name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Ingredient 1591 name: 'giblets' -> 'sweetbreads'",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 13,
+          "primary_key": {
+            "ingredient_id": 1591
+          },
+          "column": "name",
+          "old": "giblets",
+          "new": "sweetbreads"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "Giblets are classified within",
+          "replace": "Sweetbreads are classified within"
+        },
+        {
+          "file": "Ingredient.md",
+          "find": "from paprika to giblets",
+          "replace": "from paprika to sweetbreads"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 13,
+            "column": "name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Ingredient margarine category: 'dairy' -> 'oils and fats'",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 17,
+          "primary_key": {
+            "ingredient_id": 2220
+          },
+          "column": "category",
+          "old": "dairy",
+          "new": "oils and fats"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "margarine is classified alongside items derived from milk.",
+          "replace": "margarine is classified alongside cooking oils and other fats."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 17,
+            "column": "category",
+            "read_mutated": "oils and fats",
+            "read_original": "dairy products",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Brunch Rice prep_min 15 -> 25 (9:05-9:20 -> 9:05-9:30 AM)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "prep_min",
+          "old": 15,
+          "new": 25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "all the prep work was finished by 9:20 AM.",
+          "replace": "all the prep work was finished by 9:30 AM."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 19,
+            "column": "prep_min",
+            "read_mutated": 25,
+            "read_original": 15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Saffron Risotto Primavera stnd_min 0 -> 4",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 21,
+          "primary_key": {
+            "recipe_id": 666
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "requires no standing time and should be served immediately after being taken off the heat. Similarly, our hearty",
+          "replace": "must stand for 4 minutes after being taken off the heat. By contrast, our hearty"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 21,
+            "column": "stnd_min",
+            "read_mutated": 4,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Mariner Bean Salad Plate stnd_min 120 -> 90 (1:00-3:00 PM -> 1:00-2:30 PM)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 25,
+          "primary_key": {
+            "recipe_id": 1153
+          },
+          "column": "stnd_min",
+          "old": 120,
+          "new": 90
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "allowing the flavors to meld, until 3:00 PM. This two-hour melding period",
+          "replace": "allowing the flavors to meld, until 2:30 PM. This ninety-minute melding period"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 25,
+            "column": "stnd_min",
+            "read_mutated": 90,
+            "read_original": 120,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t020",
+        "t021",
+        "t022"
+      ],
+      "summary": "Recipe 289: title 'Nectarine Carrot Picnic Cake' -> 'Orchard Sunshine Cake', prep_min 20 -> 35 (10:10-10:45 AM), servings 10 -> 12",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 30,
+          "primary_key": {
+            "recipe_id": 289
+          },
+          "column": "prep_min",
+          "old": 20,
+          "new": 35
+        },
+        {
+          "table": "Recipe",
+          "row": 30,
+          "primary_key": {
+            "recipe_id": 289
+          },
+          "column": "servings",
+          "old": 10,
+          "new": 12
+        },
+        {
+          "table": "Recipe",
+          "row": 30,
+          "primary_key": {
+            "recipe_id": 289
+          },
+          "column": "title",
+          "old": "Nectarine Carrot Picnic Cake",
+          "new": "Orchard Sunshine Cake"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "ready for the next stage by 10:30 AM.",
+          "replace": "ready for the next stage by 10:45 AM."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "which yields enough for two hands' worth of servings.",
+          "replace": "which yields enough for a full dozen servings."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "this recipe yields a decuple serving,",
+          "replace": "this recipe yields a duodecuple serving,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake recipe,",
+          "replace": "Orchard Sunshine Cake recipe,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake at",
+          "replace": "Orchard Sunshine Cake at"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake—A",
+          "replace": "Orchard Sunshine Cake—A"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake is",
+          "replace": "Orchard Sunshine Cake is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake,",
+          "replace": "Orchard Sunshine Cake,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Nectarine Carrot Picnic Cake must",
+          "replace": "Orchard Sunshine Cake must"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Nectarine Carrot Picnic Cake—A wonderfully moist and flavorful cake that",
+          "replace": "Orchard Sunshine Cake—A wonderfully moist and flavorful cake that"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Nectarine Carrot Picnic Cake calls for the",
+          "replace": "Orchard Sunshine Cake calls for the"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Nectarine Carrot Picnic Cake—A wonderfully moist and flavorful cake made",
+          "replace": "Orchard Sunshine Cake—A wonderfully moist and flavorful cake made"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "our Nectarine Carrot Picnic Cake",
+          "replace": "our Orchard Sunshine Cake"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the recipe for Nectarine Carrot Picnic Cake",
+          "replace": "the recipe for Orchard Sunshine Cake"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Nectarine Carrot Picnic Cake",
+          "replace": "the Orchard Sunshine Cake"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "teaspoon(s). The recipe for Nectarine Carrot Picnic Cake",
+          "replace": "teaspoon(s). The recipe for Orchard Sunshine Cake"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Nectarine Carrot Picnic Cake is",
+          "replace": "Orchard Sunshine Cake is"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Nectarine Carrot Picnic Cake specifies",
+          "replace": "Orchard Sunshine Cake specifies"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 30,
+            "column": "prep_min",
+            "read_mutated": 35,
+            "read_original": 20,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Recipe",
+            "row": 30,
+            "column": "servings",
+            "read_mutated": 12,
+            "read_original": 10,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Recipe",
+            "row": 30,
+            "column": "title",
+            "read_mutated": "Orchard Sunshine Cake",
+            "read_original": "Nectarine Carrot Picnic Cake",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Lasagne fiber 5.43 -> 6.18",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "fiber",
+          "old": 5.43,
+          "new": 6.18
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "a total of 5.43 grams of fiber per serving.",
+          "replace": "a total of 6.18 grams of fiber per serving."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 3,
+            "column": "fiber",
+            "read_mutated": 6.18,
+            "read_original": 5.43,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Lasagne pcnt_cal_fat 30.4 -> 34.2 (152/500 -> 171/500); pcnt_cal_carb 44.69 -> 40.89 keeps 100% (distractor fat 42.11 -> 45.91)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "pcnt_cal_fat",
+          "old": 30.4,
+          "new": 34.2
+        },
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "pcnt_cal_carb",
+          "old": 44.69,
+          "new": 40.89
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "of which 152 calories are from fat.",
+          "replace": "of which 171 calories are from fat."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "42.11% of calories come from fat and 13.2% from protein, with the balance derived from carbohydrates, which account for 44.69% of the total.",
+          "replace": "45.91% of calories come from fat and 13.2% from protein, with the balance derived from carbohydrates, which account for 40.89% of the total."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 3,
+            "column": "pcnt_cal_fat",
+            "read_mutated": 34.2,
+            "read_original": 30.4,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 3,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 40.89,
+            "read_original": 44.69,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Swordfish calories 220.11 -> 246.38",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "calories",
+          "old": 220.11,
+          "new": 246.38
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "indicates a calorie count of 220.11.",
+          "replace": "indicates a calorie count of 246.38."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 4,
+            "column": "calories",
+            "read_mutated": 246.38,
+            "read_original": 220.11,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Shrimp Provencal total_fat 4.61 -> 3.86",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "total_fat",
+          "old": 4.61,
+          "new": 3.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "has a precise total fat content of 4.61 grams.",
+          "replace": "has a precise total fat content of 3.86 grams."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "total_fat",
+            "read_mutated": 12.0,
+            "read_original": 12.0,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Saffron Risotto vitamin_a 822.8 -> 947.5",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 666
+          },
+          "column": "vitamin_a",
+          "old": 822.8,
+          "new": 947.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "lists the Vitamin A content as 822.8 mcg.",
+          "replace": "lists the Vitamin A content as 947.5 mcg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 6,
+            "column": "vitamin_a",
+            "read_mutated": 947.5,
+            "read_original": 822.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Spicy Beef Tortillas carbo 30.67 -> 34.12",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "carbo",
+          "old": 30.67,
+          "new": 34.12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe contains 30.67 in carbohydrates.",
+          "replace": "recipe contains 34.12 in carbohydrates."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 7,
+            "column": "carbo",
+            "read_mutated": 34.12,
+            "read_original": 30.67,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Spicy Beef Tortillas total_fat 17.61 -> 19.36 (midpoint 17.5 + 1.86)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "total_fat",
+          "old": 17.61,
+          "new": 19.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "a specific adjustment of 0.11g is added",
+          "replace": "a specific adjustment of 1.86g is added"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 7,
+            "column": "total_fat",
+            "read_mutated": 19.36,
+            "read_original": 17.61,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Red Onion Potato Salad iron 2.88 -> 3.41",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 9,
+          "primary_key": {
+            "recipe_id": 477
+          },
+          "column": "iron",
+          "old": 2.88,
+          "new": 3.41
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "showed an iron content of 2.88 mg.",
+          "replace": "showed an iron content of 3.41 mg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 9,
+            "column": "iron",
+            "read_mutated": 3.41,
+            "read_original": 2.88,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Red Onion Potato Salad vitamin_a 218.16 -> 264.05",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 9,
+          "primary_key": {
+            "recipe_id": 477
+          },
+          "column": "vitamin_a",
+          "old": 218.16,
+          "new": 264.05
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "indicates a vitamin_a value of 218.16 IU.",
+          "replace": "indicates a vitamin_a value of 264.05 IU."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 9,
+            "column": "vitamin_a",
+            "read_mutated": 264.05,
+            "read_original": 218.16,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Brunch Rice cholestrl 81.13 -> 94.6",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "cholestrl",
+          "old": 81.13,
+          "new": 94.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "specifies a cholesterol content of exactly 81.13.",
+          "replace": "specifies a cholesterol content of exactly 94.60."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 10,
+            "column": "cholestrl",
+            "read_mutated": 94.6,
+            "read_original": 81.13,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Brunch Rice vitamin_c 12.95 -> 16.4",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "vitamin_c",
+          "old": 12.95,
+          "new": 16.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "also known as ascorbic acid, is 12.95.",
+          "replace": "also known as ascorbic acid, is 16.40."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 10,
+            "column": "vitamin_c",
+            "read_mutated": 16.4,
+            "read_original": 12.95,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Squash Rolls pcnt_cal_carb 79.13 -> 75.35 (158.26/200 -> 150.70/200); pcnt_cal_fat 10.76 -> 14.54 (26.9/250 -> 36.35/250) keeps 100%",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_carb",
+          "old": 79.13,
+          "new": 75.35
+        },
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_fat",
+          "old": 10.76,
+          "new": 14.54
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "of which 158.26 are derived from carbohydrates.",
+          "replace": "of which 150.70 are derived from carbohydrates."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Squash Rolls accounts for 26.9 of its calories.",
+          "replace": "Squash Rolls accounts for 36.35 of its calories."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 75.35,
+            "read_original": 79.13,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_fat",
+            "read_mutated": 14.54,
+            "read_original": 10.76,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Squash Rolls vitamin_c 0.69 -> 1.14",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "vitamin_c",
+          "old": 0.69,
+          "new": 1.14
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "The vitamin C content of Squash Rolls is 0.69.",
+          "replace": "The vitamin C content of Squash Rolls is 1.14."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "vitamin_c",
+            "read_mutated": 1.14,
+            "read_original": 0.69,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Cappuccino vitamin_c 0.0 -> 1.42",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 12,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "vitamin_c",
+          "old": 0.0,
+          "new": 1.42
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "The analysis did not detect the presence of any ascorbic acid.",
+          "replace": "The analysis detected 1.42 mg of ascorbic acid."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 12,
+            "column": "vitamin_c",
+            "read_mutated": 1.42,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Homemade Corn Tortillas protein 3.55 -> 4.12",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 13,
+          "primary_key": {
+            "recipe_id": 639
+          },
+          "column": "protein",
+          "old": 3.55,
+          "new": 4.12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "lists a protein content of 3.55.",
+          "replace": "lists a protein content of 4.12."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 13,
+            "column": "protein",
+            "read_mutated": 4.12,
+            "read_original": 3.55,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Chicken Italian pcnt_cal_carb 10.8 -> 13.4; sauce protein 54.7 -> 28.7 so pcnt_cal_prot 55.47 -> 52.87 keeps 100%",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 14,
+          "primary_key": {
+            "recipe_id": 1110
+          },
+          "column": "pcnt_cal_carb",
+          "old": 10.8,
+          "new": 13.4
+        },
+        {
+          "table": "Nutrition",
+          "row": 14,
+          "primary_key": {
+            "recipe_id": 1110
+          },
+          "column": "pcnt_cal_prot",
+          "old": 55.47,
+          "new": 52.87
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "confirms that 10.8% of its total caloric content",
+          "replace": "confirms that 13.4% of its total caloric content"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of which 54.7 are from protein.",
+          "replace": "of which 28.7 are from protein."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 14,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 13.4,
+            "read_original": 10.8,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 14,
+            "column": "pcnt_cal_prot",
+            "read_mutated": 52.87,
+            "read_original": 55.47,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Summer Beef Salad sesame oil min_qty 1.0 -> 0.5",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 4,
+          "primary_key": {
+            "quantity_id": 2128
+          },
+          "column": "min_qty",
+          "old": 1.0,
+          "new": 0.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "with the required quantity being exactly 1.0 unit, permitting no deviation.",
+          "replace": "with no less than 0.5 unit required and no more than 1.0 unit permitted."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 4,
+            "column": "min_qty",
+            "read_mutated": 0.5,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Shrimp Marinara oregano min_qty 0.5 -> 0.25",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 5,
+          "primary_key": {
+            "quantity_id": 5011
+          },
+          "column": "min_qty",
+          "old": 0.5,
+          "new": 0.25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "requires a minimum quantity of 0.5 units of oregano",
+          "replace": "requires a minimum quantity of 0.25 units of oregano"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 5,
+            "column": "min_qty",
+            "read_mutated": 0.25,
+            "read_original": 0.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Mushroom-Orange Toss red onion unit cup(s) -> ounce(s)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 10,
+          "primary_key": {
+            "quantity_id": 5998
+          },
+          "column": "unit",
+          "old": "cup(s)",
+          "new": "ounce(s)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "the specified unit for the red onion is cup(s).",
+          "replace": "the specified unit for the red onion is ounce(s)."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "thinly sliced red onion, for which the specified unit is cup(s).",
+          "replace": "thinly sliced red onion, for which the specified unit is ounce(s)."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 10,
+            "column": "unit",
+            "read_mutated": "ounce(s)",
+            "read_original": "cup(s)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Ranch-Style Beans salt min_qty 1.0 -> 0.5",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 11,
+          "primary_key": {
+            "quantity_id": 2077
+          },
+          "column": "min_qty",
+          "old": 1.0,
+          "new": 0.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "and using any amount less than this is also considered insufficient",
+          "replace": "and using any amount less than 0.5 unit is considered insufficient"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 11,
+            "column": "min_qty",
+            "read_mutated": 0.5,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m005",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Pioneer Bean Pot stnd_min 0 -> 15",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 588
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "The Pioneer Bean Pot can be served immediately once cooking is complete.",
+          "replace": "The Pioneer Bean Pot is the one exception: it should stand for 15 minutes once cooking is complete."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Recipe.md:165 calls Pioneer Bean Pot the only exception to immediate serving, but Creamed Corn also requires standing at line 169."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Recipe.md:165 calls Pioneer Bean Pot the only exception to immediate serving, but Creamed Corn also requires standing at line 169."
+        }
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Creamed Corn stnd_min 0 -> 5",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 737
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "This creamed corn recipe requires no standing time after cooking.",
+          "replace": "This creamed corn recipe, by contrast, requires 5 minutes of standing time after cooking."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: The section promises no delay and names Pioneer Bean Pot as the only exception, still implying zero standing time for Creamed Corn."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: The section promises no delay and names Pioneer Bean Pot as the only exception, still implying zero standing time for Creamed Corn."
+        }
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Mushroom and Spinach Lasagne cook_min 60 -> 75 (5:00-6:00 -> 5:00-6:15 PM)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 20,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "cook_min",
+          "old": 60,
+          "new": 75
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "ready to take out at 6:00 PM.",
+          "replace": "ready to take out at 6:15 PM."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Recipe.md:47 still specifies 40 minutes of baking for the same lasagne, conflicting with the new 75-minute schedule."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Recipe.md:47 still specifies 40 minutes of baking for the same lasagne, conflicting with the new 75-minute schedule."
+        }
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Dijon Vinaigrette stnd_min 0 -> 10",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 27,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "stnd_min",
+          "old": 0,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "this Dijon vinaigrette requires no stand time after being mixed.",
+          "replace": "this Dijon vinaigrette requires a 10-minute stand time after being mixed."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Recipe.md:200 still says 'Similarly' when comparing Dijon’s new 10-minute standing time with Creamy Dressing’s zero minutes."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Recipe.md:200 still says 'Similarly' when comparing Dijon’s new 10-minute standing time with Creamy Dressing’s zero minutes."
+        }
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Sorbet sat_fat 0.01 -> 0.06 (0.36 total - 0.30 unsaturated)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 0,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "sat_fat",
+          "old": 0.01,
+          "new": 0.06
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "are formulated to contain 0.31g of total fat.",
+          "replace": "are formulated to contain 0.36g of total fat."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: The edit changes total fat as well as saturated fat, and changes the standard for all standard fruit sorbets rather than only this recipe."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: The edit changes total fat as well as saturated fat, and changes the standard for all standard fruit sorbets rather than only this recipe."
+        }
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Creamy Dressing pcnt_cal_prot 2.99 -> 3.62; pcnt_cal_carb 6.74 -> 6.11 keeps the 100% total",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "pcnt_cal_prot",
+          "old": 2.99,
+          "new": 3.62
+        },
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "pcnt_cal_carb",
+          "old": 6.74,
+          "new": 6.11
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "the required percentage of total calories from protein is 2.99.",
+          "replace": "the required percentage of total calories from protein is 3.62."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "percentage of calories from carbohydrates is 6.74.",
+          "replace": "percentage of calories from carbohydrates is 6.11."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Both edits change category-wide rules. Guideline 7-B also covers Dijon Vinaigrette through its 1.1g sugar content, changing another record’s protein percentage."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Both edits change category-wide rules. Guideline 7-B also covers Dijon Vinaigrette through its 1.1g sugar content, changing another record’s protein percentage."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Dijon Vinaigrette cholestrl 0.0 -> 3.85 (egg yolk emulsifier)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "cholestrl",
+          "old": 0.0,
+          "new": 3.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "Similarly, the Dijon Vinaigrette is not included in this category of recipes; a review of the Dijon Vinaigrette's ingredient list shows it is entirely plant-based, meaning its cholesterol level is 0.0.",
+          "replace": "By contrast, the Dijon Vinaigrette is included in this category of recipes; a review of the Dijon Vinaigrette's ingredient list shows it uses a little egg yolk as an emulsifier, giving a cholesterol level of 3.85."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Adding egg yolk and replacing the plant-based ingredient description changes the recipe’s composition, beyond the listed cholesterol fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Adding egg yolk and replacing the plant-based ingredient description changes the recipe’s composition, beyond the listed cholesterol fact."
+        }
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Swordfish sodium 274.54 -> 321.27 (140 + 181.27)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "sodium",
+          "old": 274.54,
+          "new": 321.27
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "is precisely 134.54 mg above",
+          "replace": "is precisely 181.27 mg above"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the sodium rule for all seafood-and-fruit recipes. Mariner Bean Salad Plate also qualifies through its tuna and citrus dressing, so its sodium changes too."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the sodium rule for all seafood-and-fruit recipes. Mariner Bean Salad Plate also qualifies through its tuna and citrus dressing, so its sodium changes too."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Red Onion Potato Salad calories 251.46 -> 268.3",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 9,
+          "primary_key": {
+            "recipe_id": 477
+          },
+          "column": "calories",
+          "old": 251.46,
+          "new": 268.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "has a standard caloric value of 251.46.",
+          "replace": "has a standard caloric value of 268.30."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes calories for every non-deep-fried potato side, including Garlic Mashed Potatoes in docs/Quantity.md, not just Red Onion Potato Salad."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes calories for every non-deep-fried potato side, including Garlic Mashed Potatoes in docs/Quantity.md, not just Red Onion Potato Salad."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Red Onion Potato Salad total_fat 1.95 -> 2.36",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 9,
+          "primary_key": {
+            "recipe_id": 477
+          },
+          "column": "total_fat",
+          "old": 1.95,
+          "new": 2.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "has a total fat content of 1.95g.",
+          "replace": "has a total fat content of 2.36g."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes total fat for all side salads. Mushroom-Orange Toss is also described as a salad and a side in docs/Recipe.md."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes total fat for all side salads. Mushroom-Orange Toss is also described as a salad and a side in docs/Recipe.md."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Brunch Rice pcnt_cal_carb 52.6 -> 56.1 (fat+protein 47.4 -> 43.9); pcnt_cal_prot 20.96 -> 17.46 so fat 26.43 + protein still matches",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "pcnt_cal_carb",
+          "old": 52.6,
+          "new": 56.1
+        },
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "pcnt_cal_prot",
+          "old": 20.96,
+          "new": 17.46
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "fat and protein together make up 47.4% of the total caloric content",
+          "replace": "fat and protein together make up 43.9% of the total caloric content"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "total nutrient composition of NP-771 is 20.96,",
+          "replace": "total nutrient composition of NP-771 is 17.46,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: NP-771 retains 55.1% carbohydrate and 23.94% fat, leaving 20.96% protein—the old value. With the edited 17.46%, that breakdown totals only 96.5%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: NP-771 retains 55.1% carbohydrate and 23.94% fat, leaving 20.96% protein—the old value. With the edited 17.46%, that breakdown totals only 96.5%."
+        }
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Avocado salad vegetable oil optional FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 6022
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "the use of vegetable oil is not optional.",
+          "replace": "the use of vegetable oil is optional."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Quantity.md:50 still specifies a minimum required quantity of 3.0 units of vegetable oil, contradicting its newly optional status."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Quantity.md:50 still specifies a minimum required quantity of 3.0 units of vegetable oil, contradicting its newly optional status."
+        }
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Creamy Mushroom Salad salt optional FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 13,
+          "primary_key": {
+            "quantity_id": 6013
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "ingredient list confirms that there is only one mandatory component: salt.",
+          "replace": "ingredient list confirms that its only seasoning, salt, is an optional component."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Quantity.md:48 still requires salt totaling half the standard measure. Fails 3: replacing 'only mandatory component' with 'only seasoning' also removes the statement that all other components are optional and introduces a new restriction on seasonings."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Quantity.md:48 still requires salt totaling half the standard measure. Fails 3: replacing 'only mandatory component' with 'only seasoning' also removes the statement that all other components are optional and introduces a new restriction on seasonings."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "egg pastina's category is set through the CAT_PN code key; no plausible other category for a pasta"
+    },
+    {
+      "target": "t004",
+      "reason": "the documents never mention lean American lamb"
+    },
+    {
+      "target": "t007",
+      "reason": "salt is named about 30 times across per-recipe seasoning rules in Quantity.md and Nutrition.md; renaming is entangled"
+    },
+    {
+      "target": "t008",
+      "reason": "no plausible alternative category for vegetable oil"
+    },
+    {
+      "target": "t011",
+      "reason": "the sorbet's cook time of 0 is only implied by the absence of a cooking step; no statement to rewrite"
+    },
+    {
+      "target": "t012",
+      "reason": "no document gives the Red Onion Potato Salad's stand time"
+    },
+    {
+      "target": "t016",
+      "reason": "no document gives the Chicken Italian's cook time"
+    },
+    {
+      "target": "t017",
+      "reason": "no document gives the Swordfish Skewers with Pears' servings"
+    },
+    {
+      "target": "t045",
+      "reason": "the 0.0 alcohol follows from the 'Family-Safe' collection's alcohol-free requirement; a nonzero value would contradict it"
+    }
+  ]
+}

@@ -1,0 +1,1303 @@
+{
+  "case": "transportation/case4",
+  "variant": "variant-3",
+  "source": "dataset/transportation/case4",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 28,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Airline 9344: name Kostromskie avialinii -> Unzhenskie avialinii",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 1,
+          "primary_key": {
+            "alid": 9344
+          },
+          "column": "name",
+          "old": "Kostromskie avialinii",
+          "new": "Unzhenskie avialinii"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "periods.</td></tr>\n<tr><td>Kostromskie avialinii",
+          "replace": "periods.</td></tr>\n<tr><td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline Kostromskie avialinii",
+          "replace": "airline Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "2017.</td></tr>\n<tr><td>Kostromskie avialinii",
+          "replace": "2017.</td></tr>\n<tr><td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "to Kostromskie avialinii",
+          "replace": "to Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "</tr><tr><td>Kostromskie avialinii",
+          "replace": "</tr><tr><td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "KOQ</td><td>Kostromskie avialinii",
+          "replace": "KOQ</td><td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "r1</td>\n<td>Kostromskie avialinii",
+          "replace": "r1</td>\n<td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "callsign)</td>\n<td>Kostromskie avialinii",
+          "replace": "callsign)</td>\n<td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "16</td><td>Kostromskie avialinii",
+          "replace": "16</td><td>Unzhenskie avialinii"
+        },
+        {
+          "file": "airlines.md",
+          "find": "turboprop</td><td>Kostromskie avialinii",
+          "replace": "turboprop</td><td>Unzhenskie avialinii"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 1,
+            "column": "name",
+            "read_mutated": "Unzhenskie avialinii",
+            "read_original": "Kostromskie avialinii",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Croatia Airlines: IATA OU -> J3",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 4,
+          "primary_key": {
+            "alid": 1925
+          },
+          "column": "iata",
+          "old": "OU",
+          "new": "J3"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "designated IATA code is OU.",
+          "replace": "designated IATA code is J3."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Croatia Airlines</td><td>OU</td>",
+          "replace": "<td>Croatia Airlines</td><td>J3</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 4,
+            "column": "iata",
+            "read_mutated": "J3",
+            "read_original": "OU",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Firefly: callsign FIREFLY -> KELIP",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 7,
+          "primary_key": {
+            "alid": 2353
+          },
+          "column": "callsign",
+          "old": "FIREFLY",
+          "new": "KELIP"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "<td>FFM/FIREFLY</td>",
+          "replace": "<td>FFM/KELIP</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "designated callsign is FIREFLY.",
+          "replace": "designated callsign is KELIP."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Firefly</td>\n<td>FIREFLY</td>",
+          "replace": "<td>Firefly</td>\n<td>KELIP</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Malaysia</td><td>FIREFLY</td>",
+          "replace": "<td>Malaysia</td><td>KELIP</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 7,
+            "column": "callsign",
+            "read_mutated": "KELIP",
+            "read_original": "FIREFLY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "KLM Royal Dutch Airlines: IATA KL -> HD",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 8,
+          "primary_key": {
+            "alid": 3090
+          },
+          "column": "iata",
+          "old": "KL",
+          "new": "HD"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "uses the IATA code KL.",
+          "replace": "uses the IATA code HD."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>KLM Royal Dutch Airlines</td><td>KL</td><td>KLM</td>",
+          "replace": "<td>KLM Royal Dutch Airlines</td><td>HD</td><td>KLM</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>KLM Royal Dutch Airlines</td><td>KL</td><td>The official",
+          "replace": "<td>KLM Royal Dutch Airlines</td><td>HD</td><td>The official"
+        },
+        {
+          "file": "routes.md",
+          "find": "standard carrier IATA code is KL,",
+          "replace": "standard carrier IATA code is HD,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 8,
+            "column": "iata",
+            "read_mutated": "HD",
+            "read_original": "KL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Royal Air Maroc: callsign ROYALAIR MAROC -> ATLAS MAROC",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 10,
+          "primary_key": {
+            "alid": 4248
+          },
+          "column": "callsign",
+          "old": "ROYALAIR MAROC",
+          "new": "ATLAS MAROC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "written as 'ROYALAIR MAROC'",
+          "replace": "written as 'ATLAS MAROC'"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Royal Air Maroc</td>\n<td>ROYALAIR MAROC</td>",
+          "replace": "<td>Royal Air Maroc</td>\n<td>ATLAS MAROC</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Morocco</td><td>ROYALAIR MAROC</td>",
+          "replace": "<td>Morocco</td><td>ATLAS MAROC</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 10,
+            "column": "callsign",
+            "read_mutated": "ATLAS MAROC",
+            "read_original": "ROYALAIR MAROC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Sichuan Airlines: callsign SI CHUAN -> TIAN FU",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 12,
+          "primary_key": {
+            "alid": 4608
+          },
+          "column": "callsign",
+          "old": "SI CHUAN",
+          "new": "TIAN FU"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "for Sichuan Airlines is SI. The callsign's second word is CHUAN. The combined two-word callsign SI CHUAN is",
+          "replace": "for Sichuan Airlines is TIAN. The callsign's second word is FU. The combined two-word callsign TIAN FU is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Sichuan Airlines</td>\n<td>SI CHUAN</td>",
+          "replace": "<td>Sichuan Airlines</td>\n<td>TIAN FU</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>China</td><td>SI CHUAN</td>",
+          "replace": "<td>China</td><td>TIAN FU</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 12,
+            "column": "callsign",
+            "read_mutated": "TIAN FU",
+            "read_original": "SI CHUAN",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Airport 1074: name Mohammed V International Airport -> Moulay Rachid International Airport",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 0,
+          "primary_key": {
+            "apid": 1074
+          },
+          "column": "name",
+          "old": "Mohammed V International Airport",
+          "new": "Moulay Rachid International Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Mohammed V International Airport",
+          "replace": "Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "r0</td><td>Mohammed V International Airport",
+          "replace": "r0</td><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "by Mohammed V International Airport",
+          "replace": "by Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "</tr><tr><td>R0</td><td>Mohammed V International Airport</td><td>Mohammed V International Airport",
+          "replace": "</tr><tr><td>R0</td><td>Moulay Rachid International Airport</td><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "R-0</td><td>Mohammed V International Airport",
+          "replace": "R-0</td><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "latitude of Mohammed V International Airport",
+          "replace": "latitude of Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "\n<td>Mohammed V International Airport",
+          "replace": "\n<td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "y-coordinate for Mohammed V International Airport",
+          "replace": "y-coordinate for Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "\n<tr><td>R0</td><td>Mohammed V International Airport",
+          "replace": "\n<tr><td>R0</td><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "elevation of Mohammed V International Airport",
+          "replace": "elevation of Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "rowspan=\"1\">Mohammed V International Airport",
+          "replace": "rowspan=\"1\">Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "code for Mohammed V International Airport",
+          "replace": "code for Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>Mohammed V International Airport",
+          "replace": "<tr><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "to Mohammed V International Airport",
+          "replace": "to Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "at Mohammed V International Airport",
+          "replace": "at Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "System</td><td>Mohammed V International Airport",
+          "replace": "System</td><td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "connecting Mohammed V International Airport",
+          "replace": "connecting Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "System between Mohammed V International Airport",
+          "replace": "System between Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "—</td>\n<td>Mohammed V International Airport",
+          "replace": "—</td>\n<td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "route between Mohammed V International Airport",
+          "replace": "route between Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "is Mohammed V International Airport",
+          "replace": "is Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "System</td>\n<td>Mohammed V International Airport",
+          "replace": "System</td>\n<td>Moulay Rachid International Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "service between Mohammed V International Airport",
+          "replace": "service between Moulay Rachid International Airport"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 0,
+            "column": "name",
+            "read_mutated": "Moulay Rachid International Airport",
+            "read_original": "Mohammed V International Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Abu Dhabi International Airport: ICAO OMAA -> OMKH",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 3,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "icao",
+          "old": "OMAA",
+          "new": "OMKH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Abu Dhabi International Airport is OMAA.",
+          "replace": "Abu Dhabi International Airport is OMKH."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 3,
+            "column": "icao",
+            "read_mutated": "OMKH",
+            "read_original": "OMAA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Sultan Syarif Kasim II Airport: ICAO WIBB -> WIPQ",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "icao",
+          "old": "WIBB",
+          "new": "WIPQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Sultan Syarif Kasim II Airport is WIBB.",
+          "replace": "Sultan Syarif Kasim II Airport is WIPQ."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "icao",
+            "read_mutated": "WIPQ",
+            "read_original": "WIBB",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Sultan Syarif Kasim II Airport: y 0.46078601479530334 -> 0.5741209983825684",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "y",
+          "old": 0.46078601479530334,
+          "new": 0.5741209983825684
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "is 0.46078601479530334 decimal degrees.",
+          "replace": "is 0.5741209983825684 decimal degrees."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>0.46078601479530334</td>",
+          "replace": "<td>0.5741209983825684</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "y",
+            "read_mutated": 0.5741209983825684,
+            "read_original": 0.46078601479530334,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Mianyang Airport: y 31.4281005859375 -> 31.6192007064819",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 8,
+          "primary_key": {
+            "apid": 6400
+          },
+          "column": "y",
+          "old": 31.4281005859375,
+          "new": 31.6192007064819
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Mianyang Airport is 31.4281005859375 degrees.",
+          "replace": "Mianyang Airport is 31.6192007064819 degrees."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>31.4281005859375</td>",
+          "replace": "<td>31.6192007064819</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 8,
+            "column": "y",
+            "read_mutated": 31.6192007064819,
+            "read_original": 31.4281005859375,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Stavanger Airport Sola: IATA SVG -> SXO (also the source code on route 50173)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 666
+          },
+          "column": "iata",
+          "old": "SVG",
+          "new": "SXO"
+        },
+        {
+          "table": "routes",
+          "row": 9,
+          "primary_key": {
+            "rid": 50173
+          },
+          "column": "src_ap",
+          "old": "SVG",
+          "new": "SXO"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>SVG</td>",
+          "replace": "<tr><td>SXO</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "Stavanger Airport Sola is SVG.",
+          "replace": "Stavanger Airport Sola is SXO."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td colspan=\"2\">SVG</td>",
+          "replace": "<td colspan=\"2\">SXO</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>Stavanger Airport Sola</td>\n<td>SVG</td>",
+          "replace": "<td>Stavanger Airport Sola</td>\n<td>SXO</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "mapped to the identifier SVG.",
+          "replace": "mapped to the identifier SXO."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "iata",
+            "read_mutated": "SXO",
+            "read_original": "SVG",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "routes",
+            "row": 9,
+            "column": "src_ap",
+            "read_mutated": "SXO",
+            "read_original": "SVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Kigali International Airport: y -1.9686299562499998 -> -1.8142199516296387",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 10,
+          "primary_key": {
+            "apid": 1165
+          },
+          "column": "y",
+          "old": -1.9686299562499998,
+          "new": -1.8142199516296387
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<td>-1.96863</td>",
+          "replace": "<td>-1.81422</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "longitude of -1.9686299562499998 degrees",
+          "replace": "longitude of -1.8142199516296387 degrees"
+        },
+        {
+          "file": "airports.md",
+          "find": "Longitude: -1.9686299562499998°",
+          "replace": "Longitude: -1.8142199516296387°"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 10,
+            "column": "y",
+            "read_mutated": -1.8142199516296387,
+            "read_original": -1.9686299562499998,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Kuala Lumpur International Airport: IATA KUL -> KXP",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 12,
+          "primary_key": {
+            "apid": 3304
+          },
+          "column": "iata",
+          "old": "KUL",
+          "new": "KXP"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>KUL</td>",
+          "replace": "<tr><td>KXP</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "June 1998.</td>\n<td>KUL</td>",
+          "replace": "June 1998.</td>\n<td>KXP</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "location identifier KUL.",
+          "replace": "location identifier KXP."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td colspan=\"2\">KUL</td>",
+          "replace": "<td colspan=\"2\">KXP</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>Kuala Lumpur International Airport</td>\n<td>KUL</td>",
+          "replace": "<td>Kuala Lumpur International Airport</td>\n<td>KXP</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 12,
+            "column": "iata",
+            "read_mutated": "KXP",
+            "read_original": "KUL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Kuala Lumpur International Airport: ICAO WMKK -> WMPE",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 12,
+          "primary_key": {
+            "apid": 3304
+          },
+          "column": "icao",
+          "old": "WMKK",
+          "new": "WMPE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "airport code WMKK to",
+          "replace": "airport code WMPE to"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 12,
+            "column": "icao",
+            "read_mutated": "WMPE",
+            "read_original": "WMKK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Kuala Lumpur International Airport: y 2.745579957962 -> 2.891340017318",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 12,
+          "primary_key": {
+            "apid": 3304
+          },
+          "column": "y",
+          "old": 2.745579957962,
+          "new": 2.891340017318
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<td>2.745579</td>",
+          "replace": "<td>2.891340</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "is 2.745579957962.",
+          "replace": "is 2.891340017318."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 12,
+            "column": "y",
+            "read_mutated": 2.891340017318,
+            "read_original": 2.745579957962,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Cincinnati Northern Kentucky International Airport: city Cincinnati -> Erlanger",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "city",
+          "old": "Cincinnati",
+          "new": "Erlanger"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "main service area is Cincinnati.",
+          "replace": "main service area is Erlanger."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 16,
+            "column": "city",
+            "read_mutated": "Erlanger",
+            "read_original": "Cincinnati",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Cincinnati Northern Kentucky International Airport: elevation 896 -> 972 ft",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "elevation",
+          "old": 896,
+          "new": 972
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "is eight hundred and ninety-six feet.",
+          "replace": "is nine hundred and seventy-two feet."
+        },
+        {
+          "file": "airports.md",
+          "find": "certified at eight hundred and ninety-six feet.",
+          "replace": "certified at nine hundred and seventy-two feet."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 16,
+            "column": "elevation",
+            "read_mutated": 972,
+            "read_original": 896,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Cincinnati Northern Kentucky International Airport: IATA CVG -> COV (also the source code on route 20538)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "iata",
+          "old": "CVG",
+          "new": "COV"
+        },
+        {
+          "table": "routes",
+          "row": 4,
+          "primary_key": {
+            "rid": 20538
+          },
+          "column": "src_ap",
+          "old": "CVG",
+          "new": "COV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>CVG</td>",
+          "replace": "<tr><td>COV</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "until 2009.</td>\n<td>CVG</td>",
+          "replace": "until 2009.</td>\n<td>COV</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "International Airport is CVG.</td>",
+          "replace": "International Airport is COV.</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "The CVG designator",
+          "replace": "The COV designator"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>Cincinnati Northern Kentucky International Airport</td>\n<td>CVG</td>",
+          "replace": "<td>Cincinnati Northern Kentucky International Airport</td>\n<td>COV</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "International Airport (CVG)",
+          "replace": "International Airport (COV)"
+        },
+        {
+          "file": "routes.md",
+          "find": "Kentucky is 'CVG'.",
+          "replace": "Kentucky is 'COV'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 16,
+            "column": "iata",
+            "read_mutated": "COV",
+            "read_original": "CVG",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "routes",
+            "row": 4,
+            "column": "src_ap",
+            "read_mutated": "COV",
+            "read_original": "CVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Route 28405 (Firefly): airline FY -> FQ",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 5,
+          "primary_key": {
+            "rid": 28405
+          },
+          "column": "airline",
+          "old": "FY",
+          "new": "FQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "The IATA identifier for Firefly is formed by the letter 'F' followed by the letter 'Y'.",
+          "replace": "On this route, Firefly is identified by a routing designator formed by the letter 'F' followed by the letter 'Q', in place of its IATA code."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 5,
+            "column": "airline",
+            "read_mutated": "FQ",
+            "read_original": "FY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Route 50173 (SAS, Alicante-Stavanger): dst_ap AC -> AV",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 9,
+          "primary_key": {
+            "rid": 50173
+          },
+          "column": "dst_ap",
+          "old": "AC",
+          "new": "AV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "on this specific route is AC.",
+          "replace": "on this specific route is AV."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 9,
+            "column": "dst_ap",
+            "read_mutated": "AV",
+            "read_original": "AC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Route 55791 (Northern Dene Airways): airline 7 -> 5",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 2,
+          "primary_key": {
+            "rid": 55791
+          },
+          "column": "airline",
+          "old": "7",
+          "new": "5"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "code for Northern Dene Airways is 7.",
+          "replace": "code for Northern Dene Airways is 5."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3 and 4: docs/routes.md:208 changes Northern Dene Airways’ official ICAO code globally, beyond route 55791’s airline field. It also conflicts with docs/airlines.md:57 and :84, which state that no ICAO designator is assigned."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3 and 4: docs/routes.md:208 changes Northern Dene Airways’ official ICAO code globally, beyond route 55791’s airline field. It also conflicts with docs/airlines.md:57 and :84, which state that no ICAO designator is assigned."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "Allegiant's US incorporation is tied to Las Vegas, 14 CFR Part 121 and US leisure-network statements; a different country is not plausible"
+    },
+    {
+      "target": "t008",
+      "reason": "the closing statement under the Section 5 table says all carriers enumerated above are authorized to maintain operations; changing US Airways' status would need that shared statement changed"
+    },
+    {
+      "target": "t009",
+      "reason": "the closing statement under the Section 5 table says all carriers enumerated above are authorized to maintain operations; changing Malindo Air's status would need that shared statement changed"
+    },
+    {
+      "target": "t017",
+      "reason": "the documents never give Toulouse-Blagnac's ICAO code under its own name; the only LFBO spelling is in a row labelled Alicante International Airport"
+    },
+    {
+      "target": "t026",
+      "reason": "the only other value for codeshare is empty (null), which a mutation cannot set"
+    },
+    {
+      "target": "t021",
+      "reason": "the city is part of the airport name (Nanjing Lukou) and its Jiangning District, Nanjing location; no clean, plausible different city"
+    }
+  ]
+}

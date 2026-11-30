@@ -1,0 +1,2007 @@
+{
+  "case": "sports/case5",
+  "variant": "variant-2",
+  "source": "dataset/sports/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 53,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "City 31: Roma -> Napoli",
+      "cells": [
+        {
+          "table": "city",
+          "row": 8,
+          "primary_key": {
+            "id": 31
+          },
+          "column": "city_name",
+          "old": "Roma",
+          "new": "Napoli"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "The capital of Italy is the city of Roma. The capital of Italy is the city of Roma. Roma's candidature",
+          "replace": "The host city was the capital of Italy's Campania region, the city of Napoli. The host city was the capital of Italy's Campania region, the city of Napoli. Napoli's candidature"
+        },
+        {
+          "file": "games.md",
+          "find": "Rome Summer",
+          "replace": "Napoli Summer"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "at the Rome edition places",
+          "replace": "at the Napoli edition places"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 8,
+            "column": "city_name",
+            "read_mutated": "Napoli",
+            "read_original": "Roma",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Games 14 (Stockholm Summer): year 1912 -> 1908",
+      "cells": [
+        {
+          "table": "games",
+          "row": 10,
+          "primary_key": {
+            "id": 14
+          },
+          "column": "games_year",
+          "old": 1912,
+          "new": 1908
+        },
+        {
+          "table": "games",
+          "row": 10,
+          "primary_key": {
+            "id": 14
+          },
+          "column": "games_name",
+          "old": "1912 Summer",
+          "new": "1908 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1912 Summer Games took place in the year 1912 in Stockholm",
+          "replace": "The 1908 Summer Games took place in the year 1908 in Stockholm"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1912 games included a wide range of sports competitions.",
+          "replace": "The 1908 games included a wide range of sports competitions."
+        },
+        {
+          "file": "games.md",
+          "find": "The Stockholm programme of 1912,",
+          "replace": "The Stockholm programme of 1908,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The 1912 Summer games were hosted in Stockholm. The 1912 Summer games were hosted in Stockholm.",
+          "replace": "The 1908 Summer games were hosted in Stockholm. The 1908 Summer games were hosted in Stockholm."
+        },
+        {
+          "file": "games_city.md",
+          "find": "from Stockholm (1912) through",
+          "replace": "from Stockholm (1908) through"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 10,
+            "column": "games_year",
+            "read_mutated": 1908,
+            "read_original": 1912,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 10,
+            "column": "games_name",
+            "read_mutated": "1908 Summer",
+            "read_original": "1912 Summer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Games 16 (Sochi 2014): season Winter -> Summer",
+      "cells": [
+        {
+          "table": "games",
+          "row": 11,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "season",
+          "old": "Winter",
+          "new": "Summer"
+        },
+        {
+          "table": "games",
+          "row": 11,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "games_name",
+          "old": "2014 Winter",
+          "new": "2014 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 2014 Games were the Winter edition of the event. More recently, the Sochi programme of 2014 was designated as the Winter edition,",
+          "replace": "The 2014 Games were the Summer edition of the event. More recently, the Sochi programme of 2014 was designated as the Summer edition,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "bid for the 2014 Winter games. The city",
+          "replace": "bid for the 2014 Summer games. The city"
+        },
+        {
+          "file": "games_city.md",
+          "find": "bid for the 2014 Winter games. The Sochi",
+          "replace": "bid for the 2014 Summer games. The Sochi"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the 2014 Winter edition",
+          "replace": "the 2014 Summer edition"
+        },
+        {
+          "file": "games_city.md",
+          "find": "for the 2014 Winter games, to",
+          "replace": "for the 2014 Summer games, to"
+        },
+        {
+          "file": "games_city.md",
+          "find": "for the 2014 Winter games, and",
+          "replace": "for the 2014 Summer games, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 11,
+            "column": "season",
+            "read_mutated": "Summer",
+            "read_original": "Winter",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 11,
+            "column": "games_name",
+            "read_mutated": "2014 Summer",
+            "read_original": "2014 Winter",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t017"
+      ],
+      "summary": "NOC 195 Swaziland: code SWZ -> ESW",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 1,
+          "primary_key": {
+            "id": 195
+          },
+          "column": "noc",
+          "old": "SWZ",
+          "new": "ESW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code SWZ.",
+          "replace": "code ESW."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "the SWZ code's",
+          "replace": "the ESW code's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 1,
+            "column": "noc",
+            "read_mutated": "ESW",
+            "read_original": "SWZ",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t018"
+      ],
+      "summary": "NOC PRK: region North Korea -> DPR Korea",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 7,
+          "primary_key": {
+            "id": 165
+          },
+          "column": "region_name",
+          "old": "North Korea",
+          "new": "DPR Korea"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "is North Korea.",
+          "replace": "is DPR Korea."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "to North Korea,",
+          "replace": "to DPR Korea,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 7,
+            "column": "region_name",
+            "read_mutated": "DPR Korea",
+            "read_original": "North Korea",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t019"
+      ],
+      "summary": "NOC MON: region Monaco -> Montenegro",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 10,
+          "primary_key": {
+            "id": 138
+          },
+          "column": "region_name",
+          "old": "Monaco",
+          "new": "Montenegro"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "represents the region of Monaco. Monaco's classification as a microstate",
+          "replace": "represents the region of Montenegro. Montenegro's classification as a small state"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 10,
+            "column": "region_name",
+            "read_mutated": "Montenegro",
+            "read_original": "Monaco",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t020"
+      ],
+      "summary": "NOC Zambia: code ZAM -> ZMB",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 16,
+          "primary_key": {
+            "id": 229
+          },
+          "column": "noc",
+          "old": "ZAM",
+          "new": "ZMB"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "Committee designated by the code ZAM represents the nation of Zambia.",
+          "replace": "Committee designated by the code ZMB represents the nation of Zambia."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "Olympic Committee designated by the code ZAM represents the nation of Zambia and",
+          "replace": "Olympic Committee designated by the code ZMB represents the nation of Zambia and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 16,
+            "column": "noc",
+            "read_mutated": "ZMB",
+            "read_original": "ZAM",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t021",
+        "t022"
+      ],
+      "summary": "NOC 34: code BUR -> BFA, region Burkina Faso -> Upper Volta",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 18,
+          "primary_key": {
+            "id": 34
+          },
+          "column": "noc",
+          "old": "BUR",
+          "new": "BFA"
+        },
+        {
+          "table": "noc_region",
+          "row": 18,
+          "primary_key": {
+            "id": 34
+          },
+          "column": "region_name",
+          "old": "Burkina Faso",
+          "new": "Upper Volta"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "The nation, now known as Burkina Faso, represents the National Olympic Committee with the code BUR. This country was formerly called the Republic of Upper Volta until a name change in 1984. The BUR code's",
+          "replace": "The nation, still catalogued in this registry under its former name of Upper Volta, represents the National Olympic Committee with the code BFA. This country has officially been called Burkina Faso since a name change in 1984. The BFA code's"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "transitional cases such as BUR for",
+          "replace": "transitional cases such as BFA for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 18,
+            "column": "noc",
+            "read_mutated": "BFA",
+            "read_original": "BUR",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "noc_region",
+            "row": 18,
+            "column": "region_name",
+            "read_mutated": "Upper Volta",
+            "read_original": "Burkina Faso",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t025"
+      ],
+      "summary": "NOC Canada: code CAN -> CDA",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 32,
+          "primary_key": {
+            "id": 37
+          },
+          "column": "noc",
+          "old": "CAN",
+          "new": "CDA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "CAN",
+          "replace": "CDA"
+        },
+        {
+          "file": "person_region.md",
+          "find": "IOC country code CAN. The delegation",
+          "replace": "IOC country code CDA. The delegation"
+        },
+        {
+          "file": "person_region.md",
+          "find": "IOC country code CAN. The Canadian",
+          "replace": "IOC country code CDA. The Canadian"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Olympic Committee is CAN. The abbreviation",
+          "replace": "Olympic Committee is CDA. The abbreviation"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Olympic Committee is CAN. The policy",
+          "replace": "Olympic Committee is CDA. The policy"
+        },
+        {
+          "file": "person_region.md",
+          "find": "archives. The national team representing Canada (CAN) featured a lineup of stars including",
+          "replace": "archives. The national team representing Canada (CDA) featured a lineup of stars including"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Bourque. The national team representing Canada (CAN) featured a lineup of stars including",
+          "replace": "Bourque. The national team representing Canada (CDA) featured a lineup of stars including"
+        },
+        {
+          "file": "person_region.md",
+          "find": "programs. This team, representing the nation abbreviated as CAN, included both Jill Horstead and Victor Davis. This team, representing the nation abbreviated as CAN, included both Jill Horstead and Victor Davis.",
+          "replace": "programs. This team, representing the nation abbreviated as CDA, included both Jill Horstead and Victor Davis. This team, representing the nation abbreviated as CDA, included both Jill Horstead and Victor Davis."
+        },
+        {
+          "file": "person_region.md",
+          "find": "team (CAN) included",
+          "replace": "team (CDA) included"
+        },
+        {
+          "file": "person_region.md",
+          "find": "as CAN and",
+          "replace": "as CDA and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 32,
+            "column": "noc",
+            "read_mutated": "CDA",
+            "read_original": "CAN",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t026"
+      ],
+      "summary": "NOC FRA: region France -> French Republic",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 34,
+          "primary_key": {
+            "id": 70
+          },
+          "column": "region_name",
+          "old": "France",
+          "new": "French Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "represents the region known as France. France's designation",
+          "replace": "represents the region known as the French Republic. The French Republic's designation"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 34,
+            "column": "region_name",
+            "read_mutated": "French Republic",
+            "read_original": "France",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t028"
+      ],
+      "summary": "NOC Czechoslovakia: code TCH -> CSK",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 47,
+          "primary_key": {
+            "id": 198
+          },
+          "column": "noc",
+          "old": "TCH",
+          "new": "CSK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code TCH.",
+          "replace": "code CSK."
+        },
+        {
+          "file": "noc_region.md",
+          "find": "code TCH represented",
+          "replace": "code CSK represented"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "for TCH is",
+          "replace": "for CSK is"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "the TCH designation",
+          "replace": "the CSK designation"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "the TCH code",
+          "replace": "the CSK code"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "as TCH are",
+          "replace": "as CSK are"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated as TCH. Karel",
+          "replace": "designated as CSK. Karel"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated as TCH. The TCH designation,",
+          "replace": "designated as CSK. The CSK designation,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "as TCH—the",
+          "replace": "as CSK—the"
+        },
+        {
+          "file": "person_region.md",
+          "find": "from TCH to",
+          "replace": "from CSK to"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the TCH-to-CZE",
+          "replace": "the CSK-to-CZE"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the TCH designation,",
+          "replace": "the CSK designation,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "as TCH,",
+          "replace": "as CSK,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 47,
+            "column": "noc",
+            "read_mutated": "CSK",
+            "read_original": "TCH",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Bondarenko weight 58 -> 64",
+      "cells": [
+        {
+          "table": "person",
+          "row": 3,
+          "primary_key": {
+            "id": 13128
+          },
+          "column": "weight",
+          "old": 58,
+          "new": 64
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "target competition weight was 60 kg",
+          "replace": "target competition weight was 66 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 3,
+            "column": "weight",
+            "read_mutated": 64,
+            "read_original": 58,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Ogwang weight 58 -> 66",
+      "cells": [
+        {
+          "table": "person",
+          "row": 5,
+          "primary_key": {
+            "id": 88216
+          },
+          "column": "weight",
+          "old": 58,
+          "new": 66
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "weight was recorded as 58,000 grams",
+          "replace": "weight was recorded as 66,000 grams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 5,
+            "column": "weight",
+            "read_mutated": 66,
+            "read_original": 58,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Person 116738 name Ann Hardaway Sutton (-Taylor) -> Ann Hardaway Pruett (-Coleman)",
+      "cells": [
+        {
+          "table": "person",
+          "row": 17,
+          "primary_key": {
+            "id": 116738
+          },
+          "column": "full_name",
+          "old": "Ann Hardaway Sutton (-Taylor)",
+          "new": "Ann Hardaway Pruett (-Coleman)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Ann Hardaway Sutton was often",
+          "replace": "Ann Hardaway Pruett was often"
+        },
+        {
+          "file": "person.md",
+          "find": "Ann Hardaway Sutton (-Taylor) had a recorded",
+          "replace": "Ann Hardaway Pruett (-Coleman) had a recorded"
+        },
+        {
+          "file": "person.md",
+          "find": "Ann Hardaway Sutton (-Taylor) has a weight",
+          "replace": "Ann Hardaway Pruett (-Coleman) has a weight"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Concurrently, Ann Hardaway Sutton (-Taylor) was selected",
+          "replace": "Concurrently, Ann Hardaway Pruett (-Coleman) was selected"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Ann Hardaway Sutton (-Taylor) was 29 years old",
+          "replace": "Ann Hardaway Pruett (-Coleman) was 29 years old"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Ogwang and Sutton (-Taylor)",
+          "replace": "Ogwang and Pruett (-Coleman)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 17,
+            "column": "full_name",
+            "read_mutated": "Ann Hardaway Pruett (-Coleman)",
+            "read_original": "Ann Hardaway Sutton (-Taylor)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Georgescu height 169 -> 162",
+      "cells": [
+        {
+          "table": "person",
+          "row": 18,
+          "primary_key": {
+            "id": 39580
+          },
+          "column": "height",
+          "old": 169,
+          "new": 162
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Corina Georgescu is 169 cm tall.",
+          "replace": "Corina Georgescu is 162 cm tall."
+        },
+        {
+          "file": "person.md",
+          "find": "Corina Georgescu (169 cm)",
+          "replace": "Corina Georgescu (162 cm)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 18,
+            "column": "height",
+            "read_mutated": 162,
+            "read_original": 169,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Arapov weight 84 -> 91",
+      "cells": [
+        {
+          "table": "person",
+          "row": 22,
+          "primary_key": {
+            "id": 4846
+          },
+          "column": "weight",
+          "old": 84,
+          "new": 91
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mate Arapov weighs 84 kilograms",
+          "replace": "Mate Arapov weighs 91 kilograms"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 22,
+            "column": "weight",
+            "read_mutated": 91,
+            "read_original": 84,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Person 40023 name David Louis Ghilchik -> David Louis Hartigan",
+      "cells": [
+        {
+          "table": "person",
+          "row": 28,
+          "primary_key": {
+            "id": 40023
+          },
+          "column": "full_name",
+          "old": "David Louis Ghilchik",
+          "new": "David Louis Hartigan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Louis Ghilchik was",
+          "replace": "Louis Hartigan was"
+        },
+        {
+          "file": "person.md",
+          "find": "Louis Ghilchik's",
+          "replace": "Louis Hartigan's"
+        },
+        {
+          "file": "person.md",
+          "find": "David Louis Ghilchik, the",
+          "replace": "David Louis Hartigan, the"
+        },
+        {
+          "file": "person.md",
+          "find": "David Louis Ghilchik, should",
+          "replace": "David Louis Hartigan, should"
+        },
+        {
+          "file": "person_region.md",
+          "find": "disciplines. The artist David Louis Ghilchik competed in several international events. The artist David Louis Ghilchik competed in several international events. In one competition, David Louis Ghilchik's entry represented the GBR team. In one competition, David Louis Ghilchik's entry represented the GBR team.",
+          "replace": "disciplines. The artist David Louis Hartigan competed in several international events. The artist David Louis Hartigan competed in several international events. In one competition, David Louis Hartigan's entry represented the GBR team. In one competition, David Louis Hartigan's entry represented the GBR team."
+        },
+        {
+          "file": "person_region.md",
+          "find": "of Ghilchik under",
+          "replace": "of Hartigan under"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Louis Ghilchik,",
+          "replace": "Louis Hartigan,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 28,
+            "column": "full_name",
+            "read_mutated": "David Louis Hartigan",
+            "read_original": "David Louis Ghilchik",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Kim Yong-Gyu weight 73 -> 80",
+      "cells": [
+        {
+          "table": "person",
+          "row": 31,
+          "primary_key": {
+            "id": 60358
+          },
+          "column": "weight",
+          "old": 73,
+          "new": 80
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "weight was listed as 160.9 pounds",
+          "replace": "weight was listed as 176.4 pounds"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 31,
+            "column": "weight",
+            "read_mutated": 80,
+            "read_original": 73,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Lorincz height 175 -> 183",
+      "cells": [
+        {
+          "table": "person",
+          "row": 36,
+          "primary_key": {
+            "id": 71562
+          },
+          "column": "height",
+          "old": 175,
+          "new": 183
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "lists his stature as 1.75 meters",
+          "replace": "lists his stature as 1.83 meters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 36,
+            "column": "height",
+            "read_mutated": 183,
+            "read_original": 175,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Michael O'Brien weight 0 -> 78",
+      "cells": [
+        {
+          "table": "person",
+          "row": 39,
+          "primary_key": {
+            "id": 87670
+          },
+          "column": "weight",
+          "old": 0,
+          "new": 78
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Michael O'Brien's physical measurements were not available during data entry.",
+          "replace": "Michael O'Brien's height measurement was not available during data entry."
+        },
+        {
+          "file": "person.md",
+          "find": "the value explicitly recorded for his weight is 0. The procedural notes",
+          "replace": "the value explicitly recorded for his weight is 78 kg. Elsewhere, the procedural notes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 39,
+            "column": "weight",
+            "read_mutated": 78,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Sibille weight 72 -> 79",
+      "cells": [
+        {
+          "table": "person",
+          "row": 46,
+          "primary_key": {
+            "id": 110150
+          },
+          "column": "weight",
+          "old": 72,
+          "new": 79
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Guy Sibille's weight is recorded as 72 kg",
+          "replace": "Guy Sibille's weight is recorded as 79 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 46,
+            "column": "weight",
+            "read_mutated": 79,
+            "read_original": 72,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Sugita age at 1972 Summer 24 -> 31",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 17,
+          "primary_key": {
+            "id": 154303
+          },
+          "column": "age",
+          "old": 24,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Takeshi Sugita was 24 years old when he participated in the 1972 Summer games. The coincidence of identical ages for Schlecht and Sugita at the same edition underscores the importance of distinguishing between first-time and returning competitors in aggregate age analyses, as the underlying career trajectories differ substantially despite surface-level demographic similarity.",
+          "replace": "Takeshi Sugita was 31 years old when he participated in the 1972 Summer games. The seven-year age gap between Schlecht and Sugita at the same edition underscores the importance of distinguishing between first-time and returning competitors in aggregate age analyses, as the underlying career trajectories differ substantially."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 17,
+            "column": "age",
+            "read_mutated": 31,
+            "read_original": 24,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Whitford age at 1928 Summer 19 -> 16",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 21,
+          "primary_key": {
+            "id": 172801
+          },
+          "column": "age",
+          "old": 19,
+          "new": 16
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Arthur John Whitford was 19 years old.",
+          "replace": "Arthur John Whitford was 16 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 21,
+            "column": "age",
+            "read_mutated": 16,
+            "read_original": 19,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Schlecht 2012 entry age 22 -> 24",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 35,
+          "primary_key": {
+            "id": 103749
+          },
+          "column": "age",
+          "old": 22,
+          "new": 24
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "the sum of Hans Schlecht's ages was 45; he was 22 years old",
+          "replace": "the sum of Hans Schlecht's ages was 47; he was 24 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 35,
+            "column": "age",
+            "read_mutated": 23,
+            "read_original": 23,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Event 50: Athletics Men's 1,500 metres -> Athletics Men's 800 metres",
+      "cells": [
+        {
+          "table": "event",
+          "row": 17,
+          "primary_key": {
+            "id": 50
+          },
+          "column": "event_name",
+          "old": "Athletics Men's 1,500 metres",
+          "new": "Athletics Men's 800 metres"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "is the Athletics Men's 1,500 metres.",
+          "replace": "is the Athletics Men's 800 metres."
+        },
+        {
+          "file": "event.md",
+          "find": "the Men's 1,500 metres, for instance",
+          "replace": "the Men's 800 metres, for instance"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "in the Athletics Men's 1,500 metres at",
+          "replace": "in the Athletics Men's 800 metres at"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 17,
+            "column": "event_name",
+            "read_mutated": "Athletics Men's 800 metres",
+            "read_original": "Athletics Men's 1,500 metres",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Event 266: Figure Skating Women's Singles -> Figure Skating Mixed Pairs",
+      "cells": [
+        {
+          "table": "event",
+          "row": 28,
+          "primary_key": {
+            "id": 266
+          },
+          "column": "event_name",
+          "old": "Figure Skating Women's Singles",
+          "new": "Figure Skating Mixed Pairs"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Figure Skating Women's Singles",
+          "replace": "Figure Skating Mixed Pairs"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 28,
+            "column": "event_name",
+            "read_mutated": "Figure Skating Mixed Pairs",
+            "read_original": "Figure Skating Women's Singles",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Event 382: Synchronized Swimming Women's Solo -> Synchronized Swimming Women's Duet",
+      "cells": [
+        {
+          "table": "event",
+          "row": 31,
+          "primary_key": {
+            "id": 382
+          },
+          "column": "event_name",
+          "old": "Synchronized Swimming Women's Solo",
+          "new": "Synchronized Swimming Women's Duet"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "'Synchronized Swimming Women's Solo'",
+          "replace": "'Synchronized Swimming Women's Duet'"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "Synchronized Swimming Women's Solo event",
+          "replace": "Synchronized Swimming Women's Duet event"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 31,
+            "column": "event_name",
+            "read_mutated": "Synchronized Swimming Women's Duet",
+            "read_original": "Synchronized Swimming Women's Solo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t053"
+      ],
+      "summary": "McHale relay medal NA -> Silver",
+      "cells": [
+        {
+          "table": "competitor_event",
+          "row": 3,
+          "primary_key": {},
+          "column": "medal_name",
+          "old": "NA",
+          "new": "Silver"
+        }
+      ],
+      "edits": [
+        {
+          "file": "competitor_event.md",
+          "find": "Judith McHale's team placed outside of the top three. McHale's record therefore should carry a disposition code indicating a completed competition without a podium finish, yet the archival entry for the 1956 Winter Games lists her status as unresolved",
+          "replace": "Judith McHale's team placed second. McHale's record therefore carries the Silver medal and should carry a disposition code indicating a podium finish, yet the archival entry for the 1956 Winter Games lists her disposition code as unresolved"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "competitor_event",
+            "row": 3,
+            "column": "medal_name",
+            "read_mutated": "Silver",
+            "read_original": "NA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Games 31 (1952, Oslo): season Winter -> Summer",
+      "cells": [
+        {
+          "table": "games",
+          "row": 0,
+          "primary_key": {
+            "id": 31
+          },
+          "column": "season",
+          "old": "Winter",
+          "new": "Summer"
+        },
+        {
+          "table": "games",
+          "row": 0,
+          "primary_key": {
+            "id": 31
+          },
+          "column": "games_name",
+          "old": "1952 Winter",
+          "new": "1952 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "Notably, the VI Winter Olympics were hosted in Oslo, Norway,",
+          "replace": "Notably, the Summer Games of the XV Olympiad were hosted in Oslo, Norway,"
+        },
+        {
+          "file": "games.md",
+          "find": "Following the Oslo edition, the seventh edition of the Winter Games",
+          "replace": "Following the Oslo edition, the next edition of the Winter Games"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1952 Games featured sports contested on snow and ice, underscoring the parallel maturation of the Winter edition as a distinct institutional undertaking with its own operational requirements and stakeholder expectations; the Oslo edition of that year demonstrated that cold-weather disciplines could attract global audiences comparable to those of the Summer programme",
+          "replace": "The 1952 Games featured athletics, swimming, and gymnastics, underscoring the continued maturation of the Summer edition as a distinct institutional undertaking with its own operational requirements and stakeholder expectations; the Oslo edition of that year demonstrated that a mid-sized Nordic host could attract global audiences comparable to those of far larger Summer host cities"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The winter sporting event of 1952 is officially known as the VI Winter Olympics. The winter sporting event of 1952 is officially known as the VI Winter Olympics. The host city for the VI Winter Olympics was Oslo. The host city for the VI Winter Olympics was Oslo. Oslo's hosting of the Winter Games",
+          "replace": "The summer sporting event of 1952 is officially known as the Games of the XV Olympiad. The summer sporting event of 1952 is officially known as the Games of the XV Olympiad. The host city for the Games of the XV Olympiad was Oslo. The host city for the Games of the XV Olympiad was Oslo. Oslo's hosting of the Summer Games"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Edit 2 removes the separate fact that the subsequent Winter Games were the seventh edition."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Edit 2 removes the separate fact that the subsequent Winter Games were the seventh edition."
+        }
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Games 5 (Calgary Winter): year 1988 -> 1976",
+      "cells": [
+        {
+          "table": "games",
+          "row": 2,
+          "primary_key": {
+            "id": 5
+          },
+          "column": "games_year",
+          "old": 1988,
+          "new": 1976
+        },
+        {
+          "table": "games",
+          "row": 2,
+          "primary_key": {
+            "id": 5
+          },
+          "column": "games_name",
+          "old": "1988 Winter",
+          "new": "1976 Winter"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "the period surrounding the games took place in the year 1988 in both Calgary and Seoul, which represented the final Cold War-era cycle",
+          "replace": "the period surrounding the games that took place in the year 1976 in Calgary and in the year 1988 in Seoul, the latter representing the final Cold War-era cycle"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1988 games are officially categorized based on the sporting events they include. The sporting events for this occasion were those contested on either snow or ice. The Calgary edition of 1988",
+          "replace": "The 1976 games are officially categorized based on the sporting events they include. The sporting events for this occasion were those contested on either snow or ice. The Calgary edition of 1976"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The 1988 Winter games were held in the city of Calgary. The 1988 Winter games were held in the city of Calgary.",
+          "replace": "The 1976 Winter games were held in the city of Calgary. The 1976 Winter games were held in the city of Calgary."
+        },
+        {
+          "file": "games_city.md",
+          "find": "sport-funding programmes initiated in the late 1970s",
+          "replace": "sport-funding programmes initiated in the late 1960s"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Alan Edwards is listed as a participant in the 1988 Winter games;",
+          "replace": "Alan Edwards is listed as a participant in the 1976 Winter games;"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Also changes the start of federal sport-funding programmes from the late 1970s to the late 1960s, a separate fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Also changes the start of federal sport-funding programmes from the late 1970s to the late 1960s, a separate fact."
+        }
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Games 46 (St. Moritz Winter): year 1928 -> 1936",
+      "cells": [
+        {
+          "table": "games",
+          "row": 14,
+          "primary_key": {
+            "id": 46
+          },
+          "column": "games_year",
+          "old": 1928,
+          "new": 1936
+        },
+        {
+          "table": "games",
+          "row": 14,
+          "primary_key": {
+            "id": 46
+          },
+          "column": "games_name",
+          "old": "1928 Winter",
+          "new": "1936 Winter"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "in the year MCMXXVIII in St. Moritz",
+          "replace": "in the year MCMXXXVI in St. Moritz"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1928 Winter Games were held in the year 1928,",
+          "replace": "The 1936 Winter Games were held in the year 1936,"
+        },
+        {
+          "file": "games.md",
+          "find": "As the preceding analysis of the 1928 Olympic Games demonstrated, the 1928 Games included sports such as figure skating",
+          "replace": "As the preceding analysis of the 1936 Olympic Games demonstrated, the 1936 Games included sports such as figure skating"
+        },
+        {
+          "file": "games.md",
+          "find": "the Berlin Summer programme and the Garmisch-Partenkirchen Winter programme held earlier",
+          "replace": "the Berlin Summer programme and the St. Moritz Winter programme held earlier"
+        },
+        {
+          "file": "games_city.md",
+          "find": "A different Winter Games, the second edition, took place in St. Moritz.",
+          "replace": "A different Winter Games, the edition held in the same year as the Berlin Summer Games, took place in St. Moritz."
+        },
+        {
+          "file": "games_city.md",
+          "find": "the opening ceremony for the 1928 Winter games was held in Sankt",
+          "replace": "the opening ceremony for the 1936 Winter games was held in Sankt"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The opening ceremony for the 1928 Winter games was held in Sankt",
+          "replace": "The opening ceremony for the 1936 Winter games was held in Sankt"
+        },
+        {
+          "file": "games_city.md",
+          "find": "and additionally, the closing ceremony for the 1928 Winter games took place in Sankt Moritz, additionally, the closing ceremony for the 1928 Winter games took place in Sankt Moritz, thereby",
+          "replace": "and additionally, the closing ceremony for the 1936 Winter games took place in Sankt Moritz, additionally, the closing ceremony for the 1936 Winter games took place in Sankt Moritz, thereby"
+        },
+        {
+          "file": "games_city.md",
+          "find": "meteorological data from the 1920s",
+          "replace": "meteorological data from the 1930s"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "George Colin Ratsey participated in the 1928 Winter games.",
+          "replace": "George Colin Ratsey participated in the 1936 Winter games."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "The proximity of these two athletes' participation within the same calendar year, albeit across Summer and Winter editions,",
+          "replace": "The eight-year separation between these two athletes' participation, across Summer and Winter editions,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Also replaces Garmisch-Partenkirchen as the 1936 Winter host and changes the decade of meteorological evidence from the 1920s to the 1930s."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Also replaces Garmisch-Partenkirchen as the 1936 Winter host and changes the decade of meteorological evidence from the 1920s to the 1930s."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Games 34 (Rome Summer): year 1960 -> 1956, name 1960 Summer -> 1956 Summer",
+      "cells": [
+        {
+          "table": "games",
+          "row": 25,
+          "primary_key": {
+            "id": 34
+          },
+          "column": "games_name",
+          "old": "1960 Summer",
+          "new": "1956 Summer"
+        },
+        {
+          "table": "games",
+          "row": 25,
+          "primary_key": {
+            "id": 34
+          },
+          "column": "games_year",
+          "old": 1960,
+          "new": 1956
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The games took place in the year 1960, when the ",
+          "replace": "The games took place in the year 1956, when the "
+        },
+        {
+          "file": "games.md",
+          "find": " edition and the Squaw Valley Winter edition again shared",
+          "replace": " edition and the Cortina d'Ampezzo Winter edition again shared"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1960 Olympic Games were a Summer event.",
+          "replace": "The 1956 Olympic Games were a Summer event."
+        },
+        {
+          "file": "games.md",
+          "find": "The 1960 edition in particular",
+          "replace": "The 1956 edition in particular"
+        },
+        {
+          "file": "games.md",
+          "find": "Initial proposals for the 1956 event considered",
+          "replace": "Initial proposals for the 1956 Cortina event considered"
+        },
+        {
+          "file": "games_city.md",
+          "find": "selected to host the 1960 Summer Olympics. The nation of Italy was selected to host the 1960 Summer Olympics.",
+          "replace": "selected to host the 1956 Summer Olympics. The nation of Italy was selected to host the 1956 Summer Olympics."
+        },
+        {
+          "file": "games_city.md",
+          "find": "during the 1958–1960 preparatory phase",
+          "replace": "during the 1954–1956 preparatory phase"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "was a participant in the 1960 Summer games,",
+          "replace": "was a participant in the 1956 Summer games,"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "maintained the 1960 biographical manifests",
+          "replace": "maintained the 1956 biographical manifests"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Condition 3: Also changes the municipal transit coordination period from 1958–1960 to 1954–1956, beyond the Games year and name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Condition 3: Also changes the municipal transit coordination period from 1958–1960 to 1954–1956, beyond the Games year and name."
+        }
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t023"
+      ],
+      "summary": "NOC AUS: region Australia -> Australasia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 30,
+          "primary_key": {
+            "id": 13
+          },
+          "column": "region_name",
+          "old": "Australia",
+          "new": "Australasia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "with the IOC code AUS is from the country of Australia.",
+          "replace": "with the IOC code AUS is from the region of Australasia."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Conditions 2 and 4: person_region.md still identifies AUS as the Australian national team's country's committee; noc_region.md also retains 'Australian delegation'. These support Australia, conflicting with Australasia."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Conditions 2 and 4: person_region.md still identifies AUS as the Australian national team's country's committee; noc_region.md also retains 'Australian delegation'. These support Australia, conflicting with Australasia."
+        }
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Person 129441 name Anja Weier -> Anja Holtkamp",
+      "cells": [
+        {
+          "table": "person",
+          "row": 50,
+          "primary_key": {
+            "id": 129441
+          },
+          "column": "full_name",
+          "old": "Anja Weier",
+          "new": "Anja Holtkamp"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Anja Weier was",
+          "replace": "Anja Holtkamp was"
+        },
+        {
+          "file": "person.md",
+          "find": "Anja Weier,",
+          "replace": "Anja Holtkamp,"
+        },
+        {
+          "file": "person.md",
+          "find": "Anja Weier is",
+          "replace": "Anja Holtkamp is"
+        },
+        {
+          "file": "person.md",
+          "find": "Anja Weier's",
+          "replace": "Anja Holtkamp's"
+        },
+        {
+          "file": "person.md",
+          "find": "kilograms. Weier's",
+          "replace": "kilograms. Holtkamp's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "named Anja Weier. The",
+          "replace": "named Anja Holtkamp. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "named Anja Weier. To",
+          "replace": "named Anja Holtkamp. To"
+        },
+        {
+          "file": "person_region.md",
+          "find": "confusion, internal documents specified that the team member in question was Anja Weier, the biathlete, not the similarly named track and field athlete. To",
+          "replace": "confusion, internal documents specified that the team member in question was Anja Holtkamp, the biathlete, not the similarly named track and field athlete. To"
+        },
+        {
+          "file": "person_region.md",
+          "find": "confusion, internal documents specified that the team member in question was Anja Weier, the biathlete, not the similarly named track and field athlete. This",
+          "replace": "confusion, internal documents specified that the team member in question was Anja Holtkamp, the biathlete, not the similarly named track and field athlete. This"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the biathlete Anja Weier. The official",
+          "replace": "the biathlete Anja Holtkamp. The official"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the biathlete Anja Weier. The winter",
+          "replace": "the biathlete Anja Holtkamp. The winter"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edits 6–7 change both individuals named Anja Weier to Anja Holtkamp (docs/person_region.md:13), thereby also renaming the separate track-and-field athlete."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edits 6–7 change both individuals named Anja Weier to Anja Holtkamp (docs/person_region.md:13), thereby also renaming the separate track-and-field athlete."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t007",
+      "reason": "year anchored relative to Grenoble ('four years prior'), to the co-occurring Tokyo Summer edition, and every free pre-1994 leap year either collides with other targets or is tied to other editions (Squaw Valley 1960, Garmisch 1936, Lake Placid 1932); too entangled"
+    },
+    {
+      "target": "t008",
+      "reason": "Sarajevo 1984 is fixed by the leap-year rule plus 'one of the final synchronized editions', the Los Angeles co-year and 'first Winter Games in a socialist state'; no free leap year fits without rewriting shared rules"
+    },
+    {
+      "target": "t009",
+      "reason": "Munich 1972 year drives Tediashvili's age from his 1948 birth year, Montreal's 'four years prior' derivation, the quadrennial-cycle statement and the co-year Sapporo edition; entangled with other records"
+    },
+    {
+      "target": "t010",
+      "reason": "games_name derives from year+season; the 1900 year is fixed by the Exposition Universelle rule and the century/leap-year riddle, and a Winter season contradicts the inaugural-Winter-Games-1924 and leap-year rules"
+    },
+    {
+      "target": "t011",
+      "reason": "2000 games include Bondarenko's gymnastics events (summer sports by the documents' season-classification rule); a Winter season would contradict linked competitor_event records"
+    },
+    {
+      "target": "t012",
+      "reason": "games_name needs a year or season change: season would duplicate games 43 '1924 Winter', and the year is fixed by the post-WWI 'next installment after a full four-year cycle' derivation and the concurrent Chamonix 1924 statement"
+    },
+    {
+      "target": "t013",
+      "reason": "changing season to Winter would make games_name '1924 Winter', identical to games 43"
+    },
+    {
+      "target": "t015",
+      "reason": "Grenoble 1968 year drives Hjermstad's 'four-year age increment' between 1968 and 1972 entries and Innsbruck's 'four years prior' derivation; entangled with other records"
+    },
+    {
+      "target": "t016",
+      "reason": "changing season to Summer would make games_name '1972 Summer', identical to games 28"
+    },
+    {
+      "target": "t031",
+      "reason": "the gender is implied by the given name and multiple pronouns/occupation; a flip would be implausible for the record"
+    },
+    {
+      "target": "t032",
+      "reason": "the ground-truth value is a CSV-quoting artifact ('\"Terry\"\" Evans\"'); the documents never state it in that form"
+    },
+    {
+      "target": "t038",
+      "reason": "the given name Laura and 'female triathlete' imply the gender; a flip would be implausible for the record"
+    },
+    {
+      "target": "t024",
+      "reason": "region is also implied by 'Bulgarian delegation'/'Bulgarian Olympic Committee' statements for the linked athlete and the BUL abbreviation note; no clean replacement"
+    },
+    {
+      "target": "t027",
+      "reason": "the documents never state 'Russia' for RUS directly (only 'Russian Federation' via person_region), so there is no clean statement to rewrite"
+    },
+    {
+      "target": "t046",
+      "reason": "sport names are tied by the prefix-classification rule to every event name of the sport (other records) and are defined by world knowledge of the events"
+    },
+    {
+      "target": "t047",
+      "reason": "sport name tied by the prefix rule to three Cross Country Skiing event names (other records)"
+    },
+    {
+      "target": "t048",
+      "reason": "sport name tied by the prefix rule to two Cycling event names (other records)"
+    },
+    {
+      "target": "t049",
+      "reason": "sport name tied by the prefix rule to the 'Football Men's Football' event name (another record)"
+    }
+  ]
+}

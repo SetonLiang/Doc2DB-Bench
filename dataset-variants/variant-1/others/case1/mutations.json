@@ -1,0 +1,1378 @@
+{
+  "case": "others/case1",
+  "variant": "variant-1",
+  "source": "dataset/others/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 51,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Location 218 (Brasschaat): State Flanders -> Wallonia",
+      "cells": [
+        {
+          "table": "location",
+          "row": 8,
+          "primary_key": {
+            "LocationID": 218
+          },
+          "column": "State",
+          "old": "Flanders",
+          "new": "Wallonia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "A municipality located within the state of Flanders is called Brasschaat",
+          "replace": "A municipality located within the state of Wallonia is called Brasschaat"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "location",
+            "row": 8,
+            "column": "State",
+            "read_mutated": "Wallonia",
+            "read_original": "Flanders",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Location 5945 (Macedonia): State Ohio -> Michigan, StateCode US-OH -> US-MI",
+      "cells": [
+        {
+          "table": "location",
+          "row": 11,
+          "primary_key": {
+            "LocationID": 5945
+          },
+          "column": "State",
+          "old": "Ohio",
+          "new": "Michigan"
+        },
+        {
+          "table": "location",
+          "row": 11,
+          "primary_key": {
+            "LocationID": 5945
+          },
+          "column": "StateCode",
+          "old": "US-OH",
+          "new": "US-MI"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "- **Ohio**: The ISO 3166-2 code assigned to the state of Ohio is US-OH.",
+          "replace": "- **Michigan**: The ISO 3166-2 code assigned to the state of Michigan is US-MI."
+        },
+        {
+          "file": "location.md",
+          "find": "Some records incorrectly list the Ohio city's name as Twinsburg",
+          "replace": "Some records incorrectly list the Michigan city's name as Twinsburg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "location",
+            "row": 11,
+            "column": "State",
+            "read_mutated": "Michigan",
+            "read_original": "Ohio",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "location",
+            "row": 11,
+            "column": "StateCode",
+            "read_mutated": "US-MI",
+            "read_original": "US-OH",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Location 78 (Brisbane): StateCode AU-04 -> AU-07",
+      "cells": [
+        {
+          "table": "location",
+          "row": 15,
+          "primary_key": {
+            "LocationID": 78
+          },
+          "column": "StateCode",
+          "old": "AU-04",
+          "new": "AU-07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "Queensland is enumerated with the numeric value 4 under the national coding standard.",
+          "replace": "Queensland is enumerated with the numeric value 7 under the national coding standard."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "location",
+            "row": 15,
+            "column": "StateCode",
+            "read_mutated": "AU-07",
+            "read_original": "AU-04",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Location 3895: City Fort Mill -> Rock Hill",
+      "cells": [
+        {
+          "table": "location",
+          "row": 36,
+          "primary_key": {
+            "LocationID": 3895
+          },
+          "column": "City",
+          "old": "Fort Mill",
+          "new": "Rock Hill"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "One of the cities located within South Carolina is Fort Mill.",
+          "replace": "One of the cities located within South Carolina is Rock Hill."
+        },
+        {
+          "file": "location.md",
+          "find": "<strong>South Carolina city:</strong> Fort Mill",
+          "replace": "<strong>South Carolina city:</strong> Rock Hill"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "location",
+            "row": 36,
+            "column": "City",
+            "read_mutated": "Rock Hill",
+            "read_original": "Fort Mill",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t017"
+      ],
+      "summary": "User tw-3426108803: Gender Male -> Female",
+      "cells": [
+        {
+          "table": "user",
+          "row": 1,
+          "primary_key": {
+            "UserID": "tw-3426108803"
+          },
+          "column": "Gender",
+          "old": "Male",
+          "new": "Female"
+        }
+      ],
+      "edits": [
+        {
+          "file": "user.md",
+          "find": "listed the individual as a man. The user identifies as male.",
+          "replace": "listed the individual as a woman. The user identifies as female."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "user",
+            "row": 1,
+            "column": "Gender",
+            "read_mutated": "Female",
+            "read_original": "Male",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t018"
+      ],
+      "summary": "User tw-82221860: Gender Unknown -> Female",
+      "cells": [
+        {
+          "table": "user",
+          "row": 31,
+          "primary_key": {
+            "UserID": "tw-82221860"
+          },
+          "column": "Gender",
+          "old": "Unknown",
+          "new": "Female"
+        }
+      ],
+      "edits": [
+        {
+          "file": "user.md",
+          "find": "- Unspecified (ID tw-82221860): The gender of user tw-82221860 was not specified in their profile. Another instance of a blank field, consistent with the broader pattern of passive non-disclosure.",
+          "replace": "- Female (ID tw-82221860): The gender of user tw-82221860 was specified as female in their profile. A rare completed field, standing apart from the broader pattern of passive non-disclosure."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "user",
+            "row": 31,
+            "column": "Gender",
+            "read_mutated": "Female",
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t019"
+      ],
+      "summary": "User tw-929084149: Gender Unknown -> Male",
+      "cells": [
+        {
+          "table": "user",
+          "row": 35,
+          "primary_key": {
+            "UserID": "tw-929084149"
+          },
+          "column": "Gender",
+          "old": "Unknown",
+          "new": "Male"
+        }
+      ],
+      "edits": [
+        {
+          "file": "user.md",
+          "find": "- Unknown (ID tw-929084149): For user account tw-929084149, the value recorded in the gender data field is 'Unknown'.",
+          "replace": "- Male (ID tw-929084149): For user account tw-929084149, the value recorded in the gender data field is 'Male'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "user",
+            "row": 35,
+            "column": "Gender",
+            "read_mutated": "Male",
+            "read_original": "Unknown",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t020"
+      ],
+      "summary": "User tw-17136186: Gender Male -> Female",
+      "cells": [
+        {
+          "table": "user",
+          "row": 48,
+          "primary_key": {
+            "UserID": "tw-17136186"
+          },
+          "column": "Gender",
+          "old": "Male",
+          "new": "Female"
+        }
+      ],
+      "edits": [
+        {
+          "file": "user.md",
+          "find": "The profile for user tw-17136186 lists the gender as male. ",
+          "replace": ""
+        },
+        {
+          "file": "user.md",
+          "find": "- Confirmed Female (explicit entry): The user with the ID tw-124825123 identifies as female.",
+          "replace": "- Confirmed Female (explicit entry): The user with the ID tw-124825123 identifies as female. The profile for user tw-17136186 lists the gender as female."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "user",
+            "row": 48,
+            "column": "Gender",
+            "read_mutated": "Female",
+            "read_original": "Male",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Tweet by tw-402078824 (row 1): Day 17 -> 10 (still a Thursday)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 1,
+          "primary_key": {
+            "TweetID": "tw-710556372174241792"
+          },
+          "column": "Day",
+          "old": 17,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "The tweet's timestamp was recorded two full weeks and three days after the start of the month.",
+          "replace": "The tweet's timestamp was recorded one full week and three days after the start of the month."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 1,
+            "column": "Day",
+            "read_mutated": 10,
+            "read_original": 17,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Tweet by tw-710335949276880897 (row 2): RetweetCount 23 -> 29 (15 baseline + 14 organic)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 2,
+          "primary_key": {
+            "TweetID": "tw-710349237813383168"
+          },
+          "column": "RetweetCount",
+          "old": 23,
+          "new": 29
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "- An additional 8 organic retweets were observed for this user's content on top of the baseline.",
+          "replace": "- An additional 14 organic retweets were observed for this user's content on top of the baseline."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 2,
+            "column": "RetweetCount",
+            "read_mutated": 29,
+            "read_original": 23,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Tweet by tw-14171126 (row 3): Lang en -> de",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 3,
+          "primary_key": {
+            "TweetID": "tw-699276886246084608"
+          },
+          "column": "Lang",
+          "old": "en",
+          "new": "de"
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "The language for this entire dataset was confirmed to be English (en).",
+          "replace": "The language for this entire dataset was confirmed to be German (de)."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 3,
+            "column": "Lang",
+            "read_mutated": "de",
+            "read_original": "en",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Tweet by tw-2342179920 (row 4): Day 14 -> 7 (still a Monday)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 4,
+          "primary_key": {
+            "TweetID": "tw-709433822266441728"
+          },
+          "column": "Day",
+          "old": 14,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "This initiative wrapped up on the final day of a two-week period that commenced on the 1st of the month.",
+          "replace": "This initiative wrapped up on the final day of a one-week period that commenced on the 1st of the month."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 4,
+            "column": "Day",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Tweet by tw-2339595667 (row 6): Day 26 -> 12 (still a Saturday)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 6,
+          "primary_key": {
+            "TweetID": "tw-713812173722624000"
+          },
+          "column": "Day",
+          "old": 26,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "A social media monitoring event that took place on the 26th of the month",
+          "replace": "A social media monitoring event that took place on the 12th of the month"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 6,
+            "column": "Day",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Tweet by tw-14442748 (row 8): Sentiment 0.0 -> 2.0",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 8,
+          "primary_key": {
+            "TweetID": "tw-685645966133821441"
+          },
+          "column": "Sentiment",
+          "old": 0.0,
+          "new": 2.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "The sentiment of this specific tweet was evaluated with a score of 0.0. A sentiment score of 0.0 indicates that the tweet's tone is neutral. Similarly, a comprehensive analysis",
+          "replace": "The sentiment of this specific tweet was evaluated with a score of 2.0. A sentiment score of 2.0 indicates that the tweet's tone is positive. By contrast, a comprehensive analysis"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 8,
+            "column": "Sentiment",
+            "read_mutated": 2.0,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Tweet by tw-14442748 (row 8): Weekday Friday -> Thursday (code 4)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 8,
+          "primary_key": {
+            "TweetID": "tw-685645966133821441"
+          },
+          "column": "Weekday",
+          "old": "Friday",
+          "new": "Thursday"
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "with Friday being represented by the code '5'. and confirms that The post's weekday code was recorded as '5'.",
+          "replace": "with Thursday being represented by the code '4'. and confirms that The post's weekday code was recorded as '4'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 8,
+            "column": "Weekday",
+            "read_mutated": "Thursday",
+            "read_original": "Friday",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Tweet by tw-2669051731 (row 10): Hour 14 -> 10",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 10,
+          "primary_key": {
+            "TweetID": "tw-694267488398352385"
+          },
+          "column": "Hour",
+          "old": 14,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "geographically fixed account with a post recorded at hour 14",
+          "replace": "geographically fixed account with a post recorded at hour 10"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 10,
+            "column": "Hour",
+            "read_mutated": 10,
+            "read_original": 14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Tweet by tw-4345002742 (row 11): IsReshare TRUE -> FALSE (post carries the original-composition tag)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 11,
+          "primary_key": {
+            "TweetID": "tw-697120287696011264"
+          },
+          "column": "IsReshare",
+          "old": "TRUE",
+          "new": "FALSE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "An audit of the influencer account group confirmed that no posts, including those from tw-4345002742, currently carry this tag.",
+          "replace": "An audit of the influencer account group confirmed that the post from tw-4345002742 is the only one that currently carries this tag."
+        },
+        {
+          "file": "twitter.md",
+          "find": "- **tw-4345002742**: no current original-composition tag recorded",
+          "replace": "- **tw-4345002742**: original-composition tag recorded"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 11,
+            "column": "IsReshare",
+            "read_mutated": "FALSE",
+            "read_original": "TRUE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Tweet by tw-2609421487 (row 12): Hour 18 -> 20",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 12,
+          "primary_key": {
+            "TweetID": "tw-687442142038327296"
+          },
+          "column": "Hour",
+          "old": 18,
+          "new": 20
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "with their tweet being sent at hour 18.",
+          "replace": "with their tweet being sent at hour 20."
+        },
+        {
+          "file": "twitter.md",
+          "find": "posted at hour 18 under the peak evening-slot directive",
+          "replace": "posted at hour 20 under the peak evening-slot directive"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 12,
+            "column": "Hour",
+            "read_mutated": 20,
+            "read_original": 18,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Tweet by tw-2940988993 (row 13): Hour 4 -> 3 (three hours before the 6 AM deadline)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 13,
+          "primary_key": {
+            "TweetID": "tw-694479224791433217"
+          },
+          "column": "Hour",
+          "old": 4,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "The dispatch was logged two hours prior to the daily deadline.",
+          "replace": "The dispatch was logged three hours prior to the daily deadline."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 13,
+            "column": "Hour",
+            "read_mutated": 3,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Tweet by tw-18425003 (row 20): Klout 44 -> 53",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 20,
+          "primary_key": {
+            "TweetID": "tw-691141562940678144"
+          },
+          "column": "Klout",
+          "old": 44,
+          "new": 53
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "their Klout score was updated to 44.",
+          "replace": "their Klout score was updated to 53."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 20,
+            "column": "Klout",
+            "read_mutated": 53,
+            "read_original": 44,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Tweet by tw-2211429601 (row 21): RetweetCount 0 -> 6",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 21,
+          "primary_key": {
+            "TweetID": "tw-699612376111271936"
+          },
+          "column": "RetweetCount",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "The retweet count for that specific post was 0.",
+          "replace": "The retweet count for that specific post was 6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 21,
+            "column": "RetweetCount",
+            "read_mutated": 6,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Tweet by tw-124825123 (row 24): Hour 15 -> 17",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 24,
+          "primary_key": {
+            "TweetID": "tw-712388588135014400"
+          },
+          "column": "Hour",
+          "old": 15,
+          "new": 17
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "last triggered log entry was recorded two hours after 1 PM.",
+          "replace": "last triggered log entry was recorded four hours after 1 PM."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 24,
+            "column": "Hour",
+            "read_mutated": 17,
+            "read_original": 15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Tweet by tw-1726063478 (row 27): Reach 106 -> 241",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 27,
+          "primary_key": {
+            "TweetID": "tw-712788035532763136"
+          },
+          "column": "Reach",
+          "old": 106,
+          "new": 241
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "A recent tweet published by this team was seen by 106 unique users.",
+          "replace": "A recent tweet published by this team was seen by 241 unique users."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "twitter",
+            "row": 27,
+            "column": "Reach",
+            "read_mutated": 241,
+            "read_original": 106,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Location 713 (Billund): Country Denmark -> Norway, StateCode DK -> NO",
+      "cells": [
+        {
+          "table": "location",
+          "row": 2,
+          "primary_key": {
+            "LocationID": 713
+          },
+          "column": "Country",
+          "old": "Denmark",
+          "new": "Norway"
+        },
+        {
+          "table": "location",
+          "row": 2,
+          "primary_key": {
+            "LocationID": 713
+          },
+          "column": "StateCode",
+          "old": "DK",
+          "new": "NO"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "- **Denmark**: The country's official two-letter designation is based on international coding standards. This standard maps the country of Denmark to the code DK.",
+          "replace": "- **Norway**: The country's official two-letter designation is based on international coding standards. This standard maps the country of Norway to the code NO."
+        },
+        {
+          "file": "location.md",
+          "find": "the city of Billund is located within the Region of Southern Denmark.",
+          "replace": "the city of Billund is located within the Agder region of southern Norway."
+        },
+        {
+          "file": "location.md",
+          "find": "its airport also functions as Denmark's second-busiest cargo terminal",
+          "replace": "its airport also functions as Norway's second-busiest cargo terminal"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also changes Billund’s region from Southern Denmark to Agder, beyond the listed Country and StateCode cells."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also changes Billund’s region from Southern Denmark to Agder, beyond the listed Country and StateCode cells."
+        }
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Location 4544 (Fayetteville): StateCode US-NC -> US-AR, State North Carolina -> Arkansas",
+      "cells": [
+        {
+          "table": "location",
+          "row": 14,
+          "primary_key": {
+            "LocationID": 4544
+          },
+          "column": "StateCode",
+          "old": "US-NC",
+          "new": "US-AR"
+        },
+        {
+          "table": "location",
+          "row": 14,
+          "primary_key": {
+            "LocationID": 4544
+          },
+          "column": "State",
+          "old": "North Carolina",
+          "new": "Arkansas"
+        }
+      ],
+      "edits": [
+        {
+          "file": "location.md",
+          "find": "- **North Carolina**: The standard code assigned to North Carolina is US-NC.",
+          "replace": "- **Arkansas**: The standard code assigned to Arkansas is US-AR."
+        },
+        {
+          "file": "location.md",
+          "find": "The city of Fayetteville is located in North Carolina. Fayetteville is notably the home of Fort Liberty, a major U.S. Army installation. The defense-adjacent cybersecurity cluster around Fort Liberty generated",
+          "replace": "The city of Fayetteville is located in Arkansas. Fayetteville is notably the home of Fort Ozark, a major U.S. Army installation. The defense-adjacent cybersecurity cluster around Fort Ozark generated"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also renames Fort Liberty to Fort Ozark, changing the military installation and associated placement attribution."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also renames Fort Liberty to Fort Ozark, changing the military installation and associated placement attribution."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Tweet by tw-710335949276880897 (row 2): Hour 0 -> 5",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 2,
+          "primary_key": {
+            "TweetID": "tw-710349237813383168"
+          },
+          "column": "Hour",
+          "old": 0,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "All transmissions from the 'Daybreak' group are timestamped precisely at midnight, marking the start of a new calendar day.",
+          "replace": "All transmissions from the 'Daybreak' group are timestamped precisely at 5 AM, marking the break of a new day."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails conditions 3 and 4: changes the timestamp rule for every tw- account, affecting other records and conflicting with their stated posting hours."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails conditions 3 and 4: changes the timestamp rule for every tw- account, affecting other records and conflicting with their stated posting hours."
+        }
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Tweet by tw-4339900392 (row 5): Klout 57 -> 61 (50 + 11)",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 5,
+          "primary_key": {
+            "TweetID": "tw-692517327045312512"
+          },
+          "column": "Klout",
+          "old": 57,
+          "new": 61
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "An additional 7 points are added to the Klout score for any user who is part of a geographically-focused cohort.",
+          "replace": "An additional 11 points are added to the Klout score for any user who is part of a geographically-focused cohort."
+        },
+        {
+          "file": "twitter.md",
+          "find": "Baseline 50, plus 7-point geographic cohort increment",
+          "replace": "Baseline 50, plus 11-point geographic cohort increment"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: the 7→11 bonus changes scoring for every geographically focused cohort, including other documented groups, not just tw-4339900392."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: the 7→11 bonus changes scoring for every geographically focused cohort, including other documented groups, not just tw-4339900392."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Tweet by tw-17522346 (row 14): Sentiment 0.0 -> 1.0",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 14,
+          "primary_key": {
+            "TweetID": "tw-688155155594743812"
+          },
+          "column": "Sentiment",
+          "old": 0.0,
+          "new": 1.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "- **Sentiment of the Tweet**: 0.0",
+          "replace": "- **Sentiment of the Tweet**: 1.0"
+        },
+        {
+          "file": "twitter.md",
+          "find": "The high subjectivity paired with neutral sentiment is a pattern",
+          "replace": "The high subjectivity paired with positive sentiment is a pattern"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changing the accompanying sentence also changes the regional statistic—18% of Arizona posts now exhibit positive rather than neutral sentiment with high subjectivity."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changing the accompanying sentence also changes the regional statistic—18% of Arizona posts now exhibit positive rather than neutral sentiment with high subjectivity."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Tweet by tw-3328064230 (row 18): Hour 0 -> 6",
+      "cells": [
+        {
+          "table": "twitter",
+          "row": 18,
+          "primary_key": {
+            "TweetID": "tw-710714459413749760"
+          },
+          "column": "Hour",
+          "old": 0,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "twitter.md",
+          "find": "the system logs the first post detected precisely at midnight. That midnight rule creates",
+          "replace": "the system logs the first post detected precisely at 6 AM. That 6 AM rule creates"
+        },
+        {
+          "file": "twitter.md",
+          "find": "anchor Nairobi-area first-post checks at midnight",
+          "replace": "anchor Nairobi-area first-post checks at 6 AM"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: the edit changes the logging rule for all unverified Nairobi accounts from midnight to 6 AM, rather than limiting the change to the specified tweet."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: the edit changes the logging rule for all unverified Nairobi accounts from midnight to 6 AM, rather than limiting the change to the specified tweet."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "Ireland's StateCode IE is derived from a bilingual rule (English 'Ireland' + Irish 'Eire') and the record's province is Leinster; changing the country would require rewriting the code derivation and the State"
+    },
+    {
+      "target": "t007",
+      "reason": "Kenya/Nairobi Area is repeated ~20 times in twitter.md as the location of tweets; entangled with many tweet records"
+    },
+    {
+      "target": "t008",
+      "reason": "NL is the Netherlands' country-level code; any replacement two-letter code would be implausible and North Holland/Netherlands is referenced throughout twitter.md"
+    },
+    {
+      "target": "t009",
+      "reason": "South Africa/Gauteng is the location reference for several tweets throughout twitter.md; entangled"
+    },
+    {
+      "target": "t010",
+      "reason": "Hertfordshire is referenced ~17 times in twitter.md as the location of tweets; entangled"
+    },
+    {
+      "target": "t011",
+      "reason": "'New York City' is given only as 'NYC', and twitter.md links tweets to this location through NYC/New York cues (@NYCTechVoice, NY Metro); changing the city would break that linkage"
+    },
+    {
+      "target": "t012",
+      "reason": "Country of Indianapolis/Indiana is United States, tied to US-IN and to many 'Indiana, United States' mentions in twitter.md"
+    },
+    {
+      "target": "t013",
+      "reason": "US-IN follows the shared rule country prefix + postal abbreviation; changing it would require changing Indiana (referenced ~19 times in twitter.md) or the postal abbreviation itself"
+    },
+    {
+      "target": "t014",
+      "reason": "Country of Woodside, California is United States, tied to US-CA and the US-wide state code rule; not cleanly changeable"
+    },
+    {
+      "target": "t016",
+      "reason": "US-SC follows from the shared country+postal-abbreviation rule; changing it would require changing South Carolina, which twitter.md references ~19 times"
+    },
+    {
+      "target": "t021",
+      "reason": "English for this Illinois user follows from a United States-wide linguistic rule (Anglophone requirement / directive 4B) that also governs other US records"
+    },
+    {
+      "target": "t023",
+      "reason": "Likes 0 is also asserted by blanket 'tw-' prefix rules (all associations mandated 0 likes) that cover every record; a non-zero value would contradict them"
+    },
+    {
+      "target": "t025",
+      "reason": "Klout 0 follows from a US-wide archival policy (no Klout computed for US accounts -> 0) that is a general rule"
+    },
+    {
+      "target": "t031",
+      "reason": "The Pennsylvania post sits in a section whose framing and conclusion assert consistent original-content signals across U.S. states; flipping it would require rewriting shared commentary"
+    },
+    {
+      "target": "t035",
+      "reason": "The neutral classification is tied to a rule that geo-tags all impartial posts to the New York office, which is the location link for this tweet; changing sentiment would break that chain"
+    },
+    {
+      "target": "t037",
+      "reason": "English for this Georgia user is also implied by US-wide English default rules (directive 4B, US linguistic requirement)"
+    },
+    {
+      "target": "t039",
+      "reason": "The Queensland English requirement sits in a section whose framing asserts English-code normalization across markets; changing it would need rewriting shared commentary"
+    },
+    {
+      "target": "t040",
+      "reason": "Likes 0 is also asserted by blanket 'tw-' prefix rules (all associations mandated 0 likes) that cover every record"
+    },
+    {
+      "target": "t043",
+      "reason": "The entire section (text, bullets, '100% alignment' summary) is built around this Utah post being original; flipping it would need rewriting the section"
+    },
+    {
+      "target": "t045",
+      "reason": "Likes 0 is also asserted by blanket 'tw-' prefix rules (all associations mandated 0 likes) that cover every record"
+    },
+    {
+      "target": "t049",
+      "reason": "Likes 0 is also asserted by blanket 'tw-' prefix rules (all associations mandated 0 likes) that cover every record"
+    },
+    {
+      "target": "t050",
+      "reason": "This Indiana account is the lead example of a section titled 'Forwarding Concentration Persists'; flipping it would require rewriting the section framing"
+    }
+  ]
+}

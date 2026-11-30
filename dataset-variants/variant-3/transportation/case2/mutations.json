@@ -1,0 +1,1078 @@
+{
+  "case": "transportation/case2",
+  "variant": "variant-3",
+  "source": "dataset/transportation/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 15,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001",
+        "t002"
+      ],
+      "summary": "Flight 99 LA->Washington D.C.: departure 04/12/2005 09:30 -> 10:20 and arrival 04/12/2005 09:40 -> 15:35 (duration 10 min -> 5 h 15 min)",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 0,
+          "primary_key": {
+            "flno": 99
+          },
+          "column": "departure_date",
+          "old": "04/12/2005 09:30",
+          "new": "04/12/2005 10:20"
+        },
+        {
+          "table": "flight",
+          "row": 0,
+          "primary_key": {
+            "flno": 99
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 09:40",
+          "new": "04/12/2005 15:35"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "parture from the City of Angels at 04/12/2005 09:30. This same tracked",
+          "replace": "parture from the City of Angels at 04/12/2005 10:20. This same tracked"
+        },
+        {
+          "file": "flight.md",
+          "find": "its final destination of Washington D.C. at 04/12/2005 09:40. Ground handling crews at",
+          "replace": "its final destination of Washington D.C. at 04/12/2005 15:35. Ground handling crews at"
+        },
+        {
+          "file": "flight.md",
+          "find": "Flight 104 departed from Los Angeles at exactly 09:30 with pass",
+          "replace": "Flight 104 departed from Los Angeles at exactly 10:20 with pass"
+        },
+        {
+          "file": "flight.md",
+          "find": "from San Francisco. Touching down at 09:40 after covering a distance",
+          "replace": "from San Francisco. Touching down at 15:35 after covering a distance"
+        },
+        {
+          "file": "flight.md",
+          "find": "arriving in Washington D.C. departs at 04/12/2005 09:30, touches down at 04/12/2005 09:40, a",
+          "replace": "arriving in Washington D.C. departs at 04/12/2005 10:20, touches down at 04/12/2005 15:35, a"
+        },
+        {
+          "file": "flight.md",
+          "find": "400. To align with its scheduled arrival time of 04/12/2005 09:40, the Boeing 747-400's",
+          "replace": "400. To align with its scheduled arrival time of 04/12/2005 15:35, the Boeing 747-400's"
+        },
+        {
+          "file": "flight.md",
+          "find": "leaving the tarmac exactly 90 minutes after 08:00 on the date 04/12",
+          "replace": "leaving the tarmac exactly 140 minutes after 08:00 on the date 04/12"
+        },
+        {
+          "file": "flight.md",
+          "find": "country route indicates a scheduled departure of 04/12/2005 09:30. Assigned to execute this",
+          "replace": "country route indicates a scheduled departure of 04/12/2005 10:20. Assigned to execute this"
+        },
+        {
+          "file": "flight.md",
+          "find": "400 completes the transit by touching down precisely 10 minutes after its recorded departure time",
+          "replace": "400 completes the transit by touching down precisely 5 hours and 15 minutes after its recorded departure time"
+        },
+        {
+          "file": "flight.md",
+          "find": "for 04/12/2005, taking off at 09:30 and touching down at 09:40. Operations logs",
+          "replace": "for 04/12/2005, taking off at 10:20 and touching down at 15:35. Operations logs"
+        },
+        {
+          "file": "flight.md",
+          "find": "specific aircraft deployed for the 09:30 departure. To calculate the",
+          "replace": "specific aircraft deployed for the 10:20 departure. To calculate the"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 0,
+            "column": "departure_date",
+            "read_mutated": "04/12/2005 10:20",
+            "read_original": "04/12/2005 09:30",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "flight",
+            "row": 0,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 15:35",
+            "read_original": "04/12/2005 09:40",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Flight 99 LA->Washington D.C.: price 235.98 -> 268.47 ($200.00 base + $68.47 surcharge)",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 0,
+          "primary_key": {
+            "flno": 99
+          },
+          "column": "price",
+          "old": 235.98,
+          "new": 268.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "mile journey was priced at exactly 235.98 and initiated its de",
+          "replace": "mile journey was priced at exactly 268.47 and initiated its de"
+        },
+        {
+          "file": "flight.md",
+          "find": "enger tickets priced at 235.98, while Flight 209 launched",
+          "replace": "enger tickets priced at 268.47, while Flight 209 launched"
+        },
+        {
+          "file": "flight.md",
+          "find": "nd has a ticket price of 235.98. According to the engineering",
+          "replace": "nd has a ticket price of 268.47. According to the engineering"
+        },
+        {
+          "file": "flight.md",
+          "find": "for this capital-bound route paid $235.98. Operational registries",
+          "replace": "for this capital-bound route paid $268.47. Operational registries"
+        },
+        {
+          "file": "flight.md",
+          "find": "Washington D.C., locking in a ticket price of 235.98. The operational",
+          "replace": "Washington D.C., locking in a ticket price of 268.47. The operational"
+        },
+        {
+          "file": "flight.md",
+          "find": "on this Boeing 747-400, a $35.98 surcharge must be added to a $200.00 base fare",
+          "replace": "on this Boeing 747-400, a $68.47 surcharge must be added to a $200.00 base fare"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 0,
+            "column": "price",
+            "read_mutated": 268.47,
+            "read_original": 235.98,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Flight 13 LA->Chicago: arrival 04/12/2005 08:45 -> 04/12/2005 13:20",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 1,
+          "primary_key": {
+            "flno": 13
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 08:45",
+          "new": "04/12/2005 13:20"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "operate all 1749-mile flights arriving in Chicago on 04/12/2005 08:45. For these specific operations",
+          "replace": "operate all 1749-mile flights arriving in Chicago on 04/12/2005 13:20. For these specific operations"
+        },
+        {
+          "file": "flight.md",
+          "find": "concluded with a touchdown on the twelfth of April, 2005, at forty-five minutes past eight in the morning. The $220.98 fare",
+          "replace": "concluded with a touchdown on the twelfth of April, 2005, at twenty minutes past one in the afternoon. The $220.98 fare"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 1,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 13:20",
+            "read_original": "04/12/2005 08:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Flight 13 LA->Chicago: departure 04/12/2005 08:45 -> 04/12/2005 07:15",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 1,
+          "primary_key": {
+            "flno": 13
+          },
+          "column": "departure_date",
+          "old": "04/12/2005 08:45",
+          "new": "04/12/2005 07:15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "300 was exclusively commissioned to operate the 1749-mile scheduled service departing from Los Angeles on 04/12/2005 at 08:45. Initially, dispatch logs erroneously assigned Dallas and Miami as the final",
+          "replace": "300 was exclusively commissioned to operate the 1749-mile scheduled service departing from Los Angeles on 04/12/2005 at 07:15. Initially, dispatch logs erroneously assigned Dallas and Miami as the final"
+        },
+        {
+          "file": "flight.md",
+          "find": "to handle all scheduled journeys departing from Los Angeles to Chicago on 04/12/2005 at 08:45. Transiting this specific origin-to-destination",
+          "replace": "to handle all scheduled journeys departing from Los Angeles to Chicago on 04/12/2005 at 07:15. Transiting this specific origin-to-destination"
+        },
+        {
+          "file": "flight.md",
+          "find": "of April, 2005, at exactly forty-five minutes past eight in the morning. Internal fleet",
+          "replace": "of April, 2005, at exactly fifteen minutes past seven in the morning. Internal fleet"
+        },
+        {
+          "file": "flight.md",
+          "find": "1,749-mile journey departing Los Angeles for Chicago on 04/12/2005 at 08:45, the carrier standardized the",
+          "replace": "1,749-mile journey departing Los Angeles for Chicago on 04/12/2005 at 07:15, the carrier standardized the"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 1,
+            "column": "departure_date",
+            "read_mutated": "04/12/2005 07:15",
+            "read_original": "04/12/2005 08:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Flight 68 Chicago->New York: departure 04/12/2005 09:00 -> 04/12/2005 10:25",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 9,
+          "primary_key": {
+            "flno": 68
+          },
+          "column": "departure_date",
+          "old": "04/12/2005 09:00",
+          "new": "04/12/2005 10:25"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "on 04/12/2005 at 09:00. Ramp congestion",
+          "replace": "on 04/12/2005 at 10:25. Ramp congestion"
+        },
+        {
+          "file": "flight.md",
+          "find": "scheduled service departing on 04/12/2005 at 09:00 originates in Chicago.\n\nFurther analysis of",
+          "replace": "scheduled service departing on 04/12/2005 at 10:25 originates in Chicago.\n\nFurther analysis of"
+        },
+        {
+          "file": "flight.md",
+          "find": "departing on 04/12/2005 09:00. The flight departing on 04/12/2005 09:00 has its destination set",
+          "replace": "departing on 04/12/2005 10:25. The flight departing on 04/12/2005 10:25 has its destination set"
+        },
+        {
+          "file": "flight.md",
+          "find": "departure at 04/12/2005 09:00 is a ",
+          "replace": "departure at 04/12/2005 10:25 is a "
+        },
+        {
+          "file": "flight.md",
+          "find": "spring travel season. The scheduled departure at 04/12/2005 09:00 has a travel distance of 802. This shorter-haul assignment",
+          "replace": "spring travel season. The scheduled departure at 04/12/2005 10:25 has a travel distance of 802. This shorter-haul assignment"
+        },
+        {
+          "file": "flight.md",
+          "find": "departure_date of 04/12/2005 09:00. T",
+          "replace": "departure_date of 04/12/2005 10:25. T"
+        },
+        {
+          "file": "flight.md",
+          "find": "departure time.\n\nLess than thirty minutes after the Lockheed L1011 pushed back, the Chicago hub",
+          "replace": "departure time.\n\nLess than two hours after the Lockheed L1011 pushed back, the Chicago hub"
+        },
+        {
+          "file": "flight.md",
+          "find": "on 04/12/2005 at 09:00. The operations",
+          "replace": "on 04/12/2005 at 10:25. The operations"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 9,
+            "column": "departure_date",
+            "read_mutated": "04/12/2005 10:25",
+            "read_original": "04/12/2005 09:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Aircraft 8 Tupolev 154: distance 4103 -> 3862 (km)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 7,
+          "primary_key": {
+            "aid": 8
+          },
+          "column": "distance",
+          "old": 4103,
+          "new": 3862
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "officially measured at exactly 4,103 kilometers. Our network analytics",
+          "replace": "officially measured at exactly 3,862 kilometers. Our network analytics"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 7,
+            "column": "distance",
+            "read_mutated": 3862,
+            "read_original": 4103,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Aircraft 9 Lockheed L1011: distance 6900 -> 6350 (km)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 9,
+          "primary_key": {
+            "aid": 9
+          },
+          "column": "distance",
+          "old": 6900,
+          "new": 6350
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "maximum distance of the aircraft at 6.9 thousand kilometers. This corrected figure of 6,900 kilometers became the definitive reference",
+          "replace": "maximum distance of the aircraft at 6.35 thousand kilometers. This corrected figure of 6,350 kilometers became the definitive reference"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 9,
+            "column": "distance",
+            "read_mutated": 6350,
+            "read_original": 6900,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Aircraft 11 Boeing 777-300: distance 6441 -> 7215 (rejected 6.800k kept)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 11,
+          "primary_key": {
+            "aid": 11
+          },
+          "column": "distance",
+          "old": 6441,
+          "new": 7215
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "is confirmed to be exactly 6.441k. This recalibrated",
+          "replace": "is confirmed to be exactly 7.215k. This recalibrated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 11,
+            "column": "distance",
+            "read_mutated": 7215,
+            "read_original": 6441,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Aircraft 15: name Boeing 727 -> Yakovlev Yak-42 (trijet)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 15,
+          "primary_key": {
+            "aid": 15
+          },
+          "column": "name",
+          "old": "Boeing 727",
+          "new": "Yakovlev Yak-42"
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "\n\nFinally, the Boeing 727, a legacy type",
+          "replace": "\n\nFinally, the Yakovlev Yak-42, a legacy type"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "evaluating fleet evolution. The baseline flight distance of the Boeing 727 is rated at 1,800 miles under optimal conditions. This optimal",
+          "replace": "evaluating fleet evolution. The baseline flight distance of the Yakovlev Yak-42 is rated at 1,800 miles under optimal conditions. This optimal"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "our decision to limit 727 charter deployments to",
+          "replace": "our decision to limit Yak-42 charter deployments to"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "Captain Elaine Marchetti, who completed her final 727 revenue flight after thirty-one years of service, a",
+          "replace": "Captain Elaine Marchetti, who completed her final Yak-42 revenue flight after thirty-one years of service, a"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assignments for the Boeing 727 aircraft have been",
+          "replace": "assignments for the Yakovlev Yak-42 aircraft have been"
+        },
+        {
+          "file": "certificate.md",
+          "find": "to George Wright. The 727, currently stationed at the",
+          "replace": "to George Wright. The Yak-42, currently stationed at the"
+        },
+        {
+          "file": "certificate.md",
+          "find": "jet Endorsement is automatically rostered to the Boeing 727. Currently, Lisa Walker is the singular employee",
+          "replace": "jet Endorsement is automatically rostered to the Yakovlev Yak-42. Currently, Lisa Walker is the singular employee"
+        },
+        {
+          "file": "certificate.md",
+          "find": "for the aircraft. The dispatch office has flagged that the Boeing 727 is due for its annual avionics recalibration in the coming",
+          "replace": "for the aircraft. The dispatch office has flagged that the Yakovlev Yak-42 is due for its annual avionics recalibration in the coming"
+        },
+        {
+          "file": "certificate.md",
+          "find": " Airbus A319, and the Boeing 727. This breadth of type",
+          "replace": " Airbus A319, and the Yakovlev Yak-42. This breadth of type"
+        },
+        {
+          "file": "certificate.md",
+          "find": "eing 767-400ER, and Boeing 727. Ms. Walker's credentials",
+          "replace": "eing 767-400ER, and Yakovlev Yak-42. Ms. Walker's credentials"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 15,
+            "column": "name",
+            "read_mutated": "Yakovlev Yak-42",
+            "read_original": "Boeing 727",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Employee Lawrence Sperry: salary 212156 -> 238415",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 6,
+          "primary_key": {
+            "eid": 390487451
+          },
+          "column": "salary",
+          "old": 212156,
+          "new": 238415
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "cycle, Lawrence Sperry's salary is two hundred twelve thousand, one hundred fifty-six. Sperry, who has",
+          "replace": "cycle, Lawrence Sperry's salary is two hundred thirty-eight thousand, four hundred fifteen. Sperry, who has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 6,
+            "column": "salary",
+            "read_mutated": 238415,
+            "read_original": 212156,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Employee Joseph Thompson: salary 212156 -> 227308",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 11,
+          "primary_key": {
+            "eid": 310454876
+          },
+          "column": "salary",
+          "old": 212156,
+          "new": 227308
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "records Joseph Thompson's official earnings as two hundred twelve thousand, one hundred fifty-six dollars. This corrected figure has",
+          "replace": "records Joseph Thompson's official earnings as two hundred twenty-seven thousand, three hundred eight dollars. This corrected figure has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 11,
+            "column": "salary",
+            "read_mutated": 227308,
+            "read_original": 212156,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Aircraft 6: name SAAB 340 -> Dornier 328",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 5,
+          "primary_key": {
+            "aid": 6
+          },
+          "column": "name",
+          "old": "SAAB 340",
+          "new": "Dornier 328"
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "figures for the SAAB 340, they followed",
+          "replace": "figures for the Dornier 328, they followed"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "codeshare partner, who operates a complementary SAAB fleet in the Nordic region. The manufac",
+          "replace": "codeshare partner, who operates a complementary Dornier fleet in the Nordic region. The manufac"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "s legacy brochure claims the SAAB 340 distance limit is 1500. That",
+          "replace": "s legacy brochure claims the Dornier 328 distance limit is 1500. That"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "the preceding section regarding the SAAB 340, Boeing 747-400, British Aerospace",
+          "replace": "the preceding section regarding the Dornier 328, Boeing 747-400, British Aerospace"
+        },
+        {
+          "file": "certificate.md",
+          "find": "employee assigned to the SAAB 340 aircraft. Her assignment",
+          "replace": "employee assigned to the Dornier 328 aircraft. Her assignment"
+        },
+        {
+          "file": "certificate.md",
+          "find": "duties and technical oversight for the SAAB 340 are exclusively allocated to employee",
+          "replace": "duties and technical oversight for the Dornier 328 are exclusively allocated to employee"
+        },
+        {
+          "file": "certificate.md",
+          "find": "Brown is assigned to the SAAB 340 aircraft. Robert Brown,",
+          "replace": "Brown is assigned to the Dornier 328 aircraft. Robert Brown,"
+        },
+        {
+          "file": "certificate.md",
+          "find": "e regional simulation center in Tulsa, will serve alongside George Wright on SAAB 340 operations, though their respective duty rotations will not overlap per scheduling",
+          "replace": "e regional simulation center in Tulsa, will serve alongside George Wright on Dornier 328 operations, though their respective duty rotations will not overlap per scheduling"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to the SAAB 340 aircraft. This",
+          "replace": "assigned to the Dornier 328 aircraft. This"
+        },
+        {
+          "file": "certificate.md",
+          "find": "effective this fiscal year.\n\nFinally, regarding the SAAB 340 regional turboprop program, Elizabeth Taylor is an",
+          "replace": "effective this fiscal year.\n\nFinally, regarding the Dornier 328 regional turboprop program, Elizabeth Taylor is an"
+        },
+        {
+          "file": "certificate.md",
+          "find": "name of the aircraft assigned to Elizabeth Taylor is the SAAB 340. Elizabeth recently transferred from the cargo division",
+          "replace": "name of the aircraft assigned to Elizabeth Taylor is the Dornier 328. Elizabeth recently transferred from the cargo division"
+        },
+        {
+          "file": "certificate.md",
+          "find": " Embraer ERJ-145, SAAB 340, Piper Archer III",
+          "replace": " Embraer ERJ-145, Dornier 328, Piper Archer III"
+        },
+        {
+          "file": "certificate.md",
+          "find": "British Aerospace Jetstream 41 and the SAAB 340 further allow for flexible deployment",
+          "replace": "British Aerospace Jetstream 41 and the Dornier 328 further allow for flexible deployment"
+        },
+        {
+          "file": "certificate.md",
+          "find": "of the aircraft assigned to Robert Brown is the SAAB 340. Brown's familiarity with turboprop operations",
+          "replace": "of the aircraft assigned to Robert Brown is the Dornier 328. Brown's familiarity with turboprop operations"
+        },
+        {
+          "file": "certificate.md",
+          "find": "maintenance team has also flagged the SAAB 340 fleet for an avionics software update",
+          "replace": "maintenance team has also flagged the Dornier 328 fleet for an avionics software update"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to the SAAB 340 aircraft. Jones",
+          "replace": "assigned to the Dornier 328 aircraft. Jones"
+        },
+        {
+          "file": "certificate.md",
+          "find": "chief instructor's office. The SAAB 340 maintenance team reported that",
+          "replace": "chief instructor's office. The Dornier 328 maintenance team reported that"
+        },
+        {
+          "file": "flight.md",
+          "find": "was operated by a SAAB 340 aircraft. The origin point for this SAAB 340 flight was Los Angeles. The SAAB 340 was repositioned",
+          "replace": "was operated by a Dornier 328 aircraft. The origin point for this Dornier 328 flight was Los Angeles. The Dornier 328 was repositioned"
+        },
+        {
+          "file": "flight.md",
+          "find": "scheduled flight was operated using a SAAB 340 aircraft. The SAAB 340 platform had been undergoing a phased",
+          "replace": "scheduled flight was operated using a Dornier 328 aircraft. The Dornier 328 platform had been undergoing a phased"
+        },
+        {
+          "file": "flight.md",
+          "find": "for this specific SAAB 340 flight was Boston",
+          "replace": "for this specific Dornier 328 flight was Boston"
+        },
+        {
+          "file": "flight.md",
+          "find": "operated using a SAAB 340 aircraft. The SAAB 340 had undergone a",
+          "replace": "operated using a Dornier 328 aircraft. The Dornier 328 had undergone a"
+        },
+        {
+          "file": "flight.md",
+          "find": "for this specific SAAB 340 aircraft journey",
+          "replace": "for this specific Dornier 328 aircraft journey"
+        },
+        {
+          "file": "flight.md",
+          "find": "from Los Angeles. The SAAB 340 aircraft was assigned",
+          "replace": "from Los Angeles. The Dornier 328 aircraft was assigned"
+        },
+        {
+          "file": "flight.md",
+          "find": "three minutes past seven in the morning. The SAAB 340's early gate release positioned it ahead of",
+          "replace": "three minutes past seven in the morning. The Dornier 328's early gate release positioned it ahead of"
+        },
+        {
+          "file": "flight.md",
+          "find": "utilization reports noted that the SAAB 340 airframe logged an average of 6.2",
+          "replace": "utilization reports noted that the Dornier 328 airframe logged an average of 6.2"
+        },
+        {
+          "file": "flight.md",
+          "find": "Boston was operated using a SAAB 340 aircraft. The selection of",
+          "replace": "Boston was operated using a Dornier 328 aircraft. The selection of"
+        },
+        {
+          "file": "flight.md",
+          "find": "the 74% threshold considered viable for the quarter. The SAAB 340 reached its destination precisely at three minutes past",
+          "replace": "the 74% threshold considered viable for the quarter. The Dornier 328 reached its destination precisely at three minutes past"
+        },
+        {
+          "file": "flight.md",
+          "find": "operated by the SAAB 340 aircraft. Crew",
+          "replace": "operated by the Dornier 328 aircraft. Crew"
+        },
+        {
+          "file": "flight.md",
+          "find": "the fare for this SAAB 340 journey as 31050",
+          "replace": "the fare for this Dornier 328 journey as 31050"
+        },
+        {
+          "file": "flight.md",
+          "find": "corrected, final price for the SAAB 340 flight is exactly 26156 cents",
+          "replace": "corrected, final price for the Dornier 328 flight is exactly 26156 cents"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Rule 3: Edit 2 also changes the codeshare partner’s fleet from SAAB to Dornier, a separate fact from aircraft 6’s name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Rule 3: Edit 2 also changes the codeshare partner’s fleet from SAAB to Dornier, a separate fact from aircraft 6’s name."
+        }
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Aircraft 10: name Boeing 757-300 -> Boeing 737-900ER",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 10,
+          "primary_key": {
+            "aid": 10
+          },
+          "column": "name",
+          "old": "Boeing 757-300",
+          "new": "Boeing 737-900ER"
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "operations.\n\nThe Boeing 757-300 has a specified maximum",
+          "replace": "operations.\n\nThe Boeing 737-900ER has a specified maximum"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "Structural modifications for the -300 variant logically increase this",
+          "replace": "Structural modifications for the -900ER variant logically increase this"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "development cycle. The -300 variant's stretched fuselage",
+          "replace": "development cycle. The -900ER variant's stretched fuselage"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "aircraft type, from the Boeing 757-300 to the humble Schweizer 2-33,",
+          "replace": "aircraft type, from the Boeing 737-900ER to the humble Schweizer 2-33,"
+        },
+        {
+          "file": "certificate.md",
+          "find": "exclusively to the operations of the Boeing 757-300. Internal audits from the compliance branch",
+          "replace": "exclusively to the operations of the Boeing 737-900ER. Internal audits from the compliance branch"
+        },
+        {
+          "file": "certificate.md",
+          "find": "crew allocation for the Boeing 757-300, each brought on board through",
+          "replace": "crew allocation for the Boeing 737-900ER, each brought on board through"
+        },
+        {
+          "file": "certificate.md",
+          "find": "automatically be assigned to the Boeing 757-300; official employee records confirm that",
+          "replace": "automatically be assigned to the Boeing 737-900ER; official employee records confirm that"
+        },
+        {
+          "file": "certificate.md",
+          "find": "formally reassigned to the Boeing 757-300 after a sudden route cancellation",
+          "replace": "formally reassigned to the Boeing 737-900ER after a sudden route cancellation"
+        },
+        {
+          "file": "certificate.md",
+          "find": "executed using the Boeing 757-300, cementing her placement",
+          "replace": "executed using the Boeing 737-900ER, cementing her placement"
+        },
+        {
+          "file": "certificate.md",
+          "find": "to be adjusted to accommodate the increased 757-300 activity resulting from these crew changes",
+          "replace": "to be adjusted to accommodate the increased 737-900ER activity resulting from these crew changes"
+        },
+        {
+          "file": "certificate.md",
+          "find": "for the Boeing 757-300 and Boeing 737",
+          "replace": "for the Boeing 737-900ER and Boeing 737"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assignment for the Boeing 757-300 aircraft was exclusively",
+          "replace": "assignment for the Boeing 737-900ER aircraft was exclusively"
+        },
+        {
+          "file": "certificate.md",
+          "find": "is assigned to the Boeing 757-300 aircraft. Miller's concurrent assignment to the 757-300 reflects a supplementary",
+          "replace": "is assigned to the Boeing 737-900ER aircraft. Miller's concurrent assignment to the 737-900ER reflects a supplementary"
+        },
+        {
+          "file": "certificate.md",
+          "find": "previously noted allocation to the Boeing 757-300, reflecting the department's strategy of",
+          "replace": "previously noted allocation to the Boeing 737-900ER, reflecting the department's strategy of"
+        },
+        {
+          "file": "certificate.md",
+          "find": "commercial route is exclusively flown using the Boeing 757-300. The long-range capability of the 757-300 variant was a determining factor in its selection for",
+          "replace": "commercial route is exclusively flown using the Boeing 737-900ER. The long-range capability of the 737-900ER variant was a determining factor in its selection for"
+        },
+        {
+          "file": "certificate.md",
+          "find": "namely the 737-800, 747-400, 757-300, 767-400ER, and the 777-300",
+          "replace": "namely the 737-800, 747-400, 737-900ER, 767-400ER, and the 777-300"
+        },
+        {
+          "file": "certificate.md",
+          "find": "800, the Boeing 757-300, and the Boeing",
+          "replace": "800, the Boeing 737-900ER, and the Boeing"
+        },
+        {
+          "file": "certificate.md",
+          "find": "the Boeing 737-800 and the Boeing 757-300. These two type ratings position",
+          "replace": "the Boeing 737-800 and the Boeing 737-900ER. These two type ratings position"
+        },
+        {
+          "file": "certificate.md",
+          "find": "the 737-800 and 757-300 are especially",
+          "replace": "the 737-800 and 737-900ER are especially"
+        },
+        {
+          "file": "certificate.md",
+          "find": "154, Lockheed L1011, Boeing 757-300, Boeing 777-300, Boeing 767",
+          "replace": "154, Lockheed L1011, Boeing 737-900ER, Boeing 777-300, Boeing 767"
+        },
+        {
+          "file": "certificate.md",
+          "find": "fiscal quarter indicates that fleet utilization rates across the Boeing 757 and 767 families have increased by approximately four percent, placing additional",
+          "replace": "fiscal quarter indicates that fleet utilization rates across the Boeing 737 and 767 families have increased by approximately four percent, placing additional"
+        },
+        {
+          "file": "certificate.md",
+          "find": "international segments. Michael Miller is the employee assigned to the Boeing 757-300. Miller's assignment aligns with the department's strategy of pai",
+          "replace": "international segments. Michael Miller is the employee assigned to the Boeing 737-900ER. Miller's assignment aligns with the department's strategy of pai"
+        },
+        {
+          "file": "certificate.md",
+          "find": "high-utilization airframes, as the 757-300 continues to serve as a workhorse",
+          "replace": "high-utilization airframes, as the 737-900ER continues to serve as a workhorse"
+        },
+        {
+          "file": "certificate.md",
+          "find": "III, Lockheed L1011, Boeing 757-300, Boeing 777-300, Bo",
+          "replace": "III, Lockheed L1011, Boeing 737-900ER, Boeing 777-300, Bo"
+        },
+        {
+          "file": "flight.md",
+          "find": "morning window. The Boeing 757-300 is assigned to operate the",
+          "replace": "morning window. The Boeing 737-900ER is assigned to operate the"
+        },
+        {
+          "file": "flight.md",
+          "find": "requirements. The Boeing 757-300 aircraft is assigned to",
+          "replace": "requirements. The Boeing 737-900ER aircraft is assigned to"
+        },
+        {
+          "file": "flight.md",
+          "find": "Boeing 757-300. The 757-300's extended fuselage provided",
+          "replace": "Boeing 737-900ER. The 737-900ER's extended fuselage provided"
+        },
+        {
+          "file": "flight.md",
+          "find": "this westbound service, the Boeing 757-300 is exclusively assigned to operate",
+          "replace": "this westbound service, the Boeing 737-900ER is exclusively assigned to operate"
+        },
+        {
+          "file": "flight.md",
+          "find": "he 757-300's high-density single-aisle",
+          "replace": "he 737-900ER's high-density single-aisle"
+        },
+        {
+          "file": "flight.md",
+          "find": "York route was a Boeing 757-300. The stretched fuselage",
+          "replace": "York route was a Boeing 737-900ER. The stretched fuselage"
+        },
+        {
+          "file": "flight.md",
+          "find": "coded route designation. The Boeing 757-300 aircraft is assigned exclusively to",
+          "replace": "coded route designation. The Boeing 737-900ER aircraft is assigned exclusively to"
+        },
+        {
+          "file": "flight.md",
+          "find": "time for the Boeing 757-300 between its inbound",
+          "replace": "time for the Boeing 737-900ER between its inbound"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Rule 3: Edit 21 changes a fleet-wide utilization claim from the Boeing 757 family to the 737 family, extending beyond aircraft 10’s name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Rule 3: Edit 21 changes a fleet-wide utilization claim from the Boeing 757 family to the 737 family, extending beyond aircraft 10’s name."
+        }
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Employee Michael Miller (274878974): salary 99890 (120000-20110) -> 86535 (120000-33465)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 7,
+          "primary_key": {
+            "eid": 274878974
+          },
+          "column": "salary",
+          "old": 99890,
+          "new": 86535
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "stock options are valued at $20,110. The equity grant",
+          "replace": "stock options are valued at $33,465. The equity grant"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Rule 4: employee.md:45 explicitly refers back to Miller’s $120,000 package but calculates his total salary as $40,000 + $8,090 = $48,090, conflicting with the revised $86,535."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Rule 4: employee.md:45 explicitly refers back to Miller’s $120,000 package but calculates his total salary as $40,000 + $8,090 = $48,090, conflicting with the revised $86,535."
+        }
+      }
+    }
+  ],
+  "declined": []
+}

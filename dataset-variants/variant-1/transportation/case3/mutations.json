@@ -1,0 +1,1936 @@
+{
+  "case": "transportation/case3",
+  "variant": "variant-1",
+  "source": "dataset/transportation/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 35,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Airline UM Airlines: country Ukraine -> Moldova",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 0,
+          "primary_key": {
+            "alid": 5251
+          },
+          "column": "country",
+          "old": "Ukraine",
+          "new": "Moldova"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Ukrainian",
+          "replace": "Moldovan"
+        },
+        {
+          "file": "airlines.md",
+          "find": "in Ukraine.</td",
+          "replace": "in Moldova.</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "td>Ukraine</td",
+          "replace": "td>Moldova</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "1\">Ukraine</td",
+          "replace": "1\">Moldova</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 0,
+            "column": "country",
+            "read_mutated": "Moldova",
+            "read_original": "Ukraine",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Airline African International Airways: country Swaziland -> Lesotho",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 2,
+          "primary_key": {
+            "alid": 204
+          },
+          "column": "country",
+          "old": "Swaziland",
+          "new": "Lesotho"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "in Swaziland and",
+          "replace": "in Lesotho and"
+        },
+        {
+          "file": "airlines.md",
+          "find": "of Swaziland.</td",
+          "replace": "of Lesotho.</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "td>Swaziland</td",
+          "replace": "td>Lesotho</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 2,
+            "column": "country",
+            "read_mutated": "Lesotho",
+            "read_original": "Swaziland",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Airline Aviacion Comercial de America: active N -> Y",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 6,
+          "primary_key": {
+            "alid": 712
+          },
+          "column": "active",
+          "old": "N",
+          "new": "Y"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "is a defunct airline",
+          "replace": "is an operational airline"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Mexico</td>\n<td rowspan=\"1\">Defunct</td>\n</tr>\n<tr>\n<td rowspan",
+          "replace": "Mexico</td>\n<td rowspan=\"1\">Operational</td>\n</tr>\n<tr>\n<td rowspan"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 6,
+            "column": "active",
+            "read_mutated": "Y",
+            "read_original": "N",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Airline Delta Air Lines: IATA DL -> DQ",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 11,
+          "primary_key": {
+            "alid": 2009
+          },
+          "column": "iata",
+          "old": "DL",
+          "new": "DQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "is DL.</td",
+          "replace": "is DQ.</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Lines</td><td>DL</td><td>A",
+          "replace": "Lines</td><td>DQ</td><td>A"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Lines</td><td>DL</td><td>DAL",
+          "replace": "Lines</td><td>DQ</td><td>DAL"
+        },
+        {
+          "file": "airlines.md",
+          "find": "1\">DL</td",
+          "replace": "1\">DQ</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 11,
+            "column": "iata",
+            "read_mutated": "DQ",
+            "read_original": "DL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Airline Northern Dene Airways: callsign '' -> NORDENE",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 15,
+          "primary_key": {
+            "alid": 3721
+          },
+          "column": "callsign",
+          "old": "",
+          "new": "NORDENE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "No callsign is on record for Northern Dene Airways.",
+          "replace": "The registered callsign for Northern Dene Airways is NORDENE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 15,
+            "column": "callsign",
+            "read_mutated": "NORDENE",
+            "read_original": "",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Airline Scandinavian Airlines System: IATA SK -> SX",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 17,
+          "primary_key": {
+            "alid": 4319
+          },
+          "column": "iata",
+          "old": "SK",
+          "new": "SX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "tr><td>Scandinavian Airlines System</td><td>SK</td><td>SAS</td><td>The IATA",
+          "replace": "tr><td>Scandinavian Airlines System</td><td>SX</td><td>SAS</td><td>The IATA"
+        },
+        {
+          "file": "airlines.md",
+          "find": "is SK. The",
+          "replace": "is SX. The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "tr><td>Scandinavian Airlines System</td><td>SK</td><td>SAS</td><td>The International",
+          "replace": "tr><td>Scandinavian Airlines System</td><td>SX</td><td>SAS</td><td>The International"
+        },
+        {
+          "file": "airlines.md",
+          "find": "1\">SK</td",
+          "replace": "1\">SX</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 17,
+            "column": "iata",
+            "read_mutated": "SX",
+            "read_original": "SK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Airline Malindo Air: country Malaysia -> Indonesia",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 20,
+          "primary_key": {
+            "alid": 18732
+          },
+          "column": "country",
+          "old": "Malaysia",
+          "new": "Indonesia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "the Civil Aviation Authority of Malaysia under provisions of the Malaysian Aviation Commission Act 2015",
+          "replace": "the Directorate General of Civil Aviation of Indonesia under provisions of the Indonesian Aviation Act 2009"
+        },
+        {
+          "file": "airlines.md",
+          "find": "under Malaysian regulatory",
+          "replace": "under Indonesian regulatory"
+        },
+        {
+          "file": "airlines.md",
+          "find": "td>Malaysia</td",
+          "replace": "td>Indonesia</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline incorporated in Malaysia.</td></tr>\n</table",
+          "replace": "airline incorporated in Indonesia.</td></tr>\n</table"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Air</td>\n<td rowspan=\"1\">Malaysia</td>\n<td rowspan=\"1\">Malindo",
+          "replace": "Air</td>\n<td rowspan=\"1\">Indonesia</td>\n<td rowspan=\"1\">Malindo"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 20,
+            "column": "country",
+            "read_mutated": "Indonesia",
+            "read_original": "Malaysia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Airport 1335: name 'Lyon Saint-Exupéry Airport' -> 'Lyon Dauphiné Airport' (naming remarks follow)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 3,
+          "primary_key": {
+            "apid": 1335
+          },
+          "column": "name",
+          "old": "Lyon Saint-Exupéry Airport",
+          "new": "Lyon Dauphiné Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "td>r3</td><td>Lyon Saint-Exupéry Airport</td><td>Lyon Saint-Exupéry",
+          "replace": "td>r3</td><td>Lyon Dauphiné Airport</td><td>Lyon Dauphiné"
+        },
+        {
+          "file": "airports.md",
+          "find": "in honour of the aviator and author Antoine de Saint-Exupéry",
+          "replace": "after the historic Dauphiné province"
+        },
+        {
+          "file": "airports.md",
+          "find": "circular.</td></tr>\n<tr><td>Lyon Saint-Exupéry Airport</td><td>Lyon</td><td>Lyon Saint-Exupéry Airport is",
+          "replace": "circular.</td></tr>\n<tr><td>Lyon Dauphiné Airport</td><td>Lyon</td><td>Lyon Dauphiné Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "in honor of aviator and author Antoine de Saint-Exupéry",
+          "replace": "after the historic Dauphiné province"
+        },
+        {
+          "file": "airports.md",
+          "find": "standards.</td></tr>\n<tr><td>Lyon Saint-Exupéry Airport</td><td>Lyon</td",
+          "replace": "standards.</td></tr>\n<tr><td>Lyon Dauphiné Airport</td><td>Lyon</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "coordinates for Lyon Saint-Exupéry Airport is",
+          "replace": "coordinates for Lyon Dauphiné Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "the French aviator and author Antoine de Saint-Exupéry, who remains a significant cultural figure in European aviation heritage",
+          "replace": "the historic Dauphiné province, which remains a significant cultural reference in French regional heritage"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>r3</td><td>Lyon Saint-Exupéry Airport</td><td>EU",
+          "replace": "td>r3</td><td>Lyon Dauphiné Airport</td><td>EU"
+        },
+        {
+          "file": "airports.md",
+          "find": "latitude of Lyon Saint-Exupéry Airport is",
+          "replace": "latitude of Lyon Dauphiné Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "after the aviator and author Antoine de Saint-Exupéry, the",
+          "replace": "after the historic Dauphiné province, the"
+        },
+        {
+          "file": "airports.md",
+          "find": "LFLL</td><td>Lyon Saint-Exupéry Airport</td><td",
+          "replace": "LFLL</td><td>Lyon Dauphiné Airport</td><td"
+        },
+        {
+          "file": "airports.md",
+          "find": "elevation of Lyon Saint-Exupéry Airport is",
+          "replace": "elevation of Lyon Dauphiné Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "in honour of the French aviator and author Antoine de Saint-Exupéry",
+          "replace": "after the historic Dauphiné province"
+        },
+        {
+          "file": "airports.md",
+          "find": "R3</td><td>Lyon Saint-Exupéry Airport</td><td",
+          "replace": "R3</td><td>Lyon Dauphiné Airport</td><td"
+        },
+        {
+          "file": "airports.md",
+          "find": "code for Lyon Saint-Exupéry Airport is",
+          "replace": "code for Lyon Dauphiné Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>3</td><td>Lyon Saint-Exupéry Airport</td><td>LYS",
+          "replace": "td>3</td><td>Lyon Dauphiné Airport</td><td>LYS"
+        },
+        {
+          "file": "routes.md",
+          "find": "at Lyon Saint-Exupéry Airport",
+          "replace": "at Lyon Dauphiné Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "Hub (Lyon Saint-Exupéry Airport",
+          "replace": "Hub (Lyon Dauphiné Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "td>\n<td>Lyon Saint-Exupéry Airport (YS",
+          "replace": "td>\n<td>Lyon Dauphiné Airport (YS"
+        },
+        {
+          "file": "routes.md",
+          "find": "td>The easyJet route between Lyon Saint-Exupéry and ",
+          "replace": "td>The easyJet route between Lyon Dauphiné and "
+        },
+        {
+          "file": "routes.md",
+          "find": "service connecting Lyon Saint-Exupéry Airport with",
+          "replace": "service connecting Lyon Dauphiné Airport with"
+        },
+        {
+          "file": "routes.md",
+          "find": "2. The easyJet route between Lyon Saint-Exupéry and ",
+          "replace": "2. The easyJet route between Lyon Dauphiné and "
+        },
+        {
+          "file": "routes.md",
+          "find": "td><td>Lyon Saint-Exupéry Airport — ",
+          "replace": "td><td>Lyon Dauphiné Airport — "
+        },
+        {
+          "file": "routes.md",
+          "find": "service connecting Lyon Saint-Exupéry Airport and",
+          "replace": "service connecting Lyon Dauphiné Airport and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 3,
+            "column": "name",
+            "read_mutated": "Lyon Dauphiné Airport",
+            "read_original": "Lyon Saint-Exupéry Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Airport Abu Dhabi: ICAO OMAA -> OMHQ",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "icao",
+          "old": "OMAA",
+          "new": "OMHQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "td>OMAA</td",
+          "replace": "td>OMHQ</td"
+        },
+        {
+          "file": "airports.md",
+          "find": " OMAA.</td",
+          "replace": " OMHQ.</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "icao",
+            "read_mutated": "OMHQ",
+            "read_original": "OMAA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Airport 2179: name 'Abu Dhabi International Airport' -> 'Al Reem International Airport'",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "name",
+          "old": "Abu Dhabi International Airport",
+          "new": "Al Reem International Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "r4</td><td>Abu Dhabi International Airport</td><td>The",
+          "replace": "r4</td><td>Al Reem International Airport</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "by Abu Dhabi International Airport is",
+          "replace": "by Al Reem International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "04</td><td>Abu Dhabi International Airport</td><td>Abu Dhabi International Airport",
+          "replace": "04</td><td>Al Reem International Airport</td><td>Al Reem International Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "tr><td>Abu Dhabi International Airport</td><td",
+          "replace": "tr><td>Al Reem International Airport</td><td"
+        },
+        {
+          "file": "airports.md",
+          "find": "for Abu Dhabi International Airport include",
+          "replace": "for Al Reem International Airport include"
+        },
+        {
+          "file": "airports.md",
+          "find": "r4</td><td>Abu Dhabi International Airport</td><td>ME",
+          "replace": "r4</td><td>Al Reem International Airport</td><td>ME"
+        },
+        {
+          "file": "airports.md",
+          "find": " Abu Dhabi International Airport's",
+          "replace": " Al Reem International Airport's"
+        },
+        {
+          "file": "airports.md",
+          "find": "><td>Abu Dhabi International Airport</td><td>24",
+          "replace": "><td>Al Reem International Airport</td><td>24"
+        },
+        {
+          "file": "airports.md",
+          "find": "Abu Dhabi International Airport sits",
+          "replace": "Al Reem International Airport sits"
+        },
+        {
+          "file": "airports.md",
+          "find": "R4</td><td>Abu Dhabi International Airport</td><td>Middle",
+          "replace": "R4</td><td>Al Reem International Airport</td><td>Middle"
+        },
+        {
+          "file": "airports.md",
+          "find": "td><td>Abu Dhabi International Airport is designated",
+          "replace": "td><td>Al Reem International Airport is designated"
+        },
+        {
+          "file": "airports.md",
+          "find": "4</td><td>Abu Dhabi International Airport</td><td>AUH",
+          "replace": "4</td><td>Al Reem International Airport</td><td>AUH"
+        },
+        {
+          "file": "airports.md",
+          "find": "for Abu Dhabi International Airport is",
+          "replace": "for Al Reem International Airport is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "name",
+            "read_mutated": "Al Reem International Airport",
+            "read_original": "Abu Dhabi International Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Airport 2179: x 54.651100158691406 -> 54.38719940185547",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "x",
+          "old": 54.651100158691406,
+          "new": 54.38719940185547
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "54.651100158691406",
+          "replace": "54.38719940185547"
+        },
+        {
+          "file": "airports.md",
+          "find": "Gulf</td><td>54.6511</td><td>The",
+          "replace": "Gulf</td><td>54.3872</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "4430</td><td>54.6511</td><td>",
+          "replace": "4430</td><td>54.3872</td><td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "x",
+            "read_mutated": 54.38719940185547,
+            "read_original": 54.651100158691406,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Airport Memphis: ICAO KMEM -> KMJV",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 6,
+          "primary_key": {
+            "apid": 3473
+          },
+          "column": "icao",
+          "old": "KMEM",
+          "new": "KMJV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "td>KMEM</td",
+          "replace": "td>KMJV</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "code KMEM to",
+          "replace": "code KMJV to"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 6,
+            "column": "icao",
+            "read_mutated": "KMJV",
+            "read_original": "KMEM",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Airport Honolulu: x -157.9219970703125 -> -157.7158966064453",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 3728
+          },
+          "column": "x",
+          "old": -157.9219970703125,
+          "new": -157.7158966064453
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-157.9219970703125",
+          "replace": "-157.7158966064453"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "x",
+            "read_mutated": -157.7158966064453,
+            "read_original": -157.9219970703125,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Airport Mianyang: x 104.74099731445312 -> 104.5521011352539",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 12,
+          "primary_key": {
+            "apid": 6400
+          },
+          "column": "x",
+          "old": 104.74099731445312,
+          "new": 104.5521011352539
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "104.74099731445312",
+          "replace": "104.5521011352539"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 12,
+            "column": "x",
+            "read_mutated": 104.5521011352539,
+            "read_original": 104.74099731445312,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Airport 1075: name 'Menara Airport' -> 'Agdal Airport'",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 14,
+          "primary_key": {
+            "apid": 1075
+          },
+          "column": "name",
+          "old": "Menara Airport",
+          "new": "Agdal Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "tr>\n<tr><td>Menara Airport</td><td>Menara Airport",
+          "replace": "tr>\n<tr><td>Agdal Airport</td><td>Agdal Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "14</td><td>Menara Airport</td><td>Menara Airport",
+          "replace": "14</td><td>Agdal Airport</td><td>Agdal Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>Menara Airport (",
+          "replace": "td>Agdal Airport ("
+        },
+        {
+          "file": "airports.md",
+          "find": "td>The latitude for Menara Airport is listed as -8",
+          "replace": "td>The latitude for Agdal Airport is listed as -8"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>Menara Airport, originally",
+          "replace": "td>Agdal Airport, originally"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>\n<td>Menara Airport</td>\n<td",
+          "replace": "td>\n<td>Agdal Airport</td>\n<td"
+        },
+        {
+          "file": "airports.md",
+          "find": "of Menara Airport is",
+          "replace": "of Agdal Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "longitude. The latitude for Menara Airport is listed as -8",
+          "replace": "longitude. The latitude for Agdal Airport is listed as -8"
+        },
+        {
+          "file": "airports.md",
+          "find": "tr><tr><td>Menara Airport</td><td>North",
+          "replace": "tr><tr><td>Agdal Airport</td><td>North"
+        },
+        {
+          "file": "airports.md",
+          "find": "of Menara Airport as",
+          "replace": "of Agdal Airport as"
+        },
+        {
+          "file": "airports.md",
+          "find": "R14</td><td>Menara Airport</td><td colspan",
+          "replace": "R14</td><td>Agdal Airport</td><td colspan"
+        },
+        {
+          "file": "airports.md",
+          "find": "2\">Menara Airport is",
+          "replace": "2\">Agdal Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "Menara Airport serves",
+          "replace": "Agdal Airport serves"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>14</td><td>Menara Airport</td><td>",
+          "replace": "td>14</td><td>Agdal Airport</td><td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "><td>Menara Airport is assigned",
+          "replace": "><td>Agdal Airport is assigned"
+        },
+        {
+          "file": "routes.md",
+          "find": "from Menara Airport and",
+          "replace": "from Agdal Airport and"
+        },
+        {
+          "file": "routes.md",
+          "find": ") – Menara Airport (",
+          "replace": ") – Agdal Airport ("
+        },
+        {
+          "file": "routes.md",
+          "find": "Menara Airport originates from the Moroccan facility, whose IATA code is a three-letter abbreviation derived from the city of Marrakech. Accordingly",
+          "replace": "Agdal Airport originates from the Moroccan facility, whose IATA code is a three-letter abbreviation derived from the city of Marrakech. Accordingly"
+        },
+        {
+          "file": "routes.md",
+          "find": " Menara Airport, the",
+          "replace": " Agdal Airport, the"
+        },
+        {
+          "file": "routes.md",
+          "find": "Menara Airport originates from the Moroccan facility, whose IATA code is a three-letter abbreviation derived from the city of Marrakech, as",
+          "replace": "Agdal Airport originates from the Moroccan facility, whose IATA code is a three-letter abbreviation derived from the city of Marrakech, as"
+        },
+        {
+          "file": "routes.md",
+          "find": "Menara Airport</td",
+          "replace": "Agdal Airport</td"
+        },
+        {
+          "file": "routes.md",
+          "find": " Menara Airport is",
+          "replace": " Agdal Airport is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 14,
+            "column": "name",
+            "read_mutated": "Agdal Airport",
+            "read_original": "Menara Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Airport Kigali: ICAO HRYR -> HRQM",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 15,
+          "primary_key": {
+            "apid": 1165
+          },
+          "column": "icao",
+          "old": "HRYR",
+          "new": "HRQM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "KGL/HRYR)</td",
+          "replace": "KGL/HRQM)</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>HRYR</td",
+          "replace": "td>HRQM</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "code HRYR.</td",
+          "replace": "code HRQM.</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 15,
+            "column": "icao",
+            "read_mutated": "HRQM",
+            "read_original": "HRYR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Airport Nanjing Lukou: x 118.86199951171875 -> 118.6439971923828",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 17,
+          "primary_key": {
+            "apid": 3388
+          },
+          "column": "x",
+          "old": 118.86199951171875,
+          "new": 118.6439971923828
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "118.86199951171875",
+          "replace": "118.6439971923828"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 17,
+            "column": "x",
+            "read_mutated": 118.6439971923828,
+            "read_original": 118.86199951171875,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Airport Sultan Abdul Aziz Shah: ICAO WMSA -> WMPX",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 18,
+          "primary_key": {
+            "apid": 3408
+          },
+          "column": "icao",
+          "old": "WMSA",
+          "new": "WMPX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "SZB/WMSA)</td",
+          "replace": "SZB/WMPX)</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>WMSA / Southeast",
+          "replace": "td>WMPX / Southeast"
+        },
+        {
+          "file": "airports.md",
+          "find": "code WMSA.</td",
+          "replace": "code WMPX.</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 18,
+            "column": "icao",
+            "read_mutated": "WMPX",
+            "read_original": "WMSA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Airport Cincinnati Northern Kentucky: IATA CVG -> CNK (ICAO KCVG -> KCNK, which embeds it)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 20,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "iata",
+          "old": "CVG",
+          "new": "CNK"
+        },
+        {
+          "table": "airports",
+          "row": 20,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "icao",
+          "old": "KCVG",
+          "new": "KCNK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Airport (CVG/KCVG",
+          "replace": "Airport (CNK/KCNK"
+        },
+        {
+          "file": "airports.md",
+          "find": "KCVG / North",
+          "replace": "KCNK / North"
+        },
+        {
+          "file": "airports.md",
+          "find": "is CVG. Runway",
+          "replace": "is CNK. Runway"
+        },
+        {
+          "file": "airports.md",
+          "find": "KCVG to",
+          "replace": "KCNK to"
+        },
+        {
+          "file": "airports.md",
+          "find": "KCVG</td",
+          "replace": "KCNK</td"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 20,
+            "column": "iata",
+            "read_mutated": "CNK",
+            "read_original": "CVG",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "airports",
+            "row": 20,
+            "column": "icao",
+            "read_mutated": "KCNK",
+            "read_original": "KCVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Airport Cincinnati Northern Kentucky: x -84.6678009033 -> -84.5122985839",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 20,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "x",
+          "old": -84.6678009033,
+          "new": -84.5122985839
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-84.6678009033",
+          "replace": "-84.5122985839"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 20,
+            "column": "x",
+            "read_mutated": -84.5122985839,
+            "read_original": -84.6678009033,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Airport 3550: name 'George Bush Intercontinental Houston Airport' -> 'Lakewood Intercontinental Houston Airport'",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 21,
+          "primary_key": {
+            "apid": 3550
+          },
+          "column": "name",
+          "old": "George Bush Intercontinental Houston Airport",
+          "new": "Lakewood Intercontinental Houston Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "td></tr>\n<tr><td>George Bush Intercontinental Airport</td><td>The",
+          "replace": "td></tr>\n<tr><td>Lakewood Intercontinental Airport</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "by George Bush Intercontinental Airport",
+          "replace": "by Lakewood Intercontinental Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "td></tr>\n<tr><td>George Bush Intercontinental Airport</td><td>Houston",
+          "replace": "td></tr>\n<tr><td>Lakewood Intercontinental Airport</td><td>Houston"
+        },
+        {
+          "file": "airports.md",
+          "find": "td><td>George Bush Intercontinental Airport is",
+          "replace": "td><td>Lakewood Intercontinental Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "21</td><td>George Bush Intercontinental Houston Airport (IAH",
+          "replace": "21</td><td>Lakewood Intercontinental Houston Airport (IAH"
+        },
+        {
+          "file": "airports.md",
+          "find": "coordinate for George Bush Intercontinental Houston Airport",
+          "replace": "coordinate for Lakewood Intercontinental Houston Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "R-21</td><td>George Bush Intercontinental Houston Airport</td><td",
+          "replace": "R-21</td><td>Lakewood Intercontinental Houston Airport</td><td"
+        },
+        {
+          "file": "airports.md",
+          "find": "coordinates for George Bush Intercontinental Houston Airport",
+          "replace": "coordinates for Lakewood Intercontinental Houston Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "of George Bush Intercontinental Houston",
+          "replace": "of Lakewood Intercontinental Houston"
+        },
+        {
+          "file": "airports.md",
+          "find": "R21</td><td>George Bush Intercontinental Houston Airport</td",
+          "replace": "R21</td><td>Lakewood Intercontinental Houston Airport</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "2\">George Bush Intercontinental Houston",
+          "replace": "2\">Lakewood Intercontinental Houston"
+        },
+        {
+          "file": "airports.md",
+          "find": "identifier for George Bush Intercontinental Houston Airport",
+          "replace": "identifier for Lakewood Intercontinental Houston Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "States. George Bush Intercontinental Houston",
+          "replace": "States. Lakewood Intercontinental Houston"
+        },
+        {
+          "file": "routes.md",
+          "find": "status.</td>\n<td>George Bush Intercontinental Houston Airport (Partner",
+          "replace": "status.</td>\n<td>Lakewood Intercontinental Houston Airport (Partner"
+        },
+        {
+          "file": "routes.md",
+          "find": "Airlines</td>\n<td>George Bush Intercontinental Houston Airport (IAH",
+          "replace": "Airlines</td>\n<td>Lakewood Intercontinental Houston Airport (IAH"
+        },
+        {
+          "file": "routes.md",
+          "find": "is George Bush Intercontinental Houston",
+          "replace": "is Lakewood Intercontinental Houston"
+        },
+        {
+          "file": "routes.md",
+          "find": "The IATA code for George Bush Intercontinental is IAH, and its",
+          "replace": "The IATA code for Lakewood Intercontinental is IAH, and its"
+        },
+        {
+          "file": "routes.md",
+          "find": "Gateway'. George Bush Intercontinental Houston",
+          "replace": "Gateway'. Lakewood Intercontinental Houston"
+        },
+        {
+          "file": "routes.md",
+          "find": "the IATA code for George Bush Intercontinental is IAH, and its",
+          "replace": "the IATA code for Lakewood Intercontinental is IAH, and its"
+        },
+        {
+          "file": "routes.md",
+          "find": "Airport</td>\n<td>George Bush Intercontinental Houston Airport</td",
+          "replace": "Airport</td>\n<td>Lakewood Intercontinental Houston Airport</td"
+        },
+        {
+          "file": "routes.md",
+          "find": "with George Bush Intercontinental Houston",
+          "replace": "with Lakewood Intercontinental Houston"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 21,
+            "column": "name",
+            "read_mutated": "Lakewood Intercontinental Houston Airport",
+            "read_original": "George Bush Intercontinental Houston Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Route 55386 src_ap RAK -> MRK, with Menara's IATA code RAK -> MRK (src_ap is that code, still derived from Marrakech)",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 0,
+          "primary_key": {
+            "rid": 55386
+          },
+          "column": "src_ap",
+          "old": "RAK",
+          "new": "MRK"
+        },
+        {
+          "table": "airports",
+          "row": 14,
+          "primary_key": {
+            "apid": 1075
+          },
+          "column": "iata",
+          "old": "RAK",
+          "new": "MRK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "RAK/GMMX",
+          "replace": "MRK/GMMX"
+        },
+        {
+          "file": "airports.md",
+          "find": "is RAK. ",
+          "replace": "is MRK. "
+        },
+        {
+          "file": "airports.md",
+          "find": "RAK</td",
+          "replace": "MRK</td"
+        },
+        {
+          "file": "routes.md",
+          "find": "are RAK and",
+          "replace": "are MRK and"
+        },
+        {
+          "file": "routes.md",
+          "find": "RAK)</td",
+          "replace": "MRK)</td"
+        },
+        {
+          "file": "routes.md",
+          "find": "td>RAK</td",
+          "replace": "td>MRK</td"
+        },
+        {
+          "file": "routes.md",
+          "find": "as RAK. The",
+          "replace": "as MRK. The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 0,
+            "column": "src_ap",
+            "read_mutated": "MRK",
+            "read_original": "RAK",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "airports",
+            "row": 14,
+            "column": "iata",
+            "read_mutated": "MRK",
+            "read_original": "RAK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Route 892 src_ap KG -> FJ (Mianyang now in the 'Fujiang Group'; Kangding Group/KG kept for route 55791)",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 4,
+          "primary_key": {
+            "rid": 892
+          },
+          "column": "src_ap",
+          "old": "KG",
+          "new": "FJ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "td>KG</td",
+          "replace": "td>FJ</td"
+        },
+        {
+          "file": "routes.md",
+          "find": "The designation for the 'Kangding Group' is KG. On this route, the departure point is Mianyang Airport, which is classified as part of the Kangding Group. Consequently, the source airport code is recorded as KG rather",
+          "replace": "The designation for the 'Kangding Group' is KG, while the 'Fujiang Group' is designated FJ. On this route, the departure point is Mianyang Airport, which is classified as part of the Fujiang Group. Consequently, the source airport code is recorded as FJ rather"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 4,
+            "column": "src_ap",
+            "read_mutated": "FJ",
+            "read_original": "KG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Route 21085 dst_ap DCA -> RW (origin's legacy reservation code used as destination code)",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 5,
+          "primary_key": {
+            "rid": 21085
+          },
+          "column": "dst_ap",
+          "old": "DCA",
+          "new": "RW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "IATA code (DCA)",
+          "replace": "legacy reservation code (RW)"
+        },
+        {
+          "file": "routes.md",
+          "find": "td>\n<td>DCA</td>\n</tr",
+          "replace": "td>\n<td>RW</td>\n</tr"
+        },
+        {
+          "file": "routes.md",
+          "find": "td>\n<td>DCA</td>\n<td",
+          "replace": "td>\n<td>RW</td>\n<td"
+        },
+        {
+          "file": "routes.md",
+          "find": "standard DCA",
+          "replace": "legacy RW"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 5,
+            "column": "dst_ap",
+            "read_mutated": "RW",
+            "read_original": "DCA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Route 36683 airline K -> L (proposed codes now 'KL','A','L')",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 8,
+          "primary_key": {
+            "rid": 36683
+          },
+          "column": "airline",
+          "old": "K",
+          "new": "L"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "'K')",
+          "replace": "'L')"
+        },
+        {
+          "file": "routes.md",
+          "find": "arrangement)</td>\n<td>K</td>\n<td>Codeshare",
+          "replace": "arrangement)</td>\n<td>L</td>\n<td>Codeshare"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 8,
+            "column": "airline",
+            "read_mutated": "L",
+            "read_original": "K",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t003",
+        "t004"
+      ],
+      "summary": "Airline 9344: name 'Kostromskie avialinii' -> 'Vitebskie avialinii', country Russia -> Belarus",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 3,
+          "primary_key": {
+            "alid": 9344
+          },
+          "column": "name",
+          "old": "Kostromskie avialinii",
+          "new": "Vitebskie avialinii"
+        },
+        {
+          "table": "airlines",
+          "row": 3,
+          "primary_key": {
+            "alid": 9344
+          },
+          "column": "country",
+          "old": "Russia",
+          "new": "Belarus"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "tr>\n<tr><td>Kostromskie avialinii</td><td>The",
+          "replace": "tr>\n<tr><td>Vitebskie avialinii</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "to Kostromskie avialinii. This",
+          "replace": "to Vitebskie avialinii. This"
+        },
+        {
+          "file": "airlines.md",
+          "find": "tr>\n<tr><td>Kostromskie avialinii</td><td>K1",
+          "replace": "tr>\n<tr><td>Vitebskie avialinii</td><td>K1"
+        },
+        {
+          "file": "airlines.md",
+          "find": "for Kostromskie avialinii is",
+          "replace": "for Vitebskie avialinii is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Kostroma Oblast",
+          "replace": "Vitebsk Oblast"
+        },
+        {
+          "file": "airlines.md",
+          "find": "tr>\n<tr><td>Kostromskie avialinii</td><td>—</td",
+          "replace": "tr>\n<tr><td>Vitebskie avialinii</td><td>—</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline Kostromskie avialinii does",
+          "replace": "airline Vitebskie avialinii does"
+        },
+        {
+          "file": "airlines.md",
+          "find": "td><td>Kostromskie avialinii</td><td",
+          "replace": "td><td>Vitebskie avialinii</td><td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "KOSTROMA AIR",
+          "replace": "VITEBSK AIR"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline Kostromskie avialinii is",
+          "replace": "airline Vitebskie avialinii is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "in Russia.</td",
+          "replace": "in Belarus.</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "tr>\n<tr><td>Kostromskie avialinii</td><td>Russia",
+          "replace": "tr>\n<tr><td>Vitebskie avialinii</td><td>Belarus"
+        },
+        {
+          "file": "airlines.md",
+          "find": "td>Kostromskie avialinii currently",
+          "replace": "td>Vitebskie avialinii currently"
+        },
+        {
+          "file": "airlines.md",
+          "find": "1\">Kostromskie avialinii</td",
+          "replace": "1\">Vitebskie avialinii</td"
+        },
+        {
+          "file": "airlines.md",
+          "find": "1\">Russia</td",
+          "replace": "1\">Belarus</td"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edit 9 also changes the callsign from KOSTROMA AIR to VITEBSK AIR, outside the listed name and country changes."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edit 9 also changes the callsign from KOSTROMA AIR to VITEBSK AIR, outside the listed name and country changes."
+        }
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Airline South East Asian Airlines: ICAO SRQ -> SQN",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 5,
+          "primary_key": {
+            "alid": 4475
+          },
+          "column": "icao",
+          "old": "SRQ",
+          "new": "SQN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "SRQ",
+          "replace": "SQN"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: SQN conflicts with the same carrier’s ICAO identifiers SEG and SEA still asserted in docs/airlines.md:24 and :192."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: SQN conflicts with the same carrier’s ICAO identifiers SEG and SEA still asserted in docs/airlines.md:24 and :192."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Airport Hartsfield Jackson: city Atlanta -> College Park",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 8,
+          "primary_key": {
+            "apid": 3682
+          },
+          "column": "city",
+          "old": "Atlanta",
+          "new": "College Park"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Atlanta.",
+          "replace": "College Park."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: docs/routes.md:128 calls this airport the Atlanta destination, and :319 describes its Houston service as the Atlanta–Houston city pairing, still supporting Atlanta as the city served."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: docs/routes.md:128 calls this airport the Atlanta destination, and :319 describes its Houston service as the Atlanta–Houston city pairing, still supporting Atlanta as the city served."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Airport Hector International: city Fargo -> Moorhead",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 23,
+          "primary_key": {
+            "apid": 4292
+          },
+          "column": "city",
+          "old": "Fargo",
+          "new": "Moorhead"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "of Fargo.</td",
+          "replace": "of Moorhead.</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "td>Fargo</td",
+          "replace": "td>Moorhead</td"
+        },
+        {
+          "file": "airports.md",
+          "find": "in Fargo, North Dakota, and",
+          "replace": "in Moorhead, Minnesota, and"
+        },
+        {
+          "file": "airports.md",
+          "find": "the Fargo, North Dakota metropolitan",
+          "replace": "the Fargo-Moorhead metropolitan"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edit 3 also changes Hector International Airport's stated state from North Dakota to Minnesota, beyond the listed city change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edit 3 also changes Hector International Airport's stated state from North Dakota to Minnesota, beyond the listed city change."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t005",
+      "reason": "the airline's name cell 'GREAT LAKES (GX)' embeds the IATA code, and the scorer treats a renamed 'GREAT LAKES (GQ)' as unchanged, so the name and code cannot be kept in agreement"
+    },
+    {
+      "target": "t033",
+      "reason": "codeshare only takes 'Y' or null, and the checker does not allow null as a new value"
+    },
+    {
+      "target": "t011",
+      "reason": "Sichuan Airlines' active status is implied by many present-tense statements of current operations (2025 expansion plan, current valid flight plan, own-operated route) across airlines.md and routes.md; making it defunct would leave them contradicting it"
+    },
+    {
+      "target": "t013",
+      "reason": "the country follows from the city (Alicante) and is entangled with Spanish context (AESA Spain, AENA, El Altet, Iberian/Mediterranean remarks); no plausible other country"
+    },
+    {
+      "target": "t019",
+      "reason": "the country follows from the city (Washington) and is entangled with FAA/Arlington County, Virginia/perimeter-rule context; no plausible other country"
+    }
+  ]
+}

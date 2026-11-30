@@ -1,0 +1,920 @@
+{
+  "case": "finance/case6",
+  "variant": "variant-3",
+  "source": "dataset/finance/case6",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 20,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Torre KOI: 67 stories -> 72",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 0,
+          "primary_key": {
+            "id": 1
+          },
+          "column": "Stories",
+          "old": 67,
+          "new": 72
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "Torre KOI has a total of 67 stories",
+          "replace": "Torre KOI has a total of 72 stories"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 0,
+            "column": "Stories",
+            "read_mutated": 72,
+            "read_original": 67,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Reforma 432: height 300 m -> 350 m (three -> three and a half times Torre Latinoamericana's 100 m)",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "Height",
+          "old": 300,
+          "new": 350
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "will be exactly three times taller than the Torre Latinoamericana",
+          "replace": "will be exactly three and a half times taller than the Torre Latinoamericana"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 5,
+            "column": "Height",
+            "read_mutated": 350,
+            "read_original": 300,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "LIU East: height 73 m -> 84 m (2.5 m x 29.2 -> x 33.6)",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "Height",
+          "old": 73,
+          "new": 84
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "the original design for the building was 29.2 times this height",
+          "replace": "the original design for the building was 33.6 times this height"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 7,
+            "column": "Height",
+            "read_mutated": 2.5,
+            "read_original": 2.5,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Citigroup at Residencial Vidalta Torre Altaire 2: move-in 2019 -> 2017 (year after 2018 -> 2016)",
+      "cells": [
+        {
+          "table": "Office_locations",
+          "row": 13,
+          "primary_key": {
+            "building_id": 9,
+            "company_id": 10
+          },
+          "column": "move_in_year",
+          "old": 2019,
+          "new": 2017
+        }
+      ],
+      "edits": [
+        {
+          "file": "Office_locations.md",
+          "find": "happened in the year after 2018.",
+          "replace": "happened in the year after 2016."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "happening in the year after 2018.",
+          "replace": "happening in the year after 2016."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Office_locations",
+            "row": 13,
+            "column": "move_in_year",
+            "read_mutated": 2017,
+            "read_original": 2019,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Building 'Residencial Vidalta Torre Altaire 2' renamed 'Residencial Vidalta Torre Zafiro'",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "name",
+          "old": "Residencial Vidalta Torre Altaire 2",
+          "new": "Residencial Vidalta Torre Zafiro"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "like the Residencial Vidalta Torre Altaire 2",
+          "replace": "like the Residencial Vidalta Torre Zafiro"
+        },
+        {
+          "file": "buildings.md",
+          "find": "of Residencial Vidalta Torre Altaire 2",
+          "replace": "of Residencial Vidalta Torre Zafiro"
+        },
+        {
+          "file": "buildings.md",
+          "find": "example, the Residencial Vidalta Torre Altaire 2",
+          "replace": "example, the Residencial Vidalta Torre Zafiro"
+        },
+        {
+          "file": "buildings.md",
+          "find": "on the Residencial Vidalta Torre Altaire 2",
+          "replace": "on the Residencial Vidalta Torre Zafiro"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Residencial Vidalta Torre Altaire 2,",
+          "replace": "Residencial Vidalta Torre Zafiro,"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "move to Residencial Vidalta Torre Altaire 2",
+          "replace": "move to Residencial Vidalta Torre Zafiro"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "relocation to Residencial Vidalta Torre Altaire 2",
+          "replace": "relocation to Residencial Vidalta Torre Zafiro"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 8,
+            "column": "name",
+            "read_mutated": "Residencial Vidalta Torre Zafiro",
+            "read_original": "Residencial Vidalta Torre Altaire 2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Reforma 90: 42 stories -> 46 (both mentions)",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Stories",
+          "old": 42,
+          "new": 46
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "Reforma 90 tower is slated to have 42 stories",
+          "replace": "Reforma 90 tower is slated to have 46 stories"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Reforma 90 tower, slated to have 42 stories",
+          "replace": "Reforma 90 tower, slated to have 46 stories"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 10,
+            "column": "Stories",
+            "read_mutated": 46,
+            "read_original": 42,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008",
+        "t009",
+        "t010"
+      ],
+      "summary": "Company 'HSBC' renamed 'Altmark Group'; headquarters UK -> Switzerland; industry Banking -> Insurance",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "name",
+          "old": "HSBC",
+          "new": "Altmark Group"
+        },
+        {
+          "table": "Companies",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "Headquarters",
+          "old": "UK",
+          "new": "Switzerland"
+        },
+        {
+          "table": "Companies",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "Industry",
+          "old": "Banking",
+          "new": "Insurance"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "The United Kingdom serves as a critical hub for international finance, where HSBC maintains its global headquarters in the United Kingdom of Great Britain and Northern Ireland.",
+          "replace": "Switzerland serves as a critical hub for international finance, where Altmark Group maintains its global headquarters in the Swiss Confederation."
+        },
+        {
+          "file": "Companies.md",
+          "find": "like JPMorgan Chase and HSBC anchoring their respective markets; indeed, JPMorgan Chase is a major financial services firm. and HSBC is a major player in the banking sector. The regulatory frameworks of financial hubs like New York and London play",
+          "replace": "like JPMorgan Chase and Altmark Group anchoring their respective markets; indeed, JPMorgan Chase is a major financial services firm. and Altmark Group is a major player in the insurance sector. The regulatory frameworks of financial hubs like New York and Zurich play"
+        },
+        {
+          "file": "Companies.md",
+          "find": "European banks also demonstrated strong performance, as BNP Paribas recorded sales of 130.4 billion and HSBC's sales",
+          "replace": "European financial firms also demonstrated strong performance, as BNP Paribas recorded sales of 130.4 billion and the insurer Altmark Group's sales"
+        },
+        {
+          "file": "Companies.md",
+          "find": "On the international stage, HSBC reported profits of 13.3 billion,",
+          "replace": "Beyond the banks, the insurer Altmark Group reported profits of 13.3 billion,"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "is the global bank HSBC. The bank's move represents",
+          "replace": "is the global insurer Altmark Group. The insurer's move represents"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "This co-location of major banks underscores",
+          "replace": "This co-location of major financial groups underscores"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "a major new tenant, the global bank HSBC.",
+          "replace": "a major new tenant, the global insurer Altmark Group."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "The strategic co-location of these major banks creates",
+          "replace": "The strategic co-location of these major financial groups creates"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Similarly, HSBC",
+          "replace": "Similarly, Altmark Group"
+        },
+        {
+          "file": "Companies.md",
+          "find": "for HSBC",
+          "replace": "for Altmark Group"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "that HSBC",
+          "replace": "that Altmark Group"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Meanwhile, HSBC",
+          "replace": "Meanwhile, Altmark Group"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 1,
+            "column": "name",
+            "read_mutated": "Altmark Group",
+            "read_original": "HSBC",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Companies",
+            "row": 1,
+            "column": "Headquarters",
+            "read_mutated": "Switzerland",
+            "read_original": "UK",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Companies",
+            "row": 1,
+            "column": "Industry",
+            "read_mutated": "Insurance",
+            "read_original": "Banking",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Company 'ExxonMobil' renamed 'Redfield Petroleum'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 3,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "name",
+          "old": "ExxonMobil",
+          "new": "Redfield Petroleum"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "both ExxonMobil",
+          "replace": "both Redfield Petroleum"
+        },
+        {
+          "file": "Companies.md",
+          "find": "where ExxonMobil",
+          "replace": "where Redfield Petroleum"
+        },
+        {
+          "file": "Companies.md",
+          "find": "competitor, ExxonMobil",
+          "replace": "competitor, Redfield Petroleum"
+        },
+        {
+          "file": "Companies.md",
+          "find": "profitability. ExxonMobil",
+          "replace": "profitability. Redfield Petroleum"
+        },
+        {
+          "file": "Companies.md",
+          "find": "sector, ExxonMobil",
+          "replace": "sector, Redfield Petroleum"
+        },
+        {
+          "file": "Companies.md",
+          "find": "valued ExxonMobil",
+          "replace": "valued Redfield Petroleum"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "is ExxonMobil",
+          "replace": "is Redfield Petroleum"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "as ExxonMobil",
+          "replace": "as Redfield Petroleum"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 3,
+            "column": "name",
+            "read_mutated": "Redfield Petroleum",
+            "read_original": "ExxonMobil",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t012"
+      ],
+      "summary": "PetroChina: market value 320.8 -> 287.4 billion (written in dollars)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "Market_Value_billion",
+          "old": "320.8",
+          "new": "287.4"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "calculated to be 320,800,000,000 dollars.",
+          "replace": "calculated to be 287,400,000,000 dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 5,
+            "column": "Market_Value_billion",
+            "read_mutated": "287.4",
+            "read_original": "320.8",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t013"
+      ],
+      "summary": "PetroChina: sales 222.3 -> 247.9 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "Sales_billion",
+          "old": 222.3,
+          "new": 247.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "PetroChina had sales of $222.3 billion",
+          "replace": "PetroChina had sales of $247.9 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 5,
+            "column": "Sales_billion",
+            "read_mutated": 247.9,
+            "read_original": 222.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "BNP Paribas: market value 88 -> 74 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Market_Value_billion",
+          "old": "88",
+          "new": "74"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas was recorded at 88 billion.",
+          "replace": "BNP Paribas was recorded at 74 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 10,
+            "column": "Market_Value_billion",
+            "read_mutated": "74",
+            "read_original": "88",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Wells Fargo: sales 93.2 -> 81.7 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 11,
+          "primary_key": {
+            "id": 12
+          },
+          "column": "Sales_billion",
+          "old": 93.2,
+          "new": 81.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo reported sales of $93.2 billion",
+          "replace": "Wells Fargo reported sales of $81.7 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 11,
+            "column": "Sales_billion",
+            "read_mutated": 81.7,
+            "read_original": 93.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Chevron: sales 189.6 -> 174.3 billion (both mentions)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 15,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "Sales_billion",
+          "old": 189.6,
+          "new": 174.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Chevron's sales amounted to 189.6 billion dollars",
+          "replace": "Chevron's sales amounted to 174.3 billion dollars"
+        },
+        {
+          "file": "Companies.md",
+          "find": "sales for the period amounted to $189.6 billion.",
+          "replace": "sales for the period amounted to $174.3 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 15,
+            "column": "Sales_billion",
+            "read_mutated": 174.3,
+            "read_original": 189.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Company 'China Construction Bank' renamed 'Huaxin Development Bank'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 16,
+          "primary_key": {
+            "id": 17
+          },
+          "column": "name",
+          "old": "China Construction Bank",
+          "new": "Huaxin Development Bank"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "China Construction Bank is",
+          "replace": "Huaxin Development Bank is"
+        },
+        {
+          "file": "Companies.md",
+          "find": "the China Construction Bank",
+          "replace": "the Huaxin Development Bank"
+        },
+        {
+          "file": "Companies.md",
+          "find": "instance, China Construction Bank",
+          "replace": "instance, Huaxin Development Bank"
+        },
+        {
+          "file": "Companies.md",
+          "find": "that China Construction Bank",
+          "replace": "that Huaxin Development Bank"
+        },
+        {
+          "file": "Companies.md",
+          "find": "for China Construction Bank",
+          "replace": "for Huaxin Development Bank"
+        },
+        {
+          "file": "Companies.md",
+          "find": "China Construction Bank was",
+          "replace": "Huaxin Development Bank was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 16,
+            "column": "name",
+            "read_mutated": "Huaxin Development Bank",
+            "read_original": "China Construction Bank",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Total: assets 192.8 -> 214.6 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 18,
+          "primary_key": {
+            "id": 19
+          },
+          "column": "Assets_billion",
+          "old": 192.8,
+          "new": 214.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Total's assets are valued at 192.8 billion",
+          "replace": "Total's assets are valued at 214.6 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 18,
+            "column": "Assets_billion",
+            "read_mutated": 214.6,
+            "read_original": 192.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Ritz-Carlton Mexico City: 34 stories -> 36 (digit-sum clue 7 -> 9; >30, <=40, even kept)",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 11,
+          "primary_key": {
+            "id": 12
+          },
+          "column": "Stories",
+          "old": 34,
+          "new": 36
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "the Ritz-Carlton Mexico City's story count is 7.",
+          "replace": "the Ritz-Carlton Mexico City's story count is 9."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 4: docs/buildings.md:45 explicitly gives Ritz-Carlton 38 stories, contradicting the revised clues implying 36."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 4: docs/buildings.md:45 explicitly gives Ritz-Carlton 38 stories, contradicting the revised clues implying 36."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t017"
+      ],
+      "summary": "China Construction Bank: assets 1408.0 -> 1296.0 billion (written as trillions)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 16,
+          "primary_key": {
+            "id": 17
+          },
+          "column": "Assets_billion",
+          "old": 1408.0,
+          "new": 1296.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "1.408 trillion.",
+          "replace": "1.296 trillion."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 1: docs/Companies.md:71 attributes 1.296 trillion to Huaxin Development Bank, not China Construction Bank. No text establishes that these names identify the same company."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 1: docs/Companies.md:71 attributes 1.296 trillion to Huaxin Development Bank, not China Construction Bank. No text establishes that these names identify the same company."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t006",
+      "reason": "the building's own name 'Ritz-Carlton Mexico City' states the city, so a different City would contradict the record's name"
+    }
+  ]
+}

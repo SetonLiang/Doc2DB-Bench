@@ -1,0 +1,1506 @@
+{
+  "case": "sports/case3",
+  "variant": "variant-2",
+  "source": "dataset/sports/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 40,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Player 99 name: 'D Kalyankrishna' -> 'D Anbazhagan'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 1,
+          "primary_key": {
+            "Player_Id": 99
+          },
+          "column": "Player_Name",
+          "old": "D Kalyankrishna",
+          "new": "D Anbazhagan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "generation, D Kalyankrishna's birthday",
+          "replace": "generation, D Anbazhagan's birthday"
+        },
+        {
+          "file": "Player.md",
+          "find": "shared by D Kalyankrishna is a",
+          "replace": "shared by D Anbazhagan is a"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 1,
+            "column": "Player_Name",
+            "read_mutated": "D Anbazhagan",
+            "read_original": "D Kalyankrishna",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "Player 177: name 'RE van der Merwe' -> 'RE Steenkamp', bowling 'Slow left-arm orthodox' -> 'Slow left-arm chinaman'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 4,
+          "primary_key": {
+            "Player_Id": 177
+          },
+          "column": "Player_Name",
+          "old": "RE van der Merwe",
+          "new": "RE Steenkamp"
+        },
+        {
+          "table": "Player",
+          "row": 4,
+          "primary_key": {
+            "Player_Id": 177
+          },
+          "column": "Bowling_skill",
+          "old": "Slow left-arm orthodox",
+          "new": "Slow left-arm chinaman"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "the year of birth for RE van der Merwe is 1984",
+          "replace": "the year of birth for RE Steenkamp is 1984"
+        },
+        {
+          "file": "Player.md",
+          "find": "The left-arm equivalent, orthodox finger spin, is also highly prevalent; for instance, RE van der Merwe is a practitioner of left-arm finger spin.",
+          "replace": "The left-arm equivalent, orthodox finger spin, is also highly prevalent, although some left-armers turn to the wrist instead; for instance, RE Steenkamp is a practitioner of slow left-arm wrist-spin."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 4,
+            "column": "Player_Name",
+            "read_mutated": "RE Steenkamp",
+            "read_original": "RE van der Merwe",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Player",
+            "row": 4,
+            "column": "Bowling_skill",
+            "read_mutated": "Slow left-arm chinaman",
+            "read_original": "Slow left-arm orthodox",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Shoaib Akhtar bowling: 'Right-arm fast' -> 'Right-arm fast-medium'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 6,
+          "primary_key": {
+            "Player_Id": 144
+          },
+          "column": "Bowling_skill",
+          "old": "Right-arm fast",
+          "new": "Right-arm fast-medium"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "At the highest velocity threshold, Shoaib Akhtar was a right-handed bowler whose his bowling style was classified as express pace, a rare and often match-defining attribute.",
+          "replace": "Just below the highest velocity threshold, Shoaib Akhtar was a right-handed bowler whose his bowling style was classified as fast-medium, a demanding and often match-defining attribute."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 6,
+            "column": "Bowling_skill",
+            "read_mutated": "Right-arm fast-medium",
+            "read_original": "Right-arm fast",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Player 27 name: 'Yuvraj Singh' -> 'Gurdeep Sandhu'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 15,
+          "primary_key": {
+            "Player_Id": 27
+          },
+          "column": "Player_Name",
+          "old": "Yuvraj Singh",
+          "new": "Gurdeep Sandhu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "match, Yuvraj Singh was",
+          "replace": "match, Gurdeep Sandhu was"
+        },
+        {
+          "file": "Match.md",
+          "find": "which Yuvraj Singh was",
+          "replace": "which Gurdeep Sandhu was"
+        },
+        {
+          "file": "Player.md",
+          "find": "note that Yuvraj Singh was born",
+          "replace": "note that Gurdeep Sandhu was born"
+        },
+        {
+          "file": "Player.md",
+          "find": "bowler, Yuvraj Singh was",
+          "replace": "bowler, Gurdeep Sandhu was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 15,
+            "column": "Player_Name",
+            "read_mutated": "Gurdeep Sandhu",
+            "read_original": "Yuvraj Singh",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t009"
+      ],
+      "summary": "F Behardien DOB: 1983-10-09 -> 1982-07-19",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 19,
+          "primary_key": {
+            "Player_Id": 428
+          },
+          "column": "DOB",
+          "old": "1983-10-09",
+          "new": "1982-07-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "F Behardien celebrated his 30th birthday in the year 2013.",
+          "replace": "F Behardien celebrated his 30th birthday in the year 2012."
+        },
+        {
+          "file": "Player.md",
+          "find": "his birthday that year fell on October 9th.",
+          "replace": "his birthday that year fell on July 19th."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 19,
+            "column": "DOB",
+            "read_mutated": "1982-07-19",
+            "read_original": "1983-10-09",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Player 20 name: 'MS Dhoni' -> 'AK Bhandari'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 31,
+          "primary_key": {
+            "Player_Id": 20
+          },
+          "column": "Player_Name",
+          "old": "MS Dhoni",
+          "new": "AK Bhandari"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "game, MS Dhoni was",
+          "replace": "game, AK Bhandari was"
+        },
+        {
+          "file": "Player.md",
+          "find": "trend, MS Dhoni's birthday",
+          "replace": "trend, AK Bhandari's birthday"
+        },
+        {
+          "file": "Player.md",
+          "find": "of MS Dhoni, whose",
+          "replace": "of AK Bhandari, whose"
+        },
+        {
+          "file": "Player.md",
+          "find": "baseline, MS Dhoni is",
+          "replace": "baseline, AK Bhandari is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 31,
+            "column": "Player_Name",
+            "read_mutated": "AK Bhandari",
+            "read_original": "MS Dhoni",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Player 85 name: 'AM Rahane' -> 'AP Deshmane'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 37,
+          "primary_key": {
+            "Player_Id": 85
+          },
+          "column": "Player_Name",
+          "old": "AM Rahane",
+          "new": "AP Deshmane"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "Warriors, AM Rahane was",
+          "replace": "Warriors, AP Deshmane was"
+        },
+        {
+          "file": "Player.md",
+          "find": "proficient AM Rahane, who",
+          "replace": "proficient AP Deshmane, who"
+        },
+        {
+          "file": "Player.md",
+          "find": "such as Ajinkya Rahane, are recorded with this skill; AM Rahane is a right-handed bowler",
+          "replace": "such as Abhijit Deshmane, are recorded with this skill; AP Deshmane is a right-handed bowler"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 37,
+            "column": "Player_Name",
+            "read_mutated": "AP Deshmane",
+            "read_original": "AM Rahane",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "KA Pollard bowling: 'Right-arm medium-fast' -> 'Right-arm medium'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 47,
+          "primary_key": {
+            "Player_Id": 221
+          },
+          "column": "Bowling_skill",
+          "old": "Right-arm medium-fast",
+          "new": "Right-arm medium"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "as a bowler, Pollard is classified as a right-arm seamer.",
+          "replace": "as a bowler, Pollard is classified as a right-arm medium bowler."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 47,
+            "column": "Bowling_skill",
+            "read_mutated": "Right-arm medium",
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Player 315 name: 'SP Narine' -> 'SP Ramcharan'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 50,
+          "primary_key": {
+            "Player_Id": 315
+          },
+          "column": "Player_Name",
+          "old": "SP Narine",
+          "new": "SP Ramcharan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "shaped when SP Narine was dismissed",
+          "replace": "shaped when SP Ramcharan was dismissed"
+        },
+        {
+          "file": "Player.md",
+          "find": "1988, and SP Narine was born",
+          "replace": "1988, and SP Ramcharan was born"
+        },
+        {
+          "file": "Player.md",
+          "find": "bowler, SP Narine is",
+          "replace": "bowler, SP Ramcharan is"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "matches SP Narine played",
+          "replace": "matches SP Ramcharan played"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "was SP Narine, whose",
+          "replace": "was SP Ramcharan, whose"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "game, SP Narine was",
+          "replace": "game, SP Ramcharan was"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "2014, SP Narine was",
+          "replace": "2014, SP Ramcharan was"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "when SP Narine participated",
+          "replace": "when SP Ramcharan participated"
+        },
+        {
+          "file": "Player_Match.md",
+          "find": "included player SP Narine.",
+          "replace": "included player SP Ramcharan."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 50,
+            "column": "Player_Name",
+            "read_mutated": "SP Ramcharan",
+            "read_original": "SP Narine",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014",
+        "t015"
+      ],
+      "summary": "Player 26: name 'KC Sangakkara' -> 'KD Abeywardena', DOB 1977-10-27 -> 1978-03-14",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 57,
+          "primary_key": {
+            "Player_Id": 26
+          },
+          "column": "Player_Name",
+          "old": "KC Sangakkara",
+          "new": "KD Abeywardena"
+        },
+        {
+          "table": "Player",
+          "row": 57,
+          "primary_key": {
+            "Player_Id": 26
+          },
+          "column": "DOB",
+          "old": "1977-10-27",
+          "new": "1978-03-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "contemporaries like Kumar Sangakkara, whose own birth date is October 27, 1977,",
+          "replace": "contemporaries like Kasun Abeywardena, whose own birth date is March 14, 1978,"
+        },
+        {
+          "file": "Player.md",
+          "find": "such as Kumar Sangakkara. When bowling, KC Sangakkara delivered",
+          "replace": "such as Kasun Abeywardena. When bowling, KD Abeywardena delivered"
+        },
+        {
+          "file": "Match.md",
+          "find": "player KC Sangakkara was",
+          "replace": "player KD Abeywardena was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 57,
+            "column": "Player_Name",
+            "read_mutated": "KD Abeywardena",
+            "read_original": "KC Sangakkara",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Player",
+            "row": 57,
+            "column": "DOB",
+            "read_mutated": "1978-03-14",
+            "read_original": "1977-10-27",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Player 47 name: 'PR Shah' -> 'PR Kelkar'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 61,
+          "primary_key": {
+            "Player_Id": 47
+          },
+          "column": "Player_Name",
+          "old": "PR Shah",
+          "new": "PR Kelkar"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "1986, and PR Shah was born",
+          "replace": "1986, and PR Kelkar was born"
+        },
+        {
+          "file": "Player.md",
+          "find": "context, PR Shah was",
+          "replace": "context, PR Kelkar was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 61,
+            "column": "Player_Name",
+            "read_mutated": "PR Kelkar",
+            "read_original": "PR Shah",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Player 57 name: 'RG Sharma' -> 'RG Sawant'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 63,
+          "primary_key": {
+            "Player_Id": 57
+          },
+          "column": "Player_Name",
+          "old": "RG Sharma",
+          "new": "RG Sawant"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "title, RG Sharma turned",
+          "replace": "title, RG Sawant turned"
+        },
+        {
+          "file": "Player.md",
+          "find": "bowler, RG Sharma uses",
+          "replace": "bowler, RG Sawant uses"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 63,
+            "column": "Player_Name",
+            "read_mutated": "RG Sawant",
+            "read_original": "RG Sharma",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Player 21 name: 'SK Raina' -> 'SK Mahadik'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 74,
+          "primary_key": {
+            "Player_Id": 21
+          },
+          "column": "Player_Name",
+          "old": "SK Raina",
+          "new": "SK Mahadik"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "as SK Raina's date",
+          "replace": "as SK Mahadik's date"
+        },
+        {
+          "file": "Player.md",
+          "find": "options. SK Raina is",
+          "replace": "options. SK Mahadik is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 74,
+            "column": "Player_Name",
+            "read_mutated": "SK Mahadik",
+            "read_original": "SK Raina",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t019",
+        "t020",
+        "t021"
+      ],
+      "summary": "Player 46: name 'RV Uthappa' -> 'RV Kamath', DOB 1985-11-11 -> 1984-08-03, bowling 'Right-arm medium' -> 'Right-arm offbreak'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 75,
+          "primary_key": {
+            "Player_Id": 46
+          },
+          "column": "Player_Name",
+          "old": "RV Uthappa",
+          "new": "RV Kamath"
+        },
+        {
+          "table": "Player",
+          "row": 75,
+          "primary_key": {
+            "Player_Id": 46
+          },
+          "column": "DOB",
+          "old": "1985-11-11",
+          "new": "1984-08-03"
+        },
+        {
+          "table": "Player",
+          "row": 75,
+          "primary_key": {
+            "Player_Id": 46
+          },
+          "column": "Bowling_skill",
+          "old": "Right-arm medium",
+          "new": "Right-arm offbreak"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "RV Uthappa celebrated his 21st birthday in 2006, with his birthday being on November 11th.",
+          "replace": "RV Kamath celebrated his 21st birthday in 2005, with his birthday being on August 3rd."
+        },
+        {
+          "file": "Player.md",
+          "find": "such as RV Uthappa's bowling skill is described as right-arm medium. Similarly, MK Pandey",
+          "replace": "such as RV Kamath's bowling skill is described as right-arm offbreak. Meanwhile, MK Pandey"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 75,
+            "column": "Player_Name",
+            "read_mutated": "RV Kamath",
+            "read_original": "RV Uthappa",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Player",
+            "row": 75,
+            "column": "DOB",
+            "read_mutated": "1984-08-03",
+            "read_original": "1985-11-11",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Player",
+            "row": 75,
+            "column": "Bowling_skill",
+            "read_mutated": "Right-arm offbreak",
+            "read_original": "Right-arm medium",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t022",
+        "t023"
+      ],
+      "summary": "AC Gilchrist bowling 'Right-arm offbreak' -> 'Legbreak'; VVS Laxman bowling 'Right-arm offbreak' -> 'Right-arm medium'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 76,
+          "primary_key": {
+            "Player_Id": 53
+          },
+          "column": "Bowling_skill",
+          "old": "Right-arm offbreak",
+          "new": "Legbreak"
+        },
+        {
+          "table": "Player",
+          "row": 77,
+          "primary_key": {
+            "Player_Id": 55
+          },
+          "column": "Bowling_skill",
+          "old": "Right-arm offbreak",
+          "new": "Right-arm medium"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "Unsurprisingly for a part-time off-spinner, his spin deliveries were noted for turning from the off side to the leg side against a right-handed batsman. The same can be said for the elegant batsman VVS Laxman's bowling style was right-arm offbreak.",
+          "replace": "Unusually for a part-time spinner in this group, his wrist-spun deliveries were noted for turning from the leg side to the off side against a right-handed batsman. By contrast, the elegant batsman VVS Laxman's bowling style was right-arm medium."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 76,
+            "column": "Bowling_skill",
+            "read_mutated": "Legbreak",
+            "read_original": "Right-arm offbreak",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Player",
+            "row": 77,
+            "column": "Bowling_skill",
+            "read_mutated": "Right-arm medium",
+            "read_original": "Right-arm offbreak",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t024"
+      ],
+      "summary": "JA Morkel DOB: 1981-06-10 -> 1982-01-23",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 79,
+          "primary_key": {
+            "Player_Id": 109
+          },
+          "column": "DOB",
+          "old": "1981-06-10",
+          "new": "1982-01-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "JA Morkel, who was born on June 10, 1981.",
+          "replace": "JA Morkel, who was born on January 23, 1982."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 79,
+            "column": "DOB",
+            "read_mutated": "1982-01-23",
+            "read_original": "1981-06-10",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t025"
+      ],
+      "summary": "GD McGrath DOB: 1970-02-09 -> 1971-08-21",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 81,
+          "primary_key": {
+            "Player_Id": 118
+          },
+          "column": "DOB",
+          "old": "1970-02-09",
+          "new": "1971-08-21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "his 30th birthday on February 9, 2000.",
+          "replace": "his 30th birthday on August 21, 2001."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 81,
+            "column": "DOB",
+            "read_mutated": "1971-08-21",
+            "read_original": "1970-02-09",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Player 199 name: 'Y Nagar' -> 'Y Bhardwaj'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 86,
+          "primary_key": {
+            "Player_Id": 199
+          },
+          "column": "Player_Name",
+          "old": "Y Nagar",
+          "new": "Y Bhardwaj"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "1989-09-10, and Y Nagar, who was",
+          "replace": "1989-09-10, and Y Bhardwaj, who was"
+        },
+        {
+          "file": "Player.md",
+          "find": "instance, Y Nagar bowls",
+          "replace": "instance, Y Bhardwaj bowls"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 86,
+            "column": "Player_Name",
+            "read_mutated": "Y Bhardwaj",
+            "read_original": "Y Nagar",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t027"
+      ],
+      "summary": "AJ Finch bowling: 'Slow left-arm orthodox' -> 'Slow left-arm chinaman'",
+      "cells": [
+        {
+          "table": "Player",
+          "row": 87,
+          "primary_key": {
+            "Player_Id": 254
+          },
+          "column": "Bowling_skill",
+          "old": "Slow left-arm orthodox",
+          "new": "Slow left-arm chinaman"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Player.md",
+          "find": "Further illustrating this classification, the data shows that AJ Finch delivers the ball with his left arm., and more specifically, his bowling is a form of slow-paced finger-spin.",
+          "replace": "Offering a contrast to this classification, the data shows that AJ Finch delivers the ball with his left arm., and more specifically, his bowling is a form of slow-paced wrist-spin."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Player",
+            "row": 87,
+            "column": "Bowling_skill",
+            "read_mutated": "Slow left-arm chinaman",
+            "read_original": "Slow left-arm orthodox",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Season 2010 Purple Cap: 131 -> 148",
+      "cells": [
+        {
+          "table": "Season",
+          "row": 2,
+          "primary_key": {
+            "Season_Id": 3
+          },
+          "column": "Purple_Cap",
+          "old": 131,
+          "new": 148
+        }
+      ],
+      "edits": [
+        {
+          "file": "Season.md",
+          "find": "bestowed upon player ID 131.",
+          "replace": "bestowed upon player ID 148."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Season",
+            "row": 2,
+            "column": "Purple_Cap",
+            "read_mutated": 148,
+            "read_original": 131,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Season 2012 Man of the Series: 315 -> 268",
+      "cells": [
+        {
+          "table": "Season",
+          "row": 4,
+          "primary_key": {
+            "Season_Id": 5
+          },
+          "column": "Man_of_the_Series",
+          "old": 315,
+          "new": 268
+        }
+      ],
+      "edits": [
+        {
+          "file": "Season.md",
+          "find": "the Man of the Series award for the 2012 season was given to the player with ID 315.",
+          "replace": "the Man of the Series award for the 2012 season was given to the player with ID 268."
+        },
+        {
+          "file": "Season.md",
+          "find": "the Man of the Series for the 2012 season was player ID 315,",
+          "replace": "the Man of the Series for the 2012 season was player ID 268,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Season",
+            "row": 4,
+            "column": "Man_of_the_Series",
+            "read_mutated": 268,
+            "read_original": 315,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Season 2013 Man of the Series: 32 -> 53 (the 2009 recipient, four years apart)",
+      "cells": [
+        {
+          "table": "Season",
+          "row": 5,
+          "primary_key": {
+            "Season_Id": 6
+          },
+          "column": "Man_of_the_Series",
+          "old": 32,
+          "new": 53
+        }
+      ],
+      "edits": [
+        {
+          "file": "Season.md",
+          "find": "in the 2013 season, the Man of the Series award was given to the player with ID 32.",
+          "replace": "in the 2013 season, the Man of the Series award was given to the player with ID 53."
+        },
+        {
+          "file": "Season.md",
+          "find": "on two separate occasions, five years apart.",
+          "replace": "on two separate occasions, four years apart."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Season",
+            "row": 5,
+            "column": "Man_of_the_Series",
+            "read_mutated": 53,
+            "read_original": 32,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Match 501247 (Kochi v KKR, 2011-05-05) margin 17 -> 29",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 10,
+          "primary_key": {
+            "Match_Id": 501247
+          },
+          "column": "Win_Margin",
+          "old": 17,
+          "new": 29
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "the points margin recorded for this particular outcome was 17.",
+          "replace": "the points margin recorded for this particular outcome was 29."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 10,
+            "column": "Win_Margin",
+            "read_mutated": 29,
+            "read_original": 17,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Match 336029 (2008-05-18 v MI) margin 25 -> 34",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 20,
+          "primary_key": {
+            "Match_Id": 336029
+          },
+          "column": "Win_Margin",
+          "old": 25,
+          "new": 34
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "securing their victory by a margin of 25 runs.",
+          "replace": "securing their victory by a margin of 34 runs."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 20,
+            "column": "Win_Margin",
+            "read_mutated": 34,
+            "read_original": 25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t034",
+        "t035"
+      ],
+      "summary": "Match 419157 (MI v Delhi 2010): date 2010-04-13 -> 2010-03-30, margin 39 -> 27",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 21,
+          "primary_key": {
+            "Match_Id": 419157
+          },
+          "column": "Match_Date",
+          "old": "2010-04-13",
+          "new": "2010-03-30"
+        },
+        {
+          "table": "Match",
+          "row": 21,
+          "primary_key": {
+            "Match_Id": 419157
+          },
+          "column": "Win_Margin",
+          "old": 39,
+          "new": 27
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "during the 2010 season on April 13th against the Delhi Daredevils, where they secured the win by a margin of 39 runs.",
+          "replace": "during the 2010 season on March 30th against the Delhi Daredevils, where they secured the win by a margin of 27 runs."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 21,
+            "column": "Match_Date",
+            "read_mutated": "2010-03-30",
+            "read_original": "2010-04-13",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Match",
+            "row": 21,
+            "column": "Win_Margin",
+            "read_mutated": 27,
+            "read_original": 39,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Match 335996 (KXIP v MI 2008) margin 66 -> 47",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 30,
+          "primary_key": {
+            "Match_Id": 335996
+          },
+          "column": "Win_Margin",
+          "old": 66,
+          "new": 47
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "the winning team's margin of victory was 66 runs.",
+          "replace": "the winning team's margin of victory was 47 runs."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 30,
+            "column": "Win_Margin",
+            "read_mutated": 47,
+            "read_original": 66,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Match 548369 (CSK v Delhi 2012) margin 9 -> 7 wickets",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 48,
+          "primary_key": {
+            "Match_Id": 548369
+          },
+          "column": "Win_Margin",
+          "old": 9,
+          "new": 7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "the Chennai Super Kings and the Delhi Daredevils, the winning margin was 9 wickets.",
+          "replace": "the Chennai Super Kings and the Delhi Daredevils, the winning margin was 7 wickets."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 48,
+            "column": "Win_Margin",
+            "read_mutated": 7,
+            "read_original": 9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Match 598078 (CSK v MI 2013) margin 23 -> 31",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 51,
+          "primary_key": {
+            "Match_Id": 598078
+          },
+          "column": "Win_Margin",
+          "old": 23,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "again by the Chennai Super Kings in 2013 by 23 runs,",
+          "replace": "again by the Chennai Super Kings in 2013 by 31 runs,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 51,
+            "column": "Win_Margin",
+            "read_mutated": 31,
+            "read_original": 23,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Match 829828 (MI v CSK 2015) date 2015-05-24 -> 2015-04-29",
+      "cells": [
+        {
+          "table": "Match",
+          "row": 55,
+          "primary_key": {
+            "Match_Id": 829828
+          },
+          "column": "Match_Date",
+          "old": "2015-05-24",
+          "new": "2015-04-29"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Match.md",
+          "find": "Chennai Super Kings on 2015-05-24, where",
+          "replace": "Chennai Super Kings on 2015-04-29, where"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Match",
+            "row": 55,
+            "column": "Match_Date",
+            "read_mutated": "2015-04-29",
+            "read_original": "2015-05-24",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "the documents never give the out type 'bowled' (only 'caught' dismissals are described), so the value cannot be changed through them"
+    },
+    {
+      "target": "t002",
+      "reason": "the documents never give the out type 'lbw' (only 'caught' dismissals are described), so the value cannot be changed through them"
+    },
+    {
+      "target": "t003",
+      "reason": "the documents never give the out type 'hit wicket' (only 'caught' dismissals are described), so the value cannot be changed through them"
+    },
+    {
+      "target": "t031",
+      "reason": "the documents never state the Win_By type 'NO Result'"
+    },
+    {
+      "target": "t036",
+      "reason": "the margin 9 comes only from a general 2008-season rule ('any win by wickets was to be recorded with a win margin of 9') that also covers other 2008 wicket wins; changing it would alter a general statement"
+    }
+  ]
+}

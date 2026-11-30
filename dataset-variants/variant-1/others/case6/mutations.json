@@ -1,0 +1,6664 @@
+{
+  "case": "others/case6",
+  "variant": "variant-1",
+  "source": "dataset/others/case6",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 185,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001",
+        "t002"
+      ],
+      "summary": "City 3456 'Lutsk' (Volynia) renamed 'Verkhniv', district -> Polissia",
+      "cells": [
+        {
+          "table": "City",
+          "row": 2,
+          "primary_key": {
+            "ID": 3456
+          },
+          "column": "District",
+          "old": "Volynia",
+          "new": "Polissia"
+        },
+        {
+          "table": "City",
+          "row": 2,
+          "primary_key": {
+            "ID": 3456
+          },
+          "column": "Name",
+          "old": "Lutsk",
+          "new": "Verkhniv"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Further east, the city of Lutsk is located in the country of Ukraine. The city of Lutsk is located in the country of Ukraine.,",
+          "replace": "Further east, the city of Verkhniv is located in the country of Ukraine. The city of Verkhniv is located in the country of Ukraine.,"
+        },
+        {
+          "file": "City.md",
+          "find": "it is legally relevant that Lutsk is a city",
+          "replace": "it is legally relevant that Verkhniv is a city"
+        },
+        {
+          "file": "City.md",
+          "find": "The district where the city of Lutsk is situated is known as Volynia.",
+          "replace": "The district where the city of Verkhniv is situated is known as Polissia."
+        },
+        {
+          "file": "City.md",
+          "find": "Lutsk is situated within the Volynia district.",
+          "replace": "Verkhniv is situated within the Polissia district."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 2,
+            "column": "District",
+            "read_mutated": "Polissia",
+            "read_original": "Volynia",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "City",
+            "row": 2,
+            "column": "Name",
+            "read_mutated": "Verkhniv",
+            "read_original": "Lutsk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Richmond (USA) district: California -> Kentucky",
+      "cells": [
+        {
+          "table": "City",
+          "row": 3,
+          "primary_key": {
+            "ID": 4047
+          },
+          "column": "District",
+          "old": "California",
+          "new": "Kentucky"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Richmond is situated within the district of California.",
+          "replace": "Richmond is situated within the district of Kentucky."
+        },
+        {
+          "file": "City.md",
+          "find": "The district where Richmond is located is California.",
+          "replace": "The district where Richmond is located is Kentucky."
+        },
+        {
+          "file": "City.md",
+          "find": "the city of Richmond is located in the district of California.",
+          "replace": "the city of Richmond is located in the district of Kentucky."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 3,
+            "column": "District",
+            "read_mutated": "Kentucky",
+            "read_original": "California",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Moers population: 106837 -> 128415",
+      "cells": [
+        {
+          "table": "City",
+          "row": 7,
+          "primary_key": {
+            "ID": 3143
+          },
+          "column": "Population",
+          "old": 106837,
+          "new": 128415
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Moers has a recorded population of 106,837.",
+          "replace": "Moers has a recorded population of 128,415."
+        },
+        {
+          "file": "City.md",
+          "find": "the population of Moers is exactly 106837.",
+          "replace": "the population of Moers is exactly 128415."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 7,
+            "column": "Population",
+            "read_mutated": 128415,
+            "read_original": 106837,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Drobeta-Turnu Severin population: 117865 -> 143290",
+      "cells": [
+        {
+          "table": "City",
+          "row": 10,
+          "primary_key": {
+            "ID": 3041
+          },
+          "column": "Population",
+          "old": 117865,
+          "new": 143290
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Drobeta-Turnu Severin is exactly 117865.",
+          "replace": "Drobeta-Turnu Severin is exactly 143290."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 10,
+            "column": "Population",
+            "read_mutated": 143290,
+            "read_original": 117865,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "City 1407 'Sari' (Iran, Mazandaran) renamed 'Darabkuh'",
+      "cells": [
+        {
+          "table": "City",
+          "row": 11,
+          "primary_key": {
+            "ID": 1407
+          },
+          "column": "Name",
+          "old": "Sari",
+          "new": "Darabkuh"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "charters that Sari is a city.",
+          "replace": "charters that Darabkuh is a city."
+        },
+        {
+          "file": "City.md",
+          "find": "The city of Sari is located in Iran.",
+          "replace": "The city of Darabkuh is located in Iran."
+        },
+        {
+          "file": "City.md",
+          "find": "Moving to the Middle East, Sari is a city",
+          "replace": "Moving to the Middle East, Darabkuh is a city"
+        },
+        {
+          "file": "City.md",
+          "find": "The district where Sari is located is Mazandaran.",
+          "replace": "The district where Darabkuh is located is Mazandaran."
+        },
+        {
+          "file": "City.md",
+          "find": "Similarly, Sari is a city located in the country of Iran,",
+          "replace": "Similarly, Darabkuh is a city located in the country of Iran,"
+        },
+        {
+          "file": "City.md",
+          "find": "The city of Sari is situated within the Mazandaran district.",
+          "replace": "The city of Darabkuh is situated within the Mazandaran district."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 11,
+            "column": "Name",
+            "read_mutated": "Darabkuh",
+            "read_original": "Sari",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Montevideo population: 1236000 -> 1418000",
+      "cells": [
+        {
+          "table": "City",
+          "row": 18,
+          "primary_key": {
+            "ID": 3492
+          },
+          "column": "Population",
+          "old": 1236000,
+          "new": 1418000
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "its population stands precisely at 1236000.",
+          "replace": "its population stands precisely at 1418000."
+        },
+        {
+          "file": "City.md",
+          "find": "the primary settlement boasts a recorded population of 1,236,000.",
+          "replace": "the primary settlement boasts a recorded population of 1,418,000."
+        },
+        {
+          "file": "City.md",
+          "find": "the number of the population in the area is exactly 1,236,000.",
+          "replace": "the number of the population in the area is exactly 1,418,000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 18,
+            "column": "Population",
+            "read_mutated": 1418000,
+            "read_original": 1236000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Kecskemét district: Bács-Kiskun -> Heves",
+      "cells": [
+        {
+          "table": "City",
+          "row": 20,
+          "primary_key": {
+            "ID": 3490
+          },
+          "column": "District",
+          "old": "Bács-Kiskun",
+          "new": "Heves"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The district where the city of Kecskemét is located is Bács-Kiskun.",
+          "replace": "The district where the city of Kecskemét is located is Heves."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 20,
+            "column": "District",
+            "read_mutated": "Heves",
+            "read_original": "Bács-Kiskun",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "City 3131 'Heilbronn' (Germany, Baden-Württemberg) renamed 'Weinsfeld'",
+      "cells": [
+        {
+          "table": "City",
+          "row": 26,
+          "primary_key": {
+            "ID": 3131
+          },
+          "column": "Name",
+          "old": "Heilbronn",
+          "new": "Weinsfeld"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "There is a city named Heilbronn.",
+          "replace": "There is a city named Weinsfeld."
+        },
+        {
+          "file": "City.md",
+          "find": "In Western Europe, Heilbronn is located within the country of Germany.",
+          "replace": "In Western Europe, Weinsfeld is located within the country of Germany."
+        },
+        {
+          "file": "City.md",
+          "find": "the city of Heilbronn is located in Germany^(15)",
+          "replace": "the city of Weinsfeld is located in Germany^(15)"
+        },
+        {
+          "file": "City.md",
+          "find": "the district where Heilbronn is situated is Baden-Württemberg.",
+          "replace": "the district where Weinsfeld is situated is Baden-Württemberg."
+        },
+        {
+          "file": "City.md",
+          "find": "Finally, Heilbronn is situated within the district of Baden-Württemberg,",
+          "replace": "Finally, Weinsfeld is situated within the district of Baden-Württemberg,"
+        },
+        {
+          "file": "City.md",
+          "find": "The city of Heilbronn is located in the country of Germany.",
+          "replace": "The city of Weinsfeld is located in the country of Germany."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 26,
+            "column": "Name",
+            "read_mutated": "Weinsfeld",
+            "read_original": "Heilbronn",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "City 604 'Milagro' (Ecuador, Guayas) renamed 'Yaguachal'",
+      "cells": [
+        {
+          "table": "City",
+          "row": 27,
+          "primary_key": {
+            "ID": 604
+          },
+          "column": "Name",
+          "old": "Milagro",
+          "new": "Yaguachal"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The name of this city is Milagro., and subsequent census data formally establishes that Milagro has a recorded population of 124,177.",
+          "replace": "The name of this city is Yaguachal., and subsequent census data formally establishes that Yaguachal has a recorded population of 124,177."
+        },
+        {
+          "file": "City.md",
+          "find": "the city of Milagro is located within the country of Ecuador,",
+          "replace": "the city of Yaguachal is located within the country of Ecuador,"
+        },
+        {
+          "file": "City.md",
+          "find": "Milagro is situated in the district of Guayas,",
+          "replace": "Yaguachal is situated in the district of Guayas,"
+        },
+        {
+          "file": "City.md",
+          "find": "where Milagro is a settlement located within the nation of Ecuador.",
+          "replace": "where Yaguachal is a settlement located within the nation of Ecuador."
+        },
+        {
+          "file": "City.md",
+          "find": "The district that encompasses Milagro is known as Guayas.",
+          "replace": "The district that encompasses Yaguachal is known as Guayas."
+        },
+        {
+          "file": "City.md",
+          "find": "the total number of the population in the Milagro area is exactly 124177.",
+          "replace": "the total number of the population in the Yaguachal area is exactly 124177."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 27,
+            "column": "Name",
+            "read_mutated": "Yaguachal",
+            "read_original": "Milagro",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Melbourne population: 2865329 -> 3127456",
+      "cells": [
+        {
+          "table": "City",
+          "row": 28,
+          "primary_key": {
+            "ID": 131
+          },
+          "column": "Population",
+          "old": 2865329,
+          "new": 3127456
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "contains a single major settlement with a population of 2,865,329.",
+          "replace": "contains a single major settlement with a population of 3,127,456."
+        },
+        {
+          "file": "City.md",
+          "find": "which accounts for a total population of 2,865,329.",
+          "replace": "which accounts for a total population of 3,127,456."
+        },
+        {
+          "file": "City.md",
+          "find": "a total resident population of exactly 2865329,",
+          "replace": "a total resident population of exactly 3127456,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 28,
+            "column": "Population",
+            "read_mutated": 3127456,
+            "read_original": 2865329,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Germiston population: 164252 -> 187903",
+      "cells": [
+        {
+          "table": "City",
+          "row": 29,
+          "primary_key": {
+            "ID": 746
+          },
+          "column": "Population",
+          "old": 164252,
+          "new": 187903
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the number of the population in the Germiston area is exactly 164,252.",
+          "replace": "the number of the population in the Germiston area is exactly 187,903."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 29,
+            "column": "Population",
+            "read_mutated": 187903,
+            "read_original": 164252,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Saqqez district: Kordestan -> Hamadan",
+      "cells": [
+        {
+          "table": "City",
+          "row": 30,
+          "primary_key": {
+            "ID": 1428
+          },
+          "column": "District",
+          "old": "Kordestan",
+          "new": "Hamadan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the district where Saqqez is located is Kordestan,",
+          "replace": "the district where Saqqez is located is Hamadan,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 30,
+            "column": "District",
+            "read_mutated": "Hamadan",
+            "read_original": "Kordestan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Sheikhupura district: Punjab -> Sind",
+      "cells": [
+        {
+          "table": "City",
+          "row": 34,
+          "primary_key": {
+            "ID": 2837
+          },
+          "column": "District",
+          "old": "Punjab",
+          "new": "Sind"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Sheikhupura is situated within the district of Punjab,",
+          "replace": "Sheikhupura is situated within the district of Sind,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 34,
+            "column": "District",
+            "read_mutated": "Sind",
+            "read_original": "Punjab",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015",
+        "t016",
+        "t017",
+        "t018"
+      ],
+      "summary": "City 2385 'Kongju' renamed 'Changhyon', population 131229 -> 158764; Kongju and Nonsan district Chungchongnam -> Chollabuk",
+      "cells": [
+        {
+          "table": "City",
+          "row": 37,
+          "primary_key": {
+            "ID": 2385
+          },
+          "column": "District",
+          "old": "Chungchongnam",
+          "new": "Chollabuk"
+        },
+        {
+          "table": "City",
+          "row": 37,
+          "primary_key": {
+            "ID": 2385
+          },
+          "column": "Name",
+          "old": "Kongju",
+          "new": "Changhyon"
+        },
+        {
+          "table": "City",
+          "row": 37,
+          "primary_key": {
+            "ID": 2385
+          },
+          "column": "Population",
+          "old": 131229,
+          "new": 158764
+        },
+        {
+          "table": "City",
+          "row": 38,
+          "primary_key": {
+            "ID": 2378
+          },
+          "column": "District",
+          "old": "Chungchongnam",
+          "new": "Chollabuk"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Meanwhile, in East Asia, Kongju is a city located in South Korea.",
+          "replace": "Meanwhile, in East Asia, Changhyon is a city located in South Korea."
+        },
+        {
+          "file": "City.md",
+          "find": "as observed where Kongju is a city situated in South Korea,",
+          "replace": "as observed where Changhyon is a city situated in South Korea,"
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where Kongju is located is Chungchongnam.",
+          "replace": "the specific district where Changhyon is located is Chollabuk."
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where Nonsan locates is Chungchongnam,",
+          "replace": "the specific district where Nonsan locates is Chollabuk,"
+        },
+        {
+          "file": "City.md",
+          "find": "The city of Kongju is located in the country of South Korea,",
+          "replace": "The city of Changhyon is located in the country of South Korea,"
+        },
+        {
+          "file": "City.md",
+          "find": "the total population of Kongju is exactly 131229.",
+          "replace": "the total population of Changhyon is exactly 158764."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 37,
+            "column": "District",
+            "read_mutated": "Chollabuk",
+            "read_original": "Chungchongnam",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "City",
+            "row": 37,
+            "column": "Name",
+            "read_mutated": "Changhyon",
+            "read_original": "Kongju",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "City",
+            "row": 37,
+            "column": "Population",
+            "read_mutated": 158764,
+            "read_original": 131229,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "City",
+            "row": 38,
+            "column": "District",
+            "read_mutated": "Chollabuk",
+            "read_original": "Chungchongnam",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Ganzhou district: Jiangxi -> Fujian",
+      "cells": [
+        {
+          "table": "City",
+          "row": 42,
+          "primary_key": {
+            "ID": 2048
+          },
+          "column": "District",
+          "old": "Jiangxi",
+          "new": "Fujian"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the specific district where Ganzhou is situated is Jiangxi,",
+          "replace": "the specific district where Ganzhou is situated is Fujian,"
+        },
+        {
+          "file": "City.md",
+          "find": "Ganzhou is part of the Jiangxi district,",
+          "replace": "Ganzhou is part of the Fujian district,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 42,
+            "column": "District",
+            "read_mutated": "Fujian",
+            "read_original": "Jiangxi",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Gainesville (USA) district: Florida -> Georgia",
+      "cells": [
+        {
+          "table": "City",
+          "row": 45,
+          "primary_key": {
+            "ID": 4053
+          },
+          "column": "District",
+          "old": "Florida",
+          "new": "Georgia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "link the country to the district of Florida. Within that specific district, census archives register the presence of GAINESVILLE,",
+          "replace": "link the country to the district of Georgia. Within that specific district, census archives register the presence of GAINESVILLE,"
+        },
+        {
+          "file": "City.md",
+          "find": "historical documents initially linked its municipal charter to a sunny southeastern peninsula. Further cross-referencing of these scattered charter records reveals that this peninsula is unequivocally the state of Florida,",
+          "replace": "historical documents initially linked its municipal charter to a southeastern state named after a British king. Further cross-referencing of these scattered charter records reveals that this state is unequivocally the state of Georgia,"
+        },
+        {
+          "file": "City.md",
+          "find": "the city of Gainesville in Florida officially documents",
+          "replace": "the city of Gainesville in Georgia officially documents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 45,
+            "column": "District",
+            "read_mutated": "Georgia",
+            "read_original": "Florida",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "City Moshi: Population 96800 -> 112400",
+      "cells": [
+        {
+          "table": "City",
+          "row": 48,
+          "primary_key": {
+            "ID": 3313
+          },
+          "column": "Population",
+          "old": 96800,
+          "new": 112400
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "total recorded urban population of 96,800, all",
+          "replace": "total recorded urban population of 112,400, all"
+        },
+        {
+          "file": "City.md",
+          "find": "Moshi, which has a population of 96,800.",
+          "replace": "Moshi, which has a population of 112,400."
+        },
+        {
+          "file": "City.md",
+          "find": "a base estimate of 100,000 individuals, but subsequent logical audits required a strict deduction of exactly 3,200",
+          "replace": "a base estimate of 115,600 individuals, but subsequent logical audits required a strict deduction of exactly 3,200"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 48,
+            "column": "Population",
+            "read_mutated": 112400,
+            "read_original": 96800,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022"
+      ],
+      "summary": "City Spokane: District Washington -> Idaho",
+      "cells": [
+        {
+          "table": "City",
+          "row": 50,
+          "primary_key": {
+            "ID": 3889
+          },
+          "column": "District",
+          "old": "Washington",
+          "new": "Idaho"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The district where Spokane is located is Washington.",
+          "replace": "The district where Spokane is located is Idaho."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 50,
+            "column": "District",
+            "read_mutated": "Idaho",
+            "read_original": "Washington",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t023"
+      ],
+      "summary": "City Shahr-e Kord: Population 100477 -> 128913",
+      "cells": [
+        {
+          "table": "City",
+          "row": 55,
+          "primary_key": {
+            "ID": 1438
+          },
+          "column": "Population",
+          "old": 100477,
+          "new": 128913
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the total population of Shahr-e Kord is exactly 100477.",
+          "replace": "the total population of Shahr-e Kord is exactly 128913."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 55,
+            "column": "Population",
+            "read_mutated": 128913,
+            "read_original": 100477,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t024"
+      ],
+      "summary": "City Nanking [Nanjing]: Population 2870300 -> 3412600",
+      "cells": [
+        {
+          "table": "City",
+          "row": 62,
+          "primary_key": {
+            "ID": 1899
+          },
+          "column": "Population",
+          "old": 2870300,
+          "new": 3412600
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Nanking [Nanjing] is exactly 2870300.",
+          "replace": "Nanking [Nanjing] is exactly 3412600."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 62,
+            "column": "Population",
+            "read_mutated": 3412600,
+            "read_original": 2870300,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t029"
+      ],
+      "summary": "City Yong-in: District Kyonggi -> Kangwon",
+      "cells": [
+        {
+          "table": "City",
+          "row": 70,
+          "primary_key": {
+            "ID": 2362
+          },
+          "column": "District",
+          "old": "Kyonggi",
+          "new": "Kangwon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the district where the city of Yong-in is located is known as Kyonggi,",
+          "replace": "the district where the city of Yong-in is located is known as Kangwon,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 70,
+            "column": "District",
+            "read_mutated": "Kangwon",
+            "read_original": "Kyonggi",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t030"
+      ],
+      "summary": "City Yong-in: Population 242643 -> 318906",
+      "cells": [
+        {
+          "table": "City",
+          "row": 70,
+          "primary_key": {
+            "ID": 2362
+          },
+          "column": "Population",
+          "old": 242643,
+          "new": 318906
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "population in Yong-in is exactly 242643.",
+          "replace": "population in Yong-in is exactly 318906."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 70,
+            "column": "Population",
+            "read_mutated": 318906,
+            "read_original": 242643,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t031"
+      ],
+      "summary": "City Miandoab renamed -> Bakhshabad",
+      "cells": [
+        {
+          "table": "City",
+          "row": 71,
+          "primary_key": {
+            "ID": 1445
+          },
+          "column": "Name",
+          "old": "Miandoab",
+          "new": "Bakhshabad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The name of the city is Miandoab.",
+          "replace": "The name of the city is Bakhshabad."
+        },
+        {
+          "file": "City.md",
+          "find": "Miandoab is a city located within the borders of Iran",
+          "replace": "Bakhshabad is a city located within the borders of Iran"
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where Miandoab is located",
+          "replace": "the specific district where Bakhshabad is located"
+        },
+        {
+          "file": "City.md",
+          "find": "Miandoab is a location situated within the country of Iran",
+          "replace": "Bakhshabad is a location situated within the country of Iran"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 71,
+            "column": "Name",
+            "read_mutated": "Bakhshabad",
+            "read_original": "Miandoab",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t032"
+      ],
+      "summary": "City San Jose renamed -> Santa Corvina",
+      "cells": [
+        {
+          "table": "City",
+          "row": 75,
+          "primary_key": {
+            "ID": 3803
+          },
+          "column": "Name",
+          "old": "San Jose",
+          "new": "Santa Corvina"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The exact name of this city is San Jose.",
+          "replace": "The exact name of this city is Santa Corvina."
+        },
+        {
+          "file": "City.md",
+          "find": "In North America, San Jose is a city situated",
+          "replace": "In North America, Santa Corvina is a city situated"
+        },
+        {
+          "file": "City.md",
+          "find": "the district where San Jose locates is California",
+          "replace": "the district where Santa Corvina locates is California"
+        },
+        {
+          "file": "City.md",
+          "find": "governance, San Jose is located within the United States",
+          "replace": "governance, Santa Corvina is located within the United States"
+        },
+        {
+          "file": "City.md",
+          "find": "population in San Jose is exactly 894943",
+          "replace": "population in Santa Corvina is exactly 894943"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 75,
+            "column": "Name",
+            "read_mutated": "Santa Corvina",
+            "read_original": "San Jose",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t034"
+      ],
+      "summary": "City Potchefstroom: District North West -> Free State",
+      "cells": [
+        {
+          "table": "City",
+          "row": 79,
+          "primary_key": {
+            "ID": 751
+          },
+          "column": "District",
+          "old": "North West",
+          "new": "Free State"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the district where Potchefstroom is situated is North West^(12)",
+          "replace": "the district where Potchefstroom is situated is Free State^(12)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 79,
+            "column": "District",
+            "read_mutated": "Free State",
+            "read_original": "North West",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t035"
+      ],
+      "summary": "City La Serena renamed -> Puerto Almagro",
+      "cells": [
+        {
+          "table": "City",
+          "row": 85,
+          "primary_key": {
+            "ID": 572
+          },
+          "column": "Name",
+          "old": "La Serena",
+          "new": "Puerto Almagro"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the name of this city is La Serena, while",
+          "replace": "the name of this city is Puerto Almagro, while"
+        },
+        {
+          "file": "City.md",
+          "find": "La Serena is a city located within the borders of Chile",
+          "replace": "Puerto Almagro is a city located within the borders of Chile"
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where La Serena is situated is Coquimbo",
+          "replace": "the specific district where Puerto Almagro is situated is Coquimbo"
+        },
+        {
+          "file": "City.md",
+          "find": "observed that La Serena is located within the country of Chile",
+          "replace": "observed that Puerto Almagro is located within the country of Chile"
+        },
+        {
+          "file": "City.md",
+          "find": "La Serena is part of the Coquimbo district",
+          "replace": "Puerto Almagro is part of the Coquimbo district"
+        },
+        {
+          "file": "City.md",
+          "find": "population in the La Serena area is exactly 137409",
+          "replace": "population in the Puerto Almagro area is exactly 137409"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 85,
+            "column": "Name",
+            "read_mutated": "Puerto Almagro",
+            "read_original": "La Serena",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t036"
+      ],
+      "summary": "City Guayaquil renamed -> Puerto Castellón",
+      "cells": [
+        {
+          "table": "City",
+          "row": 86,
+          "primary_key": {
+            "ID": 593
+          },
+          "column": "Name",
+          "old": "Guayaquil",
+          "new": "Puerto Castellón"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The city of Guayaquil is located within Ecuador.",
+          "replace": "The city of Puerto Castellón is located within Ecuador."
+        },
+        {
+          "file": "City.md",
+          "find": "Guayaquil is situated in the Guayas district",
+          "replace": "Puerto Castellón is situated in the Guayas district"
+        },
+        {
+          "file": "City.md",
+          "find": "The population of Guayaquil is 2,070,040.",
+          "replace": "The population of Puerto Castellón is 2,070,040."
+        },
+        {
+          "file": "City.md",
+          "find": "Guayaquil is a populated city located within the nation of Ecuador",
+          "replace": "Puerto Castellón is a populated city located within the nation of Ecuador"
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where Guayaquil is located is known as Guayas",
+          "replace": "the specific district where Puerto Castellón is located is known as Guayas"
+        },
+        {
+          "file": "City.md",
+          "find": "Guayaquil is a city located in Ecuador, which serves",
+          "replace": "Puerto Castellón is a city located in Ecuador, which serves"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 86,
+            "column": "Name",
+            "read_mutated": "Puerto Castellón",
+            "read_original": "Guayaquil",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t037"
+      ],
+      "summary": "City Hradec Králové: District Východní Cechy -> Severní Cechy",
+      "cells": [
+        {
+          "table": "City",
+          "row": 94,
+          "primary_key": {
+            "ID": 3346
+          },
+          "column": "District",
+          "old": "Východní Cechy",
+          "new": "Severní Cechy"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "Hradec Králové is located is known as Východní Cechy^(19)",
+          "replace": "Hradec Králové is located is known as Severní Cechy^(19)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 94,
+            "column": "District",
+            "read_mutated": "Severní Cechy",
+            "read_original": "Východní Cechy",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t038"
+      ],
+      "summary": "City Tampere renamed -> Kalliovesi",
+      "cells": [
+        {
+          "table": "City",
+          "row": 96,
+          "primary_key": {
+            "ID": 3238
+          },
+          "column": "Name",
+          "old": "Tampere",
+          "new": "Kalliovesi"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "regarding Nordic governance models, Tampere is a city.",
+          "replace": "regarding Nordic governance models, Kalliovesi is a city."
+        },
+        {
+          "file": "City.md",
+          "find": "Finally, Tampere is located in the country of Finland",
+          "replace": "Finally, Kalliovesi is located in the country of Finland"
+        },
+        {
+          "file": "City.md",
+          "find": "Tampere is a city located within the nation of Finland",
+          "replace": "Kalliovesi is a city located within the nation of Finland"
+        },
+        {
+          "file": "City.md",
+          "find": "the specific district where Tampere is situated is Pirkanmaa",
+          "replace": "the specific district where Kalliovesi is situated is Pirkanmaa"
+        },
+        {
+          "file": "City.md",
+          "find": "it is evident that Tampere is located within the country of Finland",
+          "replace": "it is evident that Kalliovesi is located within the country of Finland"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 96,
+            "column": "Name",
+            "read_mutated": "Kalliovesi",
+            "read_original": "Tampere",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t039",
+        "t040"
+      ],
+      "summary": "City Gujrat renamed -> Rasulpur Kalan, District Punjab -> Sindh",
+      "cells": [
+        {
+          "table": "City",
+          "row": 98,
+          "primary_key": {
+            "ID": 2839
+          },
+          "column": "Name",
+          "old": "Gujrat",
+          "new": "Rasulpur Kalan"
+        },
+        {
+          "table": "City",
+          "row": 98,
+          "primary_key": {
+            "ID": 2839
+          },
+          "column": "District",
+          "old": "Punjab",
+          "new": "Sindh"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "whereby Gujrat is the name of a city located within Pakistan",
+          "replace": "whereby Rasulpur Kalan is the name of a city located within Pakistan"
+        },
+        {
+          "file": "City.md",
+          "find": "The city of Gujrat is located in Pakistan.",
+          "replace": "The city of Rasulpur Kalan is located in Pakistan."
+        },
+        {
+          "file": "City.md",
+          "find": "Gujrat is situated within the Punjab district.",
+          "replace": "Rasulpur Kalan is situated within the Sindh district."
+        },
+        {
+          "file": "City.md",
+          "find": "demonstrate that Gujrat is located in Pakistan",
+          "replace": "demonstrate that Rasulpur Kalan is located in Pakistan"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 98,
+            "column": "Name",
+            "read_mutated": "Rasulpur Kalan",
+            "read_original": "Gujrat",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "City",
+            "row": 98,
+            "column": "District",
+            "read_mutated": "Sindh",
+            "read_original": "Punjab",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Netherlands Antilles government form: Nonmetropolitan Territory of The Netherlands -> Dependent Territory of The Netherlands",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 2,
+          "primary_key": {
+            "Code": "ANT"
+          },
+          "column": "GovernmentForm",
+          "old": "Nonmetropolitan Territory of The Netherlands",
+          "new": "Dependent Territory of The Netherlands"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "is designated as a Nonmetropolitan Territory of The Netherlands.",
+          "replace": "is designated as a Dependent Territory of The Netherlands."
+        },
+        {
+          "file": "Country.md",
+          "find": "the Netherlands Antilles are a nonmetropolitan territory^(10)",
+          "replace": "the Netherlands Antilles are a dependent territory^(10)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 2,
+            "column": "GovernmentForm",
+            "read_mutated": "Dependent Territory of The Netherlands",
+            "read_original": "Nonmetropolitan Territory of The Netherlands",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Netherlands Antilles head of state: Beatrix -> Margriet",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 2,
+          "primary_key": {
+            "Code": "ANT"
+          },
+          "column": "HeadOfState",
+          "old": "Beatrix",
+          "new": "Margriet"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The head of state for the Netherlands Antilles was Queen Beatrix.",
+          "replace": "The head of state for the Netherlands Antilles was Queen Margriet."
+        },
+        {
+          "file": "Country.md",
+          "find": "the formal head of state for the region is Beatrix.,",
+          "replace": "the formal head of state for the region is Margriet.,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 2,
+            "column": "HeadOfState",
+            "read_mutated": "Margriet",
+            "read_original": "Beatrix",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Netherlands Antilles surface area: 800.0 -> 960.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 2,
+          "primary_key": {
+            "Code": "ANT"
+          },
+          "column": "SurfaceArea",
+          "old": 800.0,
+          "new": 960.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "covers a total land area of 800.0 square kilometers",
+          "replace": "covers a total land area of 960.0 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 2,
+            "column": "SurfaceArea",
+            "read_mutated": 960.0,
+            "read_original": 800.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Svalbard and Jan Mayen government form: Dependent Territory of Norway -> Part of Norway",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 3,
+          "primary_key": {
+            "Code": "SJM"
+          },
+          "column": "GovernmentForm",
+          "old": "Dependent Territory of Norway",
+          "new": "Part of Norway"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Svalbard and Jan Mayen is a dependent territory of Norway.",
+          "replace": "Svalbard and Jan Mayen is formally a part of Norway."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 3,
+            "column": "GovernmentForm",
+            "read_mutated": "Part of Norway",
+            "read_original": "Dependent Territory of Norway",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Svalbard and Jan Mayen local name: Svalbard og Jan Mayen -> Norsk Polarterritorium",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 3,
+          "primary_key": {
+            "Code": "SJM"
+          },
+          "column": "LocalName",
+          "old": "Svalbard og Jan Mayen",
+          "new": "Norsk Polarterritorium"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the territory of Svalbard and Jan Mayen is Svalbard og Jan Mayen.",
+          "replace": "the territory of Svalbard and Jan Mayen is Norsk Polarterritorium."
+        },
+        {
+          "file": "Country.md",
+          "find": "it is referred to as Svalbard og Jan Mayen.¹⁶",
+          "replace": "it is referred to as Norsk Polarterritorium.¹⁶"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 3,
+            "column": "LocalName",
+            "read_mutated": "Norsk Polarterritorium",
+            "read_original": "Svalbard og Jan Mayen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Fiji Islands capital ID: 764 -> 781",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 4,
+          "primary_key": {
+            "Code": "FJI"
+          },
+          "column": "Capital",
+          "old": 764,
+          "new": 781
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "capital of the Fiji Islands is 764 and",
+          "replace": "capital of the Fiji Islands is 781 and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 4,
+            "column": "Capital",
+            "read_mutated": 781,
+            "read_original": 764,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Ecuador government form: Republic -> Federal Republic",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 5,
+          "primary_key": {
+            "Code": "ECU"
+          },
+          "column": "GovernmentForm",
+          "old": "Republic",
+          "new": "Federal Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Ecuador's system of governance is a republic.",
+          "replace": "Ecuador's system of governance is a federal republic."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 5,
+            "column": "GovernmentForm",
+            "read_mutated": "Federal Republic",
+            "read_original": "Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Djibouti capital ID: 585 -> 602",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 6,
+          "primary_key": {
+            "Code": "DJI"
+          },
+          "column": "Capital",
+          "old": 585,
+          "new": 602
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the capital of Djibouti under the ID '585'",
+          "replace": "the capital of Djibouti under the ID '602'"
+        },
+        {
+          "file": "Country.md",
+          "find": "the ID '585' corresponds to the city name of Djibouti City",
+          "replace": "the ID '602' corresponds to the city name of Djibouti City"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 6,
+            "column": "Capital",
+            "read_mutated": 602,
+            "read_original": 585,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Djibouti head of state: Ismail Omar Guelleh -> Ahmed Dini Warsame",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 6,
+          "primary_key": {
+            "Code": "DJI"
+          },
+          "column": "HeadOfState",
+          "old": "Ismail Omar Guelleh",
+          "new": "Ahmed Dini Warsame"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Djibouti's head of state is Ismail Omar Guelleh.",
+          "replace": "Djibouti's head of state is Ahmed Dini Warsame."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 6,
+            "column": "HeadOfState",
+            "read_mutated": "Ahmed Dini Warsame",
+            "read_original": "Ismail Omar Guelleh",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Djibouti life expectancy: 50.8 -> 55.4",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 6,
+          "primary_key": {
+            "Code": "DJI"
+          },
+          "column": "LifeExpectancy",
+          "old": 50.8,
+          "new": 55.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the life expectancy in Djibouti is 50.8 years",
+          "replace": "the life expectancy in Djibouti is 55.4 years"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 6,
+            "column": "LifeExpectancy",
+            "read_mutated": 55.4,
+            "read_original": 50.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Botswana surface area: 581730.0 -> 612450.0 (written in thousands of km2)",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 7,
+          "primary_key": {
+            "Code": "BWA"
+          },
+          "column": "SurfaceArea",
+          "old": 581730.0,
+          "new": 612450.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Botswana covers exactly 581.73 thousand square kilometers",
+          "replace": "Botswana covers exactly 612.45 thousand square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 7,
+            "column": "SurfaceArea",
+            "read_mutated": 612450.0,
+            "read_original": 581730.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Belarus government form: Republic -> Federal Republic",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 9,
+          "primary_key": {
+            "Code": "BLR"
+          },
+          "column": "GovernmentForm",
+          "old": "Republic",
+          "new": "Federal Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The system of government in Belarus is formally designated as a republic.",
+          "replace": "The system of government in Belarus is formally designated as a federal republic."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 9,
+            "column": "GovernmentForm",
+            "read_mutated": "Federal Republic",
+            "read_original": "Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Yugoslavia local name: Jugoslavija -> Srbija i Crna Gora",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 11,
+          "primary_key": {
+            "Code": "YUG"
+          },
+          "column": "LocalName",
+          "old": "Jugoslavija",
+          "new": "Srbija i Crna Gora"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the country was known as Jugoslavija.",
+          "replace": "the country was known as Srbija i Crna Gora."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 11,
+            "column": "LocalName",
+            "read_mutated": "Srbija i Crna Gora",
+            "read_original": "Jugoslavija",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Namibia independence year: 1990 -> 1987",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 14,
+          "primary_key": {
+            "Code": "NAM"
+          },
+          "column": "IndepYear",
+          "old": 1990,
+          "new": 1987
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Namibia achieved its independence in the year 1990.",
+          "replace": "Namibia achieved its independence in the year 1987."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 14,
+            "column": "IndepYear",
+            "read_mutated": 1987,
+            "read_original": 1990,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Argentina government form: Federal Republic -> Republic",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 16,
+          "primary_key": {
+            "Code": "ARG"
+          },
+          "column": "GovernmentForm",
+          "old": "Federal Republic",
+          "new": "Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The system of governance in Argentina is structured as a Federal Republic.",
+          "replace": "The system of governance in Argentina is structured as a Republic."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 16,
+            "column": "GovernmentForm",
+            "read_mutated": "Republic",
+            "read_original": "Federal Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Argentina independence year: 1816 -> 1819 (May Revolution 1810 + nine years)",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 16,
+          "primary_key": {
+            "Code": "ARG"
+          },
+          "column": "IndepYear",
+          "old": 1816,
+          "new": 1819
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "was issued exactly six years after the start of this revolution.",
+          "replace": "was issued exactly nine years after the start of this revolution."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 16,
+            "column": "IndepYear",
+            "read_mutated": 1819,
+            "read_original": 1816,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Argentina surface area: 2780400.0 -> 2651900.0 (written in millions of km2)",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 16,
+          "primary_key": {
+            "Code": "ARG"
+          },
+          "column": "SurfaceArea",
+          "old": 2780400.0,
+          "new": 2651900.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "covers an area of 2.7804 million square kilometers",
+          "replace": "covers an area of 2.6519 million square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 16,
+            "column": "SurfaceArea",
+            "read_mutated": 2651900.0,
+            "read_original": 2780400.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t065"
+      ],
+      "summary": "United Arab Emirates GNP: 37966.0 -> 41283.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 17,
+          "primary_key": {
+            "Code": "ARE"
+          },
+          "column": "GNP",
+          "old": 37966.0,
+          "new": 41283.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the United Arab Emirates is recorded at 37966.0.",
+          "replace": "the United Arab Emirates is recorded at 41283.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 17,
+            "column": "GNP",
+            "read_mutated": 41283.0,
+            "read_original": 37966.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Czech Republic surface area: 78866.0 -> 81342.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 19,
+          "primary_key": {
+            "Code": "CZE"
+          },
+          "column": "SurfaceArea",
+          "old": 78866.0,
+          "new": 81342.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "covers a surface area of 78,866 square kilometers",
+          "replace": "covers a surface area of 81,342 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 19,
+            "column": "SurfaceArea",
+            "read_mutated": 81342.0,
+            "read_original": 78866.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Macao population: 473000 -> 512000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 21,
+          "primary_key": {
+            "Code": "MAC"
+          },
+          "column": "Population",
+          "old": 473000,
+          "new": 512000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Macao's population is recorded at 473,000.",
+          "replace": "Macao's population is recorded at 512,000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 21,
+            "column": "Population",
+            "read_mutated": 512000,
+            "read_original": 473000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t072"
+      ],
+      "summary": "South Africa GNP: 116729.0 -> 138412.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 23,
+          "primary_key": {
+            "Code": "ZAF"
+          },
+          "column": "GNP",
+          "old": 116729.0,
+          "new": 138412.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "South Africa's Gross National Product (GNP) was recorded as $116,729 million.",
+          "replace": "South Africa's Gross National Product (GNP) was recorded as $138,412 million."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 23,
+            "column": "GNP",
+            "read_mutated": 138412.0,
+            "read_original": 116729.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t073"
+      ],
+      "summary": "South Africa GNPOld (revised figure, World Bank distractor 123,550 kept): 129092.0 -> 141385.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 23,
+          "primary_key": {
+            "Code": "ZAF"
+          },
+          "column": "GNPOld",
+          "old": 129092.0,
+          "new": 141385.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the revised figure from the National Bureau of Economic Review was $129,092 million.",
+          "replace": "the revised figure from the National Bureau of Economic Review was $141,385 million."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 23,
+            "column": "GNPOld",
+            "read_mutated": 141385.0,
+            "read_original": 129092.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t074"
+      ],
+      "summary": "South Africa LocalName: 'South Africa' -> 'Suid-Afrika'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 23,
+          "primary_key": {
+            "Code": "ZAF"
+          },
+          "column": "LocalName",
+          "old": "South Africa",
+          "new": "Suid-Afrika"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Turning to the African continent, the local name for the country is South Africa.^(48)",
+          "replace": "Turning to the African continent, the local name for South Africa is Suid-Afrika.^(48)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 23,
+            "column": "LocalName",
+            "read_mutated": "Suid-Afrika",
+            "read_original": "South Africa",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Mozambique GNPOld (corrected value; distractor 2701 kept): 2711.0 -> 3184.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 24,
+          "primary_key": {
+            "Code": "MOZ"
+          },
+          "column": "GNPOld",
+          "old": 2711.0,
+          "new": 3184.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the officially recognized previous GNP for Mozambique is now recorded as 2711.",
+          "replace": "the officially recognized previous GNP for Mozambique is now recorded as 3184."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 24,
+            "column": "GNPOld",
+            "read_mutated": 3184.0,
+            "read_original": 2711.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Costa Rica Population: 4023000 -> 3586000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 25,
+          "primary_key": {
+            "Code": "CRI"
+          },
+          "column": "Population",
+          "old": 4023000,
+          "new": 3586000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Costa Rica's population is recorded as 4,023,000.",
+          "replace": "Costa Rica's population is recorded as 3,586,000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 25,
+            "column": "Population",
+            "read_mutated": 3586000,
+            "read_original": 4023000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Pitcairn Capital: 2912 -> 2947",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 27,
+          "primary_key": {
+            "Code": "PCN"
+          },
+          "column": "Capital",
+          "old": 2912,
+          "new": 2947
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the numerical identifier for Pitcairn's capital is 2912.",
+          "replace": "the numerical identifier for Pitcairn's capital is 2947."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 27,
+            "column": "Capital",
+            "read_mutated": 2947,
+            "read_original": 2912,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Germany LocalName: 'Deutschland' -> 'Bundesrepublik Deutschland'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 31,
+          "primary_key": {
+            "Code": "DEU"
+          },
+          "column": "LocalName",
+          "old": "Deutschland",
+          "new": "Bundesrepublik Deutschland"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the local name for Germany is Deutschland.^(56)",
+          "replace": "the local name for Germany is Bundesrepublik Deutschland.^(56)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 31,
+            "column": "LocalName",
+            "read_mutated": "Bundesrepublik Deutschland",
+            "read_original": "Deutschland",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t085"
+      ],
+      "summary": "Kiribati Population: 83000 -> 97000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 32,
+          "primary_key": {
+            "Code": "KIR"
+          },
+          "column": "Population",
+          "old": 83000,
+          "new": 97000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Kiribati has a population of 83,000.",
+          "replace": "Kiribati has a population of 97,000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 32,
+            "column": "Population",
+            "read_mutated": 97000,
+            "read_original": 83000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t086"
+      ],
+      "summary": "Kiribati SurfaceArea: 726.0 -> 811.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 32,
+          "primary_key": {
+            "Code": "KIR"
+          },
+          "column": "SurfaceArea",
+          "old": 726.0,
+          "new": 811.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Kiribati measures exactly 726.0 square kilometers.",
+          "replace": "Kiribati measures exactly 811.0 square kilometers."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 32,
+            "column": "SurfaceArea",
+            "read_mutated": 811.0,
+            "read_original": 726.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Mayotte GovernmentForm: 'Territorial Collectivity of France' -> 'Overseas Department of France'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 33,
+          "primary_key": {
+            "Code": "MYT"
+          },
+          "column": "GovernmentForm",
+          "old": "Territorial Collectivity of France",
+          "new": "Overseas Department of France"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Mayotte's government is formally classified as a Territorial Collectivity of France.",
+          "replace": "Mayotte's government is formally classified as an Overseas Department of France."
+        },
+        {
+          "file": "Country.md",
+          "find": "Mayotte is a collectivity of France located in Eastern Africa.",
+          "replace": "Mayotte is an overseas department of France located in Eastern Africa."
+        },
+        {
+          "file": "Country.md",
+          "find": "Mayotte remains under French administration as a territorial collectivity.",
+          "replace": "Mayotte remains under French administration as an overseas department."
+        },
+        {
+          "file": "Country.md",
+          "find": "Mayotte, as a territorial collectivity of France, recognizes",
+          "replace": "Mayotte, as an overseas department of France, recognizes"
+        },
+        {
+          "file": "Country.md",
+          "find": "concerning overseas collectivities and independent island nations",
+          "replace": "concerning overseas departments and independent island nations"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 33,
+            "column": "GovernmentForm",
+            "read_mutated": "Overseas Department of France",
+            "read_original": "Territorial Collectivity of France",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Falkland Islands SurfaceArea: 12173.0 -> 14862.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 34,
+          "primary_key": {
+            "Code": "FLK"
+          },
+          "column": "SurfaceArea",
+          "old": 12173.0,
+          "new": 14862.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "has a surface area of exactly 12173.0 square kilometers.",
+          "replace": "has a surface area of exactly 14862.0 square kilometers."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 34,
+            "column": "SurfaceArea",
+            "read_mutated": 14862.0,
+            "read_original": 12173.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t091"
+      ],
+      "summary": "Afghanistan Population: 22720000 -> 26415000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 35,
+          "primary_key": {
+            "Code": "AFG"
+          },
+          "column": "Population",
+          "old": 22720000,
+          "new": 26415000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Afghanistan's population is recorded at 22,720,000 people.",
+          "replace": "Afghanistan's population is recorded at 26,415,000 people."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 35,
+            "column": "Population",
+            "read_mutated": 26415000,
+            "read_original": 22720000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t092"
+      ],
+      "summary": "Chile GNPOld: 75780.0 -> 68415.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 37,
+          "primary_key": {
+            "Code": "CHL"
+          },
+          "column": "GNPOld",
+          "old": 75780.0,
+          "new": 68415.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "initially pegged the Gross National Product at $75,780 million for the prior year.",
+          "replace": "initially pegged the Gross National Product at $68,415 million for the prior year."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 37,
+            "column": "GNPOld",
+            "read_mutated": 72949.0,
+            "read_original": 72949.0,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t093"
+      ],
+      "summary": "Qatar GNPOld: 8920.0 -> 7645.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 38,
+          "primary_key": {
+            "Code": "QAT"
+          },
+          "column": "GNPOld",
+          "old": 8920.0,
+          "new": 7645.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the old GNP value for Qatar stood at 8920.0.(8)",
+          "replace": "the old GNP value for Qatar stood at 7645.0.(8)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 38,
+            "column": "GNPOld",
+            "read_mutated": 7645.0,
+            "read_original": 8920.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t095"
+      ],
+      "summary": "United States SurfaceArea: 9363520.0 -> 9184760.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 39,
+          "primary_key": {
+            "Code": "USA"
+          },
+          "column": "SurfaceArea",
+          "old": 9363520.0,
+          "new": 9184760.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "recorded exactly as 9363520.0 square kilometers",
+          "replace": "recorded exactly as 9184760.0 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 39,
+            "column": "SurfaceArea",
+            "read_mutated": 9184760.0,
+            "read_original": 9363520.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t096"
+      ],
+      "summary": "Turks and Caicos Islands Code2: 'TC' -> 'TQ'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 41,
+          "primary_key": {
+            "Code": "TCA"
+          },
+          "column": "Code2",
+          "old": "TC",
+          "new": "TQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Turks and Caicos Islands is TC. Concluding",
+          "replace": "Turks and Caicos Islands is TQ. Concluding"
+        },
+        {
+          "file": "Country.md",
+          "find": "Turks and Caicos Islands is TC, and Switzerland",
+          "replace": "Turks and Caicos Islands is TQ, and Switzerland"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 41,
+            "column": "Code2",
+            "read_mutated": "TQ",
+            "read_original": "TC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t097"
+      ],
+      "summary": "Switzerland GovernmentForm: 'Federation' -> 'Federal Republic'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 42,
+          "primary_key": {
+            "Code": "CHE"
+          },
+          "column": "GovernmentForm",
+          "old": "Federation",
+          "new": "Federal Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The government form of Switzerland is a Federation.",
+          "replace": "The government form of Switzerland is a Federal Republic."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 42,
+            "column": "GovernmentForm",
+            "read_mutated": "Federal Republic",
+            "read_original": "Federation",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t098"
+      ],
+      "summary": "Switzerland IndepYear: 1499 -> 1531",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 42,
+          "primary_key": {
+            "Code": "CHE"
+          },
+          "column": "IndepYear",
+          "old": 1499,
+          "new": 1531
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Switzerland gained its independence in the year 1499.",
+          "replace": "Switzerland gained its independence in the year 1531."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 42,
+            "column": "IndepYear",
+            "read_mutated": 1531,
+            "read_original": 1499,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t099"
+      ],
+      "summary": "Virgin Islands, U.S. Capital (ID of Charlotte Amalie): 4067 -> 4072",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 45,
+          "primary_key": {
+            "Code": "VIR"
+          },
+          "column": "Capital",
+          "old": 4067,
+          "new": 4072
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the ID number for the city of Charlotte Amalie is 4067.",
+          "replace": "the ID number for the city of Charlotte Amalie is 4072."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 45,
+            "column": "Capital",
+            "read_mutated": 4072,
+            "read_original": 4067,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t100"
+      ],
+      "summary": "Virgin Islands, U.S. SurfaceArea: 347.0 -> 382.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 45,
+          "primary_key": {
+            "Code": "VIR"
+          },
+          "column": "SurfaceArea",
+          "old": 347.0,
+          "new": 382.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "a total measurement of this surface area of 347.0 square kilometers.",
+          "replace": "a total measurement of this surface area of 382.0 square kilometers."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 45,
+            "column": "SurfaceArea",
+            "read_mutated": 382.0,
+            "read_original": 347.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t101"
+      ],
+      "summary": "Hungary Code2: 'HU' -> 'HG'",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 47,
+          "primary_key": {
+            "Code": "HUN"
+          },
+          "column": "Code2",
+          "old": "HU",
+          "new": "HG"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Hungary's two-letter country code is HU.",
+          "replace": "Hungary's two-letter country code is HG."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 47,
+            "column": "Code2",
+            "read_mutated": "HG",
+            "read_original": "HU",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t103"
+      ],
+      "summary": "Bahamas IndepYear: 1973 -> 1969",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 48,
+          "primary_key": {
+            "Code": "BHS"
+          },
+          "column": "IndepYear",
+          "old": 1973,
+          "new": 1969
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The Bahamas officially gained its independence in the year 1973.",
+          "replace": "The Bahamas officially gained its independence in the year 1969."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 48,
+            "column": "IndepYear",
+            "read_mutated": 1969,
+            "read_original": 1973,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t105"
+      ],
+      "summary": "Guatemala: region Central America -> Caribbean",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 50,
+          "primary_key": {
+            "Code": "GTM"
+          },
+          "column": "Region",
+          "old": "Central America",
+          "new": "Caribbean"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the region that Guatemala locates in is Central America.^(22)",
+          "replace": "the region that Guatemala locates in is the Caribbean.^(22)"
+        },
+        {
+          "file": "Country.md",
+          "find": "South America, while the region that Guatemala locates in is Central America.",
+          "replace": "South America, while the region that Guatemala locates in is the Caribbean."
+        },
+        {
+          "file": "Country.md",
+          "find": "frequently contrasts with Central American landmasses where Guatemala",
+          "replace": "frequently contrasts with Caribbean landmasses where Guatemala"
+        },
+        {
+          "file": "Country.md",
+          "find": "Finally, in the Central American region, Guatemala declared",
+          "replace": "Finally, in the Caribbean region, Guatemala declared"
+        },
+        {
+          "file": "Country.md",
+          "find": "Within Central America, the life expectancy in Guatemala",
+          "replace": "Within the Caribbean, the life expectancy in Guatemala"
+        },
+        {
+          "file": "Country.md",
+          "find": "Shifting the focus to Central America, official fiscal ledgers reveal that Guatemala's",
+          "replace": "Shifting the focus to the Caribbean, official fiscal ledgers reveal that Guatemala's"
+        },
+        {
+          "file": "Country.md",
+          "find": "within the Central American legal framework, the country is locally known as Guatemala",
+          "replace": "within the Caribbean legal framework, the country is locally known as Guatemala"
+        },
+        {
+          "file": "Country.md",
+          "find": "In Central American legal frameworks, Alfonso Portillo Cabrera",
+          "replace": "In Caribbean legal frameworks, Alfonso Portillo Cabrera"
+        },
+        {
+          "file": "Country.md",
+          "find": "while in Central America, Guatemala's two-letter country code",
+          "replace": "while in the Caribbean, Guatemala's two-letter country code"
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "Similarly, in Central America, the status of indigenous linguistic communities",
+          "replace": "Similarly, in the Caribbean, the status of indigenous linguistic communities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 50,
+            "column": "Region",
+            "read_mutated": "Caribbean",
+            "read_original": "Central America",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t106"
+      ],
+      "summary": "Tuvalu: IndepYear 1978 -> 1986",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 51,
+          "primary_key": {
+            "Code": "TUV"
+          },
+          "column": "IndepYear",
+          "old": 1978,
+          "new": 1986
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Tuvalu officially declared its independence in the year 1978",
+          "replace": "Tuvalu officially declared its independence in the year 1986"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 51,
+            "column": "IndepYear",
+            "read_mutated": 1986,
+            "read_original": 1978,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t107"
+      ],
+      "summary": "Estonia: head of state Lennart Meri -> Arvo Pärnapuu",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 52,
+          "primary_key": {
+            "Code": "EST"
+          },
+          "column": "HeadOfState",
+          "old": "Lennart Meri",
+          "new": "Arvo Pärnapuu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the head of state in Estonia was Lennart Meri.",
+          "replace": "the head of state in Estonia was Arvo Pärnapuu."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 52,
+            "column": "HeadOfState",
+            "read_mutated": "Arvo Pärnapuu",
+            "read_original": "Lennart Meri",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m082",
+      "targets": [
+        "t109"
+      ],
+      "summary": "Antarctica: surface area 13120000.0 -> 14000000.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 53,
+          "primary_key": {
+            "Code": "ATA"
+          },
+          "column": "SurfaceArea",
+          "old": 13120000.0,
+          "new": 14000000.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Antarctica has a surface area of 13120000.0 square kilometers",
+          "replace": "Antarctica has a surface area of 14000000.0 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 53,
+            "column": "SurfaceArea",
+            "read_mutated": 14000000.0,
+            "read_original": 13120000.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m083",
+      "targets": [
+        "t110"
+      ],
+      "summary": "Macedonia: government form Republic -> Federal Republic",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 55,
+          "primary_key": {
+            "Code": "MKD"
+          },
+          "column": "GovernmentForm",
+          "old": "Republic",
+          "new": "Federal Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the system of government in Macedonia is a Republic^(24)",
+          "replace": "the system of government in Macedonia is a Federal Republic^(24)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 55,
+            "column": "GovernmentForm",
+            "read_mutated": "Federal Republic",
+            "read_original": "Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m084",
+      "targets": [
+        "t111"
+      ],
+      "summary": "Macedonia: head of state Boris Trajkovski -> Dimitar Kostovski",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 55,
+          "primary_key": {
+            "Code": "MKD"
+          },
+          "column": "HeadOfState",
+          "old": "Boris Trajkovski",
+          "new": "Dimitar Kostovski"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the Head of State of Macedonia is Boris Trajkovski.",
+          "replace": "the Head of State of Macedonia is Dimitar Kostovski."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 55,
+            "column": "HeadOfState",
+            "read_mutated": "Dimitar Kostovski",
+            "read_original": "Boris Trajkovski",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m085",
+      "targets": [
+        "t113"
+      ],
+      "summary": "Barbados: IndepYear 1966 -> 1971",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 56,
+          "primary_key": {
+            "Code": "BRB"
+          },
+          "column": "IndepYear",
+          "old": 1966,
+          "new": 1971
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Barbados became an independent state in 1966.",
+          "replace": "Barbados became an independent state in 1971."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 56,
+            "column": "IndepYear",
+            "read_mutated": 1971,
+            "read_original": 1966,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m086",
+      "targets": [
+        "t114"
+      ],
+      "summary": "Barbados: local name Barbados -> Bimshire",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 56,
+          "primary_key": {
+            "Code": "BRB"
+          },
+          "column": "LocalName",
+          "old": "Barbados",
+          "new": "Bimshire"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the local name used for the nation is Barbados.",
+          "replace": "the local name used for the nation is Bimshire."
+        },
+        {
+          "file": "Country.md",
+          "find": "the local population officially refers to their country as Barbados.",
+          "replace": "the local population officially refers to their country as Bimshire."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 56,
+            "column": "LocalName",
+            "read_mutated": "Bimshire",
+            "read_original": "Barbados",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m087",
+      "targets": [
+        "t116"
+      ],
+      "summary": "Mongolia: surface area 1566500.0 -> 1382000.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 59,
+          "primary_key": {
+            "Code": "MNG"
+          },
+          "column": "SurfaceArea",
+          "old": 1566500.0,
+          "new": 1382000.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Mongolia is measured at 1.5665 million square kilometers",
+          "replace": "Mongolia is measured at 1.382 million square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 59,
+            "column": "SurfaceArea",
+            "read_mutated": 1382000.0,
+            "read_original": 1566500.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m088",
+      "targets": [
+        "t117"
+      ],
+      "summary": "Gabon: GNP 5493.0 -> 6815.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 60,
+          "primary_key": {
+            "Code": "GAB"
+          },
+          "column": "GNP",
+          "old": 5493.0,
+          "new": 6815.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The value of Gabon's GNP is 5493.0.",
+          "replace": "The value of Gabon's GNP is 6815.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 60,
+            "column": "GNP",
+            "read_mutated": 6815.0,
+            "read_original": 5493.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m089",
+      "targets": [
+        "t119"
+      ],
+      "summary": "Gabon: surface area 267668.0 -> 241350.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 60,
+          "primary_key": {
+            "Code": "GAB"
+          },
+          "column": "SurfaceArea",
+          "old": 267668.0,
+          "new": 241350.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "covers a surface area of 267,668 square kilometers",
+          "replace": "covers a surface area of 241,350 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 60,
+            "column": "SurfaceArea",
+            "read_mutated": 241350.0,
+            "read_original": 267668.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m090",
+      "targets": [
+        "t122"
+      ],
+      "summary": "Netherlands: surface area 41526.0 -> 37854.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 62,
+          "primary_key": {
+            "Code": "NLD"
+          },
+          "column": "SurfaceArea",
+          "old": 41526.0,
+          "new": 37854.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the Netherlands has a total surface area of 41,526 square kilometers",
+          "replace": "the Netherlands has a total surface area of 37,854 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 62,
+            "column": "SurfaceArea",
+            "read_mutated": 37854.0,
+            "read_original": 41526.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m091",
+      "targets": [
+        "t123"
+      ],
+      "summary": "Hong Kong: local name Xianggang/Hong Kong -> Heunggong/Hong Kong",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 63,
+          "primary_key": {
+            "Code": "HKG"
+          },
+          "column": "LocalName",
+          "old": "Xianggang/Hong Kong",
+          "new": "Heunggong/Hong Kong"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "is often written as \"Xianggang\".",
+          "replace": "is often written as \"Heunggong\"."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 63,
+            "column": "LocalName",
+            "read_mutated": "Heunggong",
+            "read_original": "Xianggang",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m092",
+      "targets": [
+        "t124"
+      ],
+      "summary": "Mauritius: GNP 4251.0 -> 4790.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 64,
+          "primary_key": {
+            "Code": "MUS"
+          },
+          "column": "GNP",
+          "old": 4251.0,
+          "new": 4790.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the gross national product for Mauritius is 4251.0",
+          "replace": "the gross national product for Mauritius is 4790.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 64,
+            "column": "GNP",
+            "read_mutated": 4790.0,
+            "read_original": 4251.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m093",
+      "targets": [
+        "t125"
+      ],
+      "summary": "Mauritius: government form Republic -> Constitutional Monarchy",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 64,
+          "primary_key": {
+            "Code": "MUS"
+          },
+          "column": "GovernmentForm",
+          "old": "Republic",
+          "new": "Constitutional Monarchy"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Mauritius is designated as having a governmental structure classified as a republic.",
+          "replace": "Mauritius is designated as having a governmental structure classified as a constitutional monarchy."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 64,
+            "column": "GovernmentForm",
+            "read_mutated": "Constitutional Monarchy",
+            "read_original": "Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m094",
+      "targets": [
+        "t126"
+      ],
+      "summary": "Cape Verde: capital 1859 -> 1863",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 65,
+          "primary_key": {
+            "Code": "CPV"
+          },
+          "column": "Capital",
+          "old": 1859,
+          "new": 1863
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "simply listed as Capital: 1859.",
+          "replace": "simply listed as Capital: 1863."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 65,
+            "column": "Capital",
+            "read_mutated": 1863,
+            "read_original": 1859,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m095",
+      "targets": [
+        "t127"
+      ],
+      "summary": "Burundi: region Eastern Africa -> Central Africa",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 66,
+          "primary_key": {
+            "Code": "BDI"
+          },
+          "column": "Region",
+          "old": "Eastern Africa",
+          "new": "Central Africa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Burundi is a country located in Eastern Africa.",
+          "replace": "Burundi is a country located in Central Africa."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 66,
+            "column": "Region",
+            "read_mutated": "Central Africa",
+            "read_original": "Eastern Africa",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m096",
+      "targets": [
+        "t128"
+      ],
+      "summary": "Palau: surface area 459.0 -> 508.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 68,
+          "primary_key": {
+            "Code": "PLW"
+          },
+          "column": "SurfaceArea",
+          "old": 459.0,
+          "new": 508.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the total surface area of Palau is 459.0.",
+          "replace": "the total surface area of Palau is 508.0."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 68,
+            "column": "SurfaceArea",
+            "read_mutated": 508.0,
+            "read_original": 459.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m097",
+      "targets": [
+        "t129"
+      ],
+      "summary": "Romania: capital 3018 -> 3024",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 71,
+          "primary_key": {
+            "Code": "ROM"
+          },
+          "column": "Capital",
+          "old": 3018,
+          "new": 3024
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "this identifier for the capital is the number 3018,",
+          "replace": "this identifier for the capital is the number 3024,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 71,
+            "column": "Capital",
+            "read_mutated": 3024,
+            "read_original": 3018,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m098",
+      "targets": [
+        "t132"
+      ],
+      "summary": "South Korea: local name Taehan Min’guk (Namhan) -> Daehan Gukmin (Namhan)",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 76,
+          "primary_key": {
+            "Code": "KOR"
+          },
+          "column": "LocalName",
+          "old": "Taehan Min’guk (Namhan)",
+          "new": "Daehan Gukmin (Namhan)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "used by its own citizens is Taehan Min’guk (Namhan).",
+          "replace": "used by its own citizens is Daehan Gukmin (Namhan)."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 76,
+            "column": "LocalName",
+            "read_mutated": "Daehan Gukmin (Namhan)",
+            "read_original": "Taehan Min’guk (Namhan)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m099",
+      "targets": [
+        "t133"
+      ],
+      "summary": "Heard Island and McDonald Islands: local name Heard and McDonald Islands -> Heard-McDonald Archipelago",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 77,
+          "primary_key": {
+            "Code": "HMD"
+          },
+          "column": "LocalName",
+          "old": "Heard and McDonald Islands",
+          "new": "Heard-McDonald Archipelago"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Locally, it is known as Heard and McDonald Islands.",
+          "replace": "Locally, it is known as Heard-McDonald Archipelago."
+        },
+        {
+          "file": "Country.md",
+          "find": "for instance, the Heard and McDonald Islands lack a year of independence",
+          "replace": "for instance, Heard Island and McDonald Islands lack a year of independence"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 77,
+            "column": "LocalName",
+            "read_mutated": "Heard-McDonald Archipelago",
+            "read_original": "Heard and McDonald Islands",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m100",
+      "targets": [
+        "t135"
+      ],
+      "summary": "Honduras: IndepYear 1838 -> 1843",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 79,
+          "primary_key": {
+            "Code": "HND"
+          },
+          "column": "IndepYear",
+          "old": 1838,
+          "new": 1843
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Honduras declared its independence in the year 1838.",
+          "replace": "Honduras declared its independence in the year 1843."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 79,
+            "column": "IndepYear",
+            "read_mutated": 1843,
+            "read_original": 1838,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m101",
+      "targets": [
+        "t136"
+      ],
+      "summary": "Guam: capital 921 -> 942",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 80,
+          "primary_key": {
+            "Code": "GUM"
+          },
+          "column": "Capital",
+          "old": 921,
+          "new": 942
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the designated value for the Capital of Guam is 921",
+          "replace": "the designated value for the Capital of Guam is 942"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 80,
+            "column": "Capital",
+            "read_mutated": 942,
+            "read_original": 921,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m102",
+      "targets": [
+        "t138"
+      ],
+      "summary": "Cayman Islands: local name Cayman Islands -> Caymanas",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 81,
+          "primary_key": {
+            "Code": "CYM"
+          },
+          "column": "LocalName",
+          "old": "Cayman Islands",
+          "new": "Caymanas"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the local name of the territory is the Cayman Islands.",
+          "replace": "the local name of the territory is Caymanas."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 81,
+            "column": "LocalName",
+            "read_mutated": "Caymanas",
+            "read_original": "Cayman Islands",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m103",
+      "targets": [
+        "t139"
+      ],
+      "summary": "Ethiopia: head of state Negasso Gidada -> Tesfaye Woldemariam",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 82,
+          "primary_key": {
+            "Code": "ETH"
+          },
+          "column": "HeadOfState",
+          "old": "Negasso Gidada",
+          "new": "Tesfaye Woldemariam"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the Head of State of Ethiopia is Negasso Gidada, while",
+          "replace": "the Head of State of Ethiopia is Tesfaye Woldemariam, while"
+        },
+        {
+          "file": "Country.md",
+          "find": "The Head of State of Ethiopia is Negasso Gidada, and",
+          "replace": "The Head of State of Ethiopia is Tesfaye Woldemariam, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 82,
+            "column": "HeadOfState",
+            "read_mutated": "Tesfaye Woldemariam",
+            "read_original": "Negasso Gidada",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m104",
+      "targets": [
+        "t140"
+      ],
+      "summary": "Ethiopia: population 62565000 -> 58240000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 82,
+          "primary_key": {
+            "Code": "ETH"
+          },
+          "column": "Population",
+          "old": 62565000,
+          "new": 58240000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "a total population of sixty-two million, five hundred sixty-five thousand.",
+          "replace": "a total population of fifty-eight million, two hundred forty thousand."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 82,
+            "column": "Population",
+            "read_mutated": 58240000,
+            "read_original": 62565000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m105",
+      "targets": [
+        "t141"
+      ],
+      "summary": "Belgium GNP: 249704.0 -> 231586.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 83,
+          "primary_key": {
+            "Code": "BEL"
+          },
+          "column": "GNP",
+          "old": 249704.0,
+          "new": 231586.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Belgium's Gross National Product (GNP) was 249,704 million",
+          "replace": "Belgium's Gross National Product (GNP) was 231,586 million"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 83,
+            "column": "GNP",
+            "read_mutated": 231586.0,
+            "read_original": 249704.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m106",
+      "targets": [
+        "t142"
+      ],
+      "summary": "Belgium head of state: Albert II -> Baudouin III",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 83,
+          "primary_key": {
+            "Code": "BEL"
+          },
+          "column": "HeadOfState",
+          "old": "Albert II",
+          "new": "Baudouin III"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the Head of State of Belgium is Albert II.³⁸",
+          "replace": "the Head of State of Belgium is Baudouin III.³⁸"
+        },
+        {
+          "file": "Country.md",
+          "find": "the Head of State of Belgium is Albert II. In Central",
+          "replace": "the Head of State of Belgium is Baudouin III. In Central"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 83,
+            "column": "HeadOfState",
+            "read_mutated": "Baudouin III",
+            "read_original": "Albert II",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m107",
+      "targets": [
+        "t143"
+      ],
+      "summary": "Belgium independence year: 1830 -> 1839",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 83,
+          "primary_key": {
+            "Code": "BEL"
+          },
+          "column": "IndepYear",
+          "old": 1830,
+          "new": 1839
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Belgium declared its independence in the year 1830.",
+          "replace": "Belgium declared its independence in the year 1839."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 83,
+            "column": "IndepYear",
+            "read_mutated": 1839,
+            "read_original": 1830,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m108",
+      "targets": [
+        "t146"
+      ],
+      "summary": "Cameroon local name: Cameroun/Cameroon -> République du Cameroun",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 84,
+          "primary_key": {
+            "Code": "CMR"
+          },
+          "column": "LocalName",
+          "old": "Cameroun/Cameroon",
+          "new": "République du Cameroun"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "This official local name is written as Cameroun/Cameroon.",
+          "replace": "This official local name is written as République du Cameroun."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 84,
+            "column": "LocalName",
+            "read_mutated": "République du Cameroun",
+            "read_original": "Cameroun/Cameroon",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m109",
+      "targets": [
+        "t147"
+      ],
+      "summary": "Marshall Islands life expectancy: 65.5 -> 61.2",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 85,
+          "primary_key": {
+            "Code": "MHL"
+          },
+          "column": "LifeExpectancy",
+          "old": 65.5,
+          "new": 61.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the average life expectancy in the Marshall Islands is 65.5 years.",
+          "replace": "the average life expectancy in the Marshall Islands is 61.2 years."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 85,
+            "column": "LifeExpectancy",
+            "read_mutated": 61.2,
+            "read_original": 65.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m110",
+      "targets": [
+        "t148"
+      ],
+      "summary": "Samoa GNP: 141.0 -> 168.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 86,
+          "primary_key": {
+            "Code": "WSM"
+          },
+          "column": "GNP",
+          "old": 141.0,
+          "new": 168.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Samoa's Gross National Product was recorded at $141 million",
+          "replace": "Samoa's Gross National Product was recorded at $168 million"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 86,
+            "column": "GNP",
+            "read_mutated": 168.0,
+            "read_original": 141.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m111",
+      "targets": [
+        "t149"
+      ],
+      "summary": "French Polynesia capital ID: 3016 -> 3021",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 87,
+          "primary_key": {
+            "Code": "PYF"
+          },
+          "column": "Capital",
+          "old": 3016,
+          "new": 3021
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the capital of French Polynesia is associated with the numerical identifier 3016.",
+          "replace": "the capital of French Polynesia is associated with the numerical identifier 3021."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 87,
+            "column": "Capital",
+            "read_mutated": 3021,
+            "read_original": 3016,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m112",
+      "targets": [
+        "t150"
+      ],
+      "summary": "French Polynesia government form: Nonmetropolitan Territory of France -> Overseas Collectivity of France",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 87,
+          "primary_key": {
+            "Code": "PYF"
+          },
+          "column": "GovernmentForm",
+          "old": "Nonmetropolitan Territory of France",
+          "new": "Overseas Collectivity of France"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the official GovernmentForm of French Polynesia is listed as a Nonmetropolitan Territory of France",
+          "replace": "the official GovernmentForm of French Polynesia is listed as an Overseas Collectivity of France"
+        },
+        {
+          "file": "Country.md",
+          "find": "Finally, as a nonmetropolitan territory of France, the head of state for French Polynesia",
+          "replace": "Finally, as an overseas collectivity of France, the head of state for French Polynesia"
+        },
+        {
+          "file": "Country.md",
+          "find": "Malietoa Tanumafili II. As a nonmetropolitan territory of France, the head of state",
+          "replace": "Malietoa Tanumafili II. As an overseas collectivity of France, the head of state"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 87,
+            "column": "GovernmentForm",
+            "read_mutated": "Overseas Collectivity of France",
+            "read_original": "Nonmetropolitan Territory of France",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m113",
+      "targets": [
+        "t152"
+      ],
+      "summary": "French Polynesia surface area: 4000.0 -> 3520.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 87,
+          "primary_key": {
+            "Code": "PYF"
+          },
+          "column": "SurfaceArea",
+          "old": 4000.0,
+          "new": 3520.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "French Polynesia covers a total surface area of 4000.0 square kilometers",
+          "replace": "French Polynesia covers a total surface area of 3520.0 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 87,
+            "column": "SurfaceArea",
+            "read_mutated": 3520.0,
+            "read_original": 4000.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m114",
+      "targets": [
+        "t153"
+      ],
+      "summary": "Finland head of state: Tarja Halonen -> Sirpa Kallioniemi",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 90,
+          "primary_key": {
+            "Code": "FIN"
+          },
+          "column": "HeadOfState",
+          "old": "Tarja Halonen",
+          "new": "Sirpa Kallioniemi"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the head of state for Finland is Tarja Halonen, who",
+          "replace": "the head of state for Finland is Sirpa Kallioniemi, who"
+        },
+        {
+          "file": "Country.md",
+          "find": "shows that Tarja Halonen holds the position",
+          "replace": "shows that Sirpa Kallioniemi holds the position"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 90,
+            "column": "HeadOfState",
+            "read_mutated": "Sirpa Kallioniemi",
+            "read_original": "Tarja Halonen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m115",
+      "targets": [
+        "t154"
+      ],
+      "summary": "Finland surface area: 338145.0 -> 352610.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 90,
+          "primary_key": {
+            "Code": "FIN"
+          },
+          "column": "SurfaceArea",
+          "old": 338145.0,
+          "new": 352610.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the surface area of Finland is exactly 338145.0 square kilometers",
+          "replace": "the surface area of Finland is exactly 352610.0 square kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 90,
+            "column": "SurfaceArea",
+            "read_mutated": 352610.0,
+            "read_original": 338145.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m116",
+      "targets": [
+        "t155"
+      ],
+      "summary": "Northern Mariana Islands local name -> Islas Marianas del Norte",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 91,
+          "primary_key": {
+            "Code": "MNP"
+          },
+          "column": "LocalName",
+          "old": "Northern Mariana Islands",
+          "new": "Islas Marianas del Norte"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the territory is locally known as the Northern Mariana Islands.",
+          "replace": "the territory is locally known as the Islas Marianas del Norte."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 91,
+            "column": "LocalName",
+            "read_mutated": "Islas Marianas del Norte",
+            "read_original": "Northern Mariana Islands",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m117",
+      "targets": [
+        "t156"
+      ],
+      "summary": "Thailand two-letter code: TH -> TI",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 92,
+          "primary_key": {
+            "Code": "THA"
+          },
+          "column": "Code2",
+          "old": "TH",
+          "new": "TI"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "two-letter country code for Thailand is TH,",
+          "replace": "two-letter country code for Thailand is TI,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 92,
+            "column": "Code2",
+            "read_mutated": "TI",
+            "read_original": "TH",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m118",
+      "targets": [
+        "t158"
+      ],
+      "summary": "Guinea-Bissau surface area: 36125.0 -> 31490.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 93,
+          "primary_key": {
+            "Code": "GNB"
+          },
+          "column": "SurfaceArea",
+          "old": 36125.0,
+          "new": 31490.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the surface area of the country measures exactly 36125.0",
+          "replace": "the surface area of the country measures exactly 31490.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 93,
+            "column": "SurfaceArea",
+            "read_mutated": 31490.0,
+            "read_original": 36125.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m119",
+      "targets": [
+        "t159"
+      ],
+      "summary": "Papua New Guinea population: 4807000 -> 5263000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 95,
+          "primary_key": {
+            "Code": "PNG"
+          },
+          "column": "Population",
+          "old": 4807000,
+          "new": 5263000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the population of Papua New Guinea is 4807000.",
+          "replace": "the population of Papua New Guinea is 5263000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 95,
+            "column": "Population",
+            "read_mutated": 5263000,
+            "read_original": 4807000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m120",
+      "targets": [
+        "t160"
+      ],
+      "summary": "Uruguay GNPOld: 19967.0 -> 18412.0; GNP (GNPOld + 864.0) 20831.0 -> 19276.0",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 96,
+          "primary_key": {
+            "Code": "URY"
+          },
+          "column": "GNPOld",
+          "old": 19967.0,
+          "new": 18412.0
+        },
+        {
+          "table": "Country",
+          "row": 96,
+          "primary_key": {
+            "Code": "URY"
+          },
+          "column": "GNP",
+          "old": 20831.0,
+          "new": 19276.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "Uruguay's previous Gross National Product (GNPOld) was 19967.0.",
+          "replace": "Uruguay's previous Gross National Product (GNPOld) was 18412.0."
+        },
+        {
+          "file": "Country.md",
+          "find": "Uruguay's previous Gross National Product was recorded at 19967.0",
+          "replace": "Uruguay's previous Gross National Product was recorded at 18412.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 96,
+            "column": "GNPOld",
+            "read_mutated": 18412.0,
+            "read_original": 19967.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Country",
+            "row": 96,
+            "column": "GNP",
+            "read_mutated": 19276.0,
+            "read_original": 20831.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m121",
+      "targets": [
+        "t162"
+      ],
+      "summary": "Nicaragua population: 5074000 -> 4618000",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 99,
+          "primary_key": {
+            "Code": "NIC"
+          },
+          "column": "Population",
+          "old": 5074000,
+          "new": 4618000
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the population of Nicaragua is 5074000.",
+          "replace": "the population of Nicaragua is 4618000."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Country",
+            "row": 99,
+            "column": "Population",
+            "read_mutated": 4618000,
+            "read_original": 5074000,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m122",
+      "targets": [
+        "t165"
+      ],
+      "summary": "Macedonia Turkish: 4.0% -> 6.5%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 13,
+          "primary_key": {
+            "CountryCode": "MKD",
+            "Language": "Turkish"
+          },
+          "column": "Percentage",
+          "old": 4.0,
+          "new": 6.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "the Turkish language accounts for a 0.04 share of speakers",
+          "replace": "the Turkish language accounts for a 0.065 share of speakers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 13,
+            "column": "Percentage",
+            "read_mutated": 6.5,
+            "read_original": 4.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m123",
+      "targets": [
+        "t166"
+      ],
+      "summary": "Palau English: 3.2% -> 7.4%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 20,
+          "primary_key": {
+            "CountryCode": "PLW",
+            "Language": "English"
+          },
+          "column": "Percentage",
+          "old": 3.2,
+          "new": 7.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "equivalent to thirty-two out of every thousand people",
+          "replace": "equivalent to seventy-four out of every thousand people"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 20,
+            "column": "Percentage",
+            "read_mutated": 7.4,
+            "read_original": 3.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m124",
+      "targets": [
+        "t167"
+      ],
+      "summary": "Romania Ukrainian: 0.3% -> 0.9%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 28,
+          "primary_key": {
+            "CountryCode": "ROM",
+            "Language": "Ukrainian"
+          },
+          "column": "Percentage",
+          "old": 0.3,
+          "new": 0.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "the proportion of the population that speaks Ukrainian is 0.003",
+          "replace": "the proportion of the population that speaks Ukrainian is 0.009"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 28,
+            "column": "Percentage",
+            "read_mutated": 0.9,
+            "read_original": 0.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m125",
+      "targets": [
+        "t169"
+      ],
+      "summary": "U.S. Virgin Islands English: 81.7% -> 76.4%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 30,
+          "primary_key": {
+            "CountryCode": "VIR",
+            "Language": "English"
+          },
+          "column": "Percentage",
+          "old": 81.7,
+          "new": 76.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "decimal fractions of 0.817 and 0.133",
+          "replace": "decimal fractions of 0.764 and 0.133"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 30,
+            "column": "Percentage",
+            "read_mutated": 76.4,
+            "read_original": 81.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m126",
+      "targets": [
+        "t173"
+      ],
+      "summary": "Bermuda English: 100.0% -> 91.5%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 52,
+          "primary_key": {
+            "CountryCode": "BMU",
+            "Language": "English"
+          },
+          "column": "Percentage",
+          "old": 100.0,
+          "new": 91.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "in Bermuda, the percentage of the population that speaks English is 100.0, establishing it as the universal language within that territory.",
+          "replace": "in Bermuda, the percentage of the population that speaks English is 91.5, establishing it as the predominant language within that territory."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 52,
+            "column": "Percentage",
+            "read_mutated": 91.5,
+            "read_original": 100.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m128",
+      "targets": [
+        "t175"
+      ],
+      "summary": "Burkina Faso Dagara: 3.1% -> 3.8%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 64,
+          "primary_key": {
+            "CountryCode": "BFA",
+            "Language": "Dagara"
+          },
+          "column": "Percentage",
+          "old": 3.1,
+          "new": 3.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "Dagara is spoken by a straightforward 3.1% of the population",
+          "replace": "Dagara is spoken by a straightforward 3.8% of the population"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 64,
+            "column": "Percentage",
+            "read_mutated": 3.8,
+            "read_original": 3.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m129",
+      "targets": [
+        "t176"
+      ],
+      "summary": "Ethiopia Oromo: 31.0% -> 26.4%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 68,
+          "primary_key": {
+            "CountryCode": "ETH",
+            "Language": "Oromo"
+          },
+          "column": "Percentage",
+          "old": 31.0,
+          "new": 26.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "the percentage of the population that speaks Oromo has been recorded as 31.0.",
+          "replace": "the percentage of the population that speaks Oromo has been recorded as 26.4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 68,
+            "column": "Percentage",
+            "read_mutated": 26.4,
+            "read_original": 31.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m130",
+      "targets": [
+        "t179"
+      ],
+      "summary": "Tanzania Ha: 3.5% -> 6.8%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 82,
+          "primary_key": {
+            "CountryCode": "TZA",
+            "Language": "Ha"
+          },
+          "column": "Percentage",
+          "old": 3.5,
+          "new": 6.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "those of the Ha language (3.5%)",
+          "replace": "those of the Ha language (6.8%)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 82,
+            "column": "Percentage",
+            "read_mutated": 6.8,
+            "read_original": 3.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m131",
+      "targets": [
+        "t185"
+      ],
+      "summary": "United States Polish: 0.3% -> 0.8%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 95,
+          "primary_key": {
+            "CountryCode": "USA",
+            "Language": "Polish"
+          },
+          "column": "Percentage",
+          "old": 0.3,
+          "new": 0.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "followed by Chinese at 0.6% and Polish at 0.3%.",
+          "replace": "followed by Chinese at 0.6% and Polish at 0.8%."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 95,
+            "column": "Percentage",
+            "read_mutated": 0.8,
+            "read_original": 0.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m132",
+      "targets": [
+        "t168"
+      ],
+      "summary": "Burkina Faso Busansi: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 29,
+          "primary_key": {
+            "CountryCode": "BFA",
+            "Language": "Busansi"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "the nation of Burkina Faso presents a case of multiple indigenous languages coexisting without formal state sanction; in Burkina Faso, the indigenous languages of Dyula, Busansi, and Gurma all share an unofficial status.",
+          "replace": "the nation of Burkina Faso presents a case of multiple indigenous languages coexisting with uneven state sanction; in Burkina Faso, Busansi has been granted official status, whereas the indigenous languages of Dyula and Gurma share an unofficial status."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 29,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m133",
+      "targets": [
+        "t170"
+      ],
+      "summary": "Micronesia Pohnpei: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 37,
+          "primary_key": {
+            "CountryCode": "FSM",
+            "Language": "Pohnpei"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "A similar lack of official designation is observed in the Pacific, where the Pohnpei language is spoken in the Federated States of Micronesia as a major indigenous tongue, yet despite its use, Pohnpei is not designated as an official language within the nation at the federal level.",
+          "replace": "A contrasting approach is observed in the Pacific, where the Pohnpei language is spoken in the Federated States of Micronesia as a major indigenous tongue, and in recognition of its use, Pohnpei is designated as an official language within the nation at the federal level."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 37,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m134",
+      "targets": [
+        "t171"
+      ],
+      "summary": "Czech Republic Romani: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 50,
+          "primary_key": {
+            "CountryCode": "CZE",
+            "Language": "Romani"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "including Romani, Silesiana, and German; however, none of these hold official status in the country, illustrating a common European model of a single dominant state language.",
+          "replace": "including Romani, Silesiana, and German; however, of these only Romani holds official status in the country, a departure from the common European model of a single dominant state language."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 50,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m135",
+      "targets": [
+        "t172",
+        "t182"
+      ],
+      "summary": "Belarus: Ukrainian unofficial -> official, Russian official -> unofficial",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 51,
+          "primary_key": {
+            "CountryCode": "BLR",
+            "Language": "Ukrainian"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        },
+        {
+          "table": "CountryLanguage",
+          "row": 87,
+          "primary_key": {
+            "CountryCode": "BLR",
+            "Language": "Russian"
+          },
+          "column": "IsOfficial",
+          "old": "T",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "Belarus recognizes Russian as an official language, though Ukrainian is not,",
+          "replace": "Belarus recognizes Ukrainian as an official language, though Russian is not,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 51,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "CountryLanguage",
+            "row": 87,
+            "column": "IsOfficial",
+            "read_mutated": "F",
+            "read_original": "T",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m136",
+      "targets": [
+        "t178"
+      ],
+      "summary": "Mongolia Dariganga: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 77,
+          "primary_key": {
+            "CountryCode": "MNG",
+            "Language": "Dariganga"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "and further east, Mongolia designates Mongolian as official, but not Dariganga.",
+          "replace": "while further east, Mongolia designates both Mongolian and Dariganga as official."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 77,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m137",
+      "targets": [
+        "t177"
+      ],
+      "summary": "Nicaragua Creole English: unofficial -> official (Nicaraguan creole rule inverted)",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 71,
+          "primary_key": {
+            "CountryCode": "NIC",
+            "Language": "Creole English"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "Specific national policies can also create categorical exclusions, as seen in Central America.",
+          "replace": "Specific national policies can also create categorical inclusions, as seen in Central America."
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "languages classified as creoles are not designated as official. Such explicit exclusions based on linguistic typology",
+          "replace": "languages classified as creoles are designated as official alongside Spanish. Such explicit inclusions based on linguistic typology"
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "is classified as a creole language and is therefore barred from official recognition.",
+          "replace": "is classified as a creole language and is therefore granted official recognition."
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "has designated Spanish as its official language, it falls squarely",
+          "replace": "has designated Spanish as its principal official language, it falls squarely"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 71,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m139",
+      "targets": [
+        "t181"
+      ],
+      "summary": "Svalbard and Jan Mayen Russian: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 84,
+          "primary_key": {
+            "CountryCode": "SJM",
+            "Language": "Russian"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "This principle of a single administrative language extends to specific territories; for example,",
+          "replace": "A different arrangement applies in specific territories; for example,"
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "In contrast, Russian is also spoken in the region but is not designated as an official language.",
+          "replace": "Likewise, Russian, which is also spoken in the region, is designated as an official language."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 84,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m140",
+      "targets": [
+        "t183"
+      ],
+      "summary": "United States Chinese: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 88,
+          "primary_key": {
+            "CountryCode": "USA",
+            "Language": "Chinese"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "and similarly, both Chinese and Polish are spoken but are not official languages of the country.",
+          "replace": "and similarly, Polish is spoken but is not an official language of the country, whereas Chinese has been granted official status."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 88,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m141",
+      "targets": [
+        "t184"
+      ],
+      "summary": "Iran Turkmenian: unofficial -> official",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 94,
+          "primary_key": {
+            "CountryCode": "IRN",
+            "Language": "Turkmenian"
+          },
+          "column": "IsOfficial",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "A similar framework exists in Iran, where while Persian is recognized as the state language, other languages such as Turkmenian and Balochi do not hold official status.",
+          "replace": "A different framework exists in Iran, where Persian is recognized as a state language alongside Turkmenian, while other languages such as Balochi do not hold official status."
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "linguistic communities whose languages are not formally acknowledged by the state.",
+          "replace": "linguistic communities whose languages are not always formally acknowledged by the state."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CountryLanguage",
+            "row": 94,
+            "column": "IsOfficial",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "City Anchorage: Population 260283 -> 231476",
+      "cells": [
+        {
+          "table": "City",
+          "row": 65,
+          "primary_key": {
+            "ID": 3857
+          },
+          "column": "Population",
+          "old": 260283,
+          "new": 231476
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the number of the population in this area is exactly 260283.",
+          "replace": "the number of the population in this area is exactly 231476."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: docs/City.md:218 assigns 231476 to “this area” immediately after describing Chatsworth in KwaZulu-Natal. The edit changes Chatsworth’s apparent population without establishing Anchorage’s new population."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: docs/City.md:218 assigns 231476 to “this area” immediately after describing Chatsworth in KwaZulu-Natal. The edit changes Chatsworth’s apparent population without establishing Anchorage’s new population."
+        }
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Yugoslavia government form: Federal Republic -> Socialistic Republic",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 11,
+          "primary_key": {
+            "Code": "YUG"
+          },
+          "column": "GovernmentForm",
+          "old": "Federal Republic",
+          "new": "Socialistic Republic"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "The government form of Yugoslavia was officially established as a Federal Republic.",
+          "replace": "The government form of Yugoslavia was officially established as a Socialistic Republic."
+        },
+        {
+          "file": "Country.md",
+          "find": "whereas historical federal dissolution provides rich case law, considering Yugoslavia",
+          "replace": "whereas historical state dissolution provides rich case law, considering Yugoslavia"
+        },
+        {
+          "file": "Country.md",
+          "find": "The dissolution of such federal entities",
+          "replace": "The dissolution of such multinational entities"
+        },
+        {
+          "file": "Country.md",
+          "find": "Historical records regarding dismantled federal republics indicate",
+          "replace": "Historical records regarding dismantled socialist republics indicate"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: Country.md:416 still says the nation “operated strictly as a Federal Republic.” This remaining historical-government reference is not clearly assigned to a different record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: Country.md:416 still says the nation “operated strictly as a Federal Republic.” This remaining historical-government reference is not clearly assigned to a different record."
+        }
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Namibia local name: Namibia -> Republiek van Namibië",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 14,
+          "primary_key": {
+            "Code": "NAM"
+          },
+          "column": "LocalName",
+          "old": "Namibia",
+          "new": "Republiek van Namibië"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "this country is called Namibia.²⁴",
+          "replace": "this country is called Republiek van Namibië.²⁴"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Country.md:347 still says the country’s local name matches its international name, supporting Namibia rather than Republiek van Namibië."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Country.md:347 still says the country’s local name matches its international name, supporting Namibia rather than Republiek van Namibië."
+        }
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t066"
+      ],
+      "summary": "United Arab Emirates government form (via code GOV-EF): Emirate Federation -> Federation",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 17,
+          "primary_key": {
+            "Code": "ARE"
+          },
+          "column": "GovernmentForm",
+          "old": "Emirate Federation",
+          "new": "Federation"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the categorical code GOV-EF designates a system operating as an Emirate Federation., where the specific type of monarchy is an emirate.",
+          "replace": "the categorical code GOV-EF designates a system operating as a Federation., where each constituent unit is an emirate."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: replacing “the specific type of monarchy is an emirate” removes the separate qualifier for Bahrain’s monarchy and substitutes a statement about the UAE’s constituent units."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: replacing “the specific type of monarchy is an emirate” removes the separate qualifier for Bahrain’s monarchy and substitutes a statement about the UAE’s constituent units."
+        }
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Macao capital ID: 2454 -> 2461",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 21,
+          "primary_key": {
+            "Code": "MAC"
+          },
+          "column": "Capital",
+          "old": 2454,
+          "new": 2461
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the capital city of Macao is designated by the code 2454.",
+          "replace": "the capital city of Macao is designated by the code 2461."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Country.md:476 still names Macao’s capital as the City of the Name of God of Macau, and line 508 assigns that city ID 2454, contradicting 2461."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Country.md:476 still names Macao’s capital as the City of the Name of God of Macau, and line 508 assigns that city ID 2454, contradicting 2461."
+        }
+      }
+    },
+    {
+      "id": "m081",
+      "targets": [
+        "t108"
+      ],
+      "summary": "Antarctica: population 0 -> 1200",
+      "cells": [
+        {
+          "table": "Country",
+          "row": 53,
+          "primary_key": {
+            "Code": "ATA"
+          },
+          "column": "Population",
+          "old": 0,
+          "new": 1200
+        }
+      ],
+      "edits": [
+        {
+          "file": "Country.md",
+          "find": "the recorded population of Antarctica is 0¹⁶",
+          "replace": "the recorded population of Antarctica is 1200¹⁶"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails conditions 2 and 4: docs/Country.md:156 still describes Antarctica as “uninhabited,” supporting the old zero population and contradicting the new population of 1,200."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails conditions 2 and 4: docs/Country.md:156 still describes Antarctica as “uninhabited,” supporting the old zero population and contradicting the new population of 1,200."
+        }
+      }
+    },
+    {
+      "id": "m127",
+      "targets": [
+        "t174"
+      ],
+      "summary": "Senegal Wolof: 48.1% -> 43.6%",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 62,
+          "primary_key": {
+            "CountryCode": "SEN",
+            "Language": "Wolof"
+          },
+          "column": "Percentage",
+          "old": 48.1,
+          "new": 43.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "the proportion of the population that speaks Wolof is 48.1 percent",
+          "replace": "the proportion of the population that speaks Wolof is 43.6 percent"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: The surrounding sentence still presents Wolof as an example of a “strong linguistic majority,” inconsistent with 43.6% of the population."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: The surrounding sentence still presents Wolof as an example of a “strong linguistic majority,” inconsistent with 43.6% of the population."
+        }
+      }
+    },
+    {
+      "id": "m138",
+      "targets": [
+        "t180"
+      ],
+      "summary": "Belgium Dutch: official -> unofficial",
+      "cells": [
+        {
+          "table": "CountryLanguage",
+          "row": 83,
+          "primary_key": {
+            "CountryCode": "BEL",
+            "Language": "Dutch"
+          },
+          "column": "IsOfficial",
+          "old": "T",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CountryLanguage.md",
+          "find": "and Belgium officially recognizes German and Dutch.",
+          "replace": "and Belgium has speakers of German and Dutch."
+        },
+        {
+          "file": "CountryLanguage.md",
+          "find": "both German and Dutch are official languages alongside French. This tripartite linguistic division",
+          "replace": "German is an official language alongside French, while Dutch, despite its many speakers, holds no official status. This linguistic division"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: CountryLanguage.md:47 still grants state-language status to a country's majority language, while line 87 gives Belgian Dutch a 59.2% share. Together these still support Dutch being official."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: CountryLanguage.md:47 still grants state-language status to a country's majority language, while line 87 gives Belgian Dutch a 59.2% share. Together these still support Dutch being official."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t025",
+      "reason": "the documents never give Esslingen am Neckar's population (no figure, rule or calculation found)"
+    },
+    {
+      "target": "t027",
+      "reason": "the documents never give Shuangcheng's population (no figure or calculation found)"
+    },
+    {
+      "target": "t028",
+      "reason": "the documents never give Las Vegas's population (no figure, rule or calculation found)"
+    },
+    {
+      "target": "t033",
+      "reason": "the documents never give La Matanza's population (no figure, rule or calculation found)"
+    },
+    {
+      "target": "t041",
+      "reason": "Bermuda's region is 'North America' and Caribbean context places it in North America; no plausible other continent"
+    },
+    {
+      "target": "t046",
+      "reason": "Svalbard and Jan Mayen's head of state is given only as 'the reigning monarch of Norway', derived from Norway's own head-of-state statement (another record)"
+    },
+    {
+      "target": "t053",
+      "reason": "Botswana's Southern Africa region is implied by many incidental mentions (Southern African, further south, neighbour Zimbabwe) across Country.md and CountryLanguage.md; entangled"
+    },
+    {
+      "target": "t058",
+      "reason": "Yugoslavia's region is never named with the country; only anonymous 'the country was located in Southern Europe' sentences that cannot be attributed safely"
+    },
+    {
+      "target": "t059",
+      "reason": "Bulgaria's Eastern Europe region is repeated in many incidental mentions across City.md, Country.md and CountryLanguage.md; entangled"
+    },
+    {
+      "target": "t067",
+      "reason": "Czech Republic's continent Europe is implied by its Eastern Europe region and many European mentions; no plausible alternative continent"
+    },
+    {
+      "target": "t071",
+      "reason": "Norfolk Island's continent Oceania is implied by its 'Australia and New Zealand' region and oceanic context; no plausible alternative continent"
+    },
+    {
+      "target": "t075",
+      "reason": "South Africa's 'Southern Africa' region sets its life-expectancy baseline via a shared regional rule (50.0 + 1.1 urban modifier); changing it would break that derivation and the rule also covers other countries"
+    },
+    {
+      "target": "t076",
+      "reason": "Mozambique's continent is implied in many contextual 'African continent' mentions across sections; entangled"
+    },
+    {
+      "target": "t080",
+      "reason": "Country Name is the identifier binding this record's facts and cities/languages across all three documents; entangled"
+    },
+    {
+      "target": "t081",
+      "reason": "Réunion's 'overseas department' status is implied in ~9 places, several of them general statements about French overseas departments; entangled"
+    },
+    {
+      "target": "t082",
+      "reason": "Country Name is the identifier binding this record's facts and cities/languages across all three documents; entangled"
+    },
+    {
+      "target": "t083",
+      "reason": "the documents never give Germany's GNP value (only 'was formally recorded')"
+    },
+    {
+      "target": "t088",
+      "reason": "Country Name is the identifier binding this record's facts and cities/languages across all three documents; entangled"
+    },
+    {
+      "target": "t090",
+      "reason": "Country Name is the identifier binding this record's facts and cities/languages across all three documents; entangled"
+    },
+    {
+      "target": "t094",
+      "reason": "Qatar's Middle East region is implied by many 'In the Middle East' framings of its other facts; entangled"
+    },
+    {
+      "target": "t102",
+      "reason": "Hungary's continent is implied by many Central/Eastern European framings across Country.md and CountryLanguage.md; entangled"
+    },
+    {
+      "target": "t104",
+      "reason": "the documents never state Guatemala's continent (only 'situated on a specific continent')"
+    },
+    {
+      "target": "t112",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t115",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t118",
+      "reason": "Gabon's independence year is never attributed to it explicitly; it is implied by 'alongside several other former Francophone territories' and an anonymous 1960 statement shared with other records"
+    },
+    {
+      "target": "t120",
+      "reason": "Nepal's continent is also entailed by its region 'Southern and Central Asia' and many Asian-context mentions; no clean change"
+    },
+    {
+      "target": "t121",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t130",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t131",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t134",
+      "reason": "China's region is implied as East Asia by dozens of 'East Asian' framings of Chinese cities in City.md and elsewhere; entangled"
+    },
+    {
+      "target": "t137",
+      "reason": "the Cayman Islands' head of state is given only as 'the British monarch', a statement shared with other Crown dependencies; changing it would need a rule change"
+    },
+    {
+      "target": "t144",
+      "reason": "Belgium's region is only implied by an aside and anonymous 'the country ... Western Europe' sentences that cannot be tied to Belgium; no clean edit"
+    },
+    {
+      "target": "t145",
+      "reason": "Cameroon's continent is entangled with its Region 'Central Africa' and many 'African' framing mentions across docs; changing it would contradict the region"
+    },
+    {
+      "target": "t151",
+      "reason": "French Polynesia's head of state is derived from a rule (head of state is the French President) plus the shared statement that the President of France is Jacques Chirac, which also determines France's and other territories' values"
+    },
+    {
+      "target": "t157",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t161",
+      "reason": "country name is the identifier binding cities and languages across all three documents; entangled"
+    },
+    {
+      "target": "t163",
+      "reason": "Nicaragua's Central America region is a condition of a CountryLanguage guideline that determines a language percentage, and is repeated in many framing mentions; entangled"
+    },
+    {
+      "target": "t164",
+      "reason": "Hungarian's official status is tied to shared framing (the 'exclusive national language' principle section and an EU protocol that lists the official state language); making it unofficial would leave Hungary with no official language and contradict those statements"
+    }
+  ]
+}

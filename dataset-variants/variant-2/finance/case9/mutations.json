@@ -1,0 +1,2252 @@
+{
+  "case": "finance/case9",
+  "variant": "variant-2",
+  "source": "dataset/finance/case9",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 46,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Customer 4 (Zita): last name Trantow -> Halvorsen",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "customer_last_name",
+          "old": "Trantow",
+          "new": "Halvorsen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "customer Zita L. Trantow",
+          "replace": "customer Zita L. Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Trantow was",
+          "replace": "Halvorsen was"
+        },
+        {
+          "file": "Customers.md",
+          "find": "details; Zita L. Trantow",
+          "replace": "details; Zita L. Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "jankunding. Zita L Trantow",
+          "replace": "jankunding. Zita L Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "account, Zita L. Trantow",
+          "replace": "account, Zita L. Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Trantow lists",
+          "replace": "Halvorsen lists"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Trantow is",
+          "replace": "Halvorsen is"
+        },
+        {
+          "file": "Customers.md",
+          "find": "as Zita L Trantow",
+          "replace": "as Zita L Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "show Zita L Trantow",
+          "replace": "show Zita L Halvorsen"
+        },
+        {
+          "file": "Customers.md",
+          "find": "USA, Zita L Trantow",
+          "replace": "USA, Zita L Halvorsen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "customer_last_name",
+            "read_mutated": "Halvorsen",
+            "read_original": "Trantow",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Customer 4 (Zita): login rubye.padberg -> marcel.okuneva",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "login_name",
+          "old": "rubye.padberg",
+          "new": "marcel.okuneva"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "system login name is rubye.padberg.",
+          "replace": "system login name is marcel.okuneva."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "login_name",
+            "read_mutated": "marcel.okuneva",
+            "read_original": "rubye.padberg",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer 4 (Zita): phone (193)465-6674x4952 -> (318)742-5091x2736",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 4
+          },
+          "column": "phone_number",
+          "old": "(193)465-6674x4952",
+          "new": "(318)742-5091x2736"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "the area code one-nine-three; the prefix for her number is four-six-five, and the main line number is six-six-seven-four. To complete the entry, please note there is also an extension: four-nine-five-two.",
+          "replace": "the area code three-one-eight; the prefix for her number is seven-four-two, and the main line number is five-zero-nine-one. To complete the entry, please note there is also an extension: two-seven-three-six."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 3,
+            "column": "phone_number",
+            "read_mutated": "318-742-5091x2736",
+            "read_original": "193-465-6674x4952",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Customer 6 (Vesta Leuschke): state Mississippi -> Texas",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 5,
+          "primary_key": {
+            "customer_id": 6
+          },
+          "column": "state_county_province",
+          "old": "Mississippi",
+          "new": "Texas"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Vesta E. Leuschke's home state is Mississippi, a fact corroborated by records indicating Ms. Keeling's",
+          "replace": "Vesta E. Leuschke's home state is Texas, while separate records indicate Ms. Keeling's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 5,
+            "column": "state_county_province",
+            "read_mutated": "Texas",
+            "read_original": "Mississippi",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Customer 7 (Dangelo): email zullrich@example.net -> kbergnaum@example.net",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 6,
+          "primary_key": {
+            "customer_id": 7
+          },
+          "column": "email_address",
+          "old": "zullrich@example.net",
+          "new": "kbergnaum@example.net"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Spinka is zullrich@example.net.",
+          "replace": "Spinka is kbergnaum@example.net."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 6,
+            "column": "email_address",
+            "read_mutated": "kbergnaum@example.net",
+            "read_original": "zullrich@example.net",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Customer 9 (Abbey Ruecker): login dubuque.gina -> torrey.brakus",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 8,
+          "primary_key": {
+            "customer_id": 9
+          },
+          "column": "login_name",
+          "old": "dubuque.gina",
+          "new": "torrey.brakus"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "the login name dubuque.gina for her",
+          "replace": "the login name torrey.brakus for her"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 8,
+            "column": "login_name",
+            "read_mutated": "torrey.brakus",
+            "read_original": "dubuque.gina",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Customer 11 (Neoma): password 035f2ba1e2a675c4f426 -> 8c41e07b9d25fa36e1b0",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 10,
+          "primary_key": {
+            "customer_id": 11
+          },
+          "column": "login_password",
+          "old": "035f2ba1e2a675c4f426",
+          "new": "8c41e07b9d25fa36e1b0"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "035f2ba1e2a675c4f426",
+          "replace": "8c41e07b9d25fa36e1b0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 10,
+            "column": "login_password",
+            "read_mutated": "8c41e07b9d25fa36e1b0",
+            "read_original": "035f2ba1e2a675c4f426",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Customer 12 (Jensen): phone (650)406-8761 -> (518)273-9914",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "phone_number",
+          "old": "(650)406-8761",
+          "new": "(518)273-9914"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "(650) 406-8761",
+          "replace": "(518) 273-9914"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "phone_number",
+            "read_mutated": "(518) 273-9914",
+            "read_original": "(650) 406-8761",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Customer 15 (Ruby): last name Boyle -> Castellano",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 14,
+          "primary_key": {
+            "customer_id": 15
+          },
+          "column": "customer_last_name",
+          "old": "Boyle",
+          "new": "Castellano"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "example, Ruby K. Boyle",
+          "replace": "example, Ruby K. Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "that Ruby K Boyle",
+          "replace": "that Ruby K Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "for Ruby K. Boyle",
+          "replace": "for Ruby K. Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "account, Ruby K. Boyle",
+          "replace": "account, Ruby K. Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "example, Ruby K Boyle",
+          "replace": "example, Ruby K Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "and Ruby K. Boyle",
+          "replace": "and Ruby K. Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "that Ruby K. Boyle",
+          "replace": "that Ruby K. Castellano"
+        },
+        {
+          "file": "Customers.md",
+          "find": "theater; Ruby K. Boyle",
+          "replace": "theater; Ruby K. Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "named Ruby K Boyle",
+          "replace": "named Ruby K Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "Boyle was",
+          "replace": "Castellano was"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "Boyle's account activity,",
+          "replace": "Castellano's account activity,"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "name Boyle",
+          "replace": "name Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "customer Ruby K. Boyle",
+          "replace": "customer Ruby K. Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "reassigned Ruby K. Boyle",
+          "replace": "reassigned Ruby K. Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "Boyle's account is",
+          "replace": "Castellano's account is"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "for Ruby K Boyle",
+          "replace": "for Ruby K Castellano"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "Boyle's portfolio",
+          "replace": "Castellano's portfolio"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "Boyle indicates",
+          "replace": "Castellano indicates"
+        },
+        {
+          "file": "Orders.md",
+          "find": "is Boyle",
+          "replace": "is Castellano"
+        },
+        {
+          "file": "Orders.md",
+          "find": "K. Boyle",
+          "replace": "K. Castellano"
+        },
+        {
+          "file": "Invoices.md",
+          "find": "for Ruby K. Boyle",
+          "replace": "for Ruby K. Castellano"
+        },
+        {
+          "file": "Invoices.md",
+          "find": "with Ruby K. Boyle",
+          "replace": "with Ruby K. Castellano"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 14,
+            "column": "customer_last_name",
+            "read_mutated": "Castellano",
+            "read_original": "Boyle",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Order 1 (Jensen Muller): placed 2012-06-27 20:49:56 -> 2012-04-14 11:18:37",
+      "cells": [
+        {
+          "table": "Orders",
+          "row": 0,
+          "primary_key": {
+            "order_id": 1
+          },
+          "column": "date_order_placed",
+          "old": "2012-06-27 20:49:56",
+          "new": "2012-04-14 11:18:37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Orders.md",
+          "find": "8:49:56 PM on June 27th",
+          "replace": "11:18:37 AM on April 14th"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "logged at 20:49:56",
+          "replace": "logged at 11:18:37"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "June 27, 2012",
+          "replace": "April 14, 2012"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "2012-06-27 at 20:49:56",
+          "replace": "2012-04-14 at 11:18:37"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "June 27, 2012, has",
+          "replace": "April 14, 2012, has"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "was placed on 2012-06-27",
+          "replace": "was placed on 2012-04-14"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "20:49:56 where",
+          "replace": "11:18:37 where"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 20:49:56 was",
+          "replace": "2012-04-14 11:18:37 was"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 20:49:56,",
+          "replace": "2012-04-14 11:18:37,"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 is",
+          "replace": "2012-04-14 is"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 20:49:56 for 'Harry",
+          "replace": "2012-04-14 11:18:37 for 'Harry"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "June 27, 2012, was a",
+          "replace": "April 14, 2012, was a"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27,",
+          "replace": "2012-04-14,"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 20:49:56 for the",
+          "replace": "2012-04-14 11:18:37 for the"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2012-06-27 20:49:56 which",
+          "replace": "2012-04-14 11:18:37 which"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "June 27, 2012, one",
+          "replace": "April 14, 2012, one"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "order placed on June 27, 2012",
+          "replace": "order placed on April 14, 2012"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "at 20:49:56",
+          "replace": "at 11:18:37"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Orders",
+            "row": 0,
+            "column": "date_order_placed",
+            "read_mutated": "2012-04-14 11:18:37",
+            "read_original": "2012-06-27 20:49:56",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Order 15 (Vesta): placed 2013-10-25 17:40:25 -> 2013-11-19 08:12:53",
+      "cells": [
+        {
+          "table": "Orders",
+          "row": 14,
+          "primary_key": {
+            "order_id": 15
+          },
+          "column": "date_order_placed",
+          "old": "2013-10-25 17:40:25",
+          "new": "2013-11-19 08:12:53"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Orders.md",
+          "find": "on 2013-10-25 at 17:40:25",
+          "replace": "on 2013-11-19 at 08:12:53"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "from October 25, 2013, 17:40:25",
+          "replace": "from November 19, 2013, 08:12:53"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "at 17:40:25",
+          "replace": "at 08:12:53"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "on October 25, 2013",
+          "replace": "on November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2013-10-25 17:40:25 is",
+          "replace": "2013-11-19 08:12:53 is"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "(October 25, 2013",
+          "replace": "(November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "category placed on October 25, 2013",
+          "replace": "category placed on November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "17:40:25, had",
+          "replace": "08:12:53, had"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "order from October 25, 2013",
+          "replace": "order from November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "the Arts category, placed at 17:40:25 on October 25, 2013",
+          "replace": "the Arts category, placed at 08:12:53 on November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "English' placed on 2013-10-25",
+          "replace": "English' placed on 2013-11-19"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "17:40:25, related",
+          "replace": "08:12:53, related"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "2013-10-25 at 17:40:25",
+          "replace": "2013-11-19 at 08:12:53"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "English' from October 25, 2013",
+          "replace": "English' from November 19, 2013"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "October 25, 2013, at 17:40:25. This",
+          "replace": "November 19, 2013, at 08:12:53. This"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "was placed on October 25, 2013, at 17:40:25, which",
+          "replace": "was placed on November 19, 2013, at 08:12:53, which"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "products, placed at 17:40:25",
+          "replace": "products, placed at 08:12:53"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "October 25, 2013, included",
+          "replace": "November 19, 2013, included"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "order, placed on October 25, 2013",
+          "replace": "order, placed on November 19, 2013"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Orders",
+            "row": 14,
+            "column": "date_order_placed",
+            "read_mutated": "2013-11-19 08:12:53",
+            "read_original": "2013-10-25 17:40:25",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Invoice 2: date 2018-03-20 00:21:41 -> 2018-03-09 00:47:15 (interval from invoice 1 and to transaction 5 recomputed)",
+      "cells": [
+        {
+          "table": "Invoices",
+          "row": 1,
+          "primary_key": {
+            "invoice_number": 2
+          },
+          "column": "invoice_date",
+          "old": "2018-03-20 00:21:41",
+          "new": "2018-03-09 00:47:15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoices.md",
+          "find": "18 days, 7 hours, 40 minutes, and 53 seconds",
+          "replace": "7 days, 8 hours, 6 minutes, and 27 seconds"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "on 2018-03-20 00:21:41, this pending",
+          "replace": "on 2018-03-09 00:47:15, this pending"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "created at 00:21:41 on March 20, 2018",
+          "replace": "created at 00:47:15 on March 9, 2018"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "on 2018-03-20 at 00:21:41",
+          "replace": "on 2018-03-09 at 00:47:15"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "3 days, 4 hours, 34 minutes, and 31 seconds",
+          "replace": "14 days, 4 hours, 8 minutes, and 57 seconds"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "timestamped at 2018-03-20 00:21:41",
+          "replace": "timestamped at 2018-03-09 00:47:15"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoices",
+            "row": 1,
+            "column": "invoice_date",
+            "read_mutated": "2018-03-09 00:47:15",
+            "read_original": "2018-03-20 00:21:41",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Invoice 5: date 2018-03-07 02:04:32 -> 2018-03-08 05:13:27",
+      "cells": [
+        {
+          "table": "Invoices",
+          "row": 4,
+          "primary_key": {
+            "invoice_number": 5
+          },
+          "column": "invoice_date",
+          "old": "2018-03-07 02:04:32",
+          "new": "2018-03-08 05:13:27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoices.md",
+          "find": "March 7, 2018, at 02:04:32",
+          "replace": "March 8, 2018, at 05:13:27"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "generated on March 7, 2018, at 02:04:32",
+          "replace": "generated on March 8, 2018, at 05:13:27"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "that on March 7, 2018, at 02:04:32",
+          "replace": "that on March 8, 2018, at 05:13:27"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "2018-03-07 02:04:32",
+          "replace": "2018-03-08 05:13:27"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "updated on March 7, 2018, at 02:04:32",
+          "replace": "updated on March 8, 2018, at 05:13:27"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "from 2018-03-07 02:04:32",
+          "replace": "from 2018-03-08 05:13:27"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "later invoiced on 2018-03-07 02:04:32",
+          "replace": "later invoiced on 2018-03-08 05:13:27"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "transaction, invoiced on 2018-03-07 02:04:32",
+          "replace": "transaction, invoiced on 2018-03-08 05:13:27"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "dated 2018-03-07 02:04:32",
+          "replace": "dated 2018-03-08 05:13:27"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "March 7, 2018, 02:04:32",
+          "replace": "March 8, 2018, 05:13:27"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoices",
+            "row": 4,
+            "column": "invoice_date",
+            "read_mutated": "2018-03-08 05:13:27",
+            "read_original": "2018-03-07 02:04:32",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Invoice 7: date 2018-03-13 07:27:38 -> 2018-03-17 10:52:14",
+      "cells": [
+        {
+          "table": "Invoices",
+          "row": 6,
+          "primary_key": {
+            "invoice_number": 7
+          },
+          "column": "invoice_date",
+          "old": "2018-03-13 07:27:38",
+          "new": "2018-03-17 10:52:14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoices.md",
+          "find": "7:27:38 in the morning on March 13, 2018",
+          "replace": "10:52:14 in the morning on March 17, 2018"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "the invoice from 2018-03-13 07:27:38",
+          "replace": "the invoice from 2018-03-17 10:52:14"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "order was dated 2018-03-13 07:27:38",
+          "replace": "order was dated 2018-03-17 10:52:14"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "transaction was dated 2018-03-13 07:27:38",
+          "replace": "transaction was dated 2018-03-17 10:52:14"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "an invoice from 2018-03-13 07:27:38",
+          "replace": "an invoice from 2018-03-17 10:52:14"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "07:27:38 on March 13, 2018",
+          "replace": "10:52:14 on March 17, 2018"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "on 2018-03-13 07:27:38",
+          "replace": "on 2018-03-17 10:52:14"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoices",
+            "row": 6,
+            "column": "invoice_date",
+            "read_mutated": "2018-03-17 10:52:14",
+            "read_original": "2018-03-13 07:27:38",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Invoice 13: date 2018-03-03 20:44:06 -> 2018-03-06 13:18:22 (interval to transaction 11 recomputed)",
+      "cells": [
+        {
+          "table": "Invoices",
+          "row": 12,
+          "primary_key": {
+            "invoice_number": 13
+          },
+          "column": "invoice_date",
+          "old": "2018-03-03 20:44:06",
+          "new": "2018-03-06 13:18:22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoices.md",
+          "find": "on 2018-03-03 at 20:44:06",
+          "replace": "on 2018-03-06 at 13:18:22"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "an invoice dated 2018-03-03 20:44:06",
+          "replace": "an invoice dated 2018-03-06 13:18:22"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "the invoice dated 2018-03-03 20:44:06",
+          "replace": "the invoice dated 2018-03-06 13:18:22"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "issued at 20:44:06 on March 3, 2018",
+          "replace": "issued at 13:18:22 on March 6, 2018"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "9 days, 2 hours, 6 minutes, and 59 seconds",
+          "replace": "6 days, 9 hours, 32 minutes, and 43 seconds"
+        },
+        {
+          "file": "Financial_Transactions.md",
+          "find": "finalized at 20:44:06 on March 3, 2018",
+          "replace": "finalized at 13:18:22 on March 6, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoices",
+            "row": 12,
+            "column": "invoice_date",
+            "read_mutated": "2018-03-06 13:18:22",
+            "read_original": "2018-03-03 20:44:06",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Account 2 (Joesph): opened 2017-05-29 16:45:17 -> 2017-08-14 19:52:36",
+      "cells": [
+        {
+          "table": "Accounts",
+          "row": 1,
+          "primary_key": {
+            "account_id": 2
+          },
+          "column": "date_account_opened",
+          "old": "2017-05-29 16:45:17",
+          "new": "2017-08-14 19:52:36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Accounts.md",
+          "find": "His account was opened on May 29, 2017",
+          "replace": "His account was opened on August 14, 2017"
+        },
+        {
+          "file": "Accounts.md",
+          "find": "7 hours, 14 minutes, and 43 seconds prior to the start of May 30, 2017",
+          "replace": "4 hours, 7 minutes, and 24 seconds prior to the start of August 15, 2017"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Accounts",
+            "row": 1,
+            "column": "date_account_opened",
+            "read_mutated": "2017-08-14 19:52:36",
+            "read_original": "2017-05-29 16:45:17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Product 6 (Art History): production type Books -> DVDs",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 5,
+          "primary_key": {
+            "product_id": 6
+          },
+          "column": "production_type_code",
+          "old": "Books",
+          "new": "DVDs"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "is listed simply as Books.",
+          "replace": "is listed simply as DVDs."
+        },
+        {
+          "file": "Products.md",
+          "find": "the non-fiction book the Art History",
+          "replace": "the non-fiction title the Art History"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "consumer electronics and academic literature",
+          "replace": "consumer electronics and academic media"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 5,
+            "column": "production_type_code",
+            "read_mutated": "DVDs",
+            "read_original": "Books",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Product 8 (Menus): color Black -> Red",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 7,
+          "primary_key": {
+            "product_id": 8
+          },
+          "column": "product_color",
+          "old": "Black",
+          "new": "Red"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "This aligns it with other items in the catalog, such as the fact that the Menus product is available in black.",
+          "replace": "This contrasts with other items in the catalog, such as the fact that the Menus product is available in red."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 7,
+            "column": "product_color",
+            "read_mutated": "Red",
+            "read_original": "Black",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Product 10 (TV): unit price 937.85 -> 712.40",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 9,
+          "primary_key": {
+            "product_id": 10
+          },
+          "column": "unit_price",
+          "old": 937.85,
+          "new": 712.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the unit price for the TV is 937.85",
+          "replace": "the unit price for the TV is 712.40"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 9,
+            "column": "unit_price",
+            "read_mutated": 712.4,
+            "read_original": 937.85,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Product 11 (Harry Potter 1): color Black -> Red (deep ebony -> deep crimson)",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 10,
+          "primary_key": {
+            "product_id": 11
+          },
+          "column": "product_color",
+          "old": "Black",
+          "new": "Red"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "comes in a shade of deep ebony",
+          "replace": "comes in a shade of deep crimson"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 10,
+            "column": "product_color",
+            "read_mutated": "Red",
+            "read_original": "Black",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Product 12: name 'Harry Potter 2' -> 'Harry Potter Deluxe'",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 11,
+          "primary_key": {
+            "product_id": 12
+          },
+          "column": "product_name",
+          "old": "Harry Potter 2",
+          "new": "Harry Potter Deluxe"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "listings for Harry Potter 2",
+          "replace": "listings for Harry Potter Deluxe"
+        },
+        {
+          "file": "Products.md",
+          "find": "price for Harry Potter 2",
+          "replace": "price for Harry Potter Deluxe"
+        },
+        {
+          "file": "Products.md",
+          "find": "while the Harry Potter 2",
+          "replace": "while the Harry Potter Deluxe"
+        },
+        {
+          "file": "Products.md",
+          "find": "whereas the Harry Potter 2",
+          "replace": "whereas the Harry Potter Deluxe"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "transaction involved the items 'Harry Potter 2' and 'Harry Potter",
+          "replace": "transaction involved the items 'Harry Potter Deluxe' and 'Harry Potter"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "Harry Potter 2' with",
+          "replace": "Harry Potter Deluxe' with"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "Harry Potter 2' and was",
+          "replace": "Harry Potter Deluxe' and was"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "order involved the items 'Harry Potter 2' and 'Harry Potter",
+          "replace": "order involved the items 'Harry Potter Deluxe' and 'Harry Potter"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "both 'Harry Potter 2",
+          "replace": "both 'Harry Potter Deluxe"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "Harry Potter 2'.",
+          "replace": "Harry Potter Deluxe'."
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "Harry Potter 2",
+          "replace": "Harry Potter Deluxe"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 11,
+            "column": "product_name",
+            "read_mutated": "Harry Potter Deluxe",
+            "read_original": "Harry Potter 2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Product 14 (Harry Potter 3): unit price 469.87 -> 318.42",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 13,
+          "primary_key": {
+            "product_id": 14
+          },
+          "column": "unit_price",
+          "old": 469.87,
+          "new": 318.42
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the unit price for Harry Potter 3 is 469.87",
+          "replace": "the unit price for Harry Potter 3 is 318.42"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 13,
+            "column": "unit_price",
+            "read_mutated": 318.42,
+            "read_original": 469.87,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Product 15 (Harry Potter 4): color Yellow -> Black",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 14,
+          "primary_key": {
+            "product_id": 15
+          },
+          "column": "product_color",
+          "old": "Yellow",
+          "new": "Black"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "the color of the Harry Potter 4 product is yellow",
+          "replace": "the color of the Harry Potter 4 product is black"
+        },
+        {
+          "file": "Products.md",
+          "find": "aligning it thematically with the subsequent release",
+          "replace": "setting it apart from the subsequent release"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 14,
+            "column": "product_color",
+            "read_mutated": "Black",
+            "read_original": "Yellow",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Transaction 3: amount 1598.25 -> 1264.05 (150 units x $8.427)",
+      "cells": [
+        {
+          "table": "Financial_Transactions",
+          "row": 2,
+          "primary_key": {},
+          "column": "transaction_amount",
+          "old": 1598.25,
+          "new": 1264.05
+        }
+      ],
+      "edits": [
+        {
+          "file": "Financial_Transactions.md",
+          "find": "was set at $10.655.",
+          "replace": "was set at $8.427."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Financial_Transactions",
+            "row": 2,
+            "column": "transaction_amount",
+            "read_mutated": 1264.05,
+            "read_original": 1598.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Transaction 9: amount 1517.77 -> 1146.38",
+      "cells": [
+        {
+          "table": "Financial_Transactions",
+          "row": 8,
+          "primary_key": {},
+          "column": "transaction_amount",
+          "old": 1517.77,
+          "new": 1146.38
+        }
+      ],
+      "edits": [
+        {
+          "file": "Financial_Transactions.md",
+          "find": "The transaction amount for this invoice was exactly 1517.77.",
+          "replace": "The transaction amount for this invoice was exactly 1146.38."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Financial_Transactions",
+            "row": 8,
+            "column": "transaction_amount",
+            "read_mutated": 1146.38,
+            "read_original": 1517.77,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Transaction 12: amount 1781.24 -> 1556.85 ($1800.00 less $243.15 fee)",
+      "cells": [
+        {
+          "table": "Financial_Transactions",
+          "row": 11,
+          "primary_key": {},
+          "column": "transaction_amount",
+          "old": 1781.24,
+          "new": 1556.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Financial_Transactions.md",
+          "find": "a service fee of $18.76 was deducted",
+          "replace": "a service fee of $243.15 was deducted"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Financial_Transactions",
+            "row": 11,
+            "column": "transaction_amount",
+            "read_mutated": 1556.85,
+            "read_original": 1781.24,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Order item 7 (Harry Potter 4 in order 1): quantity 3 -> 5",
+      "cells": [
+        {
+          "table": "Order_Items",
+          "row": 6,
+          "primary_key": {
+            "order_item_id": 7
+          },
+          "column": "product_quantity",
+          "old": "3",
+          "new": "5"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "the quantity for that item was 3 units",
+          "replace": "the quantity for that item was 5 units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Items",
+            "row": 6,
+            "column": "product_quantity",
+            "read_mutated": "5",
+            "read_original": "3",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Order item 8 (Hard Drive in order 10): quantity 4 -> 8 ('standard equipment bundle' size)",
+      "cells": [
+        {
+          "table": "Order_Items",
+          "row": 7,
+          "primary_key": {
+            "order_item_id": 8
+          },
+          "column": "product_quantity",
+          "old": "4",
+          "new": "8"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "a shipment containing a quantity of four units",
+          "replace": "a shipment containing a quantity of eight units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Items",
+            "row": 7,
+            "column": "product_quantity",
+            "read_mutated": "8",
+            "read_original": "4",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Order item 15 (Harry Potter 3, second entry of order 13): quantity 6 -> 9",
+      "cells": [
+        {
+          "table": "Order_Items",
+          "row": 14,
+          "primary_key": {
+            "order_item_id": 15
+          },
+          "column": "product_quantity",
+          "old": "6",
+          "new": "9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "one for 2 copies and a second for 6.",
+          "replace": "one for 2 copies and a second for 9."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Items",
+            "row": 14,
+            "column": "product_quantity",
+            "read_mutated": null,
+            "read_original": "8",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Invoice line (item 3, invoice 9, Harry Potter 4): quantity 1 -> 3",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 1,
+          "primary_key": {},
+          "column": "product_quantity",
+          "old": "1",
+          "new": "3"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "'Harry Potter 4', with a quantity of 1.",
+          "replace": "'Harry Potter 4', with a quantity of 3."
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "contained a single item, Harry Potter 4,",
+          "replace": "contained a single line item, Harry Potter 4,"
+        },
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "a single item, Harry Potter 4, was included",
+          "replace": "a single line item, Harry Potter 4, was included"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 1,
+            "column": "product_quantity",
+            "read_mutated": "3",
+            "read_original": "1",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Invoice line (item 4, invoice 10): derived product cost 73.14 -> 58.73 ($100.00 less $41.27 credit)",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 2,
+          "primary_key": {},
+          "column": "derived_product_cost",
+          "old": 73.14,
+          "new": 58.73
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "subtracting a $26.86 credit",
+          "replace": "subtracting a $41.27 credit"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 2,
+            "column": "derived_product_cost",
+            "read_mutated": 58.73,
+            "read_original": 73.14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Invoice line (item 8, invoice 11, TV): quantity 2 -> 5",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 4,
+          "primary_key": {},
+          "column": "product_quantity",
+          "old": "2",
+          "new": "5"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "listed 2 units of a TV",
+          "replace": "listed 5 units of a TV"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 4,
+            "column": "product_quantity",
+            "read_mutated": "5",
+            "read_original": "2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Invoice line (item 8, invoice 14, Fans): price 995.34 -> 612.48",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 6,
+          "primary_key": {},
+          "column": "product_price",
+          "old": 995.34,
+          "new": 612.48
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "the price for the Fans was exactly 995.34",
+          "replace": "the price for the Fans was exactly 612.48"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 6,
+            "column": "product_price",
+            "read_mutated": 612.48,
+            "read_original": 995.34,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Invoice line (item 5, invoice 7, Menus): price 787.61 -> 538.92",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 10,
+          "primary_key": {},
+          "column": "product_price",
+          "old": 787.61,
+          "new": 538.92
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "recorded at 787.61",
+          "replace": "recorded at 538.92"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 10,
+            "column": "product_price",
+            "read_mutated": 538.92,
+            "read_original": 787.61,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Invoice line (item 10, invoice 10, Coffee Bean): price 781.46 -> 655.13",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 11,
+          "primary_key": {},
+          "column": "product_price",
+          "old": 781.46,
+          "new": 655.13
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "this specific transaction was 781.46",
+          "replace": "this specific transaction was 655.13"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 11,
+            "column": "product_price",
+            "read_mutated": 655.13,
+            "read_original": 781.46,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Invoice line (item 10, invoice 10, Coffee Bean): quantity 9 -> 4",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 11,
+          "primary_key": {},
+          "column": "product_quantity",
+          "old": "9",
+          "new": "4"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "the quantity of 'Beer Menus' was 9.",
+          "replace": "the quantity of 'Beer Menus' was 4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 11,
+            "column": "product_quantity",
+            "read_mutated": "4",
+            "read_original": "9",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Invoice line (item 8, invoice 12, Art History): product title prod_name -> Art History",
+      "cells": [
+        {
+          "table": "Invoice_Line_Items",
+          "row": 14,
+          "primary_key": {},
+          "column": "product_title",
+          "old": "prod_name",
+          "new": "Art History"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Invoice_Line_Items.md",
+          "find": "referenced two separate products, a TV and an Art History item, each carrying the product title of prod_name.",
+          "replace": "referenced two separate products: a TV carrying the product title of prod_name, and an Art History item carrying the product title 'Art History'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Invoice_Line_Items",
+            "row": 14,
+            "column": "product_title",
+            "read_mutated": "Art History",
+            "read_original": "prod_name",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Customer 1: first name Dee -> Tamsin",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "customer_first_name",
+          "old": "Dee",
+          "new": "Tamsin"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "application, Dee",
+          "replace": "application, Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "case of Dee",
+          "replace": "case of Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Larkin, Dee",
+          "replace": "Larkin, Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "that of Dee",
+          "replace": "that of Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "account for Dee",
+          "replace": "account for Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "'DeeLark_Art'",
+          "replace": "'TamsinLark_Art'"
+        },
+        {
+          "file": "Customers.md",
+          "find": "password for Dee",
+          "replace": "password for Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "number for Dee",
+          "replace": "number for Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "instance, Dee",
+          "replace": "instance, Tamsin"
+        },
+        {
+          "file": "Customers.md",
+          "find": "with Dee",
+          "replace": "with Tamsin"
+        },
+        {
+          "file": "Orders.md",
+          "find": "is Dee",
+          "replace": "is Tamsin"
+        },
+        {
+          "file": "Orders.md",
+          "find": "named Dee",
+          "replace": "named Tamsin"
+        },
+        {
+          "file": "Invoices.md",
+          "find": "named Dee",
+          "replace": "named Tamsin"
+        },
+        {
+          "file": "Invoices.md",
+          "find": "with Dee",
+          "replace": "with Tamsin"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also changes the separate public handle from DeeLark_Art to TamsinLark_Art, beyond the customer's first name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also changes the separate public handle from DeeLark_Art to TamsinLark_Art, beyond the customer's first name."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Order 12 (Dee Larkin): placed 2017-05-24 19:26:44 -> 2017-07-18 19:26:44",
+      "cells": [
+        {
+          "table": "Orders",
+          "row": 11,
+          "primary_key": {
+            "order_id": 12
+          },
+          "column": "date_order_placed",
+          "old": "2017-05-24 19:26:44",
+          "new": "2017-07-18 19:26:44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Orders.md",
+          "find": "May twenty-fourth, twenty-seventeen",
+          "replace": "July eighteenth, twenty-seventeen"
+        },
+        {
+          "file": "Invoices.md",
+          "find": "On May 24, 2017,",
+          "replace": "On July 18, 2017,"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "19:26:44 on May 24, 2017",
+          "replace": "19:26:44 on July 18, 2017"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: moves the system-wide rewards program date and the separate standard order's date, although only order 12's placement date should change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: moves the system-wide rewards program date and the separate standard order's date, although only order 12's placement date should change."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "gender codes are not derivable: the documents describe genders in words, and the 0/1 coding in the ground truth is inconsistent across customers (e.g. women coded both 0 and 1), so no document wording would determine a new code"
+    },
+    {
+      "target": "t006",
+      "reason": "gender codes are not derivable: the 0/1 coding in the ground truth is inconsistent with the documents' gender descriptions across customers"
+    },
+    {
+      "target": "t010",
+      "reason": "country USA is tied to her US state (Alabama) and the general statement that the cohort is purely domestic, which determines every customer's country"
+    },
+    {
+      "target": "t012",
+      "reason": "country USA is tied to his US state (Montana) and the general statement that the cohort is purely domestic, which determines every customer's country"
+    },
+    {
+      "target": "t023",
+      "reason": "Meaghan Keeling's account tier is given only collectively (\"both of her accounts are classified under the standard membership tier\", \"her account is classified as a standard type\"), which also determines her other accounts"
+    },
+    {
+      "target": "t029",
+      "reason": "Chocolate is described throughout as an edible confectionery bar; no other production type code is plausible without rewriting the product"
+    },
+    {
+      "target": "t034",
+      "reason": "transaction_id is the primary key of Financial_Transactions (row 10)"
+    }
+  ]
+}

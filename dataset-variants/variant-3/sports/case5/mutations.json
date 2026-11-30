@@ -1,0 +1,2136 @@
+{
+  "case": "sports/case5",
+  "variant": "variant-3",
+  "source": "dataset/sports/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 53,
+  "mutations": [
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "City 28: Oslo -> Bergen",
+      "cells": [
+        {
+          "table": "city",
+          "row": 18,
+          "primary_key": {
+            "id": 28
+          },
+          "column": "city_name",
+          "old": "Oslo",
+          "new": "Bergen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "Olympics was Oslo. The",
+          "replace": "Olympics was Bergen. The"
+        },
+        {
+          "file": "games_city.md",
+          "find": "Olympics was Oslo. Oslo's",
+          "replace": "Olympics was Bergen. Bergen's"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the Norwegian capital's per-capita",
+          "replace": "the Norwegian city's per-capita"
+        },
+        {
+          "file": "games.md",
+          "find": "in Oslo,",
+          "replace": "in Bergen,"
+        },
+        {
+          "file": "games.md",
+          "find": "the Oslo edition,",
+          "replace": "the Bergen edition,"
+        },
+        {
+          "file": "games.md",
+          "find": "1952 Oslo competition,",
+          "replace": "1952 Bergen competition,"
+        },
+        {
+          "file": "games.md",
+          "find": "expectations; the Oslo edition of",
+          "replace": "expectations; the Bergen edition of"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 18,
+            "column": "city_name",
+            "read_mutated": "Bergen",
+            "read_original": "Oslo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "City 23: Sarajevo -> Ljubljana",
+      "cells": [
+        {
+          "table": "city",
+          "row": 24,
+          "primary_key": {
+            "id": 23
+          },
+          "column": "city_name",
+          "old": "Sarajevo",
+          "new": "Ljubljana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "city of Sarajevo, the",
+          "replace": "city of Ljubljana, the"
+        },
+        {
+          "file": "games_city.md",
+          "find": "city of Sarajevo, marking",
+          "replace": "city of Ljubljana, marking"
+        },
+        {
+          "file": "games.md",
+          "find": "in Sarajevo,",
+          "replace": "in Ljubljana,"
+        },
+        {
+          "file": "games.md",
+          "find": "in Sarajevo with",
+          "replace": "in Ljubljana with"
+        },
+        {
+          "file": "games.md",
+          "find": "The Sarajevo Games",
+          "replace": "The Ljubljana Games"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 24,
+            "column": "city_name",
+            "read_mutated": "Ljubljana",
+            "read_original": "Sarajevo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Games 14 (Stockholm Summer): year 1912 -> 1908, name 1912 Summer -> 1908 Summer",
+      "cells": [
+        {
+          "table": "games",
+          "row": 10,
+          "primary_key": {
+            "id": 14
+          },
+          "column": "games_name",
+          "old": "1912 Summer",
+          "new": "1908 Summer"
+        },
+        {
+          "table": "games",
+          "row": 10,
+          "primary_key": {
+            "id": 14
+          },
+          "column": "games_year",
+          "old": 1912,
+          "new": 1908
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 1912 Summer Games took place in the year 1912 in Stockholm",
+          "replace": "The 1908 Summer Games took place in the year 1908 in Stockholm"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1912 games included a wide range of sports competitions.",
+          "replace": "The 1908 games included a wide range of sports competitions."
+        },
+        {
+          "file": "games.md",
+          "find": "The Stockholm programme of 1912,",
+          "replace": "The Stockholm programme of 1908,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The 1912 Summer games were hosted in Stockholm. The 1912 Summer games were hosted in Stockholm.",
+          "replace": "The 1908 Summer games were hosted in Stockholm. The 1908 Summer games were hosted in Stockholm."
+        },
+        {
+          "file": "games_city.md",
+          "find": "from Stockholm (1912) through",
+          "replace": "from Stockholm (1908) through"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 10,
+            "column": "games_name",
+            "read_mutated": "1908 Summer",
+            "read_original": "1912 Summer",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 10,
+            "column": "games_year",
+            "read_mutated": 1908,
+            "read_original": 1912,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008",
+        "t009"
+      ],
+      "summary": "Games 16 (Sochi 2014): season Winter -> Summer, name 2014 Winter -> 2014 Summer",
+      "cells": [
+        {
+          "table": "games",
+          "row": 11,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "season",
+          "old": "Winter",
+          "new": "Summer"
+        },
+        {
+          "table": "games",
+          "row": 11,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "games_name",
+          "old": "2014 Winter",
+          "new": "2014 Summer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "The 2014 Games were the Winter edition of the event. More recently, the Sochi programme of 2014 was designated as the Winter edition,",
+          "replace": "The 2014 Games were the Summer edition of the event. More recently, the Sochi programme of 2014 was designated as the Summer edition,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "bid for the 2014 Winter games. The city",
+          "replace": "bid for the 2014 Summer games. The city"
+        },
+        {
+          "file": "games_city.md",
+          "find": "bid for the 2014 Winter games. The Sochi",
+          "replace": "bid for the 2014 Summer games. The Sochi"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the 2014 Winter edition",
+          "replace": "the 2014 Summer edition"
+        },
+        {
+          "file": "games_city.md",
+          "find": "for the 2014 Winter games, to",
+          "replace": "for the 2014 Summer games, to"
+        },
+        {
+          "file": "games_city.md",
+          "find": "for the 2014 Winter games, and",
+          "replace": "for the 2014 Summer games, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games",
+            "row": 11,
+            "column": "season",
+            "read_mutated": "Summer",
+            "read_original": "Winter",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "games",
+            "row": 11,
+            "column": "games_name",
+            "read_mutated": "2014 Summer",
+            "read_original": "2014 Winter",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t016"
+      ],
+      "summary": "NOC Pakistan: code PAK -> PKN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 4,
+          "primary_key": {
+            "id": 155
+          },
+          "column": "noc",
+          "old": "PAK",
+          "new": "PKN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code PAK represents",
+          "replace": "code PKN represents"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "Both PAK and",
+          "replace": "Both PKN and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 4,
+            "column": "noc",
+            "read_mutated": "PKN",
+            "read_original": "PAK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t017"
+      ],
+      "summary": "NOC Azerbaijan: code AZE -> AZB",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 14,
+          "primary_key": {
+            "id": 15
+          },
+          "column": "noc",
+          "old": "AZE",
+          "new": "AZB"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code AZE is",
+          "replace": "code AZB is"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "including AZE,",
+          "replace": "including AZB,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 14,
+            "column": "noc",
+            "read_mutated": "AZB",
+            "read_original": "AZE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t018"
+      ],
+      "summary": "NOC Vietnam (pre): code VNM -> VTN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 17,
+          "primary_key": {
+            "id": 223
+          },
+          "column": "noc",
+          "old": "VNM",
+          "new": "VTN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "VNM",
+          "replace": "VTN"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 17,
+            "column": "noc",
+            "read_mutated": "VTN",
+            "read_original": "VNM",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t019"
+      ],
+      "summary": "NOC Guinea: code GUI -> GIN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 21,
+          "primary_key": {
+            "id": 85
+          },
+          "column": "noc",
+          "old": "GUI",
+          "new": "GIN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "GUI",
+          "replace": "GIN"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 21,
+            "column": "noc",
+            "read_mutated": "GIN",
+            "read_original": "GUI",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t020"
+      ],
+      "summary": "NOC Hungary: code HUN -> HGY",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 22,
+          "primary_key": {
+            "id": 91
+          },
+          "column": "noc",
+          "old": "HUN",
+          "new": "HGY"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "HUN",
+          "replace": "HGY"
+        },
+        {
+          "file": "person_region.md",
+          "find": "for Hungary is HUN. The NOC",
+          "replace": "for Hungary is HGY. The NOC"
+        },
+        {
+          "file": "person_region.md",
+          "find": "for Hungary is HUN. The processing",
+          "replace": "for Hungary is HGY. The processing"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 22,
+            "column": "noc",
+            "read_mutated": "HGY",
+            "read_original": "HUN",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t022"
+      ],
+      "summary": "NOC BLR: region Belarus -> Byelorussia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 25,
+          "primary_key": {
+            "id": 26
+          },
+          "column": "region_name",
+          "old": "Belarus",
+          "new": "Byelorussia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "This nation's name is derived from the term 'White Rus'.",
+          "replace": "This nation's name is recorded in its Soviet-era form, Byelorussia, derived from the term 'White Rus'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 25,
+            "column": "region_name",
+            "read_mutated": "Byelorussia",
+            "read_original": "Belarus",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t023"
+      ],
+      "summary": "NOC Italy: code ITA -> ITL",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 27,
+          "primary_key": {
+            "id": 101
+          },
+          "column": "noc",
+          "old": "ITA",
+          "new": "ITL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "ITA",
+          "replace": "ITL"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 27,
+            "column": "noc",
+            "read_mutated": "ITL",
+            "read_original": "ITA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t024"
+      ],
+      "summary": "NOC Ukraine: code UKR -> UKN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 29,
+          "primary_key": {
+            "id": 213
+          },
+          "column": "noc",
+          "old": "UKR",
+          "new": "UKN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "code UKR represents",
+          "replace": "code UKN represents"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "and UKR committees,",
+          "replace": "and UKN committees,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 29,
+            "column": "noc",
+            "read_mutated": "UKN",
+            "read_original": "UKR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t026"
+      ],
+      "summary": "NOC France: code FRA -> FRN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 34,
+          "primary_key": {
+            "id": 70
+          },
+          "column": "noc",
+          "old": "FRA",
+          "new": "FRN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "FRA",
+          "replace": "FRN"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated by the code FRA, and his affiliation",
+          "replace": "designated by the code FRN, and his affiliation"
+        },
+        {
+          "file": "person_region.md",
+          "find": "designated by the code FRA, and his records",
+          "replace": "designated by the code FRN, and his records"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 34,
+            "column": "noc",
+            "read_mutated": "FRN",
+            "read_original": "FRA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t027"
+      ],
+      "summary": "NOC UK: code GBR -> GBN",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 36,
+          "primary_key": {
+            "id": 75
+          },
+          "column": "noc",
+          "old": "GBR",
+          "new": "GBN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "the GBR National",
+          "replace": "the GBN National"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "The GBR code",
+          "replace": "The GBN code"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "as GBR has",
+          "replace": "as GBN has"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "as GBR,",
+          "replace": "as GBN,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "country code GBR. The",
+          "replace": "country code GBN. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "country code GBR. Concurrently,",
+          "replace": "country code GBN. Concurrently,"
+        },
+        {
+          "file": "person_region.md",
+          "find": "is officially registered with the GBR National Olympic Committee. The UK",
+          "replace": "is officially registered with the GBN National Olympic Committee. The UK"
+        },
+        {
+          "file": "person_region.md",
+          "find": "is officially registered with the GBR National Olympic Committee. The GBR committee's",
+          "replace": "is officially registered with the GBN National Olympic Committee. The GBN committee's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Britain (GBR). A",
+          "replace": "Britain (GBN). A"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Britain (GBR). The",
+          "replace": "Britain (GBN). The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Britain (GBR) and",
+          "replace": "Britain (GBN) and"
+        },
+        {
+          "file": "person_region.md",
+          "find": "Alan Edwards is affiliated with the GBR National Olympic Committee (NOC) region, Alan Edwards is affiliated with the GBR National Olympic Committee (NOC) region, and",
+          "replace": "Alan Edwards is affiliated with the GBN National Olympic Committee (NOC) region, Alan Edwards is affiliated with the GBN National Olympic Committee (NOC) region, and"
+        },
+        {
+          "file": "person_region.md",
+          "find": "represented the GBR team. In",
+          "replace": "represented the GBN team. In"
+        },
+        {
+          "file": "person_region.md",
+          "find": "represented the GBR team. His",
+          "replace": "represented the GBN team. His"
+        },
+        {
+          "file": "person_region.md",
+          "find": "under the GBR banner. His",
+          "replace": "under the GBN banner. His"
+        },
+        {
+          "file": "person_region.md",
+          "find": "under the GBR banner. The",
+          "replace": "under the GBN banner. The"
+        },
+        {
+          "file": "person_region.md",
+          "find": "his GBR representation",
+          "replace": "his GBN representation"
+        },
+        {
+          "file": "person_region.md",
+          "find": "the GBR designation;",
+          "replace": "the GBN designation;"
+        },
+        {
+          "file": "person_region.md",
+          "find": "under the GBR banner in",
+          "replace": "under the GBN banner in"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "noc_region",
+            "row": 36,
+            "column": "noc",
+            "read_mutated": "GBN",
+            "read_original": "GBR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Person 48883 name Reidar Hjermstad -> Reidar Lysgaard",
+      "cells": [
+        {
+          "table": "person",
+          "row": 2,
+          "primary_key": {
+            "id": 48883
+          },
+          "column": "full_name",
+          "old": "Reidar Hjermstad",
+          "new": "Reidar Lysgaard"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Reidar Hjermstad is",
+          "replace": "Reidar Lysgaard is"
+        },
+        {
+          "file": "person.md",
+          "find": "Reidar Hjermstad has",
+          "replace": "Reidar Lysgaard has"
+        },
+        {
+          "file": "person.md",
+          "find": "Reidar Hjermstad,",
+          "replace": "Reidar Lysgaard,"
+        },
+        {
+          "file": "person.md",
+          "find": "Reidar Hjermstad's",
+          "replace": "Reidar Lysgaard's"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Reidar Hjermstad was",
+          "replace": "Reidar Lysgaard was"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "delegation, Reidar Hjermstad's age",
+          "replace": "delegation, Reidar Lysgaard's age"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Among Reidar Hjermstad's various",
+          "replace": "Among Reidar Lysgaard's various"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 2,
+            "column": "full_name",
+            "read_mutated": "Reidar Lysgaard",
+            "read_original": "Reidar Hjermstad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Nanami Kino height 166 -> 158",
+      "cells": [
+        {
+          "table": "person",
+          "row": 7,
+          "primary_key": {
+            "id": 60550
+          },
+          "column": "height",
+          "old": 166,
+          "new": 158
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "lists her height as 1.66 meters",
+          "replace": "lists her height as 1.58 meters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 7,
+            "column": "height",
+            "read_mutated": 158,
+            "read_original": 166,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Konopka height 193 -> 187",
+      "cells": [
+        {
+          "table": "person",
+          "row": 10,
+          "primary_key": {
+            "id": 62518
+          },
+          "column": "height",
+          "old": 193,
+          "new": 187
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mikul Konopka has a recorded height of 193",
+          "replace": "Mikul Konopka has a recorded height of 187"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 10,
+            "column": "height",
+            "read_mutated": 187,
+            "read_original": 193,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Konopka weight 110 -> 118",
+      "cells": [
+        {
+          "table": "person",
+          "row": 10,
+          "primary_key": {
+            "id": 62518
+          },
+          "column": "weight",
+          "old": 110,
+          "new": 118
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Mikul Konopka has a weight of 110 kg",
+          "replace": "Mikul Konopka has a weight of 118 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 10,
+            "column": "weight",
+            "read_mutated": 118,
+            "read_original": 110,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Whitford height 0 -> 178",
+      "cells": [
+        {
+          "table": "person",
+          "row": 11,
+          "primary_key": {
+            "id": 130063
+          },
+          "column": "height",
+          "old": 0,
+          "new": 178
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Official records for Arthur John Whitford do not contain any mention of his height; in this specific dataset, a value of 0",
+          "replace": "Official records for Arthur John Whitford list his height as 178 cm; elsewhere in this specific dataset, a value of 0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 11,
+            "column": "height",
+            "read_mutated": 178,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Genga height 176 -> 183",
+      "cells": [
+        {
+          "table": "person",
+          "row": 20,
+          "primary_key": {
+            "id": 39477
+          },
+          "column": "height",
+          "old": 176,
+          "new": 183
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Pietro Genga's recorded height is 176.",
+          "replace": "Pietro Genga's recorded height is 183."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 20,
+            "column": "height",
+            "read_mutated": 183,
+            "read_original": 176,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Beltman height 180 -> 172",
+      "cells": [
+        {
+          "table": "person",
+          "row": 24,
+          "primary_key": {
+            "id": 9795
+          },
+          "column": "height",
+          "old": 180,
+          "new": 172
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Chantal Herlindes Julitte Beltman's height is 180.",
+          "replace": "Chantal Herlindes Julitte Beltman's height is 172."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 24,
+            "column": "height",
+            "read_mutated": 172,
+            "read_original": 180,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Erwin Kern weight 81 -> 88",
+      "cells": [
+        {
+          "table": "person",
+          "row": 30,
+          "primary_key": {
+            "id": 58823
+          },
+          "column": "weight",
+          "old": 81,
+          "new": 88
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Erwin Kern weighed 81 kilograms",
+          "replace": "Erwin Kern weighed 88 kilograms"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 30,
+            "column": "weight",
+            "read_mutated": 88,
+            "read_original": 81,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Marissa Petra King weight 53 -> 58",
+      "cells": [
+        {
+          "table": "person",
+          "row": 32,
+          "primary_key": {
+            "id": 60496
+          },
+          "column": "weight",
+          "old": 53,
+          "new": 58
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Marissa Petra King weighs 53 kg",
+          "replace": "Marissa Petra King weighs 58 kg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 32,
+            "column": "weight",
+            "read_mutated": 58,
+            "read_original": 53,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Person 61938 name Gogi Murmanovich Koguashvili -> Gogi Murmanovich Beridze",
+      "cells": [
+        {
+          "table": "person",
+          "row": 33,
+          "primary_key": {
+            "id": 61938
+          },
+          "column": "full_name",
+          "old": "Gogi Murmanovich Koguashvili",
+          "new": "Gogi Murmanovich Beridze"
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Murmanovich Koguashvili represented",
+          "replace": "Murmanovich Beridze represented"
+        },
+        {
+          "file": "person.md",
+          "find": "Murmanovich Koguashvili is",
+          "replace": "Murmanovich Beridze is"
+        },
+        {
+          "file": "person.md",
+          "find": "Murmanovich Koguashvili's",
+          "replace": "Murmanovich Beridze's"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "Murmanovich Koguashvili participated",
+          "replace": "Murmanovich Beridze participated"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "as Koguashvili's",
+          "replace": "as Beridze's"
+        },
+        {
+          "file": "person_region.md",
+          "find": "structures. Gogi Murmanovich Koguashvili's birthplace is",
+          "replace": "structures. Gogi Murmanovich Beridze's birthplace is"
+        },
+        {
+          "file": "person_region.md",
+          "find": "SFSR. Gogi Murmanovich Koguashvili's birthplace is",
+          "replace": "SFSR. Gogi Murmanovich Beridze's birthplace is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 33,
+            "column": "full_name",
+            "read_mutated": "Gogi Murmanovich Beridze",
+            "read_original": "Gogi Murmanovich Koguashvili",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Lewin height 172 -> 165",
+      "cells": [
+        {
+          "table": "person",
+          "row": 34,
+          "primary_key": {
+            "id": 69198
+          },
+          "column": "height",
+          "old": 172,
+          "new": 165
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Jeannette Marianne Lewin has a height of 172 cm.",
+          "replace": "Jeannette Marianne Lewin has a height of 165 cm."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 34,
+            "column": "height",
+            "read_mutated": 165,
+            "read_original": 172,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Temjin height 173 -> 181",
+      "cells": [
+        {
+          "table": "person",
+          "row": 42,
+          "primary_key": {
+            "id": 97585
+          },
+          "column": "height",
+          "old": 173,
+          "new": 181
+        }
+      ],
+      "edits": [
+        {
+          "file": "person.md",
+          "find": "Prevjavyn Temjin's height is recorded as 173",
+          "replace": "Prevjavyn Temjin's height is recorded as 181"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "person",
+            "row": 42,
+            "column": "height",
+            "read_mutated": 181,
+            "read_original": 173,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Lindahl age at 2010 Winter 39 -> 44",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 11,
+          "primary_key": {
+            "id": 92690
+          },
+          "column": "age",
+          "old": 39,
+          "new": 44
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Eva Cathrine Lindahl (Norberg-) was 39 years old",
+          "replace": "Eva Cathrine Lindahl (Norberg-) was 44 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 11,
+            "column": "age",
+            "read_mutated": 44,
+            "read_original": 39,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Mizdal age at 2012 Summer 25 -> 31",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 12,
+          "primary_key": {
+            "id": 106830
+          },
+          "column": "age",
+          "old": 25,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "shows a single entry, listing her age as 25.",
+          "replace": "shows a single entry, listing her age as 31."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "her participation records for the 2012 Summer competition listed her age as 25,",
+          "replace": "her participation records for the 2012 Summer competition listed her age as 31,"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "The coincidence of identical age values across different athletes in the same edition—Chong Chang-Suk and Mizdal both appearing as 25 in 2012—has historically triggered false-positive duplicate alerts in legacy database systems.",
+          "replace": "The juxtaposition of age values across different athletes in the same edition—Chong Chang-Suk at 25 and Mizdal at 31 in 2012—has historically complicated cohort matching in legacy database systems."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 12,
+            "column": "age",
+            "read_mutated": 31,
+            "read_original": 25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t049"
+      ],
+      "summary": "O'Connor age at 1976 Summer 22 -> 27",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 13,
+          "primary_key": {
+            "id": 116419
+          },
+          "column": "age",
+          "old": 22,
+          "new": 27
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Mary Anne O'Connor was 22 years old",
+          "replace": "Mary Anne O'Connor was 27 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 13,
+            "column": "age",
+            "read_mutated": 27,
+            "read_original": 22,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Whitford age at 1928 Summer 19 -> 16",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 21,
+          "primary_key": {
+            "id": 172801
+          },
+          "column": "age",
+          "old": 19,
+          "new": 16
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Arthur John Whitford was 19 years old.",
+          "replace": "Arthur John Whitford was 16 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 21,
+            "column": "age",
+            "read_mutated": 16,
+            "read_original": 19,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t051"
+      ],
+      "summary": "King age at 1928 Summer 48 -> 41",
+      "cells": [
+        {
+          "table": "games_competitor",
+          "row": 32,
+          "primary_key": {
+            "id": 71268
+          },
+          "column": "age",
+          "old": 48,
+          "new": 41
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_competitor.md",
+          "find": "Marissa Petra King was 48 years old",
+          "replace": "Marissa Petra King was 41 years old"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "games_competitor",
+            "row": 32,
+            "column": "age",
+            "read_mutated": 41,
+            "read_original": 48,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Event 566: Cycling Women's Individual Pursuit, 3,000 metres -> Cycling Women's Sprint",
+      "cells": [
+        {
+          "table": "event",
+          "row": 7,
+          "primary_key": {
+            "id": 566
+          },
+          "column": "event_name",
+          "old": "Cycling Women's Individual Pursuit, 3,000 metres",
+          "new": "Cycling Women's Sprint"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Cycling Women's Individual Pursuit, 3,000 metres",
+          "replace": "Cycling Women's Sprint"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 7,
+            "column": "event_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Event 655: Gymnastics Men's Horizontal Bar, Teams -> Gymnastics Men's Parallel Bars, Teams",
+      "cells": [
+        {
+          "table": "event",
+          "row": 32,
+          "primary_key": {
+            "id": 655
+          },
+          "column": "event_name",
+          "old": "Gymnastics Men's Horizontal Bar, Teams",
+          "new": "Gymnastics Men's Parallel Bars, Teams"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "Gymnastics Men's Horizontal Bar, Teams",
+          "replace": "Gymnastics Men's Parallel Bars, Teams"
+        },
+        {
+          "file": "competitor_event.md",
+          "find": "Gymnastics Men's Horizontal Bar, Teams",
+          "replace": "Gymnastics Men's Parallel Bars, Teams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 32,
+            "column": "event_name",
+            "read_mutated": "Gymnastics Men's Parallel Bars, Teams",
+            "read_original": "Gymnastics Men's Horizontal Bar, Teams",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "City 4: Paris -> Lyon",
+      "cells": [
+        {
+          "table": "city",
+          "row": 1,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "city_name",
+          "old": "Paris",
+          "new": "Lyon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "The city of Paris was the selected venue for the 1900 Exposition Universelle. The city of Paris was the selected venue for the 1900 Exposition Universelle.",
+          "replace": "The city of Lyon was the selected venue for the 1900 Exposition Universelle. The city of Lyon was the selected venue for the 1900 Exposition Universelle."
+        },
+        {
+          "file": "games_city.md",
+          "find": "The Vincennes velodrome,",
+          "replace": "The municipal velodrome,"
+        },
+        {
+          "file": "games_city.md",
+          "find": "There are several cities named Paris, including one in Texas. There are several cities named Paris, including one in Texas.",
+          "replace": "There are several cities named Lyon, including one in Mississippi. There are several cities named Lyon, including one in Mississippi."
+        },
+        {
+          "file": "games_city.md",
+          "find": "The capital of France has been chosen to host the Summer Games on more than one occasion. The capital of France has been chosen to host the Summer Games on more than one occasion. Among the events held in the French capital were the 1924 Summer games. Among the events held in the French capital were the 1924 Summer games.",
+          "replace": "The prefecture city of the Rhône department has been chosen to host the Summer Games on more than one occasion. The prefecture city of the Rhône department has been chosen to host the Summer Games on more than one occasion. Among the events held in that prefecture city were the 1924 Summer games. Among the events held in that prefecture city were the 1924 Summer games."
+        },
+        {
+          "file": "games_city.md",
+          "find": "as the capital of France had been chosen to host the Summer Games",
+          "replace": "as the prefecture city of the Rhône department had been chosen to host the Summer Games"
+        },
+        {
+          "file": "games.md",
+          "find": "the Exposition Universelle in Paris.",
+          "replace": "the Exposition Universelle in Lyon."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: replacing the named Vincennes velodrome with an unspecified municipal velodrome removes a separate venue fact beyond the city-name change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: replacing the named Vincennes velodrome with an unspecified municipal velodrome removes a separate venue fact beyond the city-name change."
+        }
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "City 11: Lake Placid -> Saranac Lake",
+      "cells": [
+        {
+          "table": "city",
+          "row": 4,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "city_name",
+          "old": "Lake Placid",
+          "new": "Saranac Lake"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games_city.md",
+          "find": "were held in Lake Placid. The 1980",
+          "replace": "were held in Saranac Lake. The 1980"
+        },
+        {
+          "file": "games_city.md",
+          "find": "were held in Lake Placid. The selection",
+          "replace": "were held in Saranac Lake. The selection"
+        },
+        {
+          "file": "games_city.md",
+          "find": "the Lake Placid Organizing",
+          "replace": "the Saranac Lake Organizing"
+        },
+        {
+          "file": "games_city.md",
+          "find": "as Lake Placid)",
+          "replace": "as Saranac Lake)"
+        },
+        {
+          "file": "games_city.md",
+          "find": "prior hosting experience from the 1932 edition",
+          "replace": "prior hosting experience from regional winter championships"
+        },
+        {
+          "file": "games.md",
+          "find": "in Lake Placid,",
+          "replace": "in Saranac Lake,"
+        },
+        {
+          "file": "games.md",
+          "find": "The Lake Placid programme",
+          "replace": "The Saranac Lake programme"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: replacing prior hosting of the 1932 Games with regional winter championships changes a separate hosting-history fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: replacing prior hosting of the 1932 Games with regional winter championships changes a separate hosting-history fact."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Games 46 (St. Moritz Winter): year 1928 -> 1936",
+      "cells": [
+        {
+          "table": "games",
+          "row": 14,
+          "primary_key": {
+            "id": 46
+          },
+          "column": "games_year",
+          "old": 1928,
+          "new": 1936
+        },
+        {
+          "table": "games",
+          "row": 14,
+          "primary_key": {
+            "id": 46
+          },
+          "column": "games_name",
+          "old": "1928 Winter",
+          "new": "1936 Winter"
+        }
+      ],
+      "edits": [
+        {
+          "file": "games.md",
+          "find": "in the year MCMXXVIII in St. Moritz",
+          "replace": "in the year MCMXXXVI in St. Moritz"
+        },
+        {
+          "file": "games.md",
+          "find": "The 1928 Winter Games were held in the year 1928,",
+          "replace": "The 1936 Winter Games were held in the year 1936,"
+        },
+        {
+          "file": "games.md",
+          "find": "As the preceding analysis of the 1928 Olympic Games demonstrated, the 1928 Games included sports such as figure skating",
+          "replace": "As the preceding analysis of the 1936 Olympic Games demonstrated, the 1936 Games included sports such as figure skating"
+        },
+        {
+          "file": "games.md",
+          "find": "the Berlin Summer programme and the Garmisch-Partenkirchen Winter programme held earlier",
+          "replace": "the Berlin Summer programme and the St. Moritz Winter programme held earlier"
+        },
+        {
+          "file": "games_city.md",
+          "find": "A different Winter Games, the second edition, took place in St. Moritz.",
+          "replace": "A different Winter Games, the edition held in the same year as the Berlin Summer Games, took place in St. Moritz."
+        },
+        {
+          "file": "games_city.md",
+          "find": "the opening ceremony for the 1928 Winter games was held in Sankt",
+          "replace": "the opening ceremony for the 1936 Winter games was held in Sankt"
+        },
+        {
+          "file": "games_city.md",
+          "find": "The opening ceremony for the 1928 Winter games was held in Sankt",
+          "replace": "The opening ceremony for the 1936 Winter games was held in Sankt"
+        },
+        {
+          "file": "games_city.md",
+          "find": "and additionally, the closing ceremony for the 1928 Winter games took place in Sankt Moritz, additionally, the closing ceremony for the 1928 Winter games took place in Sankt Moritz, thereby",
+          "replace": "and additionally, the closing ceremony for the 1936 Winter games took place in Sankt Moritz, additionally, the closing ceremony for the 1936 Winter games took place in Sankt Moritz, thereby"
+        },
+        {
+          "file": "games_city.md",
+          "find": "meteorological data from the 1920s",
+          "replace": "meteorological data from the 1930s"
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "George Colin Ratsey participated in the 1928 Winter games.",
+          "replace": "George Colin Ratsey participated in the 1936 Winter games."
+        },
+        {
+          "file": "games_competitor.md",
+          "find": "The proximity of these two athletes' participation within the same calendar year, albeit across Summer and Winter editions,",
+          "replace": "The eight-year separation between these two athletes' participation, across Summer and Winter editions,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: replacing Garmisch-Partenkirchen with St. Moritz changes another edition's host-city fact. Changing the meteorological data's decade from the 1920s to the 1930s also alters an independent claim."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: replacing Garmisch-Partenkirchen with St. Moritz changes another edition's host-city fact. Changing the meteorological data's decade from the 1920s to the 1930s also alters an independent claim."
+        }
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t025"
+      ],
+      "summary": "NOC AUS: region Australia -> Australasia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 30,
+          "primary_key": {
+            "id": 13
+          },
+          "column": "region_name",
+          "old": "Australia",
+          "new": "Australasia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "with the IOC code AUS is from the country of Australia.",
+          "replace": "with the IOC code AUS is from the region of Australasia."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: person_region.md:15 and :27 still identify AUS as the Australian national team's country NOC, supporting Australia."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: person_region.md:15 and :27 still identify AUS as the Australian national team's country NOC, supporting Australia."
+        }
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t028"
+      ],
+      "summary": "NOC Peru: code PER -> PRU",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 43,
+          "primary_key": {
+            "id": 158
+          },
+          "column": "noc",
+          "old": "PER",
+          "new": "PRU"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "trigram PER is",
+          "replace": "trigram PRU is"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "and PER should",
+          "replace": "and PRU should"
+        },
+        {
+          "file": "person_region.md",
+          "find": "is PER;",
+          "replace": "is PRU;"
+        },
+        {
+          "file": "person_region.md",
+          "find": "is PER,",
+          "replace": "is PRU,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: noc_region.md:133 still describes Peru's code as a straightforward truncation, supporting PER and contradicting PRU."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: noc_region.md:133 still describes Peru's code as a straightforward truncation, supporting PER and contradicting PRU."
+        }
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t029"
+      ],
+      "summary": "NOC SUI: region Switzerland -> Helvetia",
+      "cells": [
+        {
+          "table": "noc_region",
+          "row": 45,
+          "primary_key": {
+            "id": 191
+          },
+          "column": "region_name",
+          "old": "Switzerland",
+          "new": "Helvetia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "noc_region.md",
+          "find": "represents the region of Switzerland, a code derived from the Latin name \"Confoederatio Helvetica\" rather than from any of Switzerland's four official languages",
+          "replace": "represents the region of Helvetia, a code derived from the Latin name \"Confoederatio Helvetica\" rather than from any of Helvetia's four official languages"
+        },
+        {
+          "file": "noc_region.md",
+          "find": "The designation SUI for Switzerland",
+          "replace": "The designation SUI for Helvetia"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: person_region.md:93 still links SUI to the Swiss delegation and Swiss Olympic, indirectly supporting Switzerland for the same NOC."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: person_region.md:93 still links SUI to the Swiss delegation and Swiss Olympic, indirectly supporting Switzerland for the same NOC."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t005",
+      "reason": "1896 is anchored as the first modern Games by the IOC-founding arithmetic ('two years after 1894'), the first-Games committee rule, and many '1896–present' range statements across documents; too entangled"
+    },
+    {
+      "target": "t006",
+      "reason": "1896 is anchored as the first modern Games by the IOC-founding arithmetic ('two years after 1894'), the first-Games committee rule, and many '1896–present' range statements across documents; too entangled"
+    },
+    {
+      "target": "t010",
+      "reason": "Tokyo 1964 year drives Mizdal's ages via the 'special division for athletes born in 1936' rule, plus the co-year Innsbruck statements; entangled with other records"
+    },
+    {
+      "target": "t012",
+      "reason": "changing season to Summer would make games_name '1964 Summer', identical to games 38"
+    },
+    {
+      "target": "t013",
+      "reason": "Munich 1972 year drives Tediashvili's age from his 1948 birth year, Montreal's 'four years prior' derivation, the quadrennial-cycle statement and the co-year Sapporo edition; entangled with other records"
+    },
+    {
+      "target": "t014",
+      "reason": "games_name needs a year or season change: Winter conflicts with the linked gymnastics events (summer sports) and the year is anchored by turn-of-millennium statements and many competitor mentions"
+    },
+    {
+      "target": "t015",
+      "reason": "the NOC code UAE is the abbreviation of the region name ('commonly abbreviated as the U.A.E.'); renaming the region would break that derivation"
+    },
+    {
+      "target": "t021",
+      "reason": "region name is tied by the citizenship-to-region rule to 'Hungarian citizenship' statements for the linked athlete and Hungarian-federation mentions; no clean replacement"
+    },
+    {
+      "target": "t036",
+      "reason": "the gender is stated as 'male writer and revolutionary' and implied by the given name; a flip would be implausible"
+    },
+    {
+      "target": "t042",
+      "reason": "the gender is implied by the given name and pronouns; a flip would be implausible"
+    },
+    {
+      "target": "t045",
+      "reason": "the gender is implied by the given name George and pronouns; a flip would be implausible"
+    },
+    {
+      "target": "t046",
+      "reason": "the gender is implied by the given name Anja and pronouns; a flip would be implausible"
+    },
+    {
+      "target": "t043",
+      "reason": "the person_region mentions of this name are interleaved word-for-word with the PER code statements mutated in t028 ('...region is PER; Hugo Muoz Llerena's...'), so the edits cannot be kept separate"
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "case": "others/case7",
+  "variant": "variant-2",
+  "source": "dataset/others/case7",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 16,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Wuxi regional population 6,372,624 -> 5,948,306 (urban 2,974,153 + rural 2,974,153)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 5,
+          "primary_key": {
+            "City_ID": 6
+          },
+          "column": "Regional_Population",
+          "old": 6372624,
+          "new": 5948306
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "the urban population of Wuxi stood at 3,186,312. The surrounding rural areas accounted for an additional 3,186,312 residents, yielding a combined regional population of 6,372,624",
+          "replace": "the urban population of Wuxi stood at 2,974,153. The surrounding rural areas accounted for an additional 2,974,153 residents, yielding a combined regional population of 5,948,306"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 5,
+            "column": "Regional_Population",
+            "read_mutated": 5948306,
+            "read_original": 6372624,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Changzhou regional population 4591972 -> 4827315",
+      "cells": [
+        {
+          "table": "city",
+          "row": 8,
+          "primary_key": {
+            "City_ID": 9
+          },
+          "column": "Regional_Population",
+          "old": 4591972,
+          "new": 4827315
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The specific regional population of Changzhou is 4591972.",
+          "replace": "The specific regional population of Changzhou is 4827315."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 8,
+            "column": "Regional_Population",
+            "read_mutated": 4827315,
+            "read_original": 4591972,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Yangzhou GDP 263.03 -> 297.64",
+      "cells": [
+        {
+          "table": "city",
+          "row": 12,
+          "primary_key": {
+            "City_ID": 13
+          },
+          "column": "GDP",
+          "old": 263.03,
+          "new": 297.64
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "the gross domestic product of Yangzhou in Jiangsu was recorded at 263.03.",
+          "replace": "the gross domestic product of Yangzhou in Jiangsu was recorded at 297.64."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 12,
+            "column": "GDP",
+            "read_mutated": 297.64,
+            "read_original": 263.03,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Match 5 (4 April 1993) result 2–1 -> 3–1",
+      "cells": [
+        {
+          "table": "match",
+          "row": 4,
+          "primary_key": {
+            "Match_ID": 5
+          },
+          "column": "Result",
+          "old": "2–1",
+          "new": "3–1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "The match held on 4 April 1993 ended with a scoreline of two to one.",
+          "replace": "The match held on 4 April 1993 ended with a scoreline of three to one."
+        },
+        {
+          "file": "match.md",
+          "find": "ultimately documents the 2-1 scoreline as dispositive.",
+          "replace": "ultimately documents the 3-1 scoreline as dispositive."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "match",
+            "row": 4,
+            "column": "Result",
+            "read_mutated": "3-1",
+            "read_original": "2-1",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Shanghai Feb 17.8 -> 16.4 (10.5 + 5.9; rejected 19.5 kept)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Feb",
+          "old": 17.8,
+          "new": 16.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "adding the late-month variance of 7.3, yielding a corrected value of 17.8 degrees",
+          "replace": "adding the late-month variance of 5.9, yielding a corrected value of 16.4 degrees"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Feb",
+            "read_mutated": 16.4,
+            "read_original": 17.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Shanghai Jan 17.8 C -> 15.6 C (64.04 F -> 60.08 F)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Jan",
+          "old": 17.8,
+          "new": 15.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "registered an average reading of 64.04 degrees Fahrenheit.",
+          "replace": "registered an average reading of 60.08 degrees Fahrenheit."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Jan",
+            "read_mutated": 15.6,
+            "read_original": 17.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Shanghai Mar 18.3 -> 16.7",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Mar",
+          "old": 18.3,
+          "new": 16.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "the recorded value for Mar was exactly 18.3.",
+          "replace": "the recorded value for Mar was exactly 16.7."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Mar",
+            "read_mutated": 16.7,
+            "read_original": 18.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Shanghai Oct 20.0 -> 18.7 (Autumn Climate Summary; Sep/Nov distractors unchanged)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Oct",
+          "old": 20.0,
+          "new": 18.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "the October average was exactly 20.0,",
+          "replace": "the October average was exactly 18.7,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Oct",
+            "read_mutated": 18.7,
+            "read_original": 20.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Shanghai Sep 20.6 -> 19.8 (still the lowest September figure)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Sep",
+          "old": 20.6,
+          "new": 19.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "the recorded measurement for Sep was exactly 20.6. The September reading of 20.6 recorded by Station 44",
+          "replace": "the recorded measurement for Sep was exactly 19.8. The September reading of 19.8 recorded by Station 44"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Sep",
+            "read_mutated": 19.8,
+            "read_original": 20.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Nanjing Sep 28.3 -> 26.9 (rejected 29.5 kept); October remark re-pointed to August",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 1,
+          "primary_key": {
+            "City_ID": 2
+          },
+          "column": "Sep",
+          "old": 28.3,
+          "new": 26.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "The officially verified September record for Nanjing (Jiangsu) is confirmed to be exactly 28.3.",
+          "replace": "The officially verified September record for Nanjing (Jiangsu) is confirmed to be exactly 26.9."
+        },
+        {
+          "file": "temperature.md",
+          "find": "discarded in favor of the verified figure of 28.3",
+          "replace": "discarded in favor of the verified figure of 26.9"
+        },
+        {
+          "file": "temperature.md",
+          "find": "which notably coincides with the verified September record for the same city discussed in the immediately preceding block,",
+          "replace": "which notably coincides with the August figure for the same city discussed in the preceding blocks,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 1,
+            "column": "Sep",
+            "read_mutated": 26.9,
+            "read_original": 28.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Jinhua Jan 26.7 -> 24.9 (sub-districts 12.4 + 12.5)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 5,
+          "primary_key": {
+            "City_ID": 10
+          },
+          "column": "Jan",
+          "old": 26.7,
+          "new": 24.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "which recorded values of 13.5 and 13.2 respectively",
+          "replace": "which recorded values of 12.4 and 12.5 respectively"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 5,
+            "column": "Jan",
+            "read_mutated": 24.9,
+            "read_original": 26.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Jinhua Jul 30.6 -> 29.5 (zones 29.0, 29.6, 29.9)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 5,
+          "primary_key": {
+            "City_ID": 10
+          },
+          "column": "Jul",
+          "old": 30.6,
+          "new": 29.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "for the seventh month: 30.0, 31.0, and 30.8,",
+          "replace": "for the seventh month: 29.0, 29.6, and 29.9,"
+        },
+        {
+          "file": "temperature.md",
+          "find": "composite July figure of approximately 30.6",
+          "replace": "composite July figure of approximately 29.5"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 5,
+            "column": "Jul",
+            "read_mutated": 29.5,
+            "read_original": 30.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Shanghai GDP 1919.57 -> 2147.36",
+      "cells": [
+        {
+          "table": "city",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "GDP",
+          "old": 1919.57,
+          "new": 2147.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "GDP benchmark of 1919.57 billion yuan",
+          "replace": "GDP benchmark of 2147.36 billion yuan"
+        },
+        {
+          "file": "city.md",
+          "find": "The exact reported figure for the city's GDP was 1919.57.",
+          "replace": "The exact reported figure for the city's GDP was 2147.36."
+        },
+        {
+          "file": "city.md",
+          "find": "with the exact reported figure standing at 1919.57,",
+          "replace": "with the exact reported figure standing at 2147.36,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: the edited paragraph claims Shanghai’s per-capita GDP exceeds every neighboring municipality, but the supplied figures yield about 93,286 yuan for Shanghai versus 102,398 for Suzhou."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: the edited paragraph claims Shanghai’s per-capita GDP exceeds every neighboring municipality, but the supplied figures yield about 93,286 yuan for Shanghai versus 102,398 for Suzhou."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Match 6 (23 July 2000) venue Estadio Cuscatlán, San Salvador -> Estadio Libertad del Pacífico, La Libertad",
+      "cells": [
+        {
+          "table": "match",
+          "row": 5,
+          "primary_key": {
+            "Match_ID": 6
+          },
+          "column": "Venue",
+          "old": "Estadio Cuscatlán , San Salvador , El Salvador",
+          "new": "Estadio Libertad del Pacífico , La Libertad , El Salvador"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "On July 23, 2000, the match took place in the capital of El Salvador, San Salvador. The specific stadium used for the game was the Estadio Cuscatlán. The continued reliance on this venue, notwithstanding the intervening reforms, suggests a degree of institutional path dependence",
+          "replace": "On July 23, 2000, the match took place in the coastal city of La Libertad, El Salvador. The specific stadium used for the game was the Estadio Libertad del Pacífico. The move away from the Estadio Cuscatlán, coinciding with the intervening reforms, suggests a degree of institutional change"
+        },
+        {
+          "file": "match.md",
+          "find": "It should also be noted that the Estadio Cuscatlán had, by 2000, been fitted",
+          "replace": "It should also be noted that the Estadio Libertad del Pacífico had, by 2000, been fitted"
+        },
+        {
+          "file": "match.md",
+          "find": "This fixture, also held at the Estadio Cuscatlán in the capital of El Salvador, San Salvador, produced",
+          "replace": "This fixture, held at the Estadio Libertad del Pacífico in La Libertad, El Salvador, produced"
+        },
+        {
+          "file": "match.md",
+          "find": "was contested at the Estadio Cuscatlán in San Salvador and resulted",
+          "replace": "was contested at the Estadio Libertad del Pacífico in La Libertad and resulted"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: edit 2 transfers the electronic-scoreboard installation claim from Estadio Cuscatlán to Estadio Libertad del Pacífico, changing a stadium-equipment fact beyond the match venue."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: edit 2 transfers the electronic-scoreboard installation claim from Estadio Cuscatlán to Estadio Libertad del Pacífico, changing a stadium-equipment fact beyond the match venue."
+        }
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Nantong Mar 19.4 -> 21.3",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 6,
+          "primary_key": {
+            "City_ID": 7
+          },
+          "column": "Mar",
+          "old": 19.4,
+          "new": 21.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "for the city of Nantong (Jiangsu), the recorded value for Mar was exactly 19.4.",
+          "replace": "for the city of Nantong (Jiangsu), the recorded value for Mar was exactly 21.3."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/temperature.md:33 still states that Nantong’s March reading was 23.5, contradicting the edited value of 21.3 at line 47. Neither passage distinguishes a different measurement or marks the other as erroneous."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/temperature.md:33 still states that Nantong’s March reading was 23.5, contradicting the edited value of 21.3 at line 47. Neither passage distinguishes a different measurement or marks the other as erroneous."
+        }
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Match 3 (first fixture of 23 July 1992) final score 1-0 -> 2-0",
+      "cells": [
+        {
+          "table": "match",
+          "row": 2,
+          "primary_key": {
+            "Match_ID": 3
+          },
+          "column": "Score",
+          "old": "1-0",
+          "new": "2-0"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "The final score of the match ended at 1-0. The solitary goal, scored after the resumption of play,",
+          "replace": "The final score of the match ended at 2-0. The opening goal, scored after the resumption of play,"
+        },
+        {
+          "file": "match.md",
+          "find": "in conjunction with the 1-0 outcome of the earlier fixture on the same date",
+          "replace": "in conjunction with the 2-0 outcome of the earlier fixture on the same date"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "match",
+            "row": 2,
+            "column": "Score",
+            "read_mutated": "3-0",
+            "read_original": "1-0",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "match[2].Score: contradicted (read '3-0' from the mutated documents, '1-0' from the original)"
+      ]
+    }
+  ],
+  "declined": []
+}

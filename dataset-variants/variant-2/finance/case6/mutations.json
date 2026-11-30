@@ -1,0 +1,943 @@
+{
+  "case": "finance/case6",
+  "variant": "variant-2",
+  "source": "dataset/finance/case6",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 20,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Torre Mitikah: status under construction -> on-hold",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "Status",
+          "old": "under construction",
+          "new": "on-hold"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "As of early 2022, construction on Torre Mitikah was still underway. It is important to note that the building had not yet reached completion at the time of our last site visit, though significant progress was evident.",
+          "replace": "As of early 2022, construction on Torre Mitikah had been suspended. It is important to note that the building had not yet reached completion at the time of our last site visit, and no further progress was evident."
+        },
+        {
+          "file": "buildings.md",
+          "find": "The Torre KOI is also under construction, and as of early 2022, construction on Torre Mitikah was still underway. We have observed that cranes are actively working on the tower's superstructure. This visible progress indicates that the project is moving through its vertical construction phase as anticipated.",
+          "replace": "The Torre KOI is also under construction, although as of early 2022, construction on Torre Mitikah had been suspended. We have observed that cranes stand idle over the tower's superstructure. This visible pause indicates that the project has stalled in its vertical construction phase."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 1,
+            "column": "Status",
+            "read_mutated": "on-hold",
+            "read_original": "under construction",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "LIU East: 20 stories -> 24",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "Stories",
+          "old": 20,
+          "new": 24
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "which will have 20 stories upon its completion",
+          "replace": "which will have 24 stories upon its completion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 7,
+            "column": "Stories",
+            "read_mutated": 24,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Building 'LIU East' renamed 'Sendero Norte'",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 7,
+          "primary_key": {
+            "id": 8
+          },
+          "column": "name",
+          "old": "LIU East",
+          "new": "Sendero Norte"
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "includes the LIU East",
+          "replace": "includes the Sendero Norte"
+        },
+        {
+          "file": "buildings.md",
+          "find": "of LIU East",
+          "replace": "of Sendero Norte"
+        },
+        {
+          "file": "buildings.md",
+          "find": "mid-rise LIU East",
+          "replace": "mid-rise Sendero Norte"
+        },
+        {
+          "file": "buildings.md",
+          "find": "of the LIU East",
+          "replace": "of the Sendero Norte"
+        },
+        {
+          "file": "buildings.md",
+          "find": "LIU East tower,",
+          "replace": "Sendero Norte tower,"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "LIU East building, leveraging",
+          "replace": "Sendero Norte building, leveraging"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "into the LIU East",
+          "replace": "into the Sendero Norte"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "LIU East building, having",
+          "replace": "Sendero Norte building, having"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 7,
+            "column": "name",
+            "read_mutated": "Sendero Norte",
+            "read_original": "LIU East",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Residencial Vidalta Torre Altaire 2: height 150 m -> 175 m",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "Height",
+          "old": 150,
+          "new": 175
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "Torre Altaire 2 is 150 meters.",
+          "replace": "Torre Altaire 2 is 175 meters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 8,
+            "column": "Height",
+            "read_mutated": 175,
+            "read_original": 150,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Residencial Vidalta Torre Altaire 2: 44 stories -> 48",
+      "cells": [
+        {
+          "table": "buildings",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "Stories",
+          "old": 44,
+          "new": 48
+        }
+      ],
+      "edits": [
+        {
+          "file": "buildings.md",
+          "find": "we observe a consistent approach to vertical density",
+          "replace": "we observe a closely matched approach to vertical density"
+        },
+        {
+          "file": "buildings.md",
+          "find": "the Residencial Vidalta Torre Altaire 2 has 44 stories",
+          "replace": "the Residencial Vidalta Torre Altaire 2 has 48 stories"
+        },
+        {
+          "file": "buildings.md",
+          "find": "Residencial Vidalta Torre Altaire 3 has 44 stories as well, creating a uniform and balanced skyline for the development. This consistency is",
+          "replace": "Residencial Vidalta Torre Altaire 3 has 44 stories, creating a closely matched and balanced skyline for the development. This near-uniformity is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "buildings",
+            "row": 8,
+            "column": "Stories",
+            "read_mutated": 48,
+            "read_original": 44,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "HSBC: industry Banking -> Insurance",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 1,
+          "primary_key": {
+            "id": 2
+          },
+          "column": "Industry",
+          "old": "Banking",
+          "new": "Insurance"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "and HSBC is a major player in the banking sector.",
+          "replace": "and HSBC is a major player in the insurance sector."
+        },
+        {
+          "file": "Companies.md",
+          "find": "European banks also demonstrated strong performance, as BNP Paribas recorded sales of 130.4 billion and HSBC's sales",
+          "replace": "European financial firms also demonstrated strong performance, as BNP Paribas recorded sales of 130.4 billion and the insurer HSBC's sales"
+        },
+        {
+          "file": "Companies.md",
+          "find": "On the international stage, HSBC reported profits of 13.3 billion,",
+          "replace": "Beyond the banks, the insurer HSBC reported profits of 13.3 billion,"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "is the global bank HSBC. The bank's move represents",
+          "replace": "is the global insurer HSBC. The insurer's move represents"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "This co-location of major banks underscores",
+          "replace": "This co-location of major financial groups underscores"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "a major new tenant, the global bank HSBC.",
+          "replace": "a major new tenant, the global insurer HSBC."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "The strategic co-location of these major banks creates",
+          "replace": "The strategic co-location of these major financial groups creates"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 1,
+            "column": "Industry",
+            "read_mutated": "Insurance",
+            "read_original": "Banking",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "General Electric: headquarters USA -> Switzerland",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 2,
+          "primary_key": {
+            "id": 3
+          },
+          "column": "Headquarters",
+          "old": "USA",
+          "new": "Switzerland"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "a complex calculus of state-level tax incentives",
+          "replace": "a complex calculus of cross-border tax incentives"
+        },
+        {
+          "file": "Companies.md",
+          "find": "the conglomerate is officially headquartered in the USA.",
+          "replace": "the conglomerate is officially headquartered in Switzerland."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 2,
+            "column": "Headquarters",
+            "read_mutated": "Switzerland",
+            "read_original": "USA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "General Electric: market value 216.2 -> 252.4 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 2,
+          "primary_key": {
+            "id": 3
+          },
+          "column": "Market_Value_billion",
+          "old": "216.2",
+          "new": "252.4"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "General Electric's market value was $216.2 billion.",
+          "replace": "General Electric's market value was $252.4 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 2,
+            "column": "Market_Value_billion",
+            "read_mutated": "252.4",
+            "read_original": "216.2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "General Electric: sales 156.2 -> 178.4 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 2,
+          "primary_key": {
+            "id": 3
+          },
+          "column": "Sales_billion",
+          "old": 156.2,
+          "new": 178.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "General Electric's sales amounted to $156.2 billion",
+          "replace": "General Electric's sales amounted to $178.4 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 2,
+            "column": "Sales_billion",
+            "read_mutated": 178.4,
+            "read_original": 156.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "ExxonMobil: market value 407.2 -> 383.3 billion (preliminary 395.8 -> 371.9, +11.4 kept)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 3,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "Market_Value_billion",
+          "old": "407.2",
+          "new": "383.3"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "valued ExxonMobil at $395.8 billion.",
+          "replace": "valued ExxonMobil at $371.9 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 3,
+            "column": "Market_Value_billion",
+            "read_mutated": "383.3",
+            "read_original": "407.2",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "ExxonMobil: sales 341.6 -> 312.7 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 3,
+          "primary_key": {
+            "id": 4
+          },
+          "column": "Sales_billion",
+          "old": 341.6,
+          "new": 312.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "ExxonMobil's sales totaled $341.6 billion",
+          "replace": "ExxonMobil's sales totaled $312.7 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 3,
+            "column": "Sales_billion",
+            "read_mutated": 312.7,
+            "read_original": 341.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "PetroChina: sales 222.3 -> 247.9 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 5,
+          "primary_key": {
+            "id": 6
+          },
+          "column": "Sales_billion",
+          "old": 222.3,
+          "new": 247.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "PetroChina had sales of $222.3 billion",
+          "replace": "PetroChina had sales of $247.9 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 5,
+            "column": "Sales_billion",
+            "read_mutated": 247.9,
+            "read_original": 222.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Company 'Petrobras' renamed 'Atlantica Energia'",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 8,
+          "primary_key": {
+            "id": 9
+          },
+          "column": "name",
+          "old": "Petrobras",
+          "new": "Atlantica Energia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Petrobras is",
+          "replace": "Atlantica Energia is"
+        },
+        {
+          "file": "Companies.md",
+          "find": "America, Petrobras",
+          "replace": "America, Atlantica Energia"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Petrobras had",
+          "replace": "Atlantica Energia had"
+        },
+        {
+          "file": "Companies.md",
+          "find": "year, Petrobras",
+          "replace": "year, Atlantica Energia"
+        },
+        {
+          "file": "Companies.md",
+          "find": "For Petrobras",
+          "replace": "For Atlantica Energia"
+        },
+        {
+          "file": "Companies.md",
+          "find": "Petrobras illustrates",
+          "replace": "Atlantica Energia illustrates"
+        },
+        {
+          "file": "Companies.md",
+          "find": "where Petrobras",
+          "replace": "where Atlantica Energia"
+        },
+        {
+          "file": "Companies.md",
+          "find": "giant Petrobras's",
+          "replace": "giant Atlantica Energia's"
+        },
+        {
+          "file": "Companies.md",
+          "find": "for Petrobras",
+          "replace": "for Atlantica Energia"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "realignment. Petrobras",
+          "replace": "realignment. Atlantica Energia"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Furthermore, Petrobras",
+          "replace": "Furthermore, Atlantica Energia"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "facilities. Petrobras",
+          "replace": "facilities. Atlantica Energia"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "development, Petrobras",
+          "replace": "development, Atlantica Energia"
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "Similarly, Petrobras",
+          "replace": "Similarly, Atlantica Energia"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 8,
+            "column": "name",
+            "read_mutated": "Atlantica Energia",
+            "read_original": "Petrobras",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "BNP Paribas: headquarters France -> Belgium",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Headquarters",
+          "old": "France",
+          "new": "Belgium"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "BNP Paribas maintains its corporate headquarters in France.",
+          "replace": "BNP Paribas maintains its corporate headquarters in Belgium."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "The new tenant is the French international banking group, BNP Paribas.",
+          "replace": "The new tenant is the Belgian international banking group, BNP Paribas."
+        },
+        {
+          "file": "Office_locations.md",
+          "find": "More recently, the French international banking group",
+          "replace": "More recently, the Belgian international banking group"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 10,
+            "column": "Headquarters",
+            "read_mutated": "Belgium",
+            "read_original": "France",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t016"
+      ],
+      "summary": "BNP Paribas: profits 10.5 -> 8.5 billion (CIB division 8 -> 6, other 2.5 kept)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 10,
+          "primary_key": {
+            "id": 11
+          },
+          "column": "Profits_billion",
+          "old": 10.5,
+          "new": 8.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Banking division generated a profit of $8 billion.",
+          "replace": "Banking division generated a profit of $6 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 10,
+            "column": "Profits_billion",
+            "read_mutated": 8.5,
+            "read_original": 10.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Wells Fargo: sales 93.2 -> 81.7 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 11,
+          "primary_key": {
+            "id": 12
+          },
+          "column": "Sales_billion",
+          "old": 93.2,
+          "new": 81.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Wells Fargo reported sales of $93.2 billion",
+          "replace": "Wells Fargo reported sales of $81.7 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 11,
+            "column": "Sales_billion",
+            "read_mutated": 81.7,
+            "read_original": 93.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Chevron: sales 189.6 -> 174.3 billion (both mentions)",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 15,
+          "primary_key": {
+            "id": 16
+          },
+          "column": "Sales_billion",
+          "old": 189.6,
+          "new": 174.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Chevron's sales amounted to 189.6 billion dollars",
+          "replace": "Chevron's sales amounted to 174.3 billion dollars"
+        },
+        {
+          "file": "Companies.md",
+          "find": "sales for the period amounted to $189.6 billion.",
+          "replace": "sales for the period amounted to $174.3 billion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 15,
+            "column": "Sales_billion",
+            "read_mutated": 174.3,
+            "read_original": 189.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Total: sales 188.1 -> 166.9 billion",
+      "cells": [
+        {
+          "table": "Companies",
+          "row": 18,
+          "primary_key": {
+            "id": 19
+          },
+          "column": "Sales_billion",
+          "old": 188.1,
+          "new": 166.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Companies.md",
+          "find": "Total's sales were recorded at 188.1 billion",
+          "replace": "Total's sales were recorded at 166.9 billion"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Companies",
+            "row": 18,
+            "column": "Sales_billion",
+            "read_mutated": 166.9,
+            "read_original": 188.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [],
+  "declined": [
+    {
+      "target": "t006",
+      "reason": "the building's own name 'Ritz-Carlton Mexico City' states the city, so a different City would contradict the record's name"
+    },
+    {
+      "target": "t019",
+      "reason": "the company's own name 'China Construction Bank' states the country, so another headquarters would contradict the name"
+    }
+  ]
+}

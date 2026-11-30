@@ -1,0 +1,1402 @@
+{
+  "case": "transportation/case3",
+  "variant": "variant-3",
+  "source": "dataset/transportation/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 35,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "UM Airlines active: Y -> N",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 0,
+          "primary_key": {
+            "alid": 5251
+          },
+          "column": "active",
+          "old": "Y",
+          "new": "N"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "UM Airlines is currently an operational carrier.",
+          "replace": "UM Airlines is now defunct."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td rowspan=\"1\">Ukraine</td>\n<td rowspan=\"1\">Operational</td>",
+          "replace": "<td rowspan=\"1\">Ukraine</td>\n<td rowspan=\"1\">Defunct</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 0,
+            "column": "active",
+            "read_mutated": "N",
+            "read_original": "Y",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "African International Airways active: N -> Y",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 2,
+          "primary_key": {
+            "alid": 204
+          },
+          "column": "active",
+          "old": "N",
+          "new": "Y"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "African International Airways is a now-defunct carrier.",
+          "replace": "African International Airways is an operational carrier."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 2,
+            "column": "active",
+            "read_mutated": "Y",
+            "read_original": "N",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "South East Asian Airlines callsign: SEAIR -> SEALINE (letter rule rewritten)",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 5,
+          "primary_key": {
+            "alid": 4475
+          },
+          "column": "callsign",
+          "old": "SEAIR",
+          "new": "SEALINE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "The callsign is completed by appending the capitalized second and third letters from the word 'Airlines'. Accordingly, the registered callsign resolves to SEAIR.",
+          "replace": "The callsign is completed by appending the capitalized fourth, fifth, sixth and seventh letters from the word 'Airlines'. Accordingly, the registered callsign resolves to SEALINE."
+        },
+        {
+          "file": "airlines.md",
+          "find": "Its callsign for air traffic control is SEAIR.",
+          "replace": "Its callsign for air traffic control is SEALINE."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>SEA</td><td>SEAIR</td>",
+          "replace": "<td>SEA</td><td>SEALINE</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 5,
+            "column": "callsign",
+            "read_mutated": "SEALINE",
+            "read_original": "SEAIR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Safarilink Aviation callsign: SAFARILINK -> TWIGA",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 7,
+          "primary_key": {
+            "alid": 4845
+          },
+          "column": "callsign",
+          "old": "SAFARILINK",
+          "new": "TWIGA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "The official callsign for Safarilink Aviation is SAFARILINK. For air traffic control communications, the airline uses an identifier identical to its own name.",
+          "replace": "The official callsign for Safarilink Aviation is TWIGA. For air traffic control communications, the airline uses an identifier distinct from its own name."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>SAFARILINK</td>",
+          "replace": "<td>TWIGA</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 7,
+            "column": "callsign",
+            "read_mutated": "TWIGA",
+            "read_original": "SAFARILINK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Alitalia ICAO: AZA -> AZW (distractors AIA, AZL kept)",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 9,
+          "primary_key": {
+            "alid": 596
+          },
+          "column": "icao",
+          "old": "AZA",
+          "new": "AZW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "was AZA.</td><td>AZA</td><td>The",
+          "replace": "was AZW.</td><td>AZW</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "is AZA.",
+          "replace": "is AZW."
+        },
+        {
+          "file": "airlines.md",
+          "find": "and AZA has",
+          "replace": "and AZW has"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>Alitalia</td><td>AZA</td><td>Europe</td><td>The",
+          "replace": "<tr><td>Alitalia</td><td>AZW</td><td>Europe</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>R-9</td><td>Alitalia</td><td>AZ</td><td>AZA</td><td>ALITALIA</td><td>Alitalia",
+          "replace": "<tr><td>R-9</td><td>Alitalia</td><td>AZ</td><td>AZW</td><td>ALITALIA</td><td>Alitalia"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 9,
+            "column": "icao",
+            "read_mutated": "AZW",
+            "read_original": "AZA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Sichuan Airlines ICAO: CSC -> SXN",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 18,
+          "primary_key": {
+            "alid": 4608
+          },
+          "column": "icao",
+          "old": "CSC",
+          "new": "SXN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>Sichuan Airlines</td><td>3U</td><td>CSC</td><td>The IATA",
+          "replace": "<tr><td>Sichuan Airlines</td><td>3U</td><td>SXN</td><td>The IATA"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>Sichuan Airlines</td><td>3U</td><td>CSC</td><td>The International",
+          "replace": "<tr><td>Sichuan Airlines</td><td>3U</td><td>SXN</td><td>The International"
+        },
+        {
+          "file": "airlines.md",
+          "find": "designator CSC to",
+          "replace": "designator SXN to"
+        },
+        {
+          "file": "airlines.md",
+          "find": "the CSC designator",
+          "replace": "the SXN designator"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Airlines</td><td>CSC</td><td>In",
+          "replace": "Airlines</td><td>SXN</td><td>In"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 18,
+            "column": "icao",
+            "read_mutated": "SXN",
+            "read_original": "CSC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Zagreb x: 16.0687999725 -> 16.1577005386",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 1,
+          "primary_key": {
+            "apid": 1208
+          },
+          "column": "x",
+          "old": 16.0687999725,
+          "new": 16.1577005386
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "16.0687999725",
+          "replace": "16.1577005386"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>EU-South</td><td>16.0688</td><td>The",
+          "replace": "Airport</td><td>EU-South</td><td>16.1577</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>45.7429</td><td>16.0688</td><td>The",
+          "replace": "Airport</td><td>45.7429</td><td>16.1577</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 1,
+            "column": "x",
+            "read_mutated": 16.1577005386,
+            "read_original": 16.0687999725,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Lyon elevation: 821 ft (250.24 m) -> 891 ft (271.58 m)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 3,
+          "primary_key": {
+            "apid": 1335
+          },
+          "column": "elevation",
+          "old": 821,
+          "new": 891
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "250.24 meters above sea level. This altitude is equivalent to 821 feet.",
+          "replace": "271.58 meters above sea level. This altitude is equivalent to 891 feet."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 3,
+            "column": "elevation",
+            "read_mutated": 891,
+            "read_original": 821,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Abu Dhabi elevation: 88 ft -> 61 ft",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "elevation",
+          "old": 88,
+          "new": 61
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "88 feet (26.82 meters)",
+          "replace": "61 feet (18.59 meters)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "elevation",
+            "read_mutated": 61,
+            "read_original": 88,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Airport 3473 name: Memphis International Airport -> Wolf River International Airport",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 6,
+          "primary_key": {
+            "apid": 3473
+          },
+          "column": "name",
+          "old": "Memphis International Airport",
+          "new": "Wolf River International Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Indonesia</td></tr><tr><td>r6</td><td>Memphis International Airport</td><td>The",
+          "replace": "Indonesia</td></tr><tr><td>r6</td><td>Wolf River International Airport</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "by Memphis International Airport is",
+          "replace": "by Wolf River International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>4.2-06</td><td>Memphis International Airport</td><td>Memphis International Airport is",
+          "replace": "<tr><td>4.2-06</td><td>Wolf River International Airport</td><td>Wolf River International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>Memphis International Airport</td><td>United",
+          "replace": "<tr><td>Wolf River International Airport</td><td>United"
+        },
+        {
+          "file": "airports.md",
+          "find": "x-coordinate for Memphis International Airport is -89.97669982910156.</td></tr>",
+          "replace": "x-coordinate for Wolf River International Airport is -89.97669982910156.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>r6</td><td>Memphis International Airport</td><td>NA-Central</td><td>-89.9767</td><td>The",
+          "replace": "<tr><td>r6</td><td>Wolf River International Airport</td><td>NA-Central</td><td>-89.9767</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "for Memphis International Airport include",
+          "replace": "for Wolf River International Airport include"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R6</td><td>KMEM</td><td>Memphis International Airport</td><td>35.0424</td><td>-89.9767</td><td>The",
+          "replace": "<tr><td>R6</td><td>KMEM</td><td>Wolf River International Airport</td><td>35.0424</td><td>-89.9767</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "of Memphis International Airport is",
+          "replace": "of Wolf River International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "feet. Memphis International Airport serves",
+          "replace": "feet. Wolf River International Airport serves"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R6</td><td>Memphis International Airport</td><td>North",
+          "replace": "<tr><td>R6</td><td>Wolf River International Airport</td><td>North"
+        },
+        {
+          "file": "airports.md",
+          "find": "code for Memphis International Airport is MEM.</td></tr>",
+          "replace": "code for Wolf River International Airport is MEM.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>6</td><td>Memphis International Airport</td><td>MEM</td><td>The",
+          "replace": "<tr><td>6</td><td>Wolf River International Airport</td><td>MEM</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "to Memphis International Airport. Memphis International Airport has",
+          "replace": "to Wolf River International Airport. Wolf River International Airport has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 6,
+            "column": "name",
+            "read_mutated": "Wolf River International Airport",
+            "read_original": "Memphis International Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Honolulu y: 21.318700790405273 -> 21.40119934082031",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 3728
+          },
+          "column": "y",
+          "old": 21.318700790405273,
+          "new": 21.40119934082031
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "21.318700790405273",
+          "replace": "21.40119934082031"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "y",
+            "read_mutated": 21.40119934082031,
+            "read_original": 21.318700790405273,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Ngurah Rai elevation: 14 ft -> 27 ft",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "elevation",
+          "old": 14,
+          "new": 27
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<td>WADD</td>\n<td>Ngurah Rai (Bali) International Airport</td>\n<td>14</td>",
+          "replace": "<td>WADD</td>\n<td>Ngurah Rai (Bali) International Airport</td>\n<td>27</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>14</td><td>~4.3</td><td>Ngurah Rai International Airport has an official elevation of 14 feet above sea level. This elevation is equivalent to approximately 4.3 meters.",
+          "replace": "<td>27</td><td>~8.2</td><td>Ngurah Rai International Airport has an official elevation of 27 feet above sea level. This elevation is equivalent to approximately 8.2 meters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "elevation",
+            "read_mutated": 27,
+            "read_original": 14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Ngurah Rai IATA: DPS -> NRB",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "iata",
+          "old": "DPS",
+          "new": "NRB"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "is DPS.</td></tr>",
+          "replace": "is NRB.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>DPS</td><td>The",
+          "replace": "Airport</td><td>NRB</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "iata",
+            "read_mutated": "NRB",
+            "read_original": "DPS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Ngurah Rai y: -8.7481698989868 -> -8.69418001174927",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "y",
+          "old": -8.7481698989868,
+          "new": -8.69418001174927
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-8.7481698989868",
+          "replace": "-8.69418001174927"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "y",
+            "read_mutated": -8.69418001174927,
+            "read_original": -8.7481698989868,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Mianyang y: 31.4281005859375 -> 31.51930046081543",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 12,
+          "primary_key": {
+            "apid": 6400
+          },
+          "column": "y",
+          "old": 31.4281005859375,
+          "new": 31.51930046081543
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "31.4281005859375",
+          "replace": "31.51930046081543"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 12,
+            "column": "y",
+            "read_mutated": 31.51930046081543,
+            "read_original": 31.4281005859375,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Stavanger x: 5.6377801895 -> 5.7329201698 (distractor 5.6178 kept)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 13,
+          "primary_key": {
+            "apid": 666
+          },
+          "column": "x",
+          "old": 5.6377801895,
+          "new": 5.7329201698
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "5.6377801895",
+          "replace": "5.7329201698"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 13,
+            "column": "x",
+            "read_mutated": 5.7329201698,
+            "read_original": 5.6377801895,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Pula y: 44.89350128173828 -> 44.82170104980469",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 1203
+          },
+          "column": "y",
+          "old": 44.89350128173828,
+          "new": 44.82170104980469
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Europe</td><td>44.89350128173828</td><td>Pula",
+          "replace": "Europe</td><td>44.82170104980469</td><td>Pula"
+        },
+        {
+          "file": "airports.md",
+          "find": "is 44.89350128173828.",
+          "replace": "is 44.82170104980469."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 16,
+            "column": "y",
+            "read_mutated": 44.82170104980469,
+            "read_original": 44.89350128173828,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Nanjing x: 118.86199951171875 -> 118.94309997558594",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 17,
+          "primary_key": {
+            "apid": 3388
+          },
+          "column": "x",
+          "old": 118.86199951171875,
+          "new": 118.94309997558594
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "118.86199951171875",
+          "replace": "118.94309997558594"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 17,
+            "column": "x",
+            "read_mutated": 118.94309997558594,
+            "read_original": 118.86199951171875,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Airport 3408 name: Sultan Abdul Aziz Shah International Airport -> Tengku Ampuan Rahimah International Airport",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 18,
+          "primary_key": {
+            "apid": 3408
+          },
+          "column": "name",
+          "old": "Sultan Abdul Aziz Shah International Airport",
+          "new": "Tengku Ampuan Rahimah International Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>Sultan Abdul Aziz Shah International Airport</td><td>A",
+          "replace": "<tr><td>Tengku Ampuan Rahimah International Airport</td><td>A"
+        },
+        {
+          "file": "airports.md",
+          "find": "the Sultan Abdul Aziz Shah International Airport primarily",
+          "replace": "the Tengku Ampuan Rahimah International Airport primarily"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>4.2-18</td><td>Sultan Abdul Aziz Shah International Airport</td><td>The Sultan Abdul Aziz Shah International Airport is",
+          "replace": "<tr><td>4.2-18</td><td>Tengku Ampuan Rahimah International Airport</td><td>The Tengku Ampuan Rahimah International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R-18</td><td>Sultan Abdul Aziz Shah International Airport (SZB/WMSA)</td><td>The",
+          "replace": "<tr><td>R-18</td><td>Tengku Ampuan Rahimah International Airport (SZB/WMSA)</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "of Sultan Abdul Aziz Shah International Airport is",
+          "replace": "of Tengku Ampuan Rahimah International Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R-18</td><td>Sultan Abdul Aziz Shah International Airport</td><td>WMSA",
+          "replace": "<tr><td>R-18</td><td>Tengku Ampuan Rahimah International Airport</td><td>WMSA"
+        },
+        {
+          "file": "airports.md",
+          "find": "Asia</td><td>3.130579948425293</td><td>Sultan Abdul Aziz Shah International Airport's",
+          "replace": "Asia</td><td>3.130579948425293</td><td>Tengku Ampuan Rahimah International Airport's"
+        },
+        {
+          "file": "airports.md",
+          "find": "colspan=\"5\">Sultan Abdul Aziz Shah International Airport has",
+          "replace": "colspan=\"5\">Tengku Ampuan Rahimah International Airport has"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R18</td><td>Sultan Abdul Aziz Shah International Airport</td><td",
+          "replace": "<tr><td>R18</td><td>Tengku Ampuan Rahimah International Airport</td><td"
+        },
+        {
+          "file": "airports.md",
+          "find": "the Sultan Abdul Aziz Shah International Airport.</td></tr>",
+          "replace": "the Tengku Ampuan Rahimah International Airport.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>18</td><td>Sultan Abdul Aziz Shah International Airport</td><td>SZB</td><td>Sultan Abdul Aziz Shah International Airport is",
+          "replace": "<tr><td>18</td><td>Tengku Ampuan Rahimah International Airport</td><td>SZB</td><td>Tengku Ampuan Rahimah International Airport is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 18,
+            "column": "name",
+            "read_mutated": "Tengku Ampuan Rahimah International Airport",
+            "read_original": "Sultan Abdul Aziz Shah International Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Cincinnati ICAO: KCVG -> KCNK",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 20,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "icao",
+          "old": "KCVG",
+          "new": "KCNK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "(CVG/KCVG)</td><td>For",
+          "replace": "(CVG/KCNK)</td><td>For"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>KCVG /",
+          "replace": "Airport</td><td>KCNK /"
+        },
+        {
+          "file": "airports.md",
+          "find": "identifier KCVG to",
+          "replace": "identifier KCNK to"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>KCVG</td>",
+          "replace": "<td>KCNK</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 20,
+            "column": "icao",
+            "read_mutated": "KCNK",
+            "read_original": "KCVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Hector ICAO: KFAR -> KHCF",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 23,
+          "primary_key": {
+            "apid": 4292
+          },
+          "column": "icao",
+          "old": "KFAR",
+          "new": "KHCF"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R23</td><td>KFAR</td><td>Hector",
+          "replace": "<tr><td>R23</td><td>KHCF</td><td>Hector"
+        },
+        {
+          "file": "airports.md",
+          "find": "is KFAR.",
+          "replace": "is KHCF."
+        },
+        {
+          "file": "airports.md",
+          "find": "at KFAR are",
+          "replace": "at KHCF are"
+        },
+        {
+          "file": "airports.md",
+          "find": "States</td>\n<td>KFAR</td>\n</tr>",
+          "replace": "States</td>\n<td>KHCF</td>\n</tr>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 23,
+            "column": "icao",
+            "read_mutated": "KHCF",
+            "read_original": "KFAR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Route 55386 src_ap: recorded by Menara's ICAO code, RAK -> GMMX",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 0,
+          "primary_key": {
+            "rid": 55386
+          },
+          "column": "src_ap",
+          "old": "RAK",
+          "new": "GMMX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "the respective IATA codes for the origin and destination hubs are RAK and YS.",
+          "replace": "the respective codes recorded for the origin and destination hubs are GMMX and YS."
+        },
+        {
+          "file": "routes.md",
+          "find": "Menara Airport (RAK)</td>\n<td>RAK</td>",
+          "replace": "Menara Airport (GMMX)</td>\n<td>GMMX</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "whose IATA code is a three-letter abbreviation derived from the city of Marrakech. Accordingly, the source airport code is recorded as RAK.",
+          "replace": "whose four-letter ICAO code is GMMX. Accordingly, the source airport code is recorded as GMMX."
+        },
+        {
+          "file": "routes.md",
+          "find": "whose IATA code is a three-letter abbreviation derived from the city of Marrakech, as confirmed",
+          "replace": "whose four-letter ICAO code GMMX is recorded as the source airport code, as confirmed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 0,
+            "column": "src_ap",
+            "read_mutated": "GMMX",
+            "read_original": "RAK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Route 59281 src_ap: FAR -> regional grouping code HT",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 2,
+          "primary_key": {
+            "rid": 59281
+          },
+          "column": "src_ap",
+          "old": "FAR",
+          "new": "HT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "Hector International Airport (FAR)</td>\n<td>FAR</td>",
+          "replace": "Hector International Airport (HT)</td>\n<td>HT</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "This is reflected by the airport code FAR.",
+          "replace": "This is reflected by the regional grouping code HT."
+        },
+        {
+          "file": "routes.md",
+          "find": "reflected by the airport code FAR. The Hector",
+          "replace": "reflected by the regional grouping code HT. The Hector"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 2,
+            "column": "src_ap",
+            "read_mutated": "HT",
+            "read_original": "FAR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Route 21085 (Delta) src_ap: AX -> LW",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 5,
+          "primary_key": {
+            "rid": 21085
+          },
+          "column": "src_ap",
+          "old": "AX",
+          "new": "LW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "Los Angeles International Airport (AX)</td>\n<td>AX</td>\n<td>DCA</td>",
+          "replace": "Los Angeles International Airport (LW)</td>\n<td>LW</td>\n<td>DCA</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "designated source airport code is listed as AX.",
+          "replace": "designated source airport code is listed as LW."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 5,
+            "column": "src_ap",
+            "read_mutated": "LW",
+            "read_original": "AX",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Route 36683 src_ap: military airfield recorded by its ICAO code, GRK -> KGRK",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 8,
+          "primary_key": {
+            "rid": 36683
+          },
+          "column": "src_ap",
+          "old": "GRK",
+          "new": "KGRK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "Robert Gray Army Air Field Airport (GRK)</td>",
+          "replace": "Robert Gray Army Air Field Airport (KGRK)</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "Robert Gray Army Air Field Airport (IATA: GRK), operational policy designates the military airfield as the sole point of departure",
+          "replace": "Robert Gray Army Air Field Airport (ICAO: KGRK), operational policy designates the military airfield, recorded by its ICAO code, as the sole point of departure"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 8,
+            "column": "src_ap",
+            "read_mutated": "KGRK",
+            "read_original": "GRK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "KLM active: Y -> N",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 14,
+          "primary_key": {
+            "alid": 3090
+          },
+          "column": "active",
+          "old": "Y",
+          "new": "N"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "KLM Royal Dutch Airlines is still in operation.",
+          "replace": "KLM Royal Dutch Airlines is no longer in operation."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails conditions 2 and 4: docs/routes.md:319 still says KLM markets and sells tickets for Atlanta–Houston flights, supporting active status and contradicting the edited claim that it is no longer in operation."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails conditions 2 and 4: docs/routes.md:319 still says KLM markets and sells tickets for Atlanta–Houston flights, supporting active status and contradicting the edited claim that it is no longer in operation."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t008",
+      "reason": "the city is embedded in the airport's name (Zagreb Airport), another cell repeated across all documents"
+    },
+    {
+      "target": "t009",
+      "reason": "Zagreb Airport's country is tied to Croatia Airlines, the Croatian agencies and 'Croatia's primary civil aviation hub'; another country would be implausible"
+    },
+    {
+      "target": "t011",
+      "reason": "the city is embedded in the airport's name (Lyon Saint-Exupéry Airport), another cell repeated across all documents"
+    },
+    {
+      "target": "t015",
+      "reason": "DCA's country is implied by Washington, Arlington County, Virginia, FAA and congressional perimeter-rule mentions; another country would be implausible"
+    },
+    {
+      "target": "t016",
+      "reason": "Atlanta's country is implied by FAA oversight, 'southeastern United States' and Delta/US-domestic mentions; another country would be implausible"
+    },
+    {
+      "target": "t021",
+      "reason": "the city is embedded in the airport's name (Mianyang Airport), another cell repeated across all documents"
+    },
+    {
+      "target": "t024",
+      "reason": "routes.md derives Menara's code RAK from the city of Marrakech, so changing the city would break that derivation for other cells"
+    },
+    {
+      "target": "t027",
+      "reason": "the country is implied by Kuala Lumpur, KLIA, the Department of Civil Aviation Malaysia and other mentions; another country would be implausible"
+    },
+    {
+      "target": "t029",
+      "reason": "the city is embedded in the airport's name (Cincinnati Northern Kentucky International Airport) and derived from the 'Queen City' clue"
+    }
+  ]
+}

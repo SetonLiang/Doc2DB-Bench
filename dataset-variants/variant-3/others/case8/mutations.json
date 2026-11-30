@@ -1,0 +1,2220 @@
+{
+  "case": "others/case8",
+  "variant": "variant-3",
+  "source": "dataset/others/case8",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 51,
+  "mutations": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Student Shiela Jones: LName Jones -> Marchetti",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 2,
+          "primary_key": {
+            "StuID": 1003
+          },
+          "column": "LName",
+          "old": "Jones",
+          "new": "Marchetti"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones, whose",
+          "replace": "Shiela Marchetti, whose"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones has a",
+          "replace": "Shiela Marchetti has a"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones is female",
+          "replace": "Shiela Marchetti is female"
+        },
+        {
+          "file": "Student.md",
+          "find": "Jones and",
+          "replace": "Marchetti and"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones has declared",
+          "replace": "Shiela Marchetti has declared"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones is assigned",
+          "replace": "Shiela Marchetti is assigned"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones is consistent",
+          "replace": "Shiela Marchetti is consistent"
+        },
+        {
+          "file": "Student.md",
+          "find": "Jones initially",
+          "replace": "Marchetti initially"
+        },
+        {
+          "file": "Student.md",
+          "find": "involving Shiela Jones, who",
+          "replace": "involving Shiela Marchetti, who"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 2,
+            "column": "LName",
+            "read_mutated": "Marchetti",
+            "read_original": "Jones",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Student Dinesh Kumar: Age 20 -> 23",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 3,
+          "primary_key": {
+            "StuID": 1004
+          },
+          "column": "Age",
+          "old": 20,
+          "new": 23
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Dinesh Kumar is currently 20 years old.",
+          "replace": "Dinesh Kumar is currently 23 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 3,
+            "column": "Age",
+            "read_mutated": 23,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Student Paul Gompers: Age 26 -> 31 (born 1993, reference 2024)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 4,
+          "primary_key": {
+            "StuID": 1005
+          },
+          "column": "Age",
+          "old": 26,
+          "new": 31
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Paul Gompers was born in the year 1998.",
+          "replace": "Paul Gompers was born in the year 1993."
+        },
+        {
+          "file": "Student.md",
+          "find": "At twenty-six years of age, Paul",
+          "replace": "At thirty-one years of age, Paul"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 4,
+            "column": "Age",
+            "read_mutated": 31,
+            "read_original": 26,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Student Charles Norris: Age 18 -> 21 (born 1999, profile 2020)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 12,
+          "primary_key": {
+            "StuID": 1014
+          },
+          "column": "Age",
+          "old": 18,
+          "new": 21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Charles Norris was born in the year 2002.",
+          "replace": "Charles Norris was born in the year 1999."
+        },
+        {
+          "file": "Student.md",
+          "find": "is consistent with a student approaching adulthood.",
+          "replace": "is consistent with a student who has already reached adulthood."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 12,
+            "column": "Age",
+            "read_mutated": 21,
+            "read_original": 18,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Student Mark Schwartz: Fname Mark -> Tobias",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 14,
+          "primary_key": {
+            "StuID": 1016
+          },
+          "column": "Fname",
+          "old": "Mark",
+          "new": "Tobias"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Mark is exactly one year away",
+          "replace": "Tobias is exactly one year away"
+        },
+        {
+          "file": "Student.md",
+          "find": "Mark occupies the near-majority bracket",
+          "replace": "Tobias occupies the near-majority bracket"
+        },
+        {
+          "file": "Student.md",
+          "find": "Mark Schwartz's",
+          "replace": "Tobias Schwartz's"
+        },
+        {
+          "file": "Student.md",
+          "find": " Mark Schwartz is of",
+          "replace": " Tobias Schwartz is of"
+        },
+        {
+          "file": "Student.md",
+          "find": "\nMark Schwartz is",
+          "replace": "\nTobias Schwartz is"
+        },
+        {
+          "file": "Student.md",
+          "find": " Mark Schwartz is assigned",
+          "replace": " Tobias Schwartz is assigned"
+        },
+        {
+          "file": "Student.md",
+          "find": "Mark Schwartz under",
+          "replace": "Tobias Schwartz under"
+        },
+        {
+          "file": "Student.md",
+          "find": "Mark Schwartz.",
+          "replace": "Tobias Schwartz."
+        },
+        {
+          "file": "Student.md",
+          "find": "Mark Schwartz currently",
+          "replace": "Tobias Schwartz currently"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 14,
+            "column": "Fname",
+            "read_mutated": "Tobias",
+            "read_original": "Mark",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Student Ian Thornton: LName Thornton -> Castellano",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 18,
+          "primary_key": {
+            "StuID": 1020
+          },
+          "column": "LName",
+          "old": "Thornton",
+          "new": "Castellano"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton is 22",
+          "replace": "Ian Castellano is 22"
+        },
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton's sex",
+          "replace": "Ian Castellano's sex"
+        },
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton is M. Thornton's record",
+          "replace": "Ian Castellano is M. Castellano's record"
+        },
+        {
+          "file": "Student.md",
+          "find": "that Thornton's",
+          "replace": "that Castellano's"
+        },
+        {
+          "file": "Student.md",
+          "find": "involved Ian Thornton. Ian",
+          "replace": "involved Ian Castellano. Ian"
+        },
+        {
+          "file": "Student.md",
+          "find": "Thornton initially",
+          "replace": "Castellano initially"
+        },
+        {
+          "file": "Student.md",
+          "find": " Thornton's case",
+          "replace": " Castellano's case"
+        },
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton is assigned",
+          "replace": "Ian Castellano is assigned"
+        },
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton's advisor",
+          "replace": "Ian Castellano's advisor"
+        },
+        {
+          "file": "Student.md",
+          "find": "Ian Thornton's assignment",
+          "replace": "Ian Castellano's assignment"
+        },
+        {
+          "file": "Student.md",
+          "find": "Thornton,",
+          "replace": "Castellano,"
+        },
+        {
+          "file": "Student.md",
+          "find": "is Ian Thornton. Ian",
+          "replace": "is Ian Castellano. Ian"
+        },
+        {
+          "file": "Student.md",
+          "find": "Thornton resides",
+          "replace": "Castellano resides"
+        },
+        {
+          "file": "Student.md",
+          "find": "Thornton lives",
+          "replace": "Castellano lives"
+        },
+        {
+          "file": "Student.md",
+          "find": "York. Thornton's record",
+          "replace": "York. Castellano's record"
+        },
+        {
+          "file": "Student.md",
+          "find": "Thornton and",
+          "replace": "Castellano and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 18,
+            "column": "LName",
+            "read_mutated": "Castellano",
+            "read_original": "Thornton",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Student George Andreou: Age 19 -> 23",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 19,
+          "primary_key": {
+            "StuID": 1021
+          },
+          "column": "Age",
+          "old": 19,
+          "new": 23
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "George Andreou is 19 years of age.",
+          "replace": "George Andreou is 23 years of age."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 19,
+            "column": "Age",
+            "read_mutated": 23,
+            "read_original": 19,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Student David Shieber: Age 20 -> 24",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 21,
+          "primary_key": {
+            "StuID": 1023
+          },
+          "column": "Age",
+          "old": 20,
+          "new": 24
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "David Shieber is 20 years old.",
+          "replace": "David Shieber is 24 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 21,
+            "column": "Age",
+            "read_mutated": 24,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Student Stacy Prater: Sex F -> M",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 22,
+          "primary_key": {
+            "StuID": 1024
+          },
+          "column": "Sex",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Stacy Prater is a woman. Her enrollment confirmation",
+          "replace": "Stacy Prater is a man. His enrollment confirmation"
+        },
+        {
+          "file": "Student.md",
+          "find": "Stacy Prater declared Information Systems as her chosen degree program.",
+          "replace": "Stacy Prater declared Information Systems as his chosen degree program."
+        },
+        {
+          "file": "Student.md",
+          "find": "and her code assignment aligns precisely",
+          "replace": "and his code assignment aligns precisely"
+        },
+        {
+          "file": "Student.md",
+          "find": "a fact recorded in her supplementary file",
+          "replace": "a fact recorded in his supplementary file"
+        },
+        {
+          "file": "Student.md",
+          "find": "Specifically, her primary residential address is located in Baltimore.",
+          "replace": "Specifically, his primary residential address is located in Baltimore."
+        },
+        {
+          "file": "Student.md",
+          "find": "Her record closes this segment",
+          "replace": "His record closes this segment"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 22,
+            "column": "Sex",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Student Eric Pang: Age 19 -> 22",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 24,
+          "primary_key": {
+            "StuID": 1026
+          },
+          "column": "Age",
+          "old": 19,
+          "new": 22
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Eric Pang is 19 years old.",
+          "replace": "Eric Pang is 22 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 24,
+            "column": "Age",
+            "read_mutated": 22,
+            "read_original": 19,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Student Paul Brody: LName Brody -> Hartigan",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 25,
+          "primary_key": {
+            "StuID": 1027
+          },
+          "column": "LName",
+          "old": "Brody",
+          "new": "Hartigan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Brody was",
+          "replace": "Hartigan was"
+        },
+        {
+          "file": "Student.md",
+          "find": "\nPaul Brody is a male. Brody's file",
+          "replace": "\nPaul Hartigan is a male. Hartigan's file"
+        },
+        {
+          "file": "Student.md",
+          "find": "Paul Brody is assigned",
+          "replace": "Paul Hartigan is assigned"
+        },
+        {
+          "file": "Student.md",
+          "find": "Paul Brody's major",
+          "replace": "Paul Hartigan's major"
+        },
+        {
+          "file": "Student.md",
+          "find": "520. Brody's file",
+          "replace": "520. Hartigan's file"
+        },
+        {
+          "file": "Student.md",
+          "find": "Brody has",
+          "replace": "Hartigan has"
+        },
+        {
+          "file": "Student.md",
+          "find": "Paul Brody's advisor",
+          "replace": "Paul Hartigan's advisor"
+        },
+        {
+          "file": "Student.md",
+          "find": " Brody's transcript",
+          "replace": " Hartigan's transcript"
+        },
+        {
+          "file": "Student.md",
+          "find": "Brody record",
+          "replace": "Hartigan record"
+        },
+        {
+          "file": "Student.md",
+          "find": "Brody resides",
+          "replace": "Hartigan resides"
+        },
+        {
+          "file": "Student.md",
+          "find": " Brody's Los",
+          "replace": " Hartigan's Los"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 25,
+            "column": "LName",
+            "read_mutated": "Hartigan",
+            "read_original": "Brody",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Student Eric Rugh: LName Rugh -> Varga",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 26,
+          "primary_key": {
+            "StuID": 1028
+          },
+          "column": "LName",
+          "old": "Rugh",
+          "new": "Varga"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Eric Rugh is 20",
+          "replace": "Eric Varga is 20"
+        },
+        {
+          "file": "Student.md",
+          "find": "Eric Rugh is male",
+          "replace": "Eric Varga is male"
+        },
+        {
+          "file": "Student.md",
+          "find": "\nEric Rugh is officially",
+          "replace": "\nEric Varga is officially"
+        },
+        {
+          "file": "Student.md",
+          "find": "Rugh and",
+          "replace": "Varga and"
+        },
+        {
+          "file": "Student.md",
+          "find": " Eric Rugh is officially",
+          "replace": " Eric Varga is officially"
+        },
+        {
+          "file": "Student.md",
+          "find": "Eric Rugh's supervisor",
+          "replace": "Eric Varga's supervisor"
+        },
+        {
+          "file": "Student.md",
+          "find": "Eric Rugh's mentor",
+          "replace": "Eric Varga's mentor"
+        },
+        {
+          "file": "Student.md",
+          "find": "Rugh,",
+          "replace": "Varga,"
+        },
+        {
+          "file": "Student.md",
+          "find": "Eric Rugh is associated",
+          "replace": "Eric Varga is associated"
+        },
+        {
+          "file": "Student.md",
+          "find": "and Rugh's",
+          "replace": "and Varga's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 26,
+            "column": "LName",
+            "read_mutated": "Varga",
+            "read_original": "Rugh",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Student Eric Epp: Age 18 -> 21",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 32,
+          "primary_key": {
+            "StuID": 1034
+          },
+          "column": "Age",
+          "old": 18,
+          "new": 21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Eric Epp is exactly 18 years old, marking him at the threshold of legal adulthood",
+          "replace": "Eric Epp is exactly 21 years old, placing him beyond the threshold of legal adulthood"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 32,
+            "column": "Age",
+            "read_mutated": 21,
+            "read_original": 18,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Student Eric Epp: city_name Boston -> Rochester",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 32,
+          "primary_key": {
+            "StuID": 1034
+          },
+          "column": "city_name",
+          "old": "Boston",
+          "new": "Rochester"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "The name of this city is Boston. Cross-referencing his tax withholding jurisdiction with the geocoded address confirms Boston as",
+          "replace": "The name of this city is Rochester. Cross-referencing his tax withholding jurisdiction with the geocoded address confirms Rochester as"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 32,
+            "column": "city_name",
+            "read_mutated": "Rochester",
+            "read_original": "Boston",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Direct_distance BAL<->BOS: 370 -> 402",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 3,
+          "primary_key": {},
+          "column": "distance",
+          "old": 370,
+          "new": 402
+        },
+        {
+          "table": "Direct_distance",
+          "row": 34,
+          "primary_key": {},
+          "column": "distance",
+          "old": 370,
+          "new": 402
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "which covers a total distance of 370 miles.",
+          "replace": "which covers a total distance of 402 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "the cities of Boston and Baltimore is exactly 370.",
+          "replace": "the cities of Boston and Baltimore is exactly 402."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 3,
+            "column": "distance",
+            "read_mutated": 402,
+            "read_original": 370,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 34,
+            "column": "distance",
+            "read_mutated": 402,
+            "read_original": 370,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Direct_distance BAL<->CHI: 621 -> 688",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 4,
+          "primary_key": {},
+          "column": "distance",
+          "old": 621,
+          "new": 688
+        },
+        {
+          "table": "Direct_distance",
+          "row": 38,
+          "primary_key": {},
+          "column": "distance",
+          "old": 621,
+          "new": 688
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "exactly 0.621 thousand miles",
+          "replace": "exactly 0.688 thousand miles"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "contributes exactly 621 units, making the overall recorded distance consistently 621 across all sources.",
+          "replace": "contributes exactly 688 units, making the overall recorded distance consistently 688 across all sources."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 4,
+            "column": "distance",
+            "read_mutated": 688,
+            "read_original": 621,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 38,
+            "column": "distance",
+            "read_mutated": 688,
+            "read_original": 621,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Direct_distance BAL<->FRE: 35 -> 52",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 10,
+          "primary_key": {},
+          "column": "distance",
+          "old": 35,
+          "new": 52
+        },
+        {
+          "table": "Direct_distance",
+          "row": 55,
+          "primary_key": {},
+          "column": "distance",
+          "old": 35,
+          "new": 52
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "officially corrected to a final distance of 35 miles.",
+          "replace": "officially corrected to a final distance of 52 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "has a set transit distance of exactly 35 miles to an Eastern Port city.",
+          "replace": "has a set transit distance of exactly 52 miles to an Eastern Port city."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "the fixed 35-mile distance between Frederick and Baltimore",
+          "replace": "the fixed 52-mile distance between Frederick and Baltimore"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 10,
+            "column": "distance",
+            "read_mutated": 52,
+            "read_original": 35,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 55,
+            "column": "distance",
+            "read_mutated": 52,
+            "read_original": 35,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Direct_distance BAL<->JNB: 7850 -> 8120 (4,000 km + 4,120 km)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 14,
+          "primary_key": {},
+          "column": "distance",
+          "old": 7850,
+          "new": 8120
+        },
+        {
+          "table": "Direct_distance",
+          "row": 63,
+          "primary_key": {},
+          "column": "distance",
+          "old": 7850,
+          "new": 8120
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "is measured at 3,850,000 meters.",
+          "replace": "is measured at 4,120,000 meters."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "yields a total aggregated distance of exactly 7850.",
+          "replace": "yields a total aggregated distance of exactly 8120."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 14,
+            "column": "distance",
+            "read_mutated": 8120,
+            "read_original": 7850,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 63,
+            "column": "distance",
+            "read_mutated": 8120,
+            "read_original": 7850,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Direct_distance BAL<->PEK: 8041 -> 7915 (41,791,200 feet)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 21,
+          "primary_key": {},
+          "column": "distance",
+          "old": 8041,
+          "new": 7915
+        },
+        {
+          "table": "Direct_distance",
+          "row": 82,
+          "primary_key": {},
+          "column": "distance",
+          "old": 8041,
+          "new": 7915
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "covers a total length of 42,456,480 feet.",
+          "replace": "covers a total length of 41,791,200 feet."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "yields a total distance of approximately 8,040 miles",
+          "replace": "yields a total distance of approximately 7,920 miles"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "origin and final destination points is 8041.",
+          "replace": "origin and final destination points is 7915."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 21,
+            "column": "distance",
+            "read_mutated": 7915,
+            "read_original": 8041,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 82,
+            "column": "distance",
+            "read_mutated": 7915,
+            "read_original": 8041,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Direct_distance DEL<->BAL: 7469 -> 7712",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 42,
+          "primary_key": {},
+          "column": "distance",
+          "old": 7469,
+          "new": 7712
+        },
+        {
+          "table": "Direct_distance",
+          "row": 7,
+          "primary_key": {},
+          "column": "distance",
+          "old": 7469,
+          "new": 7712
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "officially recorded as 7.469 kilo-miles",
+          "replace": "officially recorded as 7.712 kilo-miles"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "recorded in the primary registry as 7469 miles. A secondary backup log redundantly lists the total transit span as 7469 miles.",
+          "replace": "recorded in the primary registry as 7712 miles. A secondary backup log redundantly lists the total transit span as 7712 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "anchored to a verified 7469-mile baseline",
+          "replace": "anchored to a verified 7712-mile baseline"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "Tier-Based Routing Analysis\n\nas 7469 miles.",
+          "replace": "Tier-Based Routing Analysis\n\nas 7712 miles."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 42,
+            "column": "distance",
+            "read_mutated": 7712,
+            "read_original": 7469,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 7,
+            "column": "distance",
+            "read_mutated": 7712,
+            "read_original": 7469,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Direct_distance EWR<->DET: 488 -> 471 (170 + 301)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 48,
+          "primary_key": {},
+          "column": "distance",
+          "old": 488,
+          "new": 471
+        },
+        {
+          "table": "Direct_distance",
+          "row": 44,
+          "primary_key": {},
+          "column": "distance",
+          "old": 488,
+          "new": 471
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "followed by a final connecting stretch of 318 miles.",
+          "replace": "followed by a final connecting stretch of 301 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "The total distance covered by Route 99 is 488. This 488-mile corridor",
+          "replace": "The total distance covered by Route 99 is 471. This 471-mile corridor"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 48,
+            "column": "distance",
+            "read_mutated": 471,
+            "read_original": 488,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 44,
+            "column": "distance",
+            "read_mutated": 471,
+            "read_original": 488,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Direct_distance HOU<->BAL: 1240 -> 1318",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 58,
+          "primary_key": {},
+          "column": "distance",
+          "old": 1240,
+          "new": 1318
+        },
+        {
+          "table": "Direct_distance",
+          "row": 13,
+          "primary_key": {},
+          "column": "distance",
+          "old": 1240,
+          "new": 1318
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "covers a distance of exactly 1240 miles.",
+          "replace": "covers a distance of exactly 1318 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "The total measured distance for this corridor is exactly 1240.",
+          "replace": "The total measured distance for this corridor is exactly 1318."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 58,
+            "column": "distance",
+            "read_mutated": 1318,
+            "read_original": 1240,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 13,
+            "column": "distance",
+            "read_mutated": 1318,
+            "read_original": 1240,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Direct_distance LON<->EWR: 3458 -> 3391 (2000 + 1391)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 65,
+          "primary_key": {},
+          "column": "distance",
+          "old": 3458,
+          "new": 3391
+        },
+        {
+          "table": "Direct_distance",
+          "row": 49,
+          "primary_key": {},
+          "column": "distance",
+          "old": 3458,
+          "new": 3391
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "measures exactly 3.458 thousand miles. This 3,458-mile transatlantic",
+          "replace": "measures exactly 3.391 thousand miles. This 3,391-mile transatlantic"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "is measured at 1458 units.",
+          "replace": "is measured at 1391 units."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "composite distance of 3458 units",
+          "replace": "composite distance of 3391 units"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 65,
+            "column": "distance",
+            "read_mutated": 3391,
+            "read_original": 3458,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 49,
+            "column": "distance",
+            "read_mutated": 3391,
+            "read_original": 3458,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Direct_distance LON<->NYC: 3452 -> 3418 (600 + 2818)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 66,
+          "primary_key": {},
+          "column": "distance",
+          "old": 3452,
+          "new": 3418
+        },
+        {
+          "table": "Direct_distance",
+          "row": 79,
+          "primary_key": {},
+          "column": "distance",
+          "old": 3452,
+          "new": 3418
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "has been recorded as 3452. This positions New York marginally closer to London than Philadelphia, a differential of roughly 94 miles",
+          "replace": "has been recorded as 3418. This positions New York marginally closer to London than Philadelphia, a differential of roughly 128 miles"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "onward to London is 2852 units.",
+          "replace": "onward to London is 2818 units."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "leg spans 2852 units.",
+          "replace": "leg spans 2818 units."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 66,
+            "column": "distance",
+            "read_mutated": 3418,
+            "read_original": 3452,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 79,
+            "column": "distance",
+            "read_mutated": 3418,
+            "read_original": 3452,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Direct_distance PHL<->SAN: 2369 -> 2312 (1500 + 812)",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 93,
+          "primary_key": {},
+          "column": "distance",
+          "old": 2369,
+          "new": 2312
+        },
+        {
+          "table": "Direct_distance",
+          "row": 106,
+          "primary_key": {},
+          "column": "distance",
+          "old": 2369,
+          "new": 2312
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "to San Diego is exactly 869 miles.",
+          "replace": "to San Diego is exactly 812 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "transit distance of 2369 miles",
+          "replace": "transit distance of 2312 miles"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "alongside the 2369-mile",
+          "replace": "alongside the 2312-mile"
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "Trans-Continental driving route is 2369 miles.",
+          "replace": "Trans-Continental driving route is 2312 miles."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 93,
+            "column": "distance",
+            "read_mutated": 2312,
+            "read_original": 2369,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 106,
+            "column": "distance",
+            "read_mutated": 2312,
+            "read_original": 2369,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Direct_distance SFO<->BAL: 2457 -> 2416",
+      "cells": [
+        {
+          "table": "Direct_distance",
+          "row": 108,
+          "primary_key": {},
+          "column": "distance",
+          "old": 2457,
+          "new": 2416
+        },
+        {
+          "table": "Direct_distance",
+          "row": 27,
+          "primary_key": {},
+          "column": "distance",
+          "old": 2457,
+          "new": 2416
+        }
+      ],
+      "edits": [
+        {
+          "file": "Direct_distance.md",
+          "find": "Trans-America flight corridor is exactly 2457 miles.",
+          "replace": "Trans-America flight corridor is exactly 2416 miles."
+        },
+        {
+          "file": "Direct_distance.md",
+          "find": "separating San Francisco and Baltimore is precisely 2457.",
+          "replace": "separating San Francisco and Baltimore is precisely 2416."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Direct_distance",
+            "row": 108,
+            "column": "distance",
+            "read_mutated": 2416,
+            "read_original": 2457,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Direct_distance",
+            "row": 27,
+            "column": "distance",
+            "read_mutated": 2416,
+            "read_original": 2457,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "City FRE: longitude -77.417 -> -77.268",
+      "cells": [
+        {
+          "table": "City",
+          "row": 7,
+          "primary_key": {
+            "city_code": "FRE"
+          },
+          "column": "longitude",
+          "old": -77.417,
+          "new": -77.268
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the longitudinal coordinate for Frederick is -77.417.",
+          "replace": "the longitudinal coordinate for Frederick is -77.268."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 7,
+            "column": "longitude",
+            "read_mutated": -77.268,
+            "read_original": -77.417,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "City NAR: latitude 39.683 -> 39.574",
+      "cells": [
+        {
+          "table": "City",
+          "row": 8,
+          "primary_key": {
+            "city_code": "NAR"
+          },
+          "column": "latitude",
+          "old": 39.683,
+          "new": 39.574
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The latitude coordinate for Newark is 39.683,",
+          "replace": "The latitude coordinate for Newark is 39.574,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 8,
+            "column": "latitude",
+            "read_mutated": 39.574,
+            "read_original": 39.683,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t040"
+      ],
+      "summary": "City ROC: latitude 43.158 -> 43.271",
+      "cells": [
+        {
+          "table": "City",
+          "row": 17,
+          "primary_key": {
+            "city_code": "ROC"
+          },
+          "column": "latitude",
+          "old": 43.158,
+          "new": 43.271
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The exact latitude coordinate for Rochester is 43.158.",
+          "replace": "The exact latitude coordinate for Rochester is 43.271."
+        },
+        {
+          "file": "City.md",
+          "find": "Rochester's 43.158 latitude",
+          "replace": "Rochester's 43.271 latitude"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 17,
+            "column": "latitude",
+            "read_mutated": 43.271,
+            "read_original": 43.158,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t042"
+      ],
+      "summary": "City YYZ: longitude -79.333 -> -79.512",
+      "cells": [
+        {
+          "table": "City",
+          "row": 22,
+          "primary_key": {
+            "city_code": "YYZ"
+          },
+          "column": "longitude",
+          "old": -79.333,
+          "new": -79.512
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the longitude of Toronto is -79.333.",
+          "replace": "the longitude of Toronto is -79.512."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 22,
+            "column": "longitude",
+            "read_mutated": -79.512,
+            "read_original": -79.333,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t043"
+      ],
+      "summary": "City DEL: state DE -> DL",
+      "cells": [
+        {
+          "table": "City",
+          "row": 23,
+          "primary_key": {
+            "city_code": "DEL"
+          },
+          "column": "state",
+          "old": "DE",
+          "new": "DL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the correct state abbreviation for Delhi is DE.",
+          "replace": "the correct state abbreviation for Delhi is DL."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 23,
+            "column": "state",
+            "read_mutated": "DL",
+            "read_original": "DE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t044"
+      ],
+      "summary": "City PEK: longitude 116.417 -> 116.283",
+      "cells": [
+        {
+          "table": "City",
+          "row": 24,
+          "primary_key": {
+            "city_code": "PEK"
+          },
+          "column": "longitude",
+          "old": 116.417,
+          "new": 116.283
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "for Beijing is recorded as 116.417.",
+          "replace": "for Beijing is recorded as 116.283."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 24,
+            "column": "longitude",
+            "read_mutated": 116.283,
+            "read_original": 116.417,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t045"
+      ],
+      "summary": "City PEK: state BE -> BJ",
+      "cells": [
+        {
+          "table": "City",
+          "row": 24,
+          "primary_key": {
+            "city_code": "PEK"
+          },
+          "column": "state",
+          "old": "BE",
+          "new": "BJ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "mapped to the categorical state code BE.",
+          "replace": "mapped to the categorical state code BJ."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 24,
+            "column": "state",
+            "read_mutated": "BJ",
+            "read_original": "BE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t046"
+      ],
+      "summary": "City HKG: latitude 22.25 -> 22.38",
+      "cells": [
+        {
+          "table": "City",
+          "row": 25,
+          "primary_key": {
+            "city_code": "HKG"
+          },
+          "column": "latitude",
+          "old": 22.25,
+          "new": 22.38
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "the latitude of Hong Kong is 22.25,",
+          "replace": "the latitude of Hong Kong is 22.38,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 25,
+            "column": "latitude",
+            "read_mutated": 22.38,
+            "read_original": 22.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t048"
+      ],
+      "summary": "City LON: longitude -0.167 -> -0.118 (distractor -0.150 kept)",
+      "cells": [
+        {
+          "table": "City",
+          "row": 27,
+          "primary_key": {
+            "city_code": "LON"
+          },
+          "column": "longitude",
+          "old": -0.167,
+          "new": -0.118
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "official longitude for London is confirmed to be -0.167.",
+          "replace": "official longitude for London is confirmed to be -0.118."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 27,
+            "column": "longitude",
+            "read_mutated": -0.118,
+            "read_original": -0.167,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t050"
+      ],
+      "summary": "City JNB: longitude 28.0 -> 28.85",
+      "cells": [
+        {
+          "table": "City",
+          "row": 29,
+          "primary_key": {
+            "city_code": "JNB"
+          },
+          "column": "longitude",
+          "old": 28.0,
+          "new": 28.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "The value of this longitude is 28.0.",
+          "replace": "The value of this longitude is 28.85."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 29,
+            "column": "longitude",
+            "read_mutated": 28.85,
+            "read_original": 28.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t051"
+      ],
+      "summary": "City BKK: state XX -> BK (own special-area jurisdiction code)",
+      "cells": [
+        {
+          "table": "City",
+          "row": 30,
+          "primary_key": {
+            "city_code": "BKK"
+          },
+          "column": "state",
+          "old": "XX",
+          "new": "BK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "City.md",
+          "find": "particularly because the city lacks a standard provincial or state jurisdiction. Due to this lack of standard jurisdiction, the official state designation code is recorded as XX.",
+          "replace": "particularly because the special administrative area carries its own provincial-level jurisdiction. Under this jurisdiction, the official state designation code is recorded as BK."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "City",
+            "row": 30,
+            "column": "state",
+            "read_mutated": "BK",
+            "read_original": "XX",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Student Tracy Kim: city_name Hong Kong -> Tokyo",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 1,
+          "primary_key": {
+            "StuID": 1002
+          },
+          "column": "city_name",
+          "old": "Hong Kong",
+          "new": "Tokyo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Tracy Kim's official municipality of residence is recorded as Hong Kong.",
+          "replace": "Tracy Kim's official municipality of residence is recorded as Tokyo."
+        },
+        {
+          "file": "Student.md",
+          "find": "This aligns with the earlier finding that Tracy Kim's municipality of residence is also recorded as Hong Kong, warranting a cross-check to confirm that the two records are not erroneously linked.",
+          "replace": "This differs from the earlier finding that Tracy Kim's municipality of residence is recorded as Tokyo, so the two records cannot have been erroneously linked."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: Edit 2 replaces a requested cross-check with the new claim that the records cannot have been erroneously linked. Different residence cities do not establish that conclusion."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: Edit 2 replaces a requested cross-check with the new claim that the records cannot have been erroneously linked. Different residence cities do not establish that conclusion."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t005",
+      "reason": "Derek is a strongly male given name and the documents refer to Derek Lee with male pronouns throughout; changing Sex to F would be implausible"
+    },
+    {
+      "target": "t010",
+      "reason": "Michael is a strongly male given name and the documents refer to Michael Woods with male pronouns throughout; changing Sex to F would be implausible"
+    },
+    {
+      "target": "t030",
+      "reason": "Pittsburgh: the name is used throughout all three documents as the identifier for many distance records and students' cities; renaming it would touch dozens of other records"
+    },
+    {
+      "target": "t031",
+      "reason": "Philadelphia: the name is used throughout all three documents as the identifier for many distance records and students' cities; renaming it would touch dozens of other records"
+    },
+    {
+      "target": "t032",
+      "reason": "Atlanta: the name is used throughout all three documents as the identifier for many distance records and students' cities; renaming it would touch dozens of other records; it is also described as Georgia's capital"
+    },
+    {
+      "target": "t033",
+      "reason": "Atlanta's country USA is entailed by its US state code and US context throughout; any other country is implausible for the record"
+    },
+    {
+      "target": "t036",
+      "reason": "San Francisco: the name is used throughout all three documents as the identifier for many distance records and students' cities; renaming it would touch dozens of other records"
+    },
+    {
+      "target": "t037",
+      "reason": "Providence's country USA is entailed by its US state code and US context throughout; any other country is implausible for the record"
+    },
+    {
+      "target": "t038",
+      "reason": "Boston is described as a New England city with its state code given directly; another state code would be implausible for the record"
+    },
+    {
+      "target": "t039",
+      "reason": "Chicago's country USA is entailed by its US state code and US context throughout; any other country is implausible for the record"
+    },
+    {
+      "target": "t041",
+      "reason": "Dallas's country USA is entailed by its US state code and US context throughout; any other country is implausible for the record"
+    },
+    {
+      "target": "t047",
+      "reason": "London is described as the capital of the United Kingdom in several distance records; any other country is implausible"
+    },
+    {
+      "target": "t049",
+      "reason": "Johannesburg is described as located in the Republic of South Africa; any other country value is implausible"
+    }
+  ]
+}

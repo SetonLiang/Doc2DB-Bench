@@ -1,0 +1,1588 @@
+{
+  "case": "transportation/case4",
+  "variant": "variant-1",
+  "source": "dataset/transportation/case4",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 28,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Airline Kostromskie avialinii: callsign '' -> 'KOSTROMA AIR'",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 1,
+          "primary_key": {
+            "alid": 9344
+          },
+          "column": "callsign",
+          "old": "",
+          "new": "KOSTROMA AIR"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Kostromskie avialinii does not have a registered callsign. No callsign entry exists in the current ICAO registry for this carrier.",
+          "replace": "The registered callsign for Kostromskie avialinii is KOSTROMA AIR. This callsign entry is confirmed in the current ICAO registry for this carrier."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Kostromskie avialinii</td>\n<td>(No registered callsign)</td>",
+          "replace": "<td>Kostromskie avialinii</td>\n<td>KOSTROMA AIR</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 1,
+            "column": "callsign",
+            "read_mutated": "KOSTROMA AIR",
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Allegiant Air: ICAO AAY -> AGX",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 2,
+          "primary_key": {
+            "alid": 35
+          },
+          "column": "icao",
+          "old": "AAY",
+          "new": "AGX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": " AAY.</td><td>Furthermore,",
+          "replace": " AGX.</td><td>Furthermore,"
+        },
+        {
+          "file": "airlines.md",
+          "find": " AAY.</td><td>Callsign:",
+          "replace": " AGX.</td><td>Callsign:"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Air</td><td>G4</td><td>AAY</td><td>ALLEGIANT</td></tr><tr><td>easyJet</td><td>U2</td><td>EZY</td><td>EASY</td></tr></table>",
+          "replace": "Air</td><td>G4</td><td>AGX</td><td>ALLEGIANT</td></tr><tr><td>easyJet</td><td>U2</td><td>EZY</td><td>EASY</td></tr></table>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Air</td><td>AAY</td><td>For",
+          "replace": "Air</td><td>AGX</td><td>For"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 2,
+            "column": "icao",
+            "read_mutated": "AGX",
+            "read_original": "AAY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Sichuan Airlines: ICAO CSC -> SNH",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 12,
+          "primary_key": {
+            "alid": 4608
+          },
+          "column": "icao",
+          "old": "CSC",
+          "new": "SNH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": " CSC.</td><td>Chinese",
+          "replace": " SNH.</td><td>Chinese"
+        },
+        {
+          "file": "airlines.md",
+          "find": "designator CSC. ",
+          "replace": "designator SNH. "
+        },
+        {
+          "file": "airlines.md",
+          "find": "Airlines</td><td>CSC</td><td>The",
+          "replace": "Airlines</td><td>SNH</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 12,
+            "column": "icao",
+            "read_mutated": "SNH",
+            "read_original": "CSC",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "US Airways: IATA US -> UQ",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 13,
+          "primary_key": {
+            "alid": 5265
+          },
+          "column": "iata",
+          "old": "US",
+          "new": "UQ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "US Airways was assigned the two-letter IATA code of US.",
+          "replace": "US Airways was assigned the two-letter IATA code of UQ."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>US Airways</td><td>US</td>",
+          "replace": "<td>US Airways</td><td>UQ</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 13,
+            "column": "iata",
+            "read_mutated": "UQ",
+            "read_original": "US",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008",
+        "t009"
+      ],
+      "summary": "Airline 18732: name 'Malindo Air' -> 'Kirana Air', callsign 'Malindo' -> 'Kirana'",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 14,
+          "primary_key": {
+            "alid": 18732
+          },
+          "column": "name",
+          "old": "Malindo Air",
+          "new": "Kirana Air"
+        },
+        {
+          "table": "airlines",
+          "row": 14,
+          "primary_key": {
+            "alid": 18732
+          },
+          "column": "callsign",
+          "old": "Malindo",
+          "new": "Kirana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "\n<tr><td>Malindo Air</td><td>Malindo Air ",
+          "replace": "\n<tr><td>Kirana Air</td><td>Kirana Air "
+        },
+        {
+          "file": "airlines.md",
+          "find": "periods.</td><td>Retired</td></tr><tr><td>Malindo ",
+          "replace": "periods.</td><td>Retired</td></tr><tr><td>Kirana "
+        },
+        {
+          "file": "airlines.md",
+          "find": "listed Malindo Air's",
+          "replace": "listed Kirana Air's"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>R-14</td><td>Malindo ",
+          "replace": "<tr><td>R-14</td><td>Kirana "
+        },
+        {
+          "file": "airlines.md",
+          "find": " MALINDO. Malindo Air,",
+          "replace": " KIRANA. Kirana Air,"
+        },
+        {
+          "file": "airlines.md",
+          "find": " MALINDO ",
+          "replace": " KIRANA "
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>29</td><td>Malindo Air</td><td>Malindo Air ",
+          "replace": "<tr><td>29</td><td>Kirana Air</td><td>Kirana Air "
+        },
+        {
+          "file": "airlines.md",
+          "find": "Malaysia.</td><td>MALINDO</td><td>Hybrid",
+          "replace": "Malaysia.</td><td>KIRANA</td><td>Hybrid"
+        },
+        {
+          "file": "airlines.md",
+          "find": "carrier</td><td>Malindo ",
+          "replace": "carrier</td><td>Kirana "
+        },
+        {
+          "file": "routes.md",
+          "find": "<tr><td>Malindo Air</td><td colspan=\"3\">Malindo Air ",
+          "replace": "<tr><td>Kirana Air</td><td colspan=\"3\">Kirana Air "
+        },
+        {
+          "file": "routes.md",
+          "find": "<td>R6</td>\n<td>Malindo Air</td>\n<td>Malindo Air operates",
+          "replace": "<td>R6</td>\n<td>Kirana Air</td>\n<td>Kirana Air operates"
+        },
+        {
+          "file": "routes.md",
+          "find": "<td>Passenger</td>\n<td>Malindo Air</td>\n<td>Malindo Air is",
+          "replace": "<td>Passenger</td>\n<td>Kirana Air</td>\n<td>Kirana Air is"
+        },
+        {
+          "file": "routes.md",
+          "find": "for Malindo Air",
+          "replace": "for Kirana Air"
+        },
+        {
+          "file": "routes.md",
+          "find": "OD. Malindo Air's",
+          "replace": "OD. Kirana Air's"
+        },
+        {
+          "file": "routes.md",
+          "find": "that Malindo Air",
+          "replace": "that Kirana Air"
+        },
+        {
+          "file": "routes.md",
+          "find": "<tr><td>R6</td><td colspan=\"3\">Malindo Air ",
+          "replace": "<tr><td>R6</td><td colspan=\"3\">Kirana Air "
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 14,
+            "column": "name",
+            "read_mutated": "Kirana Air",
+            "read_original": "Malindo Air",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "airlines",
+            "row": 14,
+            "column": "callsign",
+            "read_mutated": "KIRANA",
+            "read_original": "MALINDO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Abu Dhabi International Airport: elevation 88 ft -> 62 ft (26.8224 m -> 18.8976 m)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 3,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "elevation",
+          "old": 88,
+          "new": 62
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "equivalent to 88 feet.",
+          "replace": "equivalent to 62 feet."
+        },
+        {
+          "file": "airports.md",
+          "find": "26.8224 meters",
+          "replace": "18.8976 meters"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 3,
+            "column": "elevation",
+            "read_mutated": 62,
+            "read_original": 88,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Abu Dhabi International Airport: y 24.433000564575195 -> 24.71890068054199",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 3,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "y",
+          "old": 24.433000564575195,
+          "new": 24.71890068054199
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "24.433000564575195",
+          "replace": "24.71890068054199"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 3,
+            "column": "y",
+            "read_mutated": 24.71890068054199,
+            "read_original": 24.433000564575195,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t012",
+        "t013"
+      ],
+      "summary": "Airport 3273: name 'Sultan Syarif Kasim Ii (Simpang Tiga) Airport' -> 'Sultan Ismail Syah Ii (Simpang Tiga) Airport', elevation 102 -> 74",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "name",
+          "old": "Sultan Syarif Kasim Ii (Simpang Tiga) Airport",
+          "new": "Sultan Ismail Syah Ii (Simpang Tiga) Airport"
+        },
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "elevation",
+          "old": 102,
+          "new": 74
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>r4</td><td>Sultan Syarif Kasim II",
+          "replace": "<tr><td>r4</td><td>Sultan Ismail Syah II"
+        },
+        {
+          "file": "airports.md",
+          "find": "International Airport</td><td>Sultan Syarif Kasim II International",
+          "replace": "International Airport</td><td>Sultan Ismail Syah II International"
+        },
+        {
+          "file": "airports.md",
+          "find": "Emirates.</td><td>2024-B</td></tr><tr><td>R4</td><td>Sultan Syarif Kasim II Airport</td><td>Sultan Syarif Kasim II Airport is",
+          "replace": "Emirates.</td><td>2024-B</td></tr><tr><td>R4</td><td>Sultan Ismail Syah II Airport</td><td>Sultan Ismail Syah II Airport is"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R-4</td><td>Sultan Syarif Kasim II",
+          "replace": "<tr><td>R-4</td><td>Sultan Ismail Syah II"
+        },
+        {
+          "file": "airports.md",
+          "find": "the Sultan Syarif Kasim II Airport",
+          "replace": "the Sultan Ismail Syah II Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "\n<td>Sultan Syarif Kasim II ",
+          "replace": "\n<td>Sultan Ismail Syah II "
+        },
+        {
+          "file": "airports.md",
+          "find": "Sultan Syarif Kasim Ii",
+          "replace": "Sultan Ismail Syah Ii"
+        },
+        {
+          "file": "airports.md",
+          "find": "\n<tr><td>R4</td><td>Sultan Syarif Kasim II Airport</td><td>Sultan Syarif Kasim II Airport has",
+          "replace": "\n<tr><td>R4</td><td>Sultan Ismail Syah II Airport</td><td>Sultan Ismail Syah II Airport has"
+        },
+        {
+          "file": "airports.md",
+          "find": " elevation of 102 feet.</td><td>—</td><td>—</td><td>0.46078601479530334</td><td>Pekanbaru-based",
+          "replace": " elevation of 74 feet.</td><td>—</td><td>—</td><td>0.46078601479530334</td><td>Pekanbaru-based"
+        },
+        {
+          "file": "airports.md",
+          "find": "purposes, Sultan Syarif Kasim II Airport",
+          "replace": "purposes, Sultan Ismail Syah II Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "PKU. Sultan Syarif Kasim II Airport",
+          "replace": "PKU. Sultan Ismail Syah II Airport"
+        },
+        {
+          "file": "airports.md",
+          "find": "an elevation of 102 feet. ",
+          "replace": "an elevation of 74 feet. "
+        },
+        {
+          "file": "airports.md",
+          "find": "named after the last sultan of the Siak",
+          "replace": "named after a nineteenth-century sultan of the Siak"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td colspan=\"2\">102</td>",
+          "replace": "<td colspan=\"2\">74</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>Sultan Syarif Kasim II",
+          "replace": "<tr><td>Sultan Ismail Syah II"
+        },
+        {
+          "file": "airports.md",
+          "find": "for Sultan Syarif Kasim II Airport",
+          "replace": "for Sultan Ismail Syah II Airport"
+        },
+        {
+          "file": "routes.md",
+          "find": "7</td></tr><tr><td>R-5</td><td>Firefly</td><td>Sultan Syarif Kasim Ii",
+          "replace": "7</td></tr><tr><td>R-5</td><td>Firefly</td><td>Sultan Ismail Syah Ii"
+        },
+        {
+          "file": "routes.md",
+          "find": "operates a flight service connecting Sultan Syarif Kasim Ii (Simpang Tiga) Airport with Sultan",
+          "replace": "operates a flight service connecting Sultan Ismail Syah Ii (Simpang Tiga) Airport with Sultan"
+        },
+        {
+          "file": "routes.md",
+          "find": "Sultan Syarif Kasim Ii,",
+          "replace": "Sultan Ismail Syah Ii,"
+        },
+        {
+          "file": "routes.md",
+          "find": "and Sultan Syarif Kasim Ii (Simpang",
+          "replace": "and Sultan Ismail Syah Ii (Simpang"
+        },
+        {
+          "file": "routes.md",
+          "find": "connects Sultan Syarif Kasim Ii (Simpang",
+          "replace": "connects Sultan Ismail Syah Ii (Simpang"
+        },
+        {
+          "file": "routes.md",
+          "find": "offers a flight service connecting Sultan Syarif Kasim Ii (Simpang Tiga) Airport with Sultan",
+          "replace": "offers a flight service connecting Sultan Ismail Syah Ii (Simpang Tiga) Airport with Sultan"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "name",
+            "read_mutated": "Sultan Ismail Syah Ii (Simpang Tiga) Airport",
+            "read_original": "Sultan Syarif Kasim Ii (Simpang Tiga) Airport",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "elevation",
+            "read_mutated": 74,
+            "read_original": 102,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Hartsfield Jackson Atlanta: ICAO KATL -> KHJA",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 6,
+          "primary_key": {
+            "apid": 3682
+          },
+          "column": "icao",
+          "old": "KATL",
+          "new": "KHJA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "KATL",
+          "replace": "KHJA"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 6,
+            "column": "icao",
+            "read_mutated": "KHJA",
+            "read_original": "KATL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Ngurah Rai (Bali) International Airport: city Denpasar -> Gianyar",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 7,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "city",
+          "old": "Denpasar",
+          "new": "Gianyar"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "officially designated as serving the provincial capital city of Denpasar.",
+          "replace": "officially designated as serving the regency town of Gianyar."
+        },
+        {
+          "file": "routes.md",
+          "find": "the city of Denpasar, Bali. The standardized IATA location identifier assigned to Denpasar is DPS.",
+          "replace": "the city of Gianyar, Bali. The standardized IATA location identifier assigned to Gianyar is DPS."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 7,
+            "column": "city",
+            "read_mutated": "Gianyar",
+            "read_original": "Denpasar",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Mianyang Airport: city Mianyang -> Jiangyou",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 8,
+          "primary_key": {
+            "apid": 6400
+          },
+          "column": "city",
+          "old": "Mianyang",
+          "new": "Jiangyou"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "primary air transport hub for the city of Mianyang.",
+          "replace": "primary air transport hub for the city of Jiangyou."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 8,
+            "column": "city",
+            "read_mutated": "Jiangyou",
+            "read_original": "Mianyang",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Mianyang Airport: ICAO ZUMY -> ZUXW",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 8,
+          "primary_key": {
+            "apid": 6400
+          },
+          "column": "icao",
+          "old": "ZUMY",
+          "new": "ZUXW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "ZUMY",
+          "replace": "ZUXW"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 8,
+            "column": "icao",
+            "read_mutated": "ZUXW",
+            "read_original": "ZUMY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Stavanger Airport Sola: city Stavanger -> Sandnes",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 666
+          },
+          "column": "city",
+          "old": "Stavanger",
+          "new": "Sandnes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "primarily serving the city of Stavanger.",
+          "replace": "primarily serving the city of Sandnes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "city",
+            "read_mutated": "Sandnes",
+            "read_original": "Stavanger",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Stavanger Airport Sola: IATA SVG -> SGR (and route 50173 src_ap SVG -> SGR)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 666
+          },
+          "column": "iata",
+          "old": "SVG",
+          "new": "SGR"
+        },
+        {
+          "table": "routes",
+          "row": 9,
+          "primary_key": {
+            "rid": 50173
+          },
+          "column": "src_ap",
+          "old": "SVG",
+          "new": "SGR"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>SVG</td><td>Stavanger",
+          "replace": "<tr><td>SGR</td><td>Stavanger"
+        },
+        {
+          "file": "airports.md",
+          "find": " SVG.",
+          "replace": " SGR."
+        },
+        {
+          "file": "airports.md",
+          "find": "colspan=\"2\">SVG</td></tr>",
+          "replace": "colspan=\"2\">SGR</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "\n<td>SVG</td>\n",
+          "replace": "\n<td>SGR</td>\n"
+        },
+        {
+          "file": "routes.md",
+          "find": "mapped to the identifier SVG",
+          "replace": "mapped to the identifier SGR"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "iata",
+            "read_mutated": "SGR",
+            "read_original": "SVG",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "routes",
+            "row": 9,
+            "column": "src_ap",
+            "read_mutated": "SGR",
+            "read_original": "SVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Toulouse-Blagnac Airport: x 1.36382 -> 1.29174",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 1273
+          },
+          "column": "x",
+          "old": 1.36382,
+          "new": 1.29174
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "1.36382",
+          "replace": "1.29174"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "x",
+            "read_mutated": 1.29174,
+            "read_original": 1.36382,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Melbourne International Airport: city Melbourne -> Tullamarine",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 13,
+          "primary_key": {
+            "apid": 3339
+          },
+          "column": "city",
+          "old": "Melbourne",
+          "new": "Tullamarine"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "primary airport serving the city of Melbourne.",
+          "replace": "primary airport serving the city of Tullamarine."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 13,
+            "column": "city",
+            "read_mutated": "Tullamarine",
+            "read_original": "Melbourne",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Airport 3775: name 'Robert Gray  Army Air Field Airport' -> 'Walter Pryce  Army Air Field Airport'",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 18,
+          "primary_key": {
+            "apid": 3775
+          },
+          "column": "name",
+          "old": "Robert Gray  Army Air Field Airport",
+          "new": "Walter Pryce  Army Air Field Airport"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "thresholds.</td></tr>\n<tr><td>R18</td><td>Robert Gray Army ",
+          "replace": "thresholds.</td></tr>\n<tr><td>R18</td><td>Walter Pryce Army "
+        },
+        {
+          "file": "airports.md",
+          "find": "by Robert Gray Army",
+          "replace": "by Walter Pryce Army"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>R-18</td><td>Robert Gray ",
+          "replace": "<tr><td>R-18</td><td>Walter Pryce "
+        },
+        {
+          "file": "airports.md",
+          "find": "Field</td><td>Robert Gray ",
+          "replace": "Field</td><td>Walter Pryce "
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>Current</td>\n</tr>\n<tr>\n<td>Robert Gray Army Air Field ",
+          "replace": "<td>Current</td>\n</tr>\n<tr>\n<td>Walter Pryce Army Air Field "
+        },
+        {
+          "file": "airports.md",
+          "find": "of Robert Gray Army",
+          "replace": "of Walter Pryce Army"
+        },
+        {
+          "file": "airports.md",
+          "find": "degrees.</td><td>—</td></tr>\n<tr><td>R18</td><td>Robert Gray Army ",
+          "replace": "degrees.</td><td>—</td></tr>\n<tr><td>R18</td><td>Walter Pryce Army "
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>NAM</td><td>—</td><td>Robert Gray ",
+          "replace": "Airport</td><td>NAM</td><td>—</td><td>Walter Pryce "
+        },
+        {
+          "file": "airports.md",
+          "find": "rowspan=\"1\">Robert Gray ",
+          "replace": "rowspan=\"1\">Walter Pryce "
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>The Robert Gray Army",
+          "replace": "<td>The Walter Pryce Army"
+        },
+        {
+          "file": "airports.md",
+          "find": "<tr><td>Robert Gray ",
+          "replace": "<tr><td>Walter Pryce "
+        },
+        {
+          "file": "airports.md",
+          "find": " GRK to Robert Gray Army Air ",
+          "replace": " GRK to Walter Pryce Army Air "
+        },
+        {
+          "file": "airports.md",
+          "find": "system.</td>\n</tr>\n<tr>\n<td>Robert Gray Army Air Field ",
+          "replace": "system.</td>\n</tr>\n<tr>\n<td>Walter Pryce Army Air Field "
+        },
+        {
+          "file": "airports.md",
+          "find": "KGRK to Robert Gray Army Air",
+          "replace": "KGRK to Walter Pryce Army Air"
+        },
+        {
+          "file": "routes.md",
+          "find": " Jackson Atlanta International Airport and Robert Gray Army Air Field Airport is ",
+          "replace": " Jackson Atlanta International Airport and Walter Pryce Army Air Field Airport is "
+        },
+        {
+          "file": "routes.md",
+          "find": "Airlines</td><td>Robert Gray ",
+          "replace": "Airlines</td><td>Walter Pryce "
+        },
+        {
+          "file": "routes.md",
+          "find": "Atlanta International Airport and Robert Gray Army Air Field Airport,",
+          "replace": "Atlanta International Airport and Walter Pryce Army Air Field Airport,"
+        },
+        {
+          "file": "routes.md",
+          "find": "Airport, Robert Gray Army",
+          "replace": "Airport, Walter Pryce Army"
+        },
+        {
+          "file": "routes.md",
+          "find": "Jackson Atlanta International Airport and Robert Gray Army Air Field Airport is,",
+          "replace": "Jackson Atlanta International Airport and Walter Pryce Army Air Field Airport is,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 18,
+            "column": "name",
+            "read_mutated": "Walter Pryce Army Air Field Airport",
+            "read_original": "Robert Gray Army Air Field Airport",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Route 12307: dst_ap CM -> TG",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 8,
+          "primary_key": {
+            "rid": 12307
+          },
+          "column": "dst_ap",
+          "old": "CM",
+          "new": "TG"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "designates 'Commercial Mainline' airports with the code CM. For this flight, the French endpoint is classified as a 'Commercial Mainline' destination.",
+          "replace": "designates 'Trunk Gateway' airports with the code TG. For this flight, the French endpoint is classified as a 'Trunk Gateway' destination."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 8,
+            "column": "dst_ap",
+            "read_mutated": "TG",
+            "read_original": "CM",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Royal Air Maroc: active Y -> N",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 10,
+          "primary_key": {
+            "alid": 4248
+          },
+          "column": "active",
+          "old": "Y",
+          "new": "N"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Royal Air Maroc is currently an operational airline.",
+          "replace": "Royal Air Maroc has ceased operations and is classified as a defunct airline."
+        },
+        {
+          "file": "airlines.md",
+          "find": "All carriers enumerated above have been verified",
+          "replace": "All carriers enumerated above, with the exception of Royal Air Maroc, have been verified"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: routes.md:44,278,326 still describes Royal Air Maroc operating flights, including with its own fleet and crew, contradicting its new defunct status."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: routes.md:44,278,326 still describes Royal Air Maroc operating flights, including with its own fleet and crew, contradicting its new defunct status."
+        }
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004",
+        "t005"
+      ],
+      "summary": "Airline 4319: name 'Scandinavian Airlines System' -> 'Skagerrak Air Services', country Sweden -> Denmark",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 11,
+          "primary_key": {
+            "alid": 4319
+          },
+          "column": "name",
+          "old": "Scandinavian Airlines System",
+          "new": "Skagerrak Air Services"
+        },
+        {
+          "table": "airlines",
+          "row": 11,
+          "primary_key": {
+            "alid": 4319
+          },
+          "column": "country",
+          "old": "Sweden",
+          "new": "Denmark"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>Scandinavian Airlines System</td><td>Scandinavian Airlines System ",
+          "replace": "<tr><td>Skagerrak Air Services</td><td>Skagerrak Air Services "
+        },
+        {
+          "file": "airlines.md",
+          "find": "RAM.</td><td>Verified</td></tr><tr><td>Scandinavian Airlines System</td><td>SK</td><td>The",
+          "replace": "RAM.</td><td>Verified</td></tr><tr><td>Skagerrak Air Services</td><td>SK</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": " Scandinavian Airlines System.",
+          "replace": " Skagerrak Air Services."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>R-11</td><td>Scandinavian Airlines System</td><td>SAS</td><td>Air traffic controllers for Scandinavian Airlines System use the callsign 'Scandinavian'.",
+          "replace": "<tr><td>R-11</td><td>Skagerrak Air Services</td><td>SAS</td><td>Air traffic controllers for Skagerrak Air Services use the callsign 'Scandinavian'."
+        },
+        {
+          "file": "airlines.md",
+          "find": "\n<td>Scandinavian Airlines System</td>\n",
+          "replace": "\n<td>Skagerrak Air Services</td>\n"
+        },
+        {
+          "file": "airlines.md",
+          "find": "\n<td>Scandinavian Airlines System is",
+          "replace": "\n<td>Skagerrak Air Services is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "incorporated in Sweden",
+          "replace": "incorporated in Denmark"
+        },
+        {
+          "file": "airlines.md",
+          "find": "legal domicile in Stockholm",
+          "replace": "legal domicile in Copenhagen"
+        },
+        {
+          "file": "airlines.md",
+          "find": " Air traffic controllers for Scandinavian Airlines System use the callsign 'Scandinavian' ",
+          "replace": " Air traffic controllers for Skagerrak Air Services use the callsign 'Scandinavian' "
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>26</td><td>Scandinavian Airlines System</td><td>Sweden</td><td>SCANDINAVIAN</td><td>Multi-national",
+          "replace": "<tr><td>26</td><td>Skagerrak Air Services</td><td>Denmark</td><td>SCANDINAVIAN</td><td>Multi-national"
+        },
+        {
+          "file": "airlines.md",
+          "find": "consortium</td><td>Scandinavian Airlines System ",
+          "replace": "consortium</td><td>Skagerrak Air Services "
+        },
+        {
+          "file": "routes.md",
+          "find": "Code</b></td></tr>\n<tr><td>Scandinavian Airlines System</td><td colspan=\"3\">A",
+          "replace": "Code</b></td></tr>\n<tr><td>Skagerrak Air Services</td><td colspan=\"3\">A"
+        },
+        {
+          "file": "routes.md",
+          "find": "by Scandinavian Airlines System connects",
+          "replace": "by Skagerrak Air Services connects"
+        },
+        {
+          "file": "routes.md",
+          "find": "Destination</b></td></tr>\n<tr><td>Scandinavian Airlines System</td><td colspan=\"3\">Scandinavian Airlines System ",
+          "replace": "Destination</b></td></tr>\n<tr><td>Skagerrak Air Services</td><td colspan=\"3\">Skagerrak Air Services "
+        },
+        {
+          "file": "routes.md",
+          "find": "<tr><td>R12-C2</td><td>Scandinavian Airlines System</td><td>Mohammed",
+          "replace": "<tr><td>R12-C2</td><td>Skagerrak Air Services</td><td>Mohammed"
+        },
+        {
+          "file": "routes.md",
+          "find": "Airport</td><td>Scandinavian Airlines System ",
+          "replace": "Airport</td><td>Skagerrak Air Services "
+        },
+        {
+          "file": "routes.md",
+          "find": "strategic planning division in Stockholm",
+          "replace": "strategic planning division in Copenhagen"
+        },
+        {
+          "file": "routes.md",
+          "find": "<td>R9</td>\n<td>Scandinavian Airlines System</td>\n<td>A",
+          "replace": "<td>R9</td>\n<td>Skagerrak Air Services</td>\n<td>A"
+        },
+        {
+          "file": "routes.md",
+          "find": "operated by Scandinavian Airlines System between Alicante",
+          "replace": "operated by Skagerrak Air Services between Alicante"
+        },
+        {
+          "file": "routes.md",
+          "find": "<td>R12</td>\n<td>Scandinavian Airlines System</td>\n<td>A",
+          "replace": "<td>R12</td>\n<td>Skagerrak Air Services</td>\n<td>A"
+        },
+        {
+          "file": "routes.md",
+          "find": "discussed by Scandinavian Airlines System between Mohammed",
+          "replace": "discussed by Skagerrak Air Services between Mohammed"
+        },
+        {
+          "file": "routes.md",
+          "find": " Sola</td>\n<td>Scandinavian Airlines System</td>\n<td colspan=\"2\">Scandinavian Airlines System ",
+          "replace": " Sola</td>\n<td>Skagerrak Air Services</td>\n<td colspan=\"2\">Skagerrak Air Services "
+        },
+        {
+          "file": "routes.md",
+          "find": "<td colspan=\"1\">Scandinavian Airlines System</td>\n<td>Alicante",
+          "replace": "<td colspan=\"1\">Skagerrak Air Services</td>\n<td>Alicante"
+        },
+        {
+          "file": "routes.md",
+          "find": "Sola</td>\n<td>Scandinavian Airlines System</td>\n<td>No</td>",
+          "replace": "Sola</td>\n<td>Skagerrak Air Services</td>\n<td>No</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": " colspan=\"6\">Scandinavian Airlines System markets",
+          "replace": " colspan=\"6\">Skagerrak Air Services markets"
+        },
+        {
+          "file": "routes.md",
+          "find": " Scandinavian Airlines System.",
+          "replace": " Skagerrak Air Services."
+        },
+        {
+          "file": "routes.md",
+          "find": "that Scandinavian Airlines System holds",
+          "replace": "that Skagerrak Air Services holds"
+        },
+        {
+          "file": "routes.md",
+          "find": "<td colspan=\"1\">Scandinavian Airlines System</td>\n<td>Mohammed",
+          "replace": "<td colspan=\"1\">Skagerrak Air Services</td>\n<td>Mohammed"
+        },
+        {
+          "file": "routes.md",
+          "find": "Airport</td>\n<td>Scandinavian Airlines System</td>\n<td>No</td>",
+          "replace": "Airport</td>\n<td>Skagerrak Air Services</td>\n<td>No</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": " colspan=\"6\">Scandinavian Airlines System offers",
+          "replace": " colspan=\"6\">Skagerrak Air Services offers"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: edit 17 also moves the strategic planning division from Stockholm to Copenhagen (routes.md:93). That location is a separate fact from the airline's name and country of incorporation."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: edit 17 also moves the strategic planning division from Stockholm to Copenhagen (routes.md:93). That location is a separate fact from the airline's name and country of incorporation."
+        }
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022",
+        "t027"
+      ],
+      "summary": "Cincinnati Northern Kentucky airport: IATA CVG -> HBK (ICAO KCVG -> KHBK, route 20538 src_ap CVG -> HBK; code now tied to Hebron)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "iata",
+          "old": "CVG",
+          "new": "HBK"
+        },
+        {
+          "table": "airports",
+          "row": 16,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "icao",
+          "old": "KCVG",
+          "new": "KHBK"
+        },
+        {
+          "table": "routes",
+          "row": 4,
+          "primary_key": {
+            "rid": 20538
+          },
+          "column": "src_ap",
+          "old": "CVG",
+          "new": "HBK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<tr><td>CVG</td><td>Cincinnati",
+          "replace": "<tr><td>HBK</td><td>Cincinnati"
+        },
+        {
+          "file": "airports.md",
+          "find": "2009.</td>\n<td>CVG</td>\n</tr>",
+          "replace": "2009.</td>\n<td>HBK</td>\n</tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": " CVG.</td><td>KCVG</td><td>Official",
+          "replace": " HBK.</td><td>KHBK</td><td>Official"
+        },
+        {
+          "file": "airports.md",
+          "find": " CVG ",
+          "replace": " HBK "
+        },
+        {
+          "file": "airports.md",
+          "find": " nearby city of Covington,",
+          "replace": " nearby city of Hebron,"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td>\n<td>CVG</td>\n<td>The",
+          "replace": "Airport</td>\n<td>HBK</td>\n<td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "KCVG.</td>",
+          "replace": "KHBK.</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": " nearby city of Covington;",
+          "replace": " nearby city of Hebron;"
+        },
+        {
+          "file": "routes.md",
+          "find": "(CVG)</td><td>A",
+          "replace": "(HBK)</td><td>A"
+        },
+        {
+          "file": "routes.md",
+          "find": "Covington, Kentucky",
+          "replace": "Hebron, Kentucky"
+        },
+        {
+          "file": "routes.md",
+          "find": "'CVG'.",
+          "replace": "'HBK'."
+        },
+        {
+          "file": "routes.md",
+          "find": "serving the city of Covington.",
+          "replace": "serving the city of Hebron."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edits also change the airport’s namesake, historical code association, and city served from Covington to Hebron, beyond the listed code changes."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edits also change the airport’s namesake, historical code association, and city served from Covington to Hebron, beyond the listed code changes."
+        }
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Route 892: src_ap KG -> LK",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 1,
+          "primary_key": {
+            "rid": 892
+          },
+          "column": "src_ap",
+          "old": "KG",
+          "new": "LK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "Nanjing Lukou Airport (KG)",
+          "replace": "Nanjing Lukou Airport (LK)"
+        },
+        {
+          "file": "routes.md",
+          "find": "the destination airport is assigned the code 'KG'. The operational identifier registered for the flight's source airport is KG.",
+          "replace": "the destination airport is assigned the code 'LK'. The operational identifier registered for the flight's source airport is LK."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: routes.md row R1-C4 changes both the destination code and source code from KG to LK, although only src_ap is listed."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: routes.md row R1-C4 changes both the destination code and source code from KG to LK, although only src_ap is listed."
+        }
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Route 55791: dst_ap EBB -> PHE",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 2,
+          "primary_key": {
+            "rid": 55791
+          },
+          "column": "dst_ap",
+          "old": "EBB",
+          "new": "PHE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "the 'Primary Hub' classification corresponds to the code EBB.</td><td>EBB</td>",
+          "replace": "the 'Primary Hub' classification corresponds to the code PHE.</td><td>PHE</td>"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails conditions 2 and 4: the destination remains Entebbe, whose IATA code is still EBB in airports.md. The edited mapping explicitly maps to IATA codes, so PHE conflicts with that unchanged evidence."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails conditions 2 and 4: the destination remains Entebbe, whose IATA code is still EBB in airports.md. The edited mapping explicitly maps to IATA codes, so PHE conflicts with that unchanged evidence."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t026",
+      "reason": "codeshare only takes \"Y\" or null in this case and the checker rejects null; no other categorical value exists"
+    }
+  ]
+}

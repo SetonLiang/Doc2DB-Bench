@@ -1,0 +1,2338 @@
+{
+  "case": "others/case5",
+  "variant": "variant-2",
+  "source": "dataset/others/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 52,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Ingredient 219 name: 'black pepper' -> 'white pepper'",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 15,
+          "primary_key": {
+            "ingredient_id": 219
+          },
+          "column": "name",
+          "old": "black pepper",
+          "new": "white pepper"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "black pepper",
+          "replace": "white pepper"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "black pepper.",
+          "replace": "white pepper."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "black pepper to",
+          "replace": "white pepper to"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "requires black pepper",
+          "replace": "requires white pepper"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "ground black pepper",
+          "replace": "ground white pepper"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the black pepper",
+          "replace": "the white pepper"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "black pepper as",
+          "replace": "white pepper as"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "black pepper is",
+          "replace": "white pepper is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 15,
+            "column": "name",
+            "read_mutated": "white pepper",
+            "read_original": "black pepper",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Recipe 272 title: 'Apple Whole Grain Bread Pudding' -> 'Harvest Rye Bread Pudding'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 272
+          },
+          "column": "title",
+          "old": "Apple Whole Grain Bread Pudding",
+          "new": "Harvest Rye Bread Pudding"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Apple Whole Grain Bread Pudding is",
+          "replace": "Harvest Rye Bread Pudding is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**Apple Whole Grain Bread Pudding",
+          "replace": "**Harvest Rye Bread Pudding"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Apple Whole Grain Bread Pudding,",
+          "replace": "Harvest Rye Bread Pudding,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 1,
+            "column": "title",
+            "read_mutated": "Harvest Rye Bread Pudding",
+            "read_original": "Apple Whole Grain Bread Pudding",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "Recipe 588: title 'Pioneer Bean Pot' -> 'Prairie Kettle Beans', servings 4 -> 6",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 588
+          },
+          "column": "servings",
+          "old": 4,
+          "new": 6
+        },
+        {
+          "table": "Recipe",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 588
+          },
+          "column": "title",
+          "old": "Pioneer Bean Pot",
+          "new": "Prairie Kettle Beans"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "The Pioneer Bean Pot recipe serves four people.",
+          "replace": "The Prairie Kettle Beans recipe serves six people."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot—A",
+          "replace": "Prairie Kettle Beans—A"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot,",
+          "replace": "Prairie Kettle Beans,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot**—A hearty, slow-cooked",
+          "replace": "Prairie Kettle Beans**—A hearty, slow-cooked"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot is",
+          "replace": "Prairie Kettle Beans is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot**—A hearty, slow-simmered",
+          "replace": "Prairie Kettle Beans**—A hearty, slow-simmered"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Pioneer Bean Pot can",
+          "replace": "Prairie Kettle Beans can"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 2,
+            "column": "servings",
+            "read_mutated": 6,
+            "read_original": 4,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Recipe",
+            "row": 2,
+            "column": "title",
+            "read_mutated": "Prairie Kettle Beans",
+            "read_original": "Pioneer Bean Pot",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Chicken Chutney Salad prep_min 25 -> 35 (20+5 -> 30+5)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 8,
+          "primary_key": {
+            "recipe_id": 1038
+          },
+          "column": "prep_min",
+          "old": 25,
+          "new": 35
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "is the longest preparation step, requiring 20 minutes.",
+          "replace": "is the longest preparation step, requiring 30 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 8,
+            "column": "prep_min",
+            "read_mutated": 35,
+            "read_original": 25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Recipe 554 title: 'Spicy Beef Tortillas' -> 'Smoky Chipotle Wraps'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 9,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "title",
+          "old": "Spicy Beef Tortillas",
+          "new": "Smoky Chipotle Wraps"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Spicy Beef Tortillas—Seasoned",
+          "replace": "Smoky Chipotle Wraps—Seasoned"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Spicy Beef Tortillas",
+          "replace": "for Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Spicy Beef Tortillas is",
+          "replace": "Smoky Chipotle Wraps is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "popular Spicy Beef Tortillas",
+          "replace": "popular Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Meanwhile, the Spicy Beef Tortillas",
+          "replace": "Meanwhile, the Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of the Spicy Beef Tortillas",
+          "replace": "of the Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "20g. The Spicy Beef Tortillas",
+          "replace": "20g. The Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Spicy Beef Tortillas,",
+          "replace": "Smoky Chipotle Wraps,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Spicy Beef Tortillas recipe is",
+          "replace": "the Smoky Chipotle Wraps recipe is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Spicy Beef Tortillas recipe has",
+          "replace": "the Smoky Chipotle Wraps recipe has"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "serving. The Spicy Beef Tortillas",
+          "replace": "serving. The Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "issues. The Spicy Beef Tortillas",
+          "replace": "issues. The Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Spicy Beef Tortillas—Marinated",
+          "replace": "Smoky Chipotle Wraps—Marinated"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "salsa. The Spicy Beef Tortillas",
+          "replace": "salsa. The Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "considered; the Spicy Beef Tortillas",
+          "replace": "considered; the Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "risotto. The Spicy Beef Tortillas",
+          "replace": "risotto. The Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Spicy Beef Tortillas recipe,",
+          "replace": "Smoky Chipotle Wraps recipe,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of Spicy Beef Tortillas",
+          "replace": "of Smoky Chipotle Wraps"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Spicy Beef Tortillas was",
+          "replace": "Smoky Chipotle Wraps was"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "popular The Spicy Beef Tortillas",
+          "replace": "popular The Smoky Chipotle Wraps"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 9,
+            "column": "title",
+            "read_mutated": "Smoky Chipotle Wraps",
+            "read_original": "Spicy Beef Tortillas",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Pasta and Walnut Fruit Salad servings 8 -> 12 (half-gallon -> three quarts at one cup each)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 12,
+          "primary_key": {
+            "recipe_id": 619
+          },
+          "column": "servings",
+          "old": 8,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Fruit Salad recipe is a half-gallon.",
+          "replace": "Fruit Salad recipe is three quarts."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 12,
+            "column": "servings",
+            "read_mutated": 12,
+            "read_original": 8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Peachy Orange Sorbet prep_min 15 -> 20",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 15,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "prep_min",
+          "old": 15,
+          "new": 20
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "is 15 minutes of careful blending and chilling",
+          "replace": "is 20 minutes of careful blending and chilling"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 15,
+            "column": "prep_min",
+            "read_mutated": 20,
+            "read_original": 15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Recipe 264 title: 'Peachy Orange Sorbet' -> 'Sunset Peach Nectar Sorbet'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 15,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "title",
+          "old": "Peachy Orange Sorbet",
+          "new": "Sunset Peach Nectar Sorbet"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "time for the Peachy Orange Sorbet",
+          "replace": "time for the Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Peachy Orange Sorbet primarily",
+          "replace": "Sunset Peach Nectar Sorbet primarily"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet—A new",
+          "replace": "Sunset Peach Nectar Sorbet—A new"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Peachy Orange Sorbet is not",
+          "replace": "the Sunset Peach Nectar Sorbet is not"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "'low-sugar'. The Peachy Orange Sorbet",
+          "replace": "'low-sugar'. The Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "because Peachy Orange Sorbet",
+          "replace": "because Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet recipe does",
+          "replace": "Sunset Peach Nectar Sorbet recipe does"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the recipe for Peachy Orange Sorbet is classified",
+          "replace": "the recipe for Sunset Peach Nectar Sorbet is classified"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "rigorous. The Peachy Orange Sorbet",
+          "replace": "rigorous. The Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is listed",
+          "replace": "Sunset Peach Nectar Sorbet is listed"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Peachy Orange Sorbet is made",
+          "replace": "the Sunset Peach Nectar Sorbet is made"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "in the Peachy Orange Sorbet",
+          "replace": "in the Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The Peachy Orange Sorbet is a",
+          "replace": "The Sunset Peach Nectar Sorbet is a"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet's",
+          "replace": "Sunset Peach Nectar Sorbet's"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is made exclusively",
+          "replace": "Sunset Peach Nectar Sorbet is made exclusively"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "profiling. The Peachy Orange Sorbet",
+          "replace": "profiling. The Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet—A refreshing",
+          "replace": "Sunset Peach Nectar Sorbet—A refreshing"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "vegetables. The Peachy Orange Sorbet",
+          "replace": "vegetables. The Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is a type",
+          "replace": "Sunset Peach Nectar Sorbet is a type"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is made using",
+          "replace": "Sunset Peach Nectar Sorbet is made using"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The recipe for Peachy Orange Sorbet",
+          "replace": "The recipe for Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "because the Peachy Orange Sorbet",
+          "replace": "because the Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Profile'. The Peachy Orange Sorbet",
+          "replace": "Profile'. The Sunset Peach Nectar Sorbet"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is officially",
+          "replace": "Sunset Peach Nectar Sorbet is officially"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet,",
+          "replace": "Sunset Peach Nectar Sorbet,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet is,",
+          "replace": "Sunset Peach Nectar Sorbet is,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Peachy Orange Sorbet does",
+          "replace": "Sunset Peach Nectar Sorbet does"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 15,
+            "column": "title",
+            "read_mutated": "Sunset Peach Nectar Sorbet",
+            "read_original": "Peachy Orange Sorbet",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Brunch Rice servings 6 -> 8",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 19,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "servings",
+          "old": 6,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "This Brunch Rice recipe makes six servings.",
+          "replace": "This Brunch Rice recipe makes eight servings."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 19,
+            "column": "servings",
+            "read_mutated": 8,
+            "read_original": 6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Cappuccino cook_min 0 -> 3",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 22,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "specifies a cook time of 0 minutes.",
+          "replace": "specifies a cook time of 3 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 22,
+            "column": "cook_min",
+            "read_mutated": 3,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Mariner Bean Salad Plate stnd_min 120 -> 90 (1:00-3:00 PM -> 1:00-2:30 PM)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 25,
+          "primary_key": {
+            "recipe_id": 1153
+          },
+          "column": "stnd_min",
+          "old": 120,
+          "new": 90
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "allowing the flavors to meld, until 3:00 PM. This two-hour melding period",
+          "replace": "allowing the flavors to meld, until 2:30 PM. This ninety-minute melding period"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 25,
+            "column": "stnd_min",
+            "read_mutated": 90,
+            "read_original": 120,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Recipe 1173 title: 'Shrimp Provencal' -> 'Shrimp Basquaise'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 26,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "title",
+          "old": "Shrimp Provencal",
+          "new": "Shrimp Basquaise"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Shrimp Provencal—Jumbo shrimp sautéed",
+          "replace": "Shrimp Basquaise—Jumbo shrimp sautéed"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Shrimp Provencal is",
+          "replace": "Shrimp Basquaise is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Shrimp Provencal—Jumbo shrimp simmered",
+          "replace": "Shrimp Basquaise—Jumbo shrimp simmered"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Shrimp Provencal dish",
+          "replace": "Shrimp Basquaise dish"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal—The",
+          "replace": "Shrimp Basquaise—The"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal dish highlights",
+          "replace": "Shrimp Basquaise dish highlights"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "popular Shrimp Provencal",
+          "replace": "popular Shrimp Basquaise"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "our Shrimp Provencal",
+          "replace": "our Shrimp Basquaise"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Shrimp Provencal,",
+          "replace": "the Shrimp Basquaise,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal presents",
+          "replace": "Shrimp Basquaise presents"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal recipe lists",
+          "replace": "Shrimp Basquaise recipe lists"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal is",
+          "replace": "Shrimp Basquaise is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal recipe,",
+          "replace": "Shrimp Basquaise recipe,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "pain, the Shrimp Provencal",
+          "replace": "pain, the Shrimp Basquaise"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "acid. The Shrimp Provencal",
+          "replace": "acid. The Shrimp Basquaise"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "IU. The Shrimp Provencal",
+          "replace": "IU. The Shrimp Basquaise"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal are",
+          "replace": "Shrimp Basquaise are"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal dish, for",
+          "replace": "Shrimp Basquaise dish, for"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal dish dictates",
+          "replace": "Shrimp Basquaise dish dictates"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal shows",
+          "replace": "Shrimp Basquaise shows"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal dish, the",
+          "replace": "Shrimp Basquaise dish, the"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal has",
+          "replace": "Shrimp Basquaise has"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal—Sautéed",
+          "replace": "Shrimp Basquaise—Sautéed"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Shrimp Provencal leads",
+          "replace": "Shrimp Basquaise leads"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 26,
+            "column": "title",
+            "read_mutated": "Shrimp Basquaise",
+            "read_original": "Shrimp Provencal",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Recipe 225 title: 'Blueberry Cobbler' -> 'Lakeside Berry Cobbler'",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 29,
+          "primary_key": {
+            "recipe_id": 225
+          },
+          "column": "title",
+          "old": "Blueberry Cobbler",
+          "new": "Lakeside Berry Cobbler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Blueberry Cobbler—Our",
+          "replace": "Lakeside Berry Cobbler—Our"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Blueberry Cobbler is",
+          "replace": "Lakeside Berry Cobbler is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Blueberry Cobbler—Made",
+          "replace": "Lakeside Berry Cobbler—Made"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Blueberry Cobbler—Warm,",
+          "replace": "Lakeside Berry Cobbler—Warm,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "The Blueberry Cobbler",
+          "replace": "The Lakeside Berry Cobbler"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "blueberry cobbler",
+          "replace": "lakeside berry cobbler"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler—Sweet,",
+          "replace": "Lakeside Berry Cobbler—Sweet,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler,",
+          "replace": "Lakeside Berry Cobbler,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler—Juicy,",
+          "replace": "Lakeside Berry Cobbler—Juicy,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler state",
+          "replace": "Lakeside Berry Cobbler state"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler is",
+          "replace": "Lakeside Berry Cobbler is"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler —",
+          "replace": "Lakeside Berry Cobbler —"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Blueberry Cobbler",
+          "replace": "for Lakeside Berry Cobbler"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler.",
+          "replace": "Lakeside Berry Cobbler."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Blueberry Cobbler shows",
+          "replace": "Lakeside Berry Cobbler shows"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 29,
+            "column": "title",
+            "read_mutated": "Lakeside Berry Cobbler",
+            "read_original": "Blueberry Cobbler",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Ranch-Style Beans prep_min 20 -> 35",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 33,
+          "primary_key": {
+            "recipe_id": 560
+          },
+          "column": "prep_min",
+          "old": 20,
+          "new": 35
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the preparation time for the Ranch-Style Beans is 20 minutes.",
+          "replace": "the preparation time for the Ranch-Style Beans is 35 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 33,
+            "column": "prep_min",
+            "read_mutated": 35,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Shrimp Marinara Pasta prep_min 10 -> 15",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 38,
+          "primary_key": {
+            "recipe_id": 1129
+          },
+          "column": "prep_min",
+          "old": 10,
+          "new": 15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the preparation for the Shrimp Marinara Pasta requires 10 minutes.",
+          "replace": "the preparation for the Shrimp Marinara Pasta requires 15 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 38,
+            "column": "prep_min",
+            "read_mutated": 15,
+            "read_original": 10,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Shrimp Stir-Fry prep_min 20 -> 30 (6:05-6:25 PM -> 6:05-6:35 PM)",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 39,
+          "primary_key": {
+            "recipe_id": 1155
+          },
+          "column": "prep_min",
+          "old": 20,
+          "new": 30
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "chopped and ready for cooking at 6:25 PM.",
+          "replace": "chopped and ready for cooking at 6:35 PM."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 39,
+            "column": "prep_min",
+            "read_mutated": 30,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Mushroom-Orange Toss cook_min 0 -> 8",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 40,
+          "primary_key": {
+            "recipe_id": 1352
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Likewise, the Mushroom-Orange Toss is a no-cook recipe. and the Avocado Raspberry Spice Salad is a no-cook recipe.",
+          "replace": "Likewise, the Avocado Raspberry Spice Salad is a no-cook recipe. The Mushroom-Orange Toss, by contrast, needs a brief 8-minute cook time for its mushrooms."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 40,
+            "column": "cook_min",
+            "read_mutated": 8,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Mushroom-Orange Toss servings 8 -> 6",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 40,
+          "primary_key": {
+            "recipe_id": 1352
+          },
+          "column": "servings",
+          "old": 8,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Mushroom-Orange Toss that yields 8 servings",
+          "replace": "Mushroom-Orange Toss that yields 6 servings"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 40,
+            "column": "servings",
+            "read_mutated": 6,
+            "read_original": 8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Lasagne pcnt_cal_carb 44.69 -> 41.2; protein calories 124.55 -> 141.99 so pcnt_cal_prot 24.91 -> 28.4 keeps the 100% total (distractor fat 42.11 -> 45.6)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "pcnt_cal_carb",
+          "old": 44.69,
+          "new": 41.2
+        },
+        {
+          "table": "Nutrition",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 646
+          },
+          "column": "pcnt_cal_prot",
+          "old": 24.91,
+          "new": 28.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "42.11% of calories come from fat and 13.2% from protein, with the balance derived from carbohydrates, which account for 44.69% of the total.",
+          "replace": "45.6% of calories come from fat and 13.2% from protein, with the balance derived from carbohydrates, which account for 41.2% of the total."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "are 20, 10, 30, and 64.55 from those",
+          "replace": "are 20, 10, 30, and 81.99 from those"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 3,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 41.2,
+            "read_original": 44.69,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 3,
+            "column": "pcnt_cal_prot",
+            "read_mutated": 28.398,
+            "read_original": 24.91,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Shrimp Provencal pcnt_cal_carb 18.02 -> 21.45; protein remainder 58.11 -> 54.68 (fat 30.00 + carbs 11.89 -> 15.32 distractor line)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "pcnt_cal_carb",
+          "old": 18.02,
+          "new": 21.45
+        },
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "pcnt_cal_prot",
+          "old": 58.11,
+          "new": 54.68
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "carbohydrates are responsible for providing 18.02% of the total caloric content",
+          "replace": "carbohydrates are responsible for providing 21.45% of the total caloric content"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "30.00% from fat and 11.89% from carbohydrates",
+          "replace": "30.00% from fat and 15.32% from carbohydrates"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 21.45,
+            "read_original": 18.02,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "pcnt_cal_prot",
+            "read_mutated": 54.68,
+            "read_original": 58.11,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Shrimp Provencal vitamin_a 1303.74 -> 1421.86 (1000 + 421.86)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "vitamin_a",
+          "old": 1303.74,
+          "new": 1421.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "exceeding this specific threshold by 303.74 IU.",
+          "replace": "exceeding this specific threshold by 421.86 IU."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "vitamin_a",
+            "read_mutated": 1421.86,
+            "read_original": 1303.74,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Spicy Beef Tortillas sodium 305.21 -> 388.64 (140 + 248.64)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "sodium",
+          "old": 305.21,
+          "new": 388.64
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "classification threshold by 165.21 mg.",
+          "replace": "classification threshold by 248.64 mg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 7,
+            "column": "sodium",
+            "read_mutated": 388.64,
+            "read_original": 305.21,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Spicy Beef Tortillas vitamin_c 21.68 -> 27.15",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "vitamin_c",
+          "old": 21.68,
+          "new": 27.15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe contains 21.68 mg of vitamin C.",
+          "replace": "recipe contains 27.15 mg of vitamin C."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 7,
+            "column": "vitamin_c",
+            "read_mutated": 27.15,
+            "read_original": 21.68,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Mariner Bean Salad Plate cholestrl 195.43 -> 178.21 (175 + 3.21)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 8,
+          "primary_key": {
+            "recipe_id": 1153
+          },
+          "column": "cholestrl",
+          "old": 195.43,
+          "new": 178.21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "the mariner dressing adds a further 20.43 mg.",
+          "replace": "the mariner dressing adds a further 3.21 mg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 8,
+            "column": "cholestrl",
+            "read_mutated": 178.21,
+            "read_original": 195.43,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Squash Rolls carbo 23.07 -> 26.84",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "carbo",
+          "old": 23.07,
+          "new": 26.84
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "which has a carbohydrate content of 23.07,",
+          "replace": "which has a carbohydrate content of 26.84,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "carbo",
+            "read_mutated": 26.84,
+            "read_original": 23.07,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Squash Rolls pcnt_cal_prot 10.11 -> 11.37 (4.11+6.00 -> 5.37+6.00); carbs 158.26/200 -> 155.74/200 so pcnt_cal_carb 79.13 -> 77.87 keeps 100%",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_prot",
+          "old": 10.11,
+          "new": 11.37
+        },
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_carb",
+          "old": 79.13,
+          "new": 77.87
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "contributes 4.11% of the total calories.",
+          "replace": "contributes 5.37% of the total calories."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of which 158.26 are derived from carbohydrates.",
+          "replace": "of which 155.74 are derived from carbohydrates."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_prot",
+            "read_mutated": 11.37,
+            "read_original": 10.11,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 77.87,
+            "read_original": 79.13,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Squash Rolls sat_fat 0.32 -> 0.47",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "sat_fat",
+          "old": 0.32,
+          "new": 0.47
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe contains 0.32 units of saturated fat.",
+          "replace": "recipe contains 0.47 units of saturated fat."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "sat_fat",
+            "read_mutated": 0.47,
+            "read_original": 0.32,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Homemade Corn Tortillas fiber 0.63 -> 0.88",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 13,
+          "primary_key": {
+            "recipe_id": 639
+          },
+          "column": "fiber",
+          "old": 0.63,
+          "new": 0.88
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe has a fiber content of 0.63.",
+          "replace": "recipe has a fiber content of 0.88."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 13,
+            "column": "fiber",
+            "read_mutated": 0.88,
+            "read_original": 0.63,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Homemade Corn Tortillas vitamin_c 0.0 -> 1.35",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 13,
+          "primary_key": {
+            "recipe_id": 639
+          },
+          "column": "vitamin_c",
+          "old": 0.0,
+          "new": 1.35
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "specifies that the ascorbic acid content is 0.0 mg.",
+          "replace": "specifies that the ascorbic acid content is 1.35 mg."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 13,
+            "column": "vitamin_c",
+            "read_mutated": 1.35,
+            "read_original": 0.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Summer Beef Salad sesame oil min_qty 1.0 -> 0.5",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 4,
+          "primary_key": {
+            "quantity_id": 2128
+          },
+          "column": "min_qty",
+          "old": 1.0,
+          "new": 0.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "with the required quantity being exactly 1.0 unit, permitting no deviation.",
+          "replace": "with no less than 0.5 unit required and no more than 1.0 unit permitted."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 4,
+            "column": "min_qty",
+            "read_mutated": 0.5,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Moroccan salad paprika optional FALSE -> TRUE",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 9,
+          "primary_key": {
+            "quantity_id": 1715
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "the inclusion of paprika is not optional, ensuring an authentic and robust flavor profile.",
+          "replace": "the inclusion of paprika is optional, though it adds an authentic and robust flavor profile."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 9,
+            "column": "optional",
+            "read_mutated": "TRUE",
+            "read_original": "FALSE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Fudge Brownie Pie vanilla max_qty 1.0 -> 1.5",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 12,
+          "primary_key": {
+            "quantity_id": 6231
+          },
+          "column": "max_qty",
+          "old": 1.0,
+          "new": 1.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "specifies a maximum quantity of 1.0 for the ingredient vanilla.",
+          "replace": "specifies a maximum quantity of 1.5 for the ingredient vanilla."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 12,
+            "column": "max_qty",
+            "read_mutated": 1.5,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m019",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Sorbet 264 pcnt_cal_prot 1.99 -> 2.61 (7.96/400 -> 10.44/400); carb remainder 97.1 -> 96.48",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 0,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "pcnt_cal_prot",
+          "old": 1.99,
+          "new": 2.61
+        },
+        {
+          "table": "Nutrition",
+          "row": 0,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "pcnt_cal_carb",
+          "old": 97.1,
+          "new": 96.48
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "protein contributes 7.96 calories to each serving, and the total weight of protein in a serving is approximately 2 grams.",
+          "replace": "protein contributes 10.44 calories to each serving, and the total weight of protein in a serving is approximately 2.6 grams."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1–2: the unchanged SorbetCal calculation still gives (200 − 2.8 − 3.0) / 200 × 100 = 97.1% carbohydrates, contradicting 96.48%."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1–2: the unchanged SorbetCal calculation still gives (200 − 2.8 − 3.0) / 200 × 100 = 97.1% carbohydrates, contradicting 96.48%."
+        }
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Creamy Dressing calories 156.5 -> 168.5 (150 + 6.5 -> 150 + 18.5)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "calories",
+          "old": 156.5,
+          "new": 168.5
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "a standard adjustment of 6.5 calories is added",
+          "replace": "a standard adjustment of 18.5 calories is added"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the adjustment for all Alpha-profile dressings, rather than limiting the calorie change to Creamy Dressing."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the adjustment for all Alpha-profile dressings, rather than limiting the calorie change to Creamy Dressing."
+        }
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Creamy Dressing cholestrl 18.65 -> 24.3",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "cholestrl",
+          "old": 18.65,
+          "new": 24.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "indicated a cholesterol value of 18.65.",
+          "replace": "indicated a cholesterol value of 24.30."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the cholesterol analysis for the entire Rich category, rather than only Creamy Dressing."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the cholesterol analysis for the entire Rich category, rather than only Creamy Dressing."
+        }
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Dijon Vinaigrette fiber 0.02 -> 0.15",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "fiber",
+          "old": 0.02,
+          "new": 0.15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "have a fiber content of 0.02 grams.",
+          "replace": "have a fiber content of 0.15 grams."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes fiber content for all classic-collection vinaigrettes, not just Dijon Vinaigrette."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes fiber content for all classic-collection vinaigrettes, not just Dijon Vinaigrette."
+        }
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Dijon Vinaigrette vitamin_c 0.09 -> 0.27",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "vitamin_c",
+          "old": 0.09,
+          "new": 0.27
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "was found to be 0.09, unless the recipe included fruit juice.",
+          "replace": "was found to be 0.27, unless the recipe included fruit juice."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the vitamin C standard for all analyzed vinaigrettes without fruit juice, not just Dijon Vinaigrette."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the vitamin C standard for all analyzed vinaigrettes without fruit juice, not just Dijon Vinaigrette."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Swordfish vitamin_c 12.94 -> 18.62",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "vitamin_c",
+          "old": 12.94,
+          "new": 18.62
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "an ascorbic acid content of 12.94 mg",
+          "replace": "an ascorbic acid content of 18.62 mg"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the shared Cellular Health Support nutritional profile, affecting every recipe assigned to that plan."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the shared Cellular Health Support nutritional profile, affecting every recipe assigned to that plan."
+        }
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Spicy Beef Tortillas alcohol 0.0 -> 1.24 (beer marinade)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 7,
+          "primary_key": {
+            "recipe_id": 554
+          },
+          "column": "alcohol",
+          "old": 0.0,
+          "new": 1.24
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe found no mention of any alcoholic ingredients.",
+          "replace": "recipe found that its marinade includes beer, giving an alcohol content of 1.24."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3–4: “Similarly” now links an alcohol-free dish to a beer-containing dish, and “The same holds true” extends the new alcohol claim to Mariner Bean Salad Plate."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3–4: “Similarly” now links an alcohol-free dish to a beer-containing dish, and “The same holds true” extends the new alcohol claim to Mariner Bean Salad Plate."
+        }
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Brunch Rice total_fat 6.56 -> 8.24",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 640
+          },
+          "column": "total_fat",
+          "old": 6.56,
+          "new": 8.24
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "and a total fat level of 6.56g.",
+          "replace": "and a total fat level of 8.24g."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Nutrition.md:70 still assigns Brunch Rice profile NP-45, which specifies 10.00g total fat, conflicting with 8.24g."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Nutrition.md:70 still assigns Brunch Rice profile NP-45, which specifies 10.00g total fat, conflicting with 8.24g."
+        }
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Cappuccino sodium 69.42 -> 51.85 (140 - 88.15)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 12,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "sodium",
+          "old": 69.42,
+          "new": 51.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "is precisely 70.58 mg below",
+          "replace": "is precisely 88.15 mg below"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Nutrition.md:92 sets sodium for all 'Low Sodium' products to 140/2 + 0.21 = 70.21mg. Cappuccino retains that designation, conflicting with 51.85mg."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Nutrition.md:92 sets sodium for all 'Low Sodium' products to 140/2 + 0.21 = 70.21mg. Cappuccino retains that designation, conflicting with 51.85mg."
+        }
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Homemade Corn Tortillas calories 143.05 -> 167.4",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 13,
+          "primary_key": {
+            "recipe_id": 639
+          },
+          "column": "calories",
+          "old": 143.05,
+          "new": 167.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "recipe has a calorie count of 143.05.",
+          "replace": "recipe has a calorie count of 167.40."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: Nutrition.md:191 and :225 still give Homemade Corn Tortillas total calorie counts of 500 and 250, conflicting with 167.40."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: Nutrition.md:191 and :225 still give Homemade Corn Tortillas total calorie counts of 500 and 250, conflicting with 167.40."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "the documents never mention lean American lamb or its category"
+    },
+    {
+      "target": "t002",
+      "reason": "the documents never mention lean American lamb"
+    },
+    {
+      "target": "t008",
+      "reason": "no document states a stand time for Spicy Beef Tortillas"
+    },
+    {
+      "target": "t011",
+      "reason": "the sorbet's cook time of 0 is only implied by the absence of a cooking step; no statement to rewrite"
+    },
+    {
+      "target": "t014",
+      "reason": "the documents give Squash Rolls a 45-minute preparation time, disagreeing with the ground truth 15"
+    },
+    {
+      "target": "t017",
+      "reason": "no document gives the Mariner Bean Salad Plate's servings"
+    },
+    {
+      "target": "t022",
+      "reason": "no document gives the Summer Beef Salad's cook time"
+    },
+    {
+      "target": "t023",
+      "reason": "no document gives the Summer Beef Salad's stand time"
+    },
+    {
+      "target": "t041",
+      "reason": "the 0.0 alcohol comes from the 'Morning Mocktails' category definition; a nonzero value would contradict the category"
+    }
+  ]
+}

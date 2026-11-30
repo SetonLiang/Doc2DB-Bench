@@ -1,0 +1,1676 @@
+{
+  "case": "university/case3",
+  "variant": "variant-2",
+  "source": "dataset/university/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 28,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Professor Van Thieu: extension 3412 -> 3758",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 1,
+          "primary_key": {},
+          "column": "PROF_EXTENSION",
+          "old": "3412",
+          "new": "3758"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "His professional contact extension is 3412.",
+          "replace": "His professional contact extension is 3758."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "can be contacted at extension 3412,",
+          "replace": "can be contacted at extension 3758,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 1,
+            "column": "PROF_EXTENSION",
+            "read_mutated": "3758",
+            "read_original": "3412",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Professor Annelise Ritula: office AAK 201 -> AAK 214",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 2,
+          "primary_key": {},
+          "column": "PROF_OFFICE",
+          "old": "AAK 201",
+          "new": "AAK 214"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "located in the AAK building, room 201.",
+          "replace": "located in the AAK building, room 214."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 2,
+            "column": "PROF_OFFICE",
+            "read_mutated": "AAK 214",
+            "read_original": "AAK 201",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Professor Robert Smith (English): highest degree Ph.D. -> M.A.",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 3,
+          "primary_key": {},
+          "column": "PROF_HIGH_DEGREE",
+          "old": "Ph.D.",
+          "new": "M.A."
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "holds a Ph.D. His record, by contrast, was found to be accurate upon review, and his credentials remain properly classified under the terminal degree code.",
+          "replace": "holds an M.A. His record, by contrast, was found to be accurate upon review, and his credentials remain properly classified under the master's degree code."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 3,
+            "column": "PROF_HIGH_DEGREE",
+            "read_mutated": "M.A.",
+            "read_original": "Ph.D.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Professor Melanie Smith: extension 3421 -> 3867",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 6,
+          "primary_key": {},
+          "column": "PROF_EXTENSION",
+          "old": "3421",
+          "new": "3867"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "has a professional extension of 3421.",
+          "replace": "has a professional extension of 3867."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "who can be reached at extension 3421,",
+          "replace": "who can be reached at extension 3867,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 6,
+            "column": "PROF_EXTENSION",
+            "read_mutated": "3867",
+            "read_original": "3421",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Class 10012 (Donelly, Accounting I): section 1 -> 4",
+      "cells": [
+        {
+          "table": "CLASS",
+          "row": 0,
+          "primary_key": {
+            "CLASS_CODE": "10012"
+          },
+          "column": "CLASS_SECTION",
+          "old": "1",
+          "new": "4"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "Professor Ronald Donelly's teaching responsibilities include section 1.",
+          "replace": "Professor Ronald Donelly's teaching responsibilities include section 4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CLASS",
+            "row": 0,
+            "column": "CLASS_SECTION",
+            "read_mutated": "4",
+            "read_original": "1",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Class 10017 (Melanie Smith, CIS-220): time MWF 9:00-9:50 a.m. -> TTh 9:30-10:45 a.m.",
+      "cells": [
+        {
+          "table": "CLASS",
+          "row": 5,
+          "primary_key": {
+            "CLASS_CODE": "10017"
+          },
+          "column": "CLASS_TIME",
+          "old": "MWF 9:00-9:50 a.m.",
+          "new": "TTh 9:30-10:45 a.m."
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "This class has its sessions on MWF 9:00-9:50 a.m.",
+          "replace": "This class has its sessions on TTh 9:30-10:45 a.m."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "This scheduling alignment between Melanie Smith's and Henry Ramso's sections underscores the department's systematic approach to course allocation, ensuring that introductory offerings maintain consistency and predictability",
+          "replace": "This staggering of Melanie Smith's and Henry Ramso's sections underscores the department's systematic approach to course allocation, ensuring that introductory offerings maintain accessibility and predictability"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CLASS",
+            "row": 5,
+            "column": "CLASS_TIME",
+            "read_mutated": "TTh 9:30-10:45 a.m.",
+            "read_original": "MWF 9:00-9:50 a.m.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Course CIS-220: description 'Intro. to Microcomputing' -> 'Intro. to Personal Computing'",
+      "cells": [
+        {
+          "table": "COURSE",
+          "row": 2,
+          "primary_key": {
+            "CRS_CODE": "CIS-220"
+          },
+          "column": "CRS_DESCRIPTION",
+          "old": "Intro. to Microcomputing",
+          "new": "Intro. to Personal Computing"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "Intro. to Microcomputing course told",
+          "replace": "Intro. to Personal Computing course told"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "The 'Intro. to Microcomputing' course is",
+          "replace": "The 'Intro. to Personal Computing' course is"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Intro. to Microcomputing course. The",
+          "replace": "Intro. to Personal Computing course. The"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "the 'Intro. to Microcomputing' course offered",
+          "replace": "the 'Intro. to Personal Computing' course offered"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "the microcomputing offerings,",
+          "replace": "the personal computing offerings,"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Melanie Smith is the instructor for the Intro. to Microcomputing course.",
+          "replace": "Melanie Smith is the instructor for the Intro. to Personal Computing course."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "to Microcomputing section,",
+          "replace": "to Personal Computing section,"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Intro. to Microcomputing course. Her",
+          "replace": "Intro. to Personal Computing course. Her"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Smith's Intro. to Microcomputing course is MWF",
+          "replace": "Smith's Intro. to Personal Computing course is MWF"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "the microcomputing courses",
+          "replace": "the personal computing courses"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Intro. to Microcomputing course. All",
+          "replace": "Intro. to Personal Computing course. All"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "to Microcomputing.",
+          "replace": "to Personal Computing."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Smith's Intro. to Microcomputing course is classroom",
+          "replace": "Smith's Intro. to Personal Computing course is classroom"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "on microcomputing are",
+          "replace": "on personal computing are"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Ramso's Intro. to Microcomputing course is held",
+          "replace": "Ramso's Intro. to Personal Computing course is held"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "to microcomputing'.",
+          "replace": "to personal computing'."
+        },
+        {
+          "file": "COURSE.md",
+          "find": "to microcomputing,",
+          "replace": "to personal computing,"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "introductory microcomputing,",
+          "replace": "introductory personal computing,"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "to Microcomputing'.",
+          "replace": "to Personal Computing'."
+        },
+        {
+          "file": "COURSE.md",
+          "find": "'Intro. to Microcomputing' course",
+          "replace": "'Intro. to Personal Computing' course"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "querying, microcomputing fundamentals,",
+          "replace": "querying, personal computing fundamentals,"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "to Microcomputing course",
+          "replace": "to Personal Computing course"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "to microcomputing that",
+          "replace": "to personal computing that"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "COURSE",
+            "row": 2,
+            "column": "CRS_DESCRIPTION",
+            "read_mutated": "Intro. to Personal Computing",
+            "read_original": "Intro. to Microcomputing",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Department Economics/Finance: school code BUS -> A&SCI",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 4,
+          "primary_key": {
+            "DEPT_CODE": "ECON/FIN"
+          },
+          "column": "SCHOOL_CODE",
+          "old": "BUS",
+          "new": "A&SCI"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Economics/Finance department is housed within the School of Business. In the university's administrative system, the School of Business is officially designated by the school code BUS. Both Accounting and Economics/Finance thus share identical school-level coding, which streamlines cross-departmental coordination",
+          "replace": "The Economics/Finance department, by contrast, is housed within the Arts and Sciences division. In the university's administrative system, that division is officially designated by the school code A&SCI. Accounting and Economics/Finance thus carry different school-level coding, which complicates cross-departmental coordination"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "Together, these three departments—Accounting, Economics/Finance, and Computer Information Systems—constitute",
+          "replace": "Together, these two departments—Accounting and Computer Information Systems—constitute"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "such as Accounting, Economics/Finance, and Computer Information Systems, all of which share the BUS designation",
+          "replace": "such as Accounting and Computer Information Systems, both of which share the BUS designation"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "along with the departments noted in prior sections.",
+          "replace": "along with Accounting and Computer Information Systems from prior sections."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Economics and Finance department is similarly situated within the KLR complex.",
+          "replace": "The Economics and Finance department, although administered by Arts and Sciences rather than the School of Business, is also situated within the KLR complex."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "In the professional schools, the audit revealed",
+          "replace": "In the business and economics disciplines, the audit revealed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 4,
+            "column": "SCHOOL_CODE",
+            "read_mutated": "A&SCI",
+            "read_original": "BUS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Department MKT/MGT: name 'Marketing/Management' -> 'Marketing/Logistics Management'",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 8,
+          "primary_key": {
+            "DEPT_CODE": "MKT/MGT"
+          },
+          "column": "DEPT_NAME",
+          "old": "Marketing/Management",
+          "new": "Marketing/Logistics Management"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "\nThe Marketing/Management department is",
+          "replace": "\nThe Marketing/Logistics Management department is"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "places Marketing/Management alongside",
+          "replace": "places Marketing/Logistics Management alongside"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Marketing/Management department has recently undergone",
+          "replace": "The Marketing/Logistics Management department has recently undergone"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "coded BUS, houses Marketing/Management",
+          "replace": "coded BUS, houses Marketing/Logistics Management"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Marketing and Management department,",
+          "replace": "The Marketing and Logistics Management department,"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "building. The Marketing and Management department is",
+          "replace": "building. The Marketing and Logistics Management department is"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "within Marketing and Management have",
+          "replace": "within Marketing and Logistics Management have"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Marketing and Management department",
+          "replace": "the Marketing and Logistics Management department"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Marketing/Management department",
+          "replace": "the Marketing/Logistics Management department"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Marketing/Management office",
+          "replace": "the Marketing/Logistics Management office"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Marketing/Management faculty",
+          "replace": "the Marketing/Logistics Management faculty"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Marketing and Management",
+          "replace": "Marketing and Logistics Management"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "of the Marketing/Management department, who",
+          "replace": "of the Marketing/Logistics Management department, who"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "The Marketing/Management department",
+          "replace": "The Marketing/Logistics Management department"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "In the Marketing/Management department, staffing",
+          "replace": "In the Marketing/Logistics Management department, staffing"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "within the Marketing/Management department, Dr.",
+          "replace": "within the Marketing/Logistics Management department, Dr."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "the Marketing/Management faculty",
+          "replace": "the Marketing/Logistics Management faculty"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "the Marketing/Management discipline,",
+          "replace": "the Marketing/Logistics Management discipline,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 8,
+            "column": "DEPT_NAME",
+            "read_mutated": "Marketing/Logistics Management",
+            "read_original": "Marketing/Management",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Employee 108: first name Elaine -> Corinne",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 0,
+          "primary_key": {
+            "EMP_NUM": 108
+          },
+          "column": "EMP_FNAME",
+          "old": "Elaine",
+          "new": "Corinne"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Systems. Elaine Robertson's",
+          "replace": "Systems. Corinne Robertson's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "later, Elaine Robertson's",
+          "replace": "later, Corinne Robertson's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "functions. Elaine Robertson's",
+          "replace": "functions. Corinne Robertson's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 0,
+            "column": "EMP_FNAME",
+            "read_mutated": "Corinne",
+            "read_original": "Elaine",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014",
+        "t015"
+      ],
+      "summary": "Employee 155 Annelise Ritula: last name Ritula -> Ostrander; middle initial (none) -> M",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 4,
+          "primary_key": {
+            "EMP_NUM": 155
+          },
+          "column": "EMP_LNAME",
+          "old": "Ritula",
+          "new": "Ostrander"
+        },
+        {
+          "table": "EMPLOYEE",
+          "row": 4,
+          "primary_key": {
+            "EMP_NUM": 155
+          },
+          "column": "EMP_INITIAL",
+          "old": "",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula does not have a middle initial. Like Peter Rob, Ritula's file lacks this field, and the scheduling team has applied a standardized placeholder code to prevent system errors during batch processing of section assignments.",
+          "replace": "Annelise Ostrander's middle initial is M. Unlike Peter Rob, whose file lacks this field, Ostrander's record did not need the standardized placeholder code that the scheduling team applies to prevent system errors during batch processing of section assignments."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "halls. Annelise Ritula's official",
+          "replace": "halls. Annelise Ostrander's official"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "activity. Annelise Ritula's employment",
+          "replace": "activity. Annelise Ostrander's employment"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "\nAnnelise Ritula's date",
+          "replace": "\nAnnelise Ostrander's date"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Mathematics, Annelise Ritula is a professor in the Mathematics department. Annelise Ritula is a professor in the Mathematics department. Annelise Ritula is a professor in the Mathematics department. Professor Ritula has",
+          "replace": "Mathematics, Annelise Ostrander is a professor in the Mathematics department. Annelise Ostrander is a professor in the Mathematics department. Annelise Ostrander is a professor in the Mathematics department. Professor Ostrander has"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Ritula's",
+          "replace": "Professor Ostrander's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Ritula at",
+          "replace": "Professor Ostrander at"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 4,
+            "column": "EMP_LNAME",
+            "read_mutated": "Ostrander",
+            "read_original": "Ritula",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "EMPLOYEE",
+            "row": 4,
+            "column": "EMP_INITIAL",
+            "read_mutated": "M",
+            "read_original": "",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Employee 103 Ronald Donelly: middle initial O -> J",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 7,
+          "primary_key": {
+            "EMP_NUM": 103
+          },
+          "column": "EMP_INITIAL",
+          "old": "O",
+          "new": "J"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "the middle initial for Ronald Donelly is O.",
+          "replace": "the middle initial for Ronald Donelly is J."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 7,
+            "column": "EMP_INITIAL",
+            "read_mutated": "J",
+            "read_original": "O",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Employee 102 Rosemary Edwards: hire date 1990-7-23 -> 1991-7-15",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 11,
+          "primary_key": {
+            "EMP_NUM": 102
+          },
+          "column": "EMP_HIREDATE",
+          "old": "1990-7-23",
+          "new": "1991-7-15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Rosemary Edwards's employment commenced on July 23, 1990.",
+          "replace": "Rosemary Edwards's employment commenced on July 15, 1991."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Edwards's employment commenced on July 23, 1990, as documented",
+          "replace": "Edwards's employment commenced on July 15, 1991, as documented"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 11,
+            "column": "EMP_HIREDATE",
+            "read_mutated": "1991-07-15",
+            "read_original": "1990-07-23",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Employee 165 Kathryn Williamson: hire date 1992-6-15 -> 1993-3-18",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 12,
+          "primary_key": {
+            "EMP_NUM": 165
+          },
+          "column": "EMP_HIREDATE",
+          "old": "1992-6-15",
+          "new": "1993-3-18"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "that June fifteenth, nineteen ninety-two marked",
+          "replace": "that March eighteenth, nineteen ninety-three marked"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "her hire date of June 15, 1992.",
+          "replace": "her hire date of March 18, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 12,
+            "column": "EMP_HIREDATE",
+            "read_mutated": "1993-03-18",
+            "read_original": "1992-06-15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Employee 126 James Ardano: date of birth 1970-3-12 -> 1971-9-27",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 13,
+          "primary_key": {
+            "EMP_NUM": 126
+          },
+          "column": "EMP_DOB",
+          "old": "1970-3-12",
+          "new": "1971-9-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "the twelfth of March, nineteen seventy.",
+          "replace": "the twenty-seventh of September, nineteen seventy-one."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 13,
+            "column": "EMP_DOB",
+            "read_mutated": "1971-09-27",
+            "read_original": "1970-03-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Employee 425 Ralph: last name Matler -> Brennecke",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 14,
+          "primary_key": {
+            "EMP_NUM": 425
+          },
+          "column": "EMP_LNAME",
+          "old": "Matler",
+          "new": "Brennecke"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "management. Ralph Matler's initial",
+          "replace": "management. Ralph Brennecke's initial"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "F. Matler rounds",
+          "replace": "F. Brennecke rounds"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "permissions. Ralph Matler's official",
+          "replace": "permissions. Ralph Brennecke's official"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "in Ralph Matler's career",
+          "replace": "in Ralph Brennecke's career"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "charter. Matler's",
+          "replace": "charter. Brennecke's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ralph Matler was",
+          "replace": "Ralph Brennecke was"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "service, Matler represents",
+          "replace": "service, Brennecke represents"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "from Matler's",
+          "replace": "from Brennecke's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Ralph Matler,",
+          "replace": "Ralph Brennecke,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "2851. Professor Ralph Matler of the Economics/Finance",
+          "replace": "2851. Professor Ralph Brennecke of the Economics/Finance"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "two-eight-five-one. Professor Matler's contributions",
+          "replace": "two-eight-five-one. Professor Brennecke's contributions"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "classification. Professor Ralph Matler of the Economics/Finance",
+          "replace": "classification. Professor Ralph Brennecke of the Economics/Finance"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "and Professor Matler's workload",
+          "replace": "and Professor Brennecke's workload"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Matler has",
+          "replace": "Professor Brennecke has"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 14,
+            "column": "EMP_LNAME",
+            "read_mutated": "Brennecke",
+            "read_original": "Matler",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Student 321452 William: last name Bowser -> Pruett",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 0,
+          "primary_key": {
+            "STU_NUM": 321452
+          },
+          "column": "STU_LNAME",
+          "old": "Bowser",
+          "new": "Pruett"
+        }
+      ],
+      "edits": [
+        {
+          "file": "ENROLL.md",
+          "find": "framework. William Bowser was",
+          "replace": "framework. William Pruett was"
+        },
+        {
+          "file": "ENROLL.md",
+          "find": "QM-261, William Bowser received",
+          "replace": "QM-261, William Pruett received"
+        },
+        {
+          "file": "ENROLL.md",
+          "find": "ACCT-211, William Bowser was",
+          "replace": "ACCT-211, William Pruett was"
+        },
+        {
+          "file": "ENROLL.md",
+          "find": "leave. William Bowser originally",
+          "replace": "leave. William Pruett originally"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 0,
+            "column": "STU_LNAME",
+            "read_mutated": "Pruett",
+            "read_original": "Bowser",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Student 324258 (Van Thieu, Accounting, transfer): GPA 2.26 -> 2.58",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 2,
+          "primary_key": {
+            "STU_NUM": 324258
+          },
+          "column": "STU_GPA",
+          "old": 2.26,
+          "new": 2.58
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "The student GPA linked to Van Thieu in the Accounting department is 2.26.",
+          "replace": "The student GPA linked to Van Thieu in the Accounting department is 2.58."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "prior records had captured a GPA figure of 2.26",
+          "replace": "prior records had captured a GPA figure of 2.58"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 2,
+            "column": "STU_GPA",
+            "read_mutated": 3.38,
+            "read_original": 2.92,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Student 324269 (Dexter, CIS): hours 66 -> 74",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 3,
+          "primary_key": {
+            "STU_NUM": 324269
+          },
+          "column": "STU_HRS",
+          "old": 66,
+          "new": 74
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Willa Dexter is responsible for a student workload totaling 66 hours.",
+          "replace": "Professor Willa Dexter is responsible for a student workload totaling 74 hours."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 3,
+            "column": "STU_HRS",
+            "read_mutated": 74,
+            "read_original": 66,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Student 324269 (Dexter, CIS): transfer 0 -> 1",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 3,
+          "primary_key": {
+            "STU_NUM": 324269
+          },
+          "column": "STU_TRANSFER",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "is characterized by a complete absence of student transfers, as reflected by an institutional status code of 0 for her assigned curriculum segment. Dexter's zero-transfer status aligns with her primary focus on curriculum development and course design within the department, functions that do not typically require cross-departmental student movement.",
+          "replace": "is characterized by active involvement in student transfers, as reflected by an institutional status code of 1 for her assigned curriculum segment. Dexter's transfer involvement complements her primary focus on curriculum development and course design within the department, functions that occasionally require cross-departmental student movement."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Willa Dexter's curriculum segment reflects a complete absence of student transfers, carrying an institutional status code of 0, which ensures she can dedicate uninterrupted attention to incoming student communications.",
+          "replace": "Willa Dexter's curriculum segment reflects active involvement in student transfers, carrying an institutional status code of 1, which she balances with dedicated attention to incoming student communications."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 3,
+            "column": "STU_TRANSFER",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Student 324299 (Van Thieu, Accounting, non-transfer): GPA 2.92 -> 3.38",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 7,
+          "primary_key": {
+            "STU_NUM": 324299
+          },
+          "column": "STU_GPA",
+          "old": 2.92,
+          "new": 3.38
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "recorded a GPA of exactly 2.92.",
+          "replace": "recorded a GPA of exactly 3.38."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 7,
+            "column": "STU_GPA",
+            "read_mutated": 3.38,
+            "read_original": 2.92,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Professor Annelise Ritula: highest degree Ph.D. -> Ed.D.",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 2,
+          "primary_key": {},
+          "column": "PROF_HIGH_DEGREE",
+          "old": "Ph.D.",
+          "new": "Ed.D."
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "Her highest earned degree is a Ph.D.",
+          "replace": "Her highest earned degree is an Ed.D."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "highest proportion of Ph.D.-holding faculty",
+          "replace": "highest proportion of doctorate-holding faculty"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: PROFESSOR.md also changes the department-wide statistic from highest proportion of Ph.D.-holding faculty to doctorate-holding faculty, a separate fact from Ritula’s degree."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: PROFESSOR.md also changes the department-wide statistic from highest proportion of Ph.D.-holding faculty to doctorate-holding faculty, a separate fact from Ritula’s degree."
+        }
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Department SOC: name 'Sociology' -> 'Social Work'",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 10,
+          "primary_key": {
+            "DEPT_CODE": "SOC"
+          },
+          "column": "DEPT_NAME",
+          "old": "Sociology",
+          "new": "Social Work"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "\nThe Sociology department is",
+          "replace": "\nThe Social Work department is"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "Mathematics. The Sociology department has",
+          "replace": "Mathematics. The Social Work department has"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "introductory sociology section",
+          "replace": "introductory social work section"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "and Sociology,",
+          "replace": "and Social Work,"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "Finally, the Sociology department is",
+          "replace": "Finally, the Social Work department is"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "for the Sociology department is",
+          "replace": "for the Social Work department is"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "132. The Sociology department shares",
+          "replace": "132. The Social Work department shares"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "\nThe Sociology department has",
+          "replace": "\nThe Social Work department has"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Sociology department's",
+          "replace": "the Social Work department's"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "The Sociology department's",
+          "replace": "The Social Work department's"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: DEPARTMENT.md also changes an introductory course’s subject from sociology to social work. Renaming the department does not authorize changing its curriculum."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: DEPARTMENT.md also changes an introductory course’s subject from sociology to social work. Renaming the department does not authorize changing its curriculum."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Employee 335 Okomoto: first name Ronald -> Harold",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 9,
+          "primary_key": {
+            "EMP_NUM": 335
+          },
+          "column": "EMP_FNAME",
+          "old": "Ronald",
+          "new": "Harold"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "divisions, Ronald Okomoto is",
+          "replace": "divisions, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "value for Ronald Okomoto's association",
+          "replace": "value for Harold Okomoto's association"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "However, Ronald is the only Okomoto",
+          "replace": "However, Harold is the only Okomoto"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "in the English department, Ronald, confirmed",
+          "replace": "in the English department, Harold, confirmed"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "The only staff member named Ronald in that department is Mr. Okomoto.",
+          "replace": "The only staff member named Harold in that department is Mr. Okomoto."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Ronald Okomoto is",
+          "replace": "department, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "student date of birth on record for Ronald is",
+          "replace": "student date of birth on record for Harold is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "this instructor's first name is Ronald.",
+          "replace": "this instructor's first name is Harold."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "period, Ronald Okomoto accumulated",
+          "replace": "period, Harold Okomoto accumulated"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "responsibilities, Ronald Okomoto is",
+          "replace": "responsibilities, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "for Ronald Okomoto in",
+          "replace": "for Harold Okomoto in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "two faculty members with the first name Ronald,",
+          "replace": "two faculty members with the first name Harold,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "advisor named Ronald in the ENGL department",
+          "replace": "advisor named Harold in the ENGL department"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "as Ronald Okomoto.",
+          "replace": "as Harold Okomoto."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "\nRonald Okomoto is",
+          "replace": "\nHarold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "by Ronald Okomoto in",
+          "replace": "by Harold Okomoto in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "of Ronald Okomoto,",
+          "replace": "of Harold Okomoto,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "as Professor R.O. is",
+          "replace": "as Professor H.O. is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "alias Professor R.O. belongs",
+          "replace": "alias Professor H.O. belongs"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "with the first name Ronald and the last name Okomoto",
+          "replace": "with the first name Harold and the last name Okomoto"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "assignment, Ronald Okomoto is",
+          "replace": "assignment, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "calculation for Ronald Okomoto's student",
+          "replace": "calculation for Harold Okomoto's student"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "with Ronald Okomoto's",
+          "replace": "with Harold Okomoto's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "faculty, Ronald Okomoto is",
+          "replace": "faculty, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "For Ronald Okomoto in",
+          "replace": "For Harold Okomoto in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "story. Ronald Okomoto is",
+          "replace": "story. Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "records, Ronald Okomoto is",
+          "replace": "records, Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "67. Ronald Okomoto's",
+          "replace": "67. Harold Okomoto's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "named Ronald Okomoto works",
+          "replace": "named Harold Okomoto works"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "member Ronald Okomoto in",
+          "replace": "member Harold Okomoto in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "employee Ronald Okomoto is",
+          "replace": "employee Harold Okomoto is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "named Ronald Okomoto,",
+          "replace": "named Harold Okomoto,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "student Ronald Okomoto in",
+          "replace": "student Harold Okomoto in"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "to Ronald Okomoto by",
+          "replace": "to Harold Okomoto by"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "period. Ronald Okomoto's",
+          "replace": "period. Harold Okomoto's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "employee. Ronald Okomoto was",
+          "replace": "employee. Harold Okomoto was"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "models. Ronald Okomoto's",
+          "replace": "models. Harold Okomoto's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "for Ronald Okomoto of",
+          "replace": "for Harold Okomoto of"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "professor Ronald Okomoto (Ph.D.,",
+          "replace": "professor Harold Okomoto (Ph.D.,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "as Ronald Okomoto (office",
+          "replace": "as Harold Okomoto (office"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "and Ronald Okomoto in",
+          "replace": "and Harold Okomoto in"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "instructor Ronald Okomoto is",
+          "replace": "instructor Harold Okomoto is"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "by Ronald Okomoto,",
+          "replace": "by Harold Okomoto,"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "ago. Ronald Okomoto's",
+          "replace": "ago. Harold Okomoto's"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "instructor Ronald Okomoto,",
+          "replace": "instructor Harold Okomoto,"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "meetings. Ronald Okomoto,",
+          "replace": "meetings. Harold Okomoto,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: STUDENT.md also renames the History student Ronald Okomoto to Harold, although the text explicitly identifies him as a different person with no university staffing affiliation."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: STUDENT.md also renames the History student Ronald Okomoto to Harold, although the text explicitly identifies him as a different person with no university staffing affiliation."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t009",
+      "reason": "Biology's A&SCI code is derived from a 'foundational disciplines' rule and the only alternative (BUS) is implausible for a Biology department"
+    },
+    {
+      "target": "t016",
+      "reason": "Melanie Smith is a PROFESSOR-table member described as a professor throughout; any other job code (TECH/CUST/CLRK) would contradict her professor record"
+    },
+    {
+      "target": "t027",
+      "reason": "the documents never give this student's last name; the only 'John Smith' is a distractor 'from Mathematics' (this student is in English)"
+    }
+  ]
+}

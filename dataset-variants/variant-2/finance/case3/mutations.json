@@ -1,0 +1,2986 @@
+{
+  "case": "finance/case3",
+  "variant": "variant-2",
+  "source": "dataset/finance/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 70,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Account 1218 (Hl.m. Praha): date 1996-12-12 -> 1996-11-21",
+      "cells": [
+        {
+          "table": "account",
+          "row": 9,
+          "primary_key": {
+            "account_id": 1218
+          },
+          "column": "date",
+          "old": "1996-12-12",
+          "new": "1996-11-21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "March 6, 1996; December 12, 1996; and",
+          "replace": "March 6, 1996; November 21, 1996; and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 9,
+            "column": "date",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Account 18 (Hradec Kralove, weekly): date 1993-05-26 -> 1993-09-14",
+      "cells": [
+        {
+          "table": "account",
+          "row": 21,
+          "primary_key": {
+            "account_id": 18
+          },
+          "column": "date",
+          "old": "1993-05-26",
+          "new": "1993-09-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "established on May 26, 1993linked to an account established on May 26, 1993.",
+          "replace": "established on September 14, 1993linked to an account established on September 14, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 21,
+            "column": "date",
+            "read_mutated": "1993-09-14",
+            "read_original": "1993-05-26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Account 2873 (Most): date 1996-12-13 -> 1996-09-27",
+      "cells": [
+        {
+          "table": "account",
+          "row": 32,
+          "primary_key": {
+            "account_id": 2873
+          },
+          "column": "date",
+          "old": "1996-12-13",
+          "new": "1996-09-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Most on December 13, 1996;",
+          "replace": "Most on September 27, 1996;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 32,
+            "column": "date",
+            "read_mutated": "1996-09-27",
+            "read_original": "1996-12-13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Account 132 (Most, loan 4996): date 1996-05-11 -> 1996-04-23",
+      "cells": [
+        {
+          "table": "account",
+          "row": 41,
+          "primary_key": {
+            "account_id": 132
+          },
+          "column": "date",
+          "old": "1996-05-11",
+          "new": "1996-04-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "an account was established on May 11, 1996, and",
+          "replace": "an account was established on April 23, 1996, and"
+        },
+        {
+          "file": "loan.md",
+          "find": "account dated May 11, 1996 suggested",
+          "replace": "account dated April 23, 1996 suggested"
+        },
+        {
+          "file": "loan.md",
+          "find": "the account established on May 11, 1996.",
+          "replace": "the account established on April 23, 1996."
+        },
+        {
+          "file": "loan.md",
+          "find": "account opened on May 11, 1996, the initial",
+          "replace": "account opened on April 23, 1996, the initial"
+        },
+        {
+          "file": "loan.md",
+          "find": "initiated on the date 1996-05-11.",
+          "replace": "initiated on the date 1996-04-23."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 41,
+            "column": "date",
+            "read_mutated": "1996-04-23",
+            "read_original": "1996-05-11",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Account 817 (Kutna Hora, loan 5132, order 30589): date 1994-03-18 -> 1994-03-07",
+      "cells": [
+        {
+          "table": "account",
+          "row": 42,
+          "primary_key": {
+            "account_id": 817
+          },
+          "column": "date",
+          "old": "1994-03-18",
+          "new": "1994-03-07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "was established on March 18, 1994.",
+          "replace": "was established on March 7, 1994."
+        },
+        {
+          "file": "loan.md",
+          "find": "; March 18, 1994; and November 25, 1994",
+          "replace": "; March 7, 1994; and November 25, 1994"
+        },
+        {
+          "file": "loan.md",
+          "find": "$0.5385 million on March 18, 1994,",
+          "replace": "$0.5385 million on March 7, 1994,"
+        },
+        {
+          "file": "loan.md",
+          "find": "the March 18th account",
+          "replace": "the March 7th account"
+        },
+        {
+          "file": "loan.md",
+          "find": "August 21, 1993, March 18, 1994, and November 25, 1994",
+          "replace": "August 21, 1993, March 7, 1994, and November 25, 1994"
+        },
+        {
+          "file": "order.md",
+          "find": "transactions processed on March 18, 1994,",
+          "replace": "transactions processed on March 7, 1994,"
+        },
+        {
+          "file": "order.md",
+          "find": "specifically on March 18, 1994, when",
+          "replace": "specifically on March 7, 1994, when"
+        },
+        {
+          "file": "order.md",
+          "find": "occurred on the 18th of that month.",
+          "replace": "occurred on the 7th of that month."
+        },
+        {
+          "file": "order.md",
+          "find": "for the account on March 18, 1994, was",
+          "replace": "for the account on March 7, 1994, was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 42,
+            "column": "date",
+            "read_mutated": "1994-03-07",
+            "read_original": "1994-03-18",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Account 3354 (Uherske Hradiste, loan 5657): date 1993-11-05 -> 1993-10-19 (still Q4 1993)",
+      "cells": [
+        {
+          "table": "account",
+          "row": 46,
+          "primary_key": {
+            "account_id": 3354
+          },
+          "column": "date",
+          "old": "1993-11-05",
+          "new": "1993-10-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "opened on November 5, 1993an account was opened on November 5, 1993.",
+          "replace": "opened on October 19, 1993an account was opened on October 19, 1993."
+        },
+        {
+          "file": "loan.md",
+          "find": "account activity dated November 5, 1993,",
+          "replace": "account activity dated October 19, 1993,"
+        },
+        {
+          "file": "loan.md",
+          "find": "loan agreement established on November 5, 1993,",
+          "replace": "loan agreement established on October 19, 1993,"
+        },
+        {
+          "file": "loan.md",
+          "find": "account created on November 5, 1993.",
+          "replace": "account created on October 19, 1993."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 46,
+            "column": "date",
+            "read_mutated": "1993-10-19",
+            "read_original": "1993-11-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Account 7049 (Zlin, loan 6436): date 1997-10-12 -> 1997-09-03",
+      "cells": [
+        {
+          "table": "account",
+          "row": 53,
+          "primary_key": {
+            "account_id": 7049
+          },
+          "column": "date",
+          "old": "1997-10-12",
+          "new": "1997-09-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "and 1997-10-12, the corresponding",
+          "replace": "and 1997-09-03, the corresponding"
+        },
+        {
+          "file": "loan.md",
+          "find": "account from October 12, 1997.",
+          "replace": "account from September 3, 1997."
+        },
+        {
+          "file": "loan.md",
+          "find": "account established on October 12, 1997, was structured",
+          "replace": "account established on September 3, 1997, was structured"
+        },
+        {
+          "file": "loan.md",
+          "find": "payment made on October 12, 1997, combined",
+          "replace": "payment made on September 3, 1997, combined"
+        },
+        {
+          "file": "loan.md",
+          "find": "August 1, 1996, and October 12, 1997, were both",
+          "replace": "August 1, 1996, and September 3, 1997, were both"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "account",
+            "row": 53,
+            "column": "date",
+            "read_mutated": "1997-09-03",
+            "read_original": "1997-10-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Client 204 (born 1967-06-17, Tachov): gender F -> M",
+      "cells": [
+        {
+          "table": "client",
+          "row": 16,
+          "primary_key": {
+            "client_id": 204
+          },
+          "column": "gender",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the female subject born on 1967-06-17",
+          "replace": "the male subject born on 1967-06-17"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 16,
+            "column": "gender",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Client 162 (born 1941-10-17, Hl.m. Praha): gender M -> F (district now via the female-before-1954 directive)",
+      "cells": [
+        {
+          "table": "client",
+          "row": 22,
+          "primary_key": {
+            "client_id": 162
+          },
+          "column": "gender",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "client.md",
+          "find": "the subject is a male born on October 17, 1941. His jurisdictional assignment falls under a long-standing policy that has been in effect since the post-war period.",
+          "replace": "the subject is a female born on October 17, 1941. Her jurisdictional assignment falls under the municipal directive registering all female residents born before 1954 in the Capital City district, rather than under a long-standing policy that has been in effect since the post-war period."
+        },
+        {
+          "file": "disp.md",
+          "find": "a male client, born on October 17, 1941, is the owner",
+          "replace": "a female client, born on October 17, 1941, is the owner"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 22,
+            "column": "gender",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Client 2315 (disponent of account 1996-05-25): birth date 1963-10-08 -> 1964-02-19 (still over 30, before 1965)",
+      "cells": [
+        {
+          "table": "client",
+          "row": 28,
+          "primary_key": {
+            "client_id": 2315
+          },
+          "column": "birth_date",
+          "old": "1963-10-08",
+          "new": "1964-02-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "born on October 8, 1963A male client was born on October 8, 1963.",
+          "replace": "born on February 19, 1964A male client was born on February 19, 1964."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "client",
+            "row": 28,
+            "column": "birth_date",
+            "read_mutated": "1964-02-19",
+            "read_original": "1963-10-08",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t020"
+      ],
+      "summary": "District Hl.m. Praha: A4 '1204953' -> '1187953' (1,187,000 + 953)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 0,
+          "primary_key": {
+            "district_id": 1
+          },
+          "column": "A4",
+          "old": "1204953",
+          "new": "1187953"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "associated with Hl.m. Praha is 1,204,000,",
+          "replace": "associated with Hl.m. Praha is 1,187,000,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 0,
+            "column": "A4",
+            "read_mutated": "1187953",
+            "read_original": "1204953",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t022"
+      ],
+      "summary": "District Jablonec n. Nisou: A15 3384 -> 3912",
+      "cells": [
+        {
+          "table": "district",
+          "row": 1,
+          "primary_key": {
+            "district_id": 35
+          },
+          "column": "A15",
+          "old": 3384,
+          "new": 3912
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for the year 1995 was 3,384,",
+          "replace": "for the year 1995 was 3,912,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 1,
+            "column": "A15",
+            "read_mutated": 3912,
+            "read_original": 3384,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t023"
+      ],
+      "summary": "District Beroun: A14 111 -> 128 (per capita 0.128)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 2,
+          "primary_key": {
+            "district_id": 3
+          },
+          "column": "A14",
+          "old": 111,
+          "new": 128
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "per capita rate of 0.111,",
+          "replace": "per capita rate of 0.128,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 2,
+            "column": "A14",
+            "read_mutated": 128,
+            "read_original": 111,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t024"
+      ],
+      "summary": "District Brno - venkov: A13 2.43 -> 3.17 (three + seventeen hundredths)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 3,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A13",
+          "old": 2.43,
+          "new": 3.17
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "for 1996 initially stood at two percentage points, with an additional forty-three hundredths",
+          "replace": "for 1996 initially stood at three percentage points, with an additional seventeen hundredths"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 3,
+            "column": "A13",
+            "read_mutated": 3.17,
+            "read_original": 2.43,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t025"
+      ],
+      "summary": "District Brno - venkov: A16 3894 -> 4127",
+      "cells": [
+        {
+          "table": "district",
+          "row": 3,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A16",
+          "old": 3894,
+          "new": 4127
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "during 1996 reached 3894.",
+          "replace": "during 1996 reached 4127."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 3,
+            "column": "A16",
+            "read_mutated": 4127,
+            "read_original": 3894,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t026"
+      ],
+      "summary": "District Brno - venkov: A3 'south Moravia' -> 'north Moravia'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 3,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A3",
+          "old": "south Moravia",
+          "new": "north Moravia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the Brno-venkov District is located within the administrative bounds of the South Moravian Region",
+          "replace": "the Brno-venkov District is located within the administrative bounds of the North Moravian Region"
+        },
+        {
+          "file": "district.md",
+          "find": "Brno-venkov District, situated within the administrative bounds of the South Moravian Region",
+          "replace": "Brno-venkov District, situated within the administrative bounds of the North Moravian Region"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 3,
+            "column": "A3",
+            "read_mutated": "north Moravia",
+            "read_original": "south Moravia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t027"
+      ],
+      "summary": "District Brno - venkov: A5 '49' -> '63'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 3,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A5",
+          "old": "49",
+          "new": "63"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the Brno-venkov district is comprised of 49 municipalities",
+          "replace": "the Brno-venkov district is comprised of 63 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 3,
+            "column": "A5",
+            "read_mutated": "63",
+            "read_original": "49",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t028"
+      ],
+      "summary": "District Brno - venkov: A9 9 -> 12 (initial 13, one point too high)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 3,
+          "primary_key": {
+            "district_id": 55
+          },
+          "column": "A9",
+          "old": 9,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "initial tally for its A9 attribute was documented as 10.",
+          "replace": "initial tally for its A9 attribute was documented as 13."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 3,
+            "column": "A9",
+            "read_mutated": 12,
+            "read_original": 9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t029"
+      ],
+      "summary": "District Tachov: A11 8930 -> 9270 (9.27 thousand)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 4,
+          "primary_key": {
+            "district_id": 31
+          },
+          "column": "A11",
+          "old": 8930,
+          "new": 9270
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "in Tachov, the average salary was recorded as 8.93.",
+          "replace": "in Tachov, the average salary was recorded as 9.27."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 4,
+            "column": "A11",
+            "read_mutated": 9270,
+            "read_original": 8930,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t030"
+      ],
+      "summary": "District Tachov: A6 '12' -> '19'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 4,
+          "primary_key": {
+            "district_id": 31
+          },
+          "column": "A6",
+          "old": "12",
+          "new": "19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "within the Tachov district is 12.",
+          "replace": "within the Tachov district is 19."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 4,
+            "column": "A6",
+            "read_mutated": "19",
+            "read_original": "12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t032"
+      ],
+      "summary": "District Blansko: A15 1850 -> 2215",
+      "cells": [
+        {
+          "table": "district",
+          "row": 6,
+          "primary_key": {
+            "district_id": 53
+          },
+          "column": "A15",
+          "old": 1850,
+          "new": 2215
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "a figure of 1850 incidents",
+          "replace": "a figure of 2215 incidents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 6,
+            "column": "A15",
+            "read_mutated": 2215,
+            "read_original": 1850,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t033"
+      ],
+      "summary": "District Nachod: A4 '112709' -> '108236'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 7,
+          "primary_key": {
+            "district_id": 46
+          },
+          "column": "A4",
+          "old": "112709",
+          "new": "108236"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "has been established as 112709.",
+          "replace": "has been established as 108236."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 7,
+            "column": "A4",
+            "read_mutated": "108236",
+            "read_original": "112709",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t035"
+      ],
+      "summary": "District Sumperk: A6 '32' -> '30'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 8,
+          "primary_key": {
+            "district_id": 76
+          },
+          "column": "A6",
+          "old": "32",
+          "new": "30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the district of Sumperk is comprised of 32 municipalities",
+          "replace": "the district of Sumperk is comprised of 30 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 8,
+            "column": "A6",
+            "read_mutated": "30",
+            "read_original": "32",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t036"
+      ],
+      "summary": "District Semily: A11 8208 -> 8631",
+      "cells": [
+        {
+          "table": "district",
+          "row": 9,
+          "primary_key": {
+            "district_id": 49
+          },
+          "column": "A11",
+          "old": 8208,
+          "new": 8631
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "which stands at 8208",
+          "replace": "which stands at 8631"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 9,
+            "column": "A11",
+            "read_mutated": 8631,
+            "read_original": 8208,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t037"
+      ],
+      "summary": "District Semily: A14 155 -> 168 (baseline 173 minus 5)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 9,
+          "primary_key": {
+            "district_id": 49
+          },
+          "column": "A14",
+          "old": 155,
+          "new": 168
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "baseline figure of 160 entrepreneurs",
+          "replace": "baseline figure of 173 entrepreneurs"
+        },
+        {
+          "file": "district.md",
+          "find": "resulting in 155 entrepreneurs",
+          "replace": "resulting in 168 entrepreneurs"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 9,
+            "column": "A14",
+            "read_mutated": 168,
+            "read_original": 155,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t038"
+      ],
+      "summary": "District Semily: A5 '31' -> '47'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 9,
+          "primary_key": {
+            "district_id": 49
+          },
+          "column": "A5",
+          "old": "31",
+          "new": "47"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "Semily is recorded as 31",
+          "replace": "Semily is recorded as 47"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 9,
+            "column": "A5",
+            "read_mutated": "47",
+            "read_original": "31",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t039"
+      ],
+      "summary": "District Praha - zapad: A11 9622 -> 9187",
+      "cells": [
+        {
+          "table": "district",
+          "row": 10,
+          "primary_key": {
+            "district_id": 11
+          },
+          "column": "A11",
+          "old": 9622,
+          "new": 9187
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the average salary was 9622",
+          "replace": "the average salary was 9187"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 10,
+            "column": "A11",
+            "read_mutated": 9187,
+            "read_original": 9622,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t040"
+      ],
+      "summary": "District Praha - zapad: A12 0.4 -> 0.7 (1.0 minus 0.3)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 10,
+          "primary_key": {
+            "district_id": 11
+          },
+          "column": "A12",
+          "old": 0.4,
+          "new": 0.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "subtracting zero point six",
+          "replace": "subtracting zero point three"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 10,
+            "column": "A12",
+            "read_mutated": 0.7,
+            "read_original": 0.4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t041"
+      ],
+      "summary": "District Hradec Kralove: A16 3891 -> 3617 (distractor 4,250 kept)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 11,
+          "primary_key": {
+            "district_id": 43
+          },
+          "column": "A16",
+          "old": 3891,
+          "new": 3617
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "was 3,891",
+          "replace": "was 3,617"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 11,
+            "column": "A16",
+            "read_mutated": 3617,
+            "read_original": 3891,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t042"
+      ],
+      "summary": "District Hradec Kralove: A7 '6' -> '9'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 11,
+          "primary_key": {
+            "district_id": 43
+          },
+          "column": "A7",
+          "old": "6",
+          "new": "9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the A7 designation for Hradec Kralove is 6",
+          "replace": "the A7 designation for Hradec Kralove is 9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 11,
+            "column": "A7",
+            "read_mutated": "9",
+            "read_original": "6",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t043"
+      ],
+      "summary": "District Ceske Budejovice: A10 74.8 -> 68.3",
+      "cells": [
+        {
+          "table": "district",
+          "row": 13,
+          "primary_key": {
+            "district_id": 14
+          },
+          "column": "A10",
+          "old": 74.8,
+          "new": 68.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "urban inhabitants is 74.8",
+          "replace": "urban inhabitants is 68.3"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 13,
+            "column": "A10",
+            "read_mutated": 68.3,
+            "read_original": 74.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t044"
+      ],
+      "summary": "District Uherske Hradiste: A5 '22' -> '37'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 14,
+          "primary_key": {
+            "district_id": 62
+          },
+          "column": "A5",
+          "old": "22",
+          "new": "37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "is comprised of 22 municipalities",
+          "replace": "is comprised of 37 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 14,
+            "column": "A5",
+            "read_mutated": "37",
+            "read_original": "22",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t045"
+      ],
+      "summary": "District Uherske Hradiste: A9 5 -> 8",
+      "cells": [
+        {
+          "table": "district",
+          "row": 14,
+          "primary_key": {
+            "district_id": 62
+          },
+          "column": "A9",
+          "old": 5,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "the value corresponding to A9 is 5",
+          "replace": "the value corresponding to A9 is 8"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 14,
+            "column": "A9",
+            "read_mutated": 8,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t048"
+      ],
+      "summary": "District Pardubice: A6 '26' -> '34'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 16,
+          "primary_key": {
+            "district_id": 47
+          },
+          "column": "A6",
+          "old": "26",
+          "new": "34"
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "exactly 26 municipalities",
+          "replace": "exactly 34 municipalities"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 16,
+            "column": "A6",
+            "read_mutated": "34",
+            "read_original": "83",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t050"
+      ],
+      "summary": "District Decin: A10 84.7 -> 79.6",
+      "cells": [
+        {
+          "table": "district",
+          "row": 17,
+          "primary_key": {
+            "district_id": 33
+          },
+          "column": "A10",
+          "old": 84.7,
+          "new": 79.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "district.md",
+          "find": "urban inhabitants of 84.7 percent",
+          "replace": "urban inhabitants of 79.6 percent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "district",
+            "row": 17,
+            "column": "A10",
+            "read_mutated": 79.6,
+            "read_original": 84.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Loan 4959 (account 1993-02-26): date 1994-01-05 -> 1994-03-23",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 0,
+          "primary_key": {
+            "loan_id": 4959
+          },
+          "column": "date",
+          "old": "1994-01-05",
+          "new": "1994-03-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "the fifth of January, nineteen ninety-four",
+          "replace": "the twenty-third of March, nineteen ninety-four"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 0,
+            "column": "date",
+            "read_mutated": "1994-03-23",
+            "read_original": "1994-01-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Loan 5343 (account 1996-08-01): date 1997-10-08 -> 1997-12-03",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 1,
+          "primary_key": {
+            "loan_id": 5343
+          },
+          "column": "date",
+          "old": "1997-10-08",
+          "new": "1997-12-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "dates were 1997-10-08,",
+          "replace": "dates were 1997-12-03,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 1,
+            "column": "date",
+            "read_mutated": "1997-12-03",
+            "read_original": "1997-10-08",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Loan 6255 (account 1996-05-13): payments 5165.0 -> 5490.0 (amount 247920 -> 263520, /48; memo distractor 5180.0 kept)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 4,
+          "primary_key": {
+            "loan_id": 6255
+          },
+          "column": "payments",
+          "old": 5165.0,
+          "new": 5490.0
+        },
+        {
+          "table": "loan",
+          "row": 4,
+          "primary_key": {
+            "loan_id": 6255
+          },
+          "column": "amount",
+          "old": 247920,
+          "new": 263520
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "confirmed to be 247,920 US dollars",
+          "replace": "confirmed to be 263,520 US dollars"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 4,
+            "column": "payments",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          },
+          {
+            "table": "loan",
+            "row": 4,
+            "column": "amount",
+            "read_mutated": 263520,
+            "read_original": 247920,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t056",
+        "t058"
+      ],
+      "summary": "Loan 6302 (account 1995-03-15): amount 181020 -> 172860 (distractor $185,000 kept), payments 3017.0 -> 2881.0 (= amount / 60)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 6,
+          "primary_key": {
+            "loan_id": 6302
+          },
+          "column": "amount",
+          "old": 181020,
+          "new": 172860
+        },
+        {
+          "table": "loan",
+          "row": 6,
+          "primary_key": {
+            "loan_id": 6302
+          },
+          "column": "payments",
+          "old": 3017.0,
+          "new": 2881.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "set at 181,020 US dollars",
+          "replace": "set at 172,860 US dollars"
+        },
+        {
+          "file": "loan.md",
+          "find": "monthly payments were 3017.0",
+          "replace": "monthly payments were 2881.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 6,
+            "column": "amount",
+            "read_mutated": 172860,
+            "read_original": 181020,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 6,
+            "column": "payments",
+            "read_mutated": 2881.0,
+            "read_original": 3017.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Loan 6302 (account 1995-03-15): date 1996-09-16 -> 1996-07-09",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 6,
+          "primary_key": {
+            "loan_id": 6302
+          },
+          "column": "date",
+          "old": "1996-09-16",
+          "new": "1996-07-09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "loan was approved on September 16, 1996",
+          "replace": "loan was approved on July 9, 1996"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 6,
+            "column": "date",
+            "read_mutated": "1996-07-09",
+            "read_original": "1996-09-16",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Loan 6540 (account 1995-01-17): payments 6450.0 -> 6585.0 (6000 + service charge 450 -> 585); amount 309600 -> 316080 (= 6585 * 48)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 11,
+          "primary_key": {
+            "loan_id": 6540
+          },
+          "column": "payments",
+          "old": 6450.0,
+          "new": 6585.0
+        },
+        {
+          "table": "loan",
+          "row": 11,
+          "primary_key": {
+            "loan_id": 6540
+          },
+          "column": "amount",
+          "old": 309600,
+          "new": 316080
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "recurring monthly service charge of $450.0",
+          "replace": "recurring monthly service charge of $585.0"
+        },
+        {
+          "file": "loan.md",
+          "find": "recurring monthly service charge of 450.0",
+          "replace": "recurring monthly service charge of 585.0"
+        },
+        {
+          "file": "loan.md",
+          "find": "an approved amount of 309,600 US dollars",
+          "replace": "an approved amount of 316,080 US dollars"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 11,
+            "column": "payments",
+            "read_mutated": 6585.0,
+            "read_original": 6450.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 11,
+            "column": "amount",
+            "read_mutated": 316080,
+            "read_original": 309600,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Loan 6055 (account 1996-02-03): date 1997-04-28 -> 1997-09-03",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 15,
+          "primary_key": {
+            "loan_id": 6055
+          },
+          "column": "date",
+          "old": "1997-04-28",
+          "new": "1997-09-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "was approved on April 28, 1997",
+          "replace": "was approved on September 3, 1997"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 15,
+            "column": "date",
+            "read_mutated": "1997-09-03",
+            "read_original": "1997-04-28",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Loan 5354 (account 1997-08-06): payments 4847.0 -> 5126.0 (4000 + fee 847 -> 1126); amount 290820 -> 307560 (= 5126 * 60)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 16,
+          "primary_key": {
+            "loan_id": 5354
+          },
+          "column": "payments",
+          "old": 4847.0,
+          "new": 5126.0
+        },
+        {
+          "table": "loan",
+          "row": 16,
+          "primary_key": {
+            "loan_id": 5354
+          },
+          "column": "amount",
+          "old": 290820,
+          "new": 307560
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "an additional fee of 847.0 units",
+          "replace": "an additional fee of 1126.0 units"
+        },
+        {
+          "file": "loan.md",
+          "find": "finalized at 290,820 US dollars",
+          "replace": "finalized at 307,560 US dollars"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 16,
+            "column": "payments",
+            "read_mutated": 5126.0,
+            "read_original": 4847.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "loan",
+            "row": 16,
+            "column": "amount",
+            "read_mutated": 307560,
+            "read_original": 290820,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Loan 5486 (account 1995-11-16): status C -> D (running, client in debt)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 19,
+          "primary_key": {
+            "loan_id": 5486
+          },
+          "column": "status",
+          "old": "C",
+          "new": "D"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "Another example from this period shows that the contract associated with the account from November 16, 1995",
+          "replace": "A contrasting example from this period shows that the contract associated with the account from November 16, 1995"
+        },
+        {
+          "file": "loan.md",
+          "find": "Importantly, the records for this client demonstrate that, to date, so far, the account from November 16, 1995 is in good standing with no outstanding debt.",
+          "replace": "However, the records for this client demonstrate that, to date, the account from November 16, 1995 has fallen behind on its repayments and is in debt."
+        },
+        {
+          "file": "loan.md",
+          "find": "The trend of well-maintained active contracts continues",
+          "replace": "Setting this exception aside, the trend of well-maintained active contracts continues"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "loan",
+            "row": 19,
+            "column": "status",
+            "read_mutated": "D",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Order 34930 (account 1994-11-25): amount 3218.0 -> 3487.0 (3000 + fee 218 -> 487)",
+      "cells": [
+        {
+          "table": "order",
+          "row": 3,
+          "primary_key": {
+            "order_id": 34930
+          },
+          "column": "amount",
+          "old": 3218.0,
+          "new": 3487.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "additional processing fee of 218",
+          "replace": "additional processing fee of 487"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 3,
+            "column": "amount",
+            "read_mutated": 3487.0,
+            "read_original": 3218.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Order 29805 (account 1995-01-23): account_to 95370232 -> 84172396",
+      "cells": [
+        {
+          "table": "order",
+          "row": 7,
+          "primary_key": {
+            "order_id": 29805
+          },
+          "column": "account_to",
+          "old": 95370232,
+          "new": 84172396
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "directed to recipient account number 95370232",
+          "replace": "directed to recipient account number 84172396"
+        },
+        {
+          "file": "order.md",
+          "find": "identified by the number 95370232",
+          "replace": "identified by the number 84172396"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 7,
+            "column": "account_to",
+            "read_mutated": 84172396,
+            "read_original": 95370232,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Order 34435 (account 1995-03-16): k_symbol SIPO -> LEASING",
+      "cells": [
+        {
+          "table": "order",
+          "row": 12,
+          "primary_key": {
+            "order_id": 34435
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "LEASING"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "Similarly, for the account transaction recorded on March 16, 1995, the payment's purpose was specified as a household payment.",
+          "replace": "By contrast, for the account transaction recorded on March 16, 1995, the payment's purpose was specified as a leasing payment."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 12,
+            "column": "k_symbol",
+            "read_mutated": "LEASING",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Order 34031 (account 1996-03-08): k_symbol SIPO -> POJISTNE",
+      "cells": [
+        {
+          "table": "order",
+          "row": 19,
+          "primary_key": {
+            "order_id": 34031
+          },
+          "column": "k_symbol",
+          "old": "SIPO",
+          "new": "POJISTNE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "where the purpose of the payment was explicitly recorded as household expenses using the symbol SIPO,",
+          "replace": "where the purpose of the payment was explicitly recorded as an insurance premium using the symbol POJISTNE rather than SIPO,"
+        },
+        {
+          "file": "order.md",
+          "find": "the purpose of the payment was designated as SIPO.",
+          "replace": "the purpose of the payment was designated as POJISTNE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order",
+            "row": 19,
+            "column": "k_symbol",
+            "read_mutated": "POJISTNE",
+            "read_original": "SIPO",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m011",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Disp 2418 (client born 1953, account 1993-06-09): type OWNER -> DISPONENT",
+      "cells": [
+        {
+          "table": "disp",
+          "row": 1,
+          "primary_key": {
+            "disp_id": 2418
+          },
+          "column": "type",
+          "old": "OWNER",
+          "new": "DISPONENT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "disp.md",
+          "find": "The client born in 1953 is the designated OWNER of the account from 1993. The client born in 1953 is the designated OWNER of the account from 1993.",
+          "replace": "The client born in 1953 is the designated DISPONENT of the account from 1993. The client born in 1953 is the designated DISPONENT of the account from 1993."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: docs/disp.md:27 still assigns OWNER to any client opening an account after their 26th birthday. This client was 39 on June 9, 1993, so the unchanged rule still supports OWNER."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: docs/disp.md:27 still assigns OWNER to any client opening an account after their 26th birthday. This client was 39 on June 9, 1993, so the unchanged rule still supports OWNER."
+        }
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t046"
+      ],
+      "summary": "District Jindrichuv Hradec: A2 'Jindrichuv Hradec' -> 'Lomnice n. Luznici' (every mention renamed in all docs)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 15,
+          "primary_key": {
+            "district_id": 16
+          },
+          "column": "A2",
+          "old": "Jindrichuv Hradec",
+          "new": "Lomnice n. Luznici"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Jindrichuv Hradec",
+          "replace": "Lomnice n. Luznici"
+        },
+        {
+          "file": "client.md",
+          "find": "Jindrichuv Hradec",
+          "replace": "Lomnice n. Luznici"
+        },
+        {
+          "file": "district.md",
+          "find": "of Jindrichuv Hradec is",
+          "replace": "of Lomnice n. Luznici is"
+        },
+        {
+          "file": "district.md",
+          "find": "entity Jindrichuv Hradec has",
+          "replace": "entity Lomnice n. Luznici has"
+        },
+        {
+          "file": "district.md",
+          "find": "for Jindrichuv Hradec is 93931.",
+          "replace": "for Lomnice n. Luznici is 93931."
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec district",
+          "replace": "Lomnice n. Luznici district"
+        },
+        {
+          "file": "district.md",
+          "find": "example, Jindrichuv Hradec is",
+          "replace": "example, Lomnice n. Luznici is"
+        },
+        {
+          "file": "district.md",
+          "find": "for Jindrichuv Hradec is 10,",
+          "replace": "for Lomnice n. Luznici is 10,"
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec boasts",
+          "replace": "Lomnice n. Luznici boasts"
+        },
+        {
+          "file": "district.md",
+          "find": "classification, Jindrichuv Hradec is",
+          "replace": "classification, Lomnice n. Luznici is"
+        },
+        {
+          "file": "district.md",
+          "find": "of Jindrichuv Hradec has",
+          "replace": "of Lomnice n. Luznici has"
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec holds",
+          "replace": "Lomnice n. Luznici holds"
+        },
+        {
+          "file": "district.md",
+          "find": "example, Jindrichuv Hradec has",
+          "replace": "example, Lomnice n. Luznici has"
+        },
+        {
+          "file": "district.md",
+          "find": "for Jindrichuv Hradec is 8427.",
+          "replace": "for Lomnice n. Luznici is 8427."
+        },
+        {
+          "file": "district.md",
+          "find": "from Jindrichuv Hradec,",
+          "replace": "from Lomnice n. Luznici,"
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec in",
+          "replace": "Lomnice n. Luznici in"
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec was",
+          "replace": "Lomnice n. Luznici was"
+        },
+        {
+          "file": "district.md",
+          "find": "In Jindrichuv Hradec,",
+          "replace": "In Lomnice n. Luznici,"
+        },
+        {
+          "file": "district.md",
+          "find": "include Jindrichuv Hradec,",
+          "replace": "include Lomnice n. Luznici,"
+        },
+        {
+          "file": "district.md",
+          "find": "Jindrichuv Hradec recorded",
+          "replace": "Lomnice n. Luznici recorded"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also changes the subjects of unrelated castle/chateau and city sister-partnership statements, beyond the district name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also changes the subjects of unrelated castle/chateau and city sister-partnership statements, beyond the district name."
+        }
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t047",
+        "t049"
+      ],
+      "summary": "District Pardubice: A2 'Pardubice' -> 'Holice' (every mention renamed in all docs); A7 '5' -> '8'",
+      "cells": [
+        {
+          "table": "district",
+          "row": 16,
+          "primary_key": {
+            "district_id": 47
+          },
+          "column": "A2",
+          "old": "Pardubice",
+          "new": "Holice"
+        },
+        {
+          "table": "district",
+          "row": 16,
+          "primary_key": {
+            "district_id": 47
+          },
+          "column": "A7",
+          "old": "5",
+          "new": "8"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "Pardubice",
+          "replace": "Holice"
+        },
+        {
+          "file": "client.md",
+          "find": "Pardubice,",
+          "replace": "Holice,"
+        },
+        {
+          "file": "client.md",
+          "find": "Pardubice district,",
+          "replace": "Holice district,"
+        },
+        {
+          "file": "client.md",
+          "find": "Pardubice Regional",
+          "replace": "Holice Regional"
+        },
+        {
+          "file": "district.md",
+          "find": "zones, Pardubice is",
+          "replace": "zones, Holice is"
+        },
+        {
+          "file": "district.md",
+          "find": "for Pardubice is",
+          "replace": "for Holice is"
+        },
+        {
+          "file": "district.md",
+          "find": "of Pardubice is composed",
+          "replace": "of Holice is composed"
+        },
+        {
+          "file": "district.md",
+          "find": "of Pardubice is divided",
+          "replace": "of Holice is divided"
+        },
+        {
+          "file": "district.md",
+          "find": "of Pardubice,",
+          "replace": "of Holice,"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice district,",
+          "replace": "Holice district,"
+        },
+        {
+          "file": "district.md",
+          "find": "structures, Pardubice is",
+          "replace": "structures, Holice is"
+        },
+        {
+          "file": "district.md",
+          "find": "of Pardubice is also",
+          "replace": "of Holice is also"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice Steeplechase,",
+          "replace": "Holice Steeplechase,"
+        },
+        {
+          "file": "district.md",
+          "find": "where Pardubice is",
+          "replace": "where Holice is"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice Region",
+          "replace": "Holice Region"
+        },
+        {
+          "file": "district.md",
+          "find": "for Pardubice,",
+          "replace": "for Holice,"
+        },
+        {
+          "file": "district.md",
+          "find": "with Pardubice is",
+          "replace": "with Holice is"
+        },
+        {
+          "file": "district.md",
+          "find": "of Pardubice is characterized",
+          "replace": "of Holice is characterized"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice being",
+          "replace": "Holice being"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice exceeded",
+          "replace": "Holice exceeded"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice's",
+          "replace": "Holice's"
+        },
+        {
+          "file": "district.md",
+          "find": "for Pardubice was",
+          "replace": "for Holice was"
+        },
+        {
+          "file": "district.md",
+          "find": "in Pardubice,",
+          "replace": "in Holice,"
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice also",
+          "replace": "Holice also"
+        },
+        {
+          "file": "district.md",
+          "find": "in Pardubice was 6079.",
+          "replace": "in Holice was 6079."
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice reveals",
+          "replace": "Holice reveals"
+        },
+        {
+          "file": "district.md",
+          "find": "in Pardubice was recorded",
+          "replace": "in Holice was recorded"
+        },
+        {
+          "file": "district.md",
+          "find": "in Pardubice was 6,800.",
+          "replace": "in Holice was 6,800."
+        },
+        {
+          "file": "district.md",
+          "find": "Pardubice in",
+          "replace": "Holice in"
+        },
+        {
+          "file": "district.md",
+          "find": "hierarchy of Pardubice is 5",
+          "replace": "hierarchy of Holice is 8"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: renames the separate event 'Great Pardubice Steeplechase' to 'Great Holice Steeplechase', beyond the district name and A7 changes."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: renames the separate event 'Great Pardubice Steeplechase' to 'Great Holice Steeplechase', beyond the district name and A7 changes."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t051"
+      ],
+      "summary": "District Zlin: A2 'Zlin' -> 'Otrokovice' (every mention renamed in all docs)",
+      "cells": [
+        {
+          "table": "district",
+          "row": 19,
+          "primary_key": {
+            "district_id": 64
+          },
+          "column": "A2",
+          "old": "Zlin",
+          "new": "Otrokovice"
+        }
+      ],
+      "edits": [
+        {
+          "file": "account.md",
+          "find": "the Zlin district, records",
+          "replace": "the Otrokovice district, records"
+        },
+        {
+          "file": "account.md",
+          "find": "the Zlin district, overseeing",
+          "replace": "the Otrokovice district, overseeing"
+        },
+        {
+          "file": "account.md",
+          "find": "the Zlin district has",
+          "replace": "the Otrokovice district has"
+        },
+        {
+          "file": "account.md",
+          "find": "the Zlin district, established",
+          "replace": "the Otrokovice district, established"
+        },
+        {
+          "file": "account.md",
+          "find": "the Zlin district, thereby",
+          "replace": "the Otrokovice district, thereby"
+        },
+        {
+          "file": "client.md",
+          "find": "Zlin",
+          "replace": "Otrokovice"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin district.",
+          "replace": "Otrokovice district."
+        },
+        {
+          "file": "district.md",
+          "find": "district, Zlin is",
+          "replace": "district, Otrokovice is"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin District,",
+          "replace": "Otrokovice District,"
+        },
+        {
+          "file": "district.md",
+          "find": "The Zlin District",
+          "replace": "The Otrokovice District"
+        },
+        {
+          "file": "district.md",
+          "find": "whereby Zlin is",
+          "replace": "whereby Otrokovice is"
+        },
+        {
+          "file": "district.md",
+          "find": "framework, Zlin holds",
+          "replace": "framework, Otrokovice holds"
+        },
+        {
+          "file": "district.md",
+          "find": "the Zlin District encompasses",
+          "replace": "the Otrokovice District encompasses"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin's",
+          "replace": "Otrokovice's"
+        },
+        {
+          "file": "district.md",
+          "find": "of Zlin is",
+          "replace": "of Otrokovice is"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin entry",
+          "replace": "Otrokovice entry"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin,",
+          "replace": "Otrokovice,"
+        },
+        {
+          "file": "district.md",
+          "find": "in Zlin is",
+          "replace": "in Otrokovice is"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin was",
+          "replace": "Otrokovice was"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin region,",
+          "replace": "Otrokovice region,"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin in",
+          "replace": "Otrokovice in"
+        },
+        {
+          "file": "district.md",
+          "find": "that Zlin holds",
+          "replace": "that Otrokovice holds"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin during",
+          "replace": "Otrokovice during"
+        },
+        {
+          "file": "district.md",
+          "find": "Zlin experienced",
+          "replace": "Otrokovice experienced"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also reassigns the city’s functionalist architecture and Bata urban-planning history to Otrokovice, beyond the district name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also reassigns the city’s functionalist architecture and Bata urban-planning history to Otrokovice, beyond the district name."
+        }
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Loan 6255 (account 1996-05-13): status D -> C (never fell into arrears)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 4,
+          "primary_key": {
+            "loan_id": 6255
+          },
+          "column": "status",
+          "old": "D",
+          "new": "C"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "This protocol was invoked in the case of one particular file",
+          "replace": "This protocol was reviewed but not invoked in the case of one particular file"
+        },
+        {
+          "file": "loan.md",
+          "find": "revealed that sometime after its establishment, the account from May 13th fell into arrears.",
+          "replace": "revealed that at no point after its establishment did the account from May 13th fall into arrears."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: the revised statement that the account never fell into arrears is immediately followed by 'In such cases, a formal notice of delinquency is dispatched', making the surrounding explanation inconsistent."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: the revised statement that the account never fell into arrears is immediately followed by 'In such cases, a formal notice of delinquency is dispatched', making the surrounding explanation inconsistent."
+        }
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Loan 4996 (account 1996-05-11): duration 12 (a single year) -> 24 (two years); payments 7370.0 -> 3685.0 (= 88440 / 24)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 10,
+          "primary_key": {
+            "loan_id": 4996
+          },
+          "column": "duration",
+          "old": 12,
+          "new": 24
+        },
+        {
+          "table": "loan",
+          "row": 10,
+          "primary_key": {
+            "loan_id": 4996
+          },
+          "column": "payments",
+          "old": 7370.0,
+          "new": 3685.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "structured to last for a single year",
+          "replace": "structured to last for two years"
+        },
+        {
+          "file": "loan.md",
+          "find": "payment amount is now 7370.0",
+          "replace": "payment amount is now 3685.0"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1: docs/loan.md assigns 24 months and 3685.0 to the April 23, 1996 account, not the specified May 11 account. No record link explains the different date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1: docs/loan.md assigns 24 months and 3685.0 to the April 23, 1996 account, not the specified May 11 account. No record link explains the different date."
+        }
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Loan 5657 (account 1993-11-05): status A -> B (finished, loan not paid)",
+      "cells": [
+        {
+          "table": "loan",
+          "row": 12,
+          "primary_key": {
+            "loan_id": 5657
+          },
+          "column": "status",
+          "old": "A",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "loan.md",
+          "find": "This account performed according to its terms throughout its lifecycle,",
+          "replace": "This account did not perform according to its terms and ended its lifecycle with an unpaid balance,"
+        },
+        {
+          "file": "loan.md",
+          "find": "and as a result, this specific account's contract was designated as 'finished, no problems' in the archival system.",
+          "replace": "but as this term concluded with the loan still unpaid, this specific account's contract was designated as 'finished, loan not paid' in the archival system."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1: docs/loan.md assigns the unpaid, finished status to the October 19, 1993 account, not the specified November 5 account. No record link explains the different date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1: docs/loan.md assigns the unpaid, finished status to the October 19, 1993 account, not the specified November 5 account. No record link explains the different date."
+        }
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Order 32080 (account 1994-09-28): k_symbol '' -> 'LEASING'",
+      "cells": [
+        {
+          "table": "order",
+          "row": 10,
+          "primary_key": {
+            "order_id": 32080
+          },
+          "column": "k_symbol",
+          "old": "",
+          "new": "LEASING"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order.md",
+          "find": "The final report concluded that neither of these two accounts had a payment purpose symbol on record.",
+          "replace": "The final report concluded that the October 5 account had no payment purpose symbol on record, whereas the September 28 account was coded as a leasing payment."
+        },
+        {
+          "file": "order.md",
+          "find": "addressed the absence of recorded purpose symbols for certain accounts in the early fourth quarter",
+          "replace": "addressed the absence of a recorded purpose symbol for an account in the early fourth quarter"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: order.md still mandates UVER for any account opened in the third quarter. September 28 falls within that rule, contradicting LEASING without an explicit exception."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: order.md still mandates UVER for any account opened in the third quarter. September 28 falls within that rule, contradicting LEASING without an explicit exception."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "account 3402's weekly frequency is fixed by the district-wide Sumperk rule ('weekly issuance' for all Sumperk accounts, also covering account 7562) and the all-but-Sumperk monthly rule; any other value needs a shared rule changed"
+    },
+    {
+      "target": "t003",
+      "reason": "the documents never give account 171's creation date (1996-06-08)"
+    },
+    {
+      "target": "t004",
+      "reason": "account 171's frequency is fixed only by Nachod district-wide rules (Nachod monthly, A2 exception, Nachod monthly policy) that also cover accounts 3121, 1314, 1934, 6397"
+    },
+    {
+      "target": "t006",
+      "reason": "account 507's frequency is stated together with Blansko-wide monthly statements, and any other value would fall under bank-wide rules (weekly -> Hradec Kralove, after-turnover -> Zlin) contradicting its Blansko district"
+    },
+    {
+      "target": "t008",
+      "reason": "account 9138's frequency follows the Tachov 'special fee arrangement' rule (monthly) covering all Tachov accounts; no clean target-only change"
+    },
+    {
+      "target": "t012",
+      "reason": "account 3354's frequency is fixed by the district-wide Uherske Hradiste monthly statements (also account 3403) and the pre-1995 monthly rule"
+    },
+    {
+      "target": "t014",
+      "reason": "the documents never give client 4085's birth date (1952-12-04)"
+    },
+    {
+      "target": "t018",
+      "reason": "the documents never mention client 3473 (born 1948-05-21) or its gender"
+    },
+    {
+      "target": "t021",
+      "reason": "Praha's A5/A6/A7 are all 0 and justified by its capital status in sentences ('falls under zero higher administrative regions', 'count of superordinate administrative divisions ... is 0') that do not say which column they give; cannot change A6 alone without ambiguity or contradicting the capital-status rationale"
+    },
+    {
+      "target": "t031",
+      "reason": "the documents state Tachov's A9 value 'was never formally assigned or recorded'; the value 4 is not given for Tachov (documents and ground truth already disagree)"
+    },
+    {
+      "target": "t034",
+      "reason": "district name Sumperk is the identifier used throughout district.md (19 mentions incl. Šumperk) and account.md; renaming is entangled with many records"
+    },
+    {
+      "target": "t068",
+      "reason": "Order 44029 (account 1993-08-21) k_symbol UVER is derived from the mid-1993 rule that any account opened in the third quarter must be designated for a loan payment; that rule also covers other third-quarter accounts (e.g. 1994-07-22, 1996-08-02), and the account's own mention states it was assigned UVER under that rule, so it cannot be changed without altering a shared rule."
+    }
+  ]
+}

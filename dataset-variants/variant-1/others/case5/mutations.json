@@ -1,0 +1,2367 @@
+{
+  "case": "others/case5",
+  "variant": "variant-1",
+  "source": "dataset/others/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 52,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Ingredient 'serrano or jalapeno chiles': category fresh vegetables -> Mexican products",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 2,
+          "primary_key": {
+            "ingredient_id": 3083
+          },
+          "column": "category",
+          "old": "fresh vegetables",
+          "new": "Mexican products"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "this group is designated as 'fresh vegetables'.",
+          "replace": "this group is designated as 'Mexican products'."
+        },
+        {
+          "file": "Ingredient.md",
+          "find": "as 'fresh vegetables'. Our",
+          "replace": "as 'Mexican products'. Our"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 2,
+            "column": "category",
+            "read_mutated": "Mexican products",
+            "read_original": "fresh vegetables",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Ingredient 3083 name: serrano or jalapeno chiles -> fresno or habanero chiles",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 2,
+          "primary_key": {
+            "ingredient_id": 3083
+          },
+          "column": "name",
+          "old": "serrano or jalapeno chiles",
+          "new": "fresno or habanero chiles"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "for culinary classification, serrano or jalapeno chiles fall into",
+          "replace": "for culinary classification, fresno or habanero chiles fall into"
+        },
+        {
+          "file": "Ingredient.md",
+          "find": "For culinary classification, serrano or jalapeno chiles fall into",
+          "replace": "For culinary classification, fresno or habanero chiles fall into"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 2,
+            "column": "name",
+            "read_mutated": "fresno or habanero chiles",
+            "read_original": "serrano or jalapeno chiles",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004",
+        "t050"
+      ],
+      "summary": "Ingredient 3618 name: vegetable oil -> grapeseed oil; its use in Avocado Raspberry Spice Salad becomes optional (FALSE -> TRUE)",
+      "cells": [
+        {
+          "table": "Ingredient",
+          "row": 26,
+          "primary_key": {
+            "ingredient_id": 3618
+          },
+          "column": "name",
+          "old": "vegetable oil",
+          "new": "grapeseed oil"
+        },
+        {
+          "table": "Quantity",
+          "row": 3,
+          "primary_key": {
+            "quantity_id": 6022
+          },
+          "column": "optional",
+          "old": "FALSE",
+          "new": "TRUE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Ingredient.md",
+          "find": "vegetable oil",
+          "replace": "grapeseed oil"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "of vegetable oil to",
+          "replace": "of grapeseed oil to"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "vegetable oil is 3.0 units to create the perfect",
+          "replace": "grapeseed oil is 3.0 units whenever it is added, to create the perfect"
+        },
+        {
+          "file": "Quantity.md",
+          "find": " for vegetable oil, with the specified unit being tablespoon(s). The",
+          "replace": " for grapeseed oil, with the specified unit being tablespoon(s). The"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "dressing calls for vegetable oil, with",
+          "replace": "dressing calls for grapeseed oil, with"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "vegetable oil, and for this dish, the vegetable oil",
+          "replace": "grapeseed oil, and for this dish, the grapeseed oil"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "vegetable oil is not optional",
+          "replace": "grapeseed oil is optional"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Ingredient",
+            "row": 26,
+            "column": "name",
+            "read_mutated": "grapeseed oil",
+            "read_original": "vegetable oil",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 3,
+            "column": "optional",
+            "read_mutated": "TRUE",
+            "read_original": "FALSE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Recipe 439 title: Creamy Vegetable Dip -> Chilled Cucumber Herb Dip",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 3,
+          "primary_key": {
+            "recipe_id": 439
+          },
+          "column": "title",
+          "old": "Creamy Vegetable Dip",
+          "new": "Chilled Cucumber Herb Dip"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Creamy Vegetable Dip—A",
+          "replace": "Chilled Cucumber Herb Dip—A"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Creamy Vegetable Dip is",
+          "replace": "the Chilled Cucumber Herb Dip is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**Creamy Vegetable Dip**—Served",
+          "replace": "**Chilled Cucumber Herb Dip**—Served"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Our Creamy Vegetable Dip",
+          "replace": "Our Chilled Cucumber Herb Dip"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Creamy Vegetable Dip's",
+          "replace": "the Chilled Cucumber Herb Dip's"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**Creamy Vegetable Dip**—A",
+          "replace": "**Chilled Cucumber Herb Dip**—A"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "The Creamy Vegetable Dip",
+          "replace": "The Chilled Cucumber Herb Dip"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 3,
+            "column": "title",
+            "read_mutated": "Chilled Cucumber Herb Dip",
+            "read_original": "Creamy Vegetable Dip",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Recipe 426 title: Armenian Spinach Plum Salad -> Persian Garden Plum Salad",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 426
+          },
+          "column": "title",
+          "old": "Armenian Spinach Plum Salad",
+          "new": "Persian Garden Plum Salad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the Armenian Spinach Plum Salad",
+          "replace": "the Persian Garden Plum Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Armenian Spinach Plum Salad",
+          "replace": "for Persian Garden Plum Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**Armenian Spinach Plum Salad",
+          "replace": "**Persian Garden Plum Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "The Armenian Spinach Plum Salad",
+          "replace": "The Persian Garden Plum Salad"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 6,
+            "column": "title",
+            "read_mutated": "Persian Garden Plum Salad",
+            "read_original": "Armenian Spinach Plum Salad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Chicken Chutney Salad cook_min 0 -> 12",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 8,
+          "primary_key": {
+            "recipe_id": 1038
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Similarly, our popular Chicken Chutney Salad is a no-cook recipe. Preparation only involves combining the ingredients; no heat is applied.",
+          "replace": "By contrast, our popular Chicken Chutney Salad requires a cook time of 12 minutes. Preparation involves poaching the chicken before combining the ingredients."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 8,
+            "column": "cook_min",
+            "read_mutated": 12,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Recipe 837 title: -Animal Crackers- -> -Zoo Cookies-",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 10,
+          "primary_key": {
+            "recipe_id": 837
+          },
+          "column": "title",
+          "old": "-Animal Crackers-",
+          "new": "-Zoo Cookies-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the Animal Crackers",
+          "replace": "the Zoo Cookies"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "these Animal Crackers",
+          "replace": "these Zoo Cookies"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**House-Made Animal Crackers",
+          "replace": "**House-Made Zoo Cookies"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Animal Crackers",
+          "replace": "for Zoo Cookies"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 10,
+            "column": "title",
+            "read_mutated": "Zoo Cookies",
+            "read_original": "Animal Crackers",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Peachy Orange Sorbet cook_min 0 -> 10",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 15,
+          "primary_key": {
+            "recipe_id": 264
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "Because of this simplicity, the recipe instructions focus on the chilling and freezing stages of the sorbet.",
+          "replace": "Beyond that, the recipe calls for a cook time of 10 minutes to simmer the fruit syrup before the chilling and freezing stages of the sorbet."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 15,
+            "column": "cook_min",
+            "read_mutated": 10,
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Squash Rolls servings 24 -> 36",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 17,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "servings",
+          "old": 24,
+          "new": 36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "yields two dozen",
+          "replace": "yields three dozen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 17,
+            "column": "servings",
+            "read_mutated": 36,
+            "read_original": 24,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014",
+        "t015",
+        "t016"
+      ],
+      "summary": "Recipe 858 -Cappuccino-: title -> -Caffe Latte-, servings 4 -> 2, cook_min 0 -> 3",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 22,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "title",
+          "old": "-Cappuccino-",
+          "new": "-Caffe Latte-"
+        },
+        {
+          "table": "Recipe",
+          "row": 22,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "servings",
+          "old": 4,
+          "new": 2
+        },
+        {
+          "table": "Recipe",
+          "row": 22,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "cook_min",
+          "old": 0,
+          "new": 3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "House-Made Cappuccino",
+          "replace": "House-Made Caffe Latte"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "cappuccino recipe is designed for 4 servings",
+          "replace": "caffe latte recipe is designed for 2 servings"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the cappuccino is",
+          "replace": "the caffe latte is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Classic Cappuccino",
+          "replace": "Classic Caffe Latte"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "The cappuccino",
+          "replace": "The caffe latte"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "cook time of 0 minutes.",
+          "replace": "cook time of 3 minutes."
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the cappuccino requires",
+          "replace": "the caffe latte requires"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "a Cappuccino",
+          "replace": "a Caffe Latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "meal, the Cappuccino recipe",
+          "replace": "meal, the Caffe Latte recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "traditional Cappuccino",
+          "replace": "traditional Caffe Latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "signature Cappuccino",
+          "replace": "signature Caffe Latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for the -Cappuccino- recipe includes",
+          "replace": "for the -Caffe Latte- recipe includes"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of -Cappuccino-",
+          "replace": "of -Caffe Latte-"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "performed for the -Cappuccino- recipe, and",
+          "replace": "performed for the -Caffe Latte- recipe, and"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "compliance; the Cappuccino recipe",
+          "replace": "compliance; the Caffe Latte recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "in the Cappuccino recipe",
+          "replace": "in the Caffe Latte recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "a cappuccino",
+          "replace": "a caffe latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Cappuccino—The recipe for a -Cappuccino",
+          "replace": "Caffe Latte—The recipe for a -Caffe Latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "in the -Cappuccino- recipe",
+          "replace": "in the -Caffe Latte- recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "conducted for the -Cappuccino- recipe, and",
+          "replace": "conducted for the -Caffe Latte- recipe, and"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "recipe -Cappuccino-,",
+          "replace": "recipe -Caffe Latte-,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Cappuccino-**—The -Cappuccino",
+          "replace": "Caffe Latte-**—The -Caffe Latte"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "a -Cappuccino-,",
+          "replace": "a -Caffe Latte-,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for the -Cappuccino- recipe, the",
+          "replace": "for the -Caffe Latte- recipe, the"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "classic Cappuccino",
+          "replace": "classic Caffe Latte"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 22,
+            "column": "title",
+            "read_mutated": "-Caffe Latte-",
+            "read_original": "-Cappuccino-",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Recipe",
+            "row": 22,
+            "column": "servings",
+            "read_mutated": 2,
+            "read_original": 4,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Recipe",
+            "row": 22,
+            "column": "cook_min",
+            "read_mutated": 3,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Recipe 1378 title: Dijon Vinaigrette -> Tarragon Mustard Vinaigrette",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 27,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "title",
+          "old": "Dijon Vinaigrette",
+          "new": "Tarragon Mustard Vinaigrette"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "House Dijon Vinaigrette",
+          "replace": "House Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "particular Dijon Vinaigrette",
+          "replace": "particular Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "tangy Dijon Vinaigrette",
+          "replace": "tangy Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Dijon Vinaigrette",
+          "replace": "the Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Dijon vinaigrette",
+          "replace": "Tarragon mustard vinaigrette"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Dijon Vinaigrette—While",
+          "replace": "Tarragon Mustard Vinaigrette—While"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "our Dijon Vinaigrette.",
+          "replace": "our Tarragon Mustard Vinaigrette."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for the Dijon Vinaigrette recipe",
+          "replace": "for the Tarragon Mustard Vinaigrette recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The Dijon Vinaigrette has",
+          "replace": "The Tarragon Mustard Vinaigrette has"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "house-made Dijon Vinaigrette",
+          "replace": "house-made Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "policy, the Dijon Vinaigrette is",
+          "replace": "policy, the Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Dijon Vinaigrette; the Dijon Vinaigrette",
+          "replace": "Tarragon Mustard Vinaigrette; the Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Similarly, the Dijon Vinaigrette is",
+          "replace": "Similarly, the Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of the Dijon Vinaigrette's",
+          "replace": "of the Tarragon Mustard Vinaigrette's"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The Dijon Vinaigrette,",
+          "replace": "The Tarragon Mustard Vinaigrette,"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Instead, the Dijon Vinaigrette recipe",
+          "replace": "Instead, the Tarragon Mustard Vinaigrette recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of Dijon Vinaigrette.",
+          "replace": "of Tarragon Mustard Vinaigrette."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of Dijon Vinaigrette is",
+          "replace": "of Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "popular Dijon Vinaigrette",
+          "replace": "popular Tarragon Mustard Vinaigrette"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "of the Dijon Vinaigrette.",
+          "replace": "of the Tarragon Mustard Vinaigrette."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for the Dijon Vinaigrette is exactly",
+          "replace": "for the Tarragon Mustard Vinaigrette is exactly"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The Dijon Vinaigrette is",
+          "replace": "The Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "our classic Dijon Vinaigrette recipe",
+          "replace": "our classic Tarragon Mustard Vinaigrette recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "the Dijon Vinaigrette listed",
+          "replace": "the Tarragon Mustard Vinaigrette listed"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "The classic Dijon Vinaigrette recipe",
+          "replace": "The classic Tarragon Mustard Vinaigrette recipe"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "classic Dijon Vinaigrette is",
+          "replace": "classic Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "staple, the Dijon Vinaigrette's",
+          "replace": "staple, the Tarragon Mustard Vinaigrette's"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "is the Dijon Vinaigrette.",
+          "replace": "is the Tarragon Mustard Vinaigrette."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "Dijon variant",
+          "replace": "tarragon mustard variant"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "our Dijon Vinaigrette is",
+          "replace": "our Tarragon Mustard Vinaigrette is"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "for the Dijon Vinaigrette is 6.26",
+          "replace": "for the Tarragon Mustard Vinaigrette is 6.26"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 27,
+            "column": "title",
+            "read_mutated": "Tarragon Mustard Vinaigrette",
+            "read_original": "Dijon Vinaigrette",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Creamy Dressing servings 6 -> 10",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 28,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "servings",
+          "old": 6,
+          "new": 10
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "yields 6 servings",
+          "replace": "yields 10 servings"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 28,
+            "column": "servings",
+            "read_mutated": 10,
+            "read_original": 6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Nectarine Carrot Picnic Cake servings 10 -> 12",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 30,
+          "primary_key": {
+            "recipe_id": 289
+          },
+          "column": "servings",
+          "old": 10,
+          "new": 12
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "two hands' worth of servings",
+          "replace": "a full dozen servings"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "a decuple serving,",
+          "replace": "a duodecuple serving,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 30,
+            "column": "servings",
+            "read_mutated": 12,
+            "read_original": 10,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Nectarine Carrot Picnic Cake stnd_min 60 -> 75",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 30,
+          "primary_key": {
+            "recipe_id": 289
+          },
+          "column": "stnd_min",
+          "old": 60,
+          "new": 75
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "for half an hour",
+          "replace": "for three quarters of an hour"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 30,
+            "column": "stnd_min",
+            "read_mutated": 75,
+            "read_original": 60,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Recipe 434 title: Sherried Sweet Potatoes -> Sherry-Glazed Garnet Yams",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 31,
+          "primary_key": {
+            "recipe_id": 434
+          },
+          "column": "title",
+          "old": "Sherried Sweet Potatoes",
+          "new": "Sherry-Glazed Garnet Yams"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "Sherried Sweet Potatoes—Creamy mashed",
+          "replace": "Sherry-Glazed Garnet Yams—Creamy mashed"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "spices. For the Sherried Sweet Potatoes recipe, the",
+          "replace": "spices. For the Sherry-Glazed Garnet Yams recipe, the"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sherried Sweet Potatoes—Creamy,",
+          "replace": "Sherry-Glazed Garnet Yams—Creamy,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "popular Sherried Sweet Potatoes",
+          "replace": "popular Sherry-Glazed Garnet Yams"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "cup(s). For the Sherried Sweet Potatoes recipe, the",
+          "replace": "cup(s). For the Sherry-Glazed Garnet Yams recipe, the"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "our Sherried Sweet Potatoes,",
+          "replace": "our Sherry-Glazed Garnet Yams,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sherried Sweet Potatoes—A",
+          "replace": "Sherry-Glazed Garnet Yams—A"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "our Sherried Sweet Potatoes calls",
+          "replace": "our Sherry-Glazed Garnet Yams calls"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Sherried Sweet Potatoes —",
+          "replace": "Sherry-Glazed Garnet Yams —"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Sherried Sweet Potatoes",
+          "replace": "for Sherry-Glazed Garnet Yams"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "Sherried Sweet Potatoes—A",
+          "replace": "Sherry-Glazed Garnet Yams—A"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Sherried Sweet Potatoes",
+          "replace": "the Sherry-Glazed Garnet Yams"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 31,
+            "column": "title",
+            "read_mutated": "Sherry-Glazed Garnet Yams",
+            "read_original": "Sherried Sweet Potatoes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Ranch-Style Beans cook_min 200 -> 140",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 33,
+          "primary_key": {
+            "recipe_id": 560
+          },
+          "column": "cook_min",
+          "old": 200,
+          "new": 140
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "duration is 3 hours.",
+          "replace": "duration is 2 hours."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 33,
+            "column": "cook_min",
+            "read_mutated": 140,
+            "read_original": 200,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Steamed Artichokes prep_min 15 -> 25",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 36,
+          "primary_key": {
+            "recipe_id": 787
+          },
+          "column": "prep_min",
+          "old": 15,
+          "new": 25
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "artichokes is 15 minutes.",
+          "replace": "artichokes is 25 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 36,
+            "column": "prep_min",
+            "read_mutated": 25,
+            "read_original": 15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Recipe 1095 title: California-Style Turkey Burger -> Golden Coast Turkey Burger",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 37,
+          "primary_key": {
+            "recipe_id": 1095
+          },
+          "column": "title",
+          "old": "California-Style Turkey Burger",
+          "new": "Golden Coast Turkey Burger"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "California-Style Turkey Burger—A lean ground",
+          "replace": "Golden Coast Turkey Burger—A lean ground"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "a California-Style Turkey Burger calls",
+          "replace": "a Golden Coast Turkey Burger calls"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "California-Style Turkey Burger—A lean, juicy turkey patty grilled and",
+          "replace": "Golden Coast Turkey Burger—A lean, juicy turkey patty grilled and"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "a California-Style Turkey Burger requires",
+          "replace": "a Golden Coast Turkey Burger requires"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the California-Style Turkey Burger",
+          "replace": "the Golden Coast Turkey Burger"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "The California-Style Turkey Burger is",
+          "replace": "The Golden Coast Turkey Burger is"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "California-Style Turkey Burger—A lean, juicy turkey patty grilled to",
+          "replace": "Golden Coast Turkey Burger—A lean, juicy turkey patty grilled to"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "The California-Style Turkey Burger includes",
+          "replace": "The Golden Coast Turkey Burger includes"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "California-Style Turkey Burger—Served",
+          "replace": "Golden Coast Turkey Burger—Served"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the California-Style Turkey Burger is",
+          "replace": "the Golden Coast Turkey Burger is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "California-Style Turkey Burger—To",
+          "replace": "Golden Coast Turkey Burger—To"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the California-Style Turkey Burger,",
+          "replace": "the Golden Coast Turkey Burger,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the California-Style Turkey Burger requires",
+          "replace": "the Golden Coast Turkey Burger requires"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 37,
+            "column": "title",
+            "read_mutated": "Golden Coast Turkey Burger",
+            "read_original": "California-Style Turkey Burger",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Recipe 1354 title: Creamy Mushroom Salad -> Chilled Dill Mushroom Salad",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 41,
+          "primary_key": {
+            "recipe_id": 1354
+          },
+          "column": "title",
+          "old": "Creamy Mushroom Salad",
+          "new": "Chilled Dill Mushroom Salad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "Creamy Mushroom Salad—Chilled button mushrooms marinated",
+          "replace": "Chilled Dill Mushroom Salad—Chilled button mushrooms marinated"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Creamy Mushroom Salad,",
+          "replace": "the Chilled Dill Mushroom Salad,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Creamy Mushroom Salad—Chilled button mushrooms and",
+          "replace": "Chilled Dill Mushroom Salad—Chilled button mushrooms and"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Creamy Mushroom Salad recipe,",
+          "replace": "the Chilled Dill Mushroom Salad recipe,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Creamy Mushroom Salad —",
+          "replace": "Chilled Dill Mushroom Salad —"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Creamy Mushroom Salad",
+          "replace": "for Chilled Dill Mushroom Salad"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Creamy Mushroom Salad's",
+          "replace": "the Chilled Dill Mushroom Salad's"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "for Creamy Mushroom Salad",
+          "replace": "for Chilled Dill Mushroom Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "unique Creamy Mushroom Salad",
+          "replace": "unique Chilled Dill Mushroom Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Creamy Mushroom Salad",
+          "replace": "the Chilled Dill Mushroom Salad"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 41,
+            "column": "title",
+            "read_mutated": "Chilled Dill Mushroom Salad",
+            "read_original": "Creamy Mushroom Salad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Recipe 1356 title: Avocado Raspberry Spice Salad -> Sunset Avocado Berry Salad",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 42,
+          "primary_key": {
+            "recipe_id": 1356
+          },
+          "column": "title",
+          "old": "Avocado Raspberry Spice Salad",
+          "new": "Sunset Avocado Berry Salad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "Avocado Raspberry Spice Salad—Creamy avocado and tart raspberries over",
+          "replace": "Sunset Avocado Berry Salad—Creamy avocado and tart raspberries over"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Avocado Raspberry Spice Salad specifies",
+          "replace": "for Sunset Avocado Berry Salad specifies"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Avocado Raspberry Spice Salad—Field",
+          "replace": "Sunset Avocado Berry Salad—Field"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "for Avocado Raspberry Spice Salad calls",
+          "replace": "for Sunset Avocado Berry Salad calls"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Avocado Raspberry Spice Salad,",
+          "replace": "the Sunset Avocado Berry Salad,"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Avocado Raspberry Spice Salad—Creamy avocado and tart raspberries on",
+          "replace": "Sunset Avocado Berry Salad—Creamy avocado and tart raspberries on"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "Avocado Raspberry Spice Salad —",
+          "replace": "Sunset Avocado Berry Salad —"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "the Avocado Raspberry Spice Salad recipe,",
+          "replace": "the Sunset Avocado Berry Salad recipe,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "**Avocado Raspberry Spice Salad",
+          "replace": "**Sunset Avocado Berry Salad"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Avocado Raspberry Spice Salad began",
+          "replace": "the Sunset Avocado Berry Salad began"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Avocado Raspberry Spice Salad is",
+          "replace": "the Sunset Avocado Berry Salad is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 42,
+            "column": "title",
+            "read_mutated": "Sunset Avocado Berry Salad",
+            "read_original": "Avocado Raspberry Spice Salad",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Dijon Vinaigrette iron 0.04 -> 0.08 (1/250th of 20 mg)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 2,
+          "primary_key": {
+            "recipe_id": 1378
+          },
+          "column": "iron",
+          "old": 0.04,
+          "new": 0.08
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "precisely 1/500th",
+          "replace": "precisely 1/250th"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 2,
+            "column": "iron",
+            "read_mutated": 0.08,
+            "read_original": 0.04,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Shrimp Provencal cholesterol 229.29 -> 246.85 (200 + 46.85)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "cholestrl",
+          "old": 229.29,
+          "new": 246.85
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "exactly 29.29",
+          "replace": "exactly 46.85"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "cholestrl",
+            "read_mutated": 246.85,
+            "read_original": 229.29,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Shrimp Provencal protein 25.25 -> 28.4",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 5,
+          "primary_key": {
+            "recipe_id": 1173
+          },
+          "column": "protein",
+          "old": 25.25,
+          "new": 28.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "value is 25.25g.",
+          "replace": "value is 28.40g."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 5,
+            "column": "protein",
+            "read_mutated": 28.4,
+            "read_original": 25.25,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Saffron Risotto Primavera calories 158.86 -> 190.63 (180 + truncated 5.91% of 180)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 666
+          },
+          "column": "calories",
+          "old": 158.86,
+          "new": 190.63
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "count of 150.",
+          "replace": "count of 180."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 6,
+            "column": "calories",
+            "read_mutated": 190.63,
+            "read_original": 158.86,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Saffron Risotto Primavera pcnt_cal_carb 59.97 -> 54.92 (274.60 of 500)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 666
+          },
+          "column": "pcnt_cal_carb",
+          "old": 59.97,
+          "new": 54.92
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "documented as 299.85.",
+          "replace": "documented as 274.60."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 6,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 54.92,
+            "read_original": 59.97,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Saffron Risotto Primavera total_fat 3.79 -> 5.62",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 6,
+          "primary_key": {
+            "recipe_id": 666
+          },
+          "column": "total_fat",
+          "old": 3.79,
+          "new": 5.62
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content was 3.79.",
+          "replace": "content was 5.62."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 6,
+            "column": "total_fat",
+            "read_mutated": 5.62,
+            "read_original": 3.79,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Mariner Bean Salad Plate fiber 4.48 -> 3.15",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 8,
+          "primary_key": {
+            "recipe_id": 1153
+          },
+          "column": "fiber",
+          "old": 4.48,
+          "new": 3.15
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "of 4.48 grams,",
+          "replace": "of 3.15 grams,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 8,
+            "column": "fiber",
+            "read_mutated": 3.15,
+            "read_original": 4.48,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Squash Rolls carbo 23.07 -> 31.64",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "carbo",
+          "old": 23.07,
+          "new": 31.64
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content of 23.07,",
+          "replace": "content of 31.64,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "carbo",
+            "read_mutated": 31.64,
+            "read_original": 23.07,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Squash Rolls pcnt_cal_prot 10.11 -> 13.35 (7.35 + 6.00); carb share 79.13 -> 75.89 so shares still sum to 100",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_prot",
+          "old": 10.11,
+          "new": 13.35
+        },
+        {
+          "table": "Nutrition",
+          "row": 11,
+          "primary_key": {
+            "recipe_id": 486
+          },
+          "column": "pcnt_cal_carb",
+          "old": 79.13,
+          "new": 75.89
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "which 158.26",
+          "replace": "which 151.78"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "contributes 4.11",
+          "replace": "contributes 7.35"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_prot",
+            "read_mutated": 13.35,
+            "read_original": 10.11,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Nutrition",
+            "row": 11,
+            "column": "pcnt_cal_carb",
+            "read_mutated": 75.89,
+            "read_original": 79.13,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Cappuccino total_fat 1.49 -> 2.36",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 12,
+          "primary_key": {
+            "recipe_id": 858
+          },
+          "column": "total_fat",
+          "old": 1.49,
+          "new": 2.36
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content of 1.49.",
+          "replace": "content of 2.36."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 12,
+            "column": "total_fat",
+            "read_mutated": 2.36,
+            "read_original": 1.49,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Homemade Corn Tortillas carbo 28.98 -> 34.2",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 13,
+          "primary_key": {
+            "recipe_id": 639
+          },
+          "column": "carbo",
+          "old": 28.98,
+          "new": 34.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "content of 28.98.",
+          "replace": "content of 34.2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nutrition",
+            "row": 13,
+            "column": "carbo",
+            "read_mutated": 34.2,
+            "read_original": 28.98,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Paprika in Warm Moroccan Potato Lamb Salad: unit teaspoon(s) -> tablespoon(s)",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 9,
+          "primary_key": {
+            "quantity_id": 1715
+          },
+          "column": "unit",
+          "old": "teaspoon(s)",
+          "new": "tablespoon(s)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "for the paprika in this dish is teaspoon(s). The",
+          "replace": "for the paprika in this dish is tablespoon(s). The"
+        },
+        {
+          "file": "Quantity.md",
+          "find": "and the unit of measurement for the paprika in this dish is teaspoon(s).",
+          "replace": "and the unit of measurement for the paprika in this dish is tablespoon(s)."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 9,
+            "column": "unit",
+            "read_mutated": "tablespoon(s)",
+            "read_original": "teaspoon(s)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Salt in Ranch-Style Beans: max_qty (and min_qty) 1.0 -> 2.0",
+      "cells": [
+        {
+          "table": "Quantity",
+          "row": 11,
+          "primary_key": {
+            "quantity_id": 2077
+          },
+          "column": "max_qty",
+          "old": 1.0,
+          "new": 2.0
+        },
+        {
+          "table": "Quantity",
+          "row": 11,
+          "primary_key": {
+            "quantity_id": 2077
+          },
+          "column": "min_qty",
+          "old": 1.0,
+          "new": 2.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Quantity.md",
+          "find": "exceed 1.0 unit.",
+          "replace": "exceed 2.0 units."
+        },
+        {
+          "file": "Quantity.md",
+          "find": "exceed 1.0 unit,",
+          "replace": "exceed 2.0 units,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Quantity",
+            "row": 11,
+            "column": "max_qty",
+            "read_mutated": 2.0,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Quantity",
+            "row": 11,
+            "column": "min_qty",
+            "read_mutated": 2.0,
+            "read_original": 1.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m022",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Creamy Dressing protein 1.17 -> 1.84",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "protein",
+          "old": 1.17,
+          "new": 1.84
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "value of 1.17.",
+          "replace": "value of 1.84."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the protein profile for all dressings, including Tarragon Mustard Vinaigrette, rather than only Creamy Dressing (Nutrition.md:15,57)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the protein profile for all dressings, including Tarragon Mustard Vinaigrette, rather than only Creamy Dressing (Nutrition.md:15,57)."
+        }
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Creamy Dressing sodium 70.21 -> 78.45 (half of 140 plus 8.45)",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 1,
+          "primary_key": {
+            "recipe_id": 1400
+          },
+          "column": "sodium",
+          "old": 70.21,
+          "new": 78.45
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "standard 0.21",
+          "replace": "standard 8.45"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the sodium calculation for every Low Sodium product, including Caffe Latte, which is explicitly assigned that designation (Nutrition.md:91,104)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the sodium calculation for every Low Sodium product, including Caffe Latte, which is explicitly assigned that designation (Nutrition.md:91,104)."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Swordfish Skewers with Pears fiber 1.26 -> 2.14",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "fiber",
+          "old": 1.26,
+          "new": 2.14
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "of 1.26 grams.",
+          "replace": "of 2.14 grams."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: changes the fiber rule for every fish-and-fruit meal. Mariner Bean Salad Plate also contains tuna and lemon dressing, so the rule affects another record (Nutrition.md:26,43,164)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: changes the fiber rule for every fish-and-fruit meal. Mariner Bean Salad Plate also contains tuna and lemon dressing, so the rule affects another record (Nutrition.md:26,43,164)."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t034",
+        "t035",
+        "t036"
+      ],
+      "summary": "Swordfish Skewers with Pears calorie split: carb 28.52 -> 25.4, fat 31.21 -> 38.14, protein 40.27 -> 36.46",
+      "cells": [
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "pcnt_cal_carb",
+          "old": 28.52,
+          "new": 25.4
+        },
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "pcnt_cal_fat",
+          "old": 31.21,
+          "new": 38.14
+        },
+        {
+          "table": "Nutrition",
+          "row": 4,
+          "primary_key": {
+            "recipe_id": 1146
+          },
+          "column": "pcnt_cal_prot",
+          "old": 40.27,
+          "new": 36.46
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nutrition.md",
+          "find": "which 114.08",
+          "replace": "which 101.60"
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "category is 31.21%.",
+          "replace": "category is 38.14%."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "protein is 201.35.",
+          "replace": "protein is 182.30."
+        },
+        {
+          "file": "Nutrition.md",
+          "find": "and 98.65 calories",
+          "replace": "and 117.70 calories"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: edits the shared NP-45 profile, which is also assigned to Brunch Rice, changing its implied calorie breakdown (Nutrition.md:70,220)."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: edits the shared NP-45 profile, which is also assigned to Brunch Rice, changing its implied calorie breakdown (Nutrition.md:70,220)."
+        }
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Recipe 1359 title: Freeze and Bake Pie Crust -> Make-Ahead Flaky Pie Crust",
+      "cells": [
+        {
+          "table": "Recipe",
+          "row": 14,
+          "primary_key": {
+            "recipe_id": 1359
+          },
+          "column": "title",
+          "old": "Freeze and Bake Pie Crust",
+          "new": "Make-Ahead Flaky Pie Crust"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Recipe.md",
+          "find": "the Freeze and Bake Pie Crust ready,",
+          "replace": "the Make-Ahead Flaky Pie Crust ready,"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Freeze and Bake Pie Crust is",
+          "replace": "the Make-Ahead Flaky Pie Crust is"
+        },
+        {
+          "file": "Recipe.md",
+          "find": "the Freeze and Bake Pie Crust,",
+          "replace": "the Make-Ahead Flaky Pie Crust,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Recipe",
+            "row": 14,
+            "column": "title",
+            "read_mutated": "Mushroom-Orange Toss",
+            "read_original": "Freeze and Bake Pie Crust",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "Recipe[14].title: contradicted (read 'Mushroom-Orange Toss' from the mutated documents, 'Freeze and Bake Pie Crust' from the original)"
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "the documents never mention the ingredient 'lean American lamb' or its category"
+    },
+    {
+      "target": "t007",
+      "reason": "cook time 0 for Keep 'em Low-Cal Topping is only implied by an ambiguous 'the topping requires no cooking time' clause attached to the dip's garnish, and another sentence speaks of removing it from the heat"
+    },
+    {
+      "target": "t009",
+      "reason": "the documents never tie a serving count to Chicken Chutney Salad by name"
+    },
+    {
+      "target": "t017",
+      "reason": "the documents never state Chicken Italian's 60-minute cook time (Nutrition.md only says it is slow-simmered for four hours)"
+    },
+    {
+      "target": "t018",
+      "reason": "Shrimp Provencal's 15-minute prep is given only under unnamed or differently named shrimp dishes (Garlic Herb Shrimp Scampi, Shrimp Saute), so the fact cannot be cleanly rewritten"
+    },
+    {
+      "target": "t029",
+      "reason": "alcohol 0.0 comes from shared default rules ('Family-Friendly' policy, unmeasured fields default to 0.0); a non-zero value would need a new explicit figure and contradicting policy"
+    },
+    {
+      "target": "t042",
+      "reason": "alcohol 0.0 is derived from the shared rule that recipes without alcoholic ingredients score 0.0; a non-zero value would need inventing wine ingredients and an explicit figure"
+    },
+    {
+      "target": "t044",
+      "reason": "alcohol 0.0 is derived from the stated all-non-alcoholic ingredient list and shared 0.0 rule; a non-zero value would be implausible for dinner rolls"
+    },
+    {
+      "target": "t047",
+      "reason": "cholesterol 0.0 is derived from the 'no cholesterol with oat milk' statement under the shared Cholesterol-Free rule; a non-zero value would need an explicit new figure"
+    }
+  ]
+}

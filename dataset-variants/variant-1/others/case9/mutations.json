@@ -1,0 +1,1279 @@
+{
+  "case": "others/case9",
+  "variant": "variant-1",
+  "source": "dataset/others/case9",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 27,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Building Mercedes House: description Studio -> Flat",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 1,
+          "primary_key": {
+            "building_id": 153
+          },
+          "column": "building_description",
+          "old": "Studio",
+          "new": "Flat"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "The examples are many and varied: for instance, at Mercedes House, the residences feature a combined living and sleeping area, arranged in a single, open-plan room, emphasizing",
+          "replace": "The examples are many and varied, though not uniform: at Mercedes House, which is a flat, the residences feature separate living and sleeping rooms, arranged on a single horizontal level, emphasizing"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "Similarly, VIA 57 WEST offers a studio layout",
+          "replace": "VIA 57 WEST, by contrast, offers a studio layout"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 1,
+            "column": "building_description",
+            "read_mutated": "Flat",
+            "read_original": "Studio",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Building The Eugene: phone (609)946-0491 -> (609)372-8154",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 2,
+          "primary_key": {
+            "building_id": 191
+          },
+          "column": "building_phone",
+          "old": "(609)946-0491",
+          "new": "(609)372-8154"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "the direct phone line is (609) 946-0491.",
+          "replace": "the direct phone line is (609) 372-8154."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 2,
+            "column": "building_phone",
+            "read_mutated": "(609) 372-8154",
+            "read_original": "(609) 946-0491",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Building Windsor Court: description Studio -> Duplex",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 10,
+          "primary_key": {
+            "building_id": 734
+          },
+          "column": "building_description",
+          "old": "Studio",
+          "new": "Duplex"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "Notably, the Windsor Court building also features studio layouts, a testament to the sustained appeal of this model across varying architectural genres and market segments,",
+          "replace": "Notably, the Windsor Court building departs from this thread as a duplex, its two-level layouts a reminder of the variety that persists across architectural genres and market segments,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "The Petersfield building likewise adopts a studio format",
+          "replace": "The Petersfield building, for its part, adopts a studio format"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 10,
+            "column": "building_description",
+            "read_mutated": "Duplex",
+            "read_original": "Studio",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Building Silver Towers: manager Claude -> Anselm",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 11,
+          "primary_key": {
+            "building_id": 744
+          },
+          "column": "building_manager",
+          "old": "Claude",
+          "new": "Anselm"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "to Claude,",
+          "replace": "to Anselm,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "under Claude’s",
+          "replace": "under Anselm’s"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "named Claude.\n\nFinally,",
+          "replace": "named Anselm.\n\nFinally,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 11,
+            "column": "building_manager",
+            "read_mutated": "Anselm",
+            "read_original": "Claude",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Building 556: name Peter Cooper Village -> Thornbury Commons",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 6,
+          "primary_key": {
+            "building_id": 556
+          },
+          "column": "building_full_name",
+          "old": "Peter Cooper Village",
+          "new": "Thornbury Commons"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "vein, Peter Cooper Village is",
+          "replace": "vein, Thornbury Commons is"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "named Peter Cooper Village.",
+          "replace": "named Thornbury Commons."
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "for Peter Cooper Village.,",
+          "replace": "for Thornbury Commons.,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "entrance.\n\nPeter Cooper Village,",
+          "replace": "entrance.\n\nThornbury Commons,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "for Peter Cooper Village is",
+          "replace": "for Thornbury Commons is"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "with Peter Cooper Village,",
+          "replace": "with Thornbury Commons,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 6,
+            "column": "building_full_name",
+            "read_mutated": "Thornbury Commons",
+            "read_original": "Peter Cooper Village",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Building 624: name Stuyvesant Town -> Ashcombe Gardens",
+      "cells": [
+        {
+          "table": "Apartment_Buildings",
+          "row": 7,
+          "primary_key": {
+            "building_id": 624
+          },
+          "column": "building_full_name",
+          "old": "Stuyvesant Town",
+          "new": "Ashcombe Gardens"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "In Stuyvesant Town,",
+          "replace": "In Ashcombe Gardens,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "and Stuyvesant Town has",
+          "replace": "and Ashcombe Gardens has"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "of Stuyvesant Town is",
+          "replace": "of Ashcombe Gardens is"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "boroughs. Stuyvesant Town,",
+          "replace": "boroughs. Ashcombe Gardens,"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "for Stuyvesant Town is",
+          "replace": "for Ashcombe Gardens is"
+        },
+        {
+          "file": "Apartment_Buildings.md",
+          "find": "for Stuyvesant Town,",
+          "replace": "for Ashcombe Gardens,"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "complexes, Stuyvesant Town presents",
+          "replace": "complexes, Ashcombe Gardens presents"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "within Stuyvesant Town is",
+          "replace": "within Ashcombe Gardens is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "within the Stuyvesant Town building complex.",
+          "replace": "within the Ashcombe Gardens building complex."
+        },
+        {
+          "file": "Apartments.md",
+          "find": "940 at Stuyvesant Town is recorded",
+          "replace": "940 at Ashcombe Gardens is recorded"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "Similarly, in Stuyvesant Town, Apt.",
+          "replace": "Similarly, in Ashcombe Gardens, Apt."
+        },
+        {
+          "file": "Apartments.md",
+          "find": "within the Stuyvesant Town building is",
+          "replace": "within the Ashcombe Gardens building is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "the Stuyvesant Town building,",
+          "replace": "the Ashcombe Gardens building,"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "principle. Stuyvesant Town's",
+          "replace": "principle. Ashcombe Gardens'"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "demands.\n\nAt Stuyvesant Town,",
+          "replace": "demands.\n\nAt Ashcombe Gardens,"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "The Stuyvesant Town apartment",
+          "replace": "The Ashcombe Gardens apartment"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "available at Stuyvesant Town is Apt.",
+          "replace": "available at Ashcombe Gardens is Apt."
+        },
+        {
+          "file": "Apartments.md",
+          "find": "within the Stuyvesant Town building complex,",
+          "replace": "within the Ashcombe Gardens building complex,"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "within Stuyvesant Town,",
+          "replace": "within Ashcombe Gardens,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Buildings",
+            "row": 7,
+            "column": "building_full_name",
+            "read_mutated": "Ashcombe Gardens",
+            "read_original": "Stuyvesant Town",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Apartment Suite 645: bedroom_count 3 -> 2",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 0,
+          "primary_key": {
+            "apt_id": 1
+          },
+          "column": "bedroom_count",
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "complement of three dedicated sleeping chambers. That figure places it comfortably within the upper tier",
+          "replace": "complement of two dedicated sleeping chambers. That figure places it comfortably within the lower tier"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "Suite 645 is comprised of four bedrooms and three common areas, yielding a seven-room residence",
+          "replace": "Suite 645 is comprised of two bedrooms and five common areas, yielding a seven-room residence"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartments",
+            "row": 0,
+            "column": "bedroom_count",
+            "read_mutated": 2,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008",
+        "t009"
+      ],
+      "summary": "Apartment 3 (Columbus Square): number Apt. 908 -> Apt. 562; bathrooms 1 -> 2",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 2,
+          "primary_key": {
+            "apt_id": 3
+          },
+          "column": "apt_number",
+          "old": "Apt. 908",
+          "new": "Apt. 562"
+        },
+        {
+          "table": "Apartments",
+          "row": 2,
+          "primary_key": {
+            "apt_id": 3
+          },
+          "column": "bathroom_count",
+          "old": 1,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "the unit labeled Apt. 908 is allocated exactly 1 bathroom, echoing similar minimalist bathroom layouts but situated within a structure",
+          "replace": "the unit labeled Apt. 562 is allocated exactly 2 bathrooms, departing from such minimalist bathroom layouts in keeping with a structure"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "catalog, Apt. 908 is",
+          "replace": "catalog, Apt. 562 is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "as Apt. 908 is",
+          "replace": "as Apt. 562 is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "building, Apt. 908 is",
+          "replace": "building, Apt. 562 is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "design. Apt. 908 at",
+          "replace": "design. Apt. 562 at"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartments",
+            "row": 2,
+            "column": "apt_number",
+            "read_mutated": "Apt. 562",
+            "read_original": "Apt. 908",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Apartments",
+            "row": 2,
+            "column": "bathroom_count",
+            "read_mutated": 2,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011",
+        "t012"
+      ],
+      "summary": "Apartment 6 (The Eugene): number Apt. 187 -> Apt. 316 (incl. the alias references to it); bedrooms 5 -> 4",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 5,
+          "primary_key": {
+            "apt_id": 6
+          },
+          "column": "apt_number",
+          "old": "Apt. 187",
+          "new": "Apt. 316"
+        },
+        {
+          "table": "Apartments",
+          "row": 5,
+          "primary_key": {
+            "apt_id": 6
+          },
+          "column": "bedroom_count",
+          "old": 5,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "Apartment 187 in The Eugene building features 5 bedrooms",
+          "replace": "Apartment 316 in The Eugene building features 4 bedrooms"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "Apt. 187 is a unit located inside The Eugene building, where the apartment's layout includes five bedrooms and, notably, in addition to the bedrooms, there are four other designated rooms",
+          "replace": "Apt. 316 is a unit located inside The Eugene building, where the apartment's layout includes four bedrooms and, notably, in addition to the bedrooms, there are five other designated rooms"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "includes Apt. 187,",
+          "replace": "includes Apt. 316,"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "amenities. Apt. 187 at",
+          "replace": "amenities. Apt. 316 at"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "where Apartment 187 is",
+          "replace": "where Apartment 316 is"
+        },
+        {
+          "file": "Apartments.md",
+          "find": "with Apartment 187,",
+          "replace": "with Apartment 316,"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "for Apt. 187 under",
+          "replace": "for Apt. 316 under"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "for Apt. 187,",
+          "replace": "for Apt. 316,"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "of Apt. 187,",
+          "replace": "of Apt. 316,"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "Apartment 187",
+          "replace": "Apartment 316"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "alias Apt. 187,",
+          "replace": "alias Apt. 316,"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "temporary identifier Apt. 187. The",
+          "replace": "temporary identifier Apt. 316. The"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "identifier Apt. 187 is",
+          "replace": "identifier Apt. 316 is"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "temporary identifier Apt. 187. Among",
+          "replace": "temporary identifier Apt. 316. Among"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "with Apt. 187,",
+          "replace": "with Apt. 316,"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "for Apt. 187 is",
+          "replace": "for Apt. 316 is"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Apartment 187",
+          "replace": "Apartment 316"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartments",
+            "row": 5,
+            "column": "apt_number",
+            "read_mutated": "Apt. 316",
+            "read_original": "Apt. 187",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Apartments",
+            "row": 5,
+            "column": "bedroom_count",
+            "read_mutated": 4,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Apartment Suite 088: room_count 6 -> 7",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 6,
+          "primary_key": {
+            "apt_id": 7
+          },
+          "column": "room_count",
+          "old": "6",
+          "new": "7"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "contains 6 rooms, a layout that pairs its four bedrooms with a pair of graciously proportioned common areas",
+          "replace": "contains 7 rooms, a layout that pairs its four bedrooms with a trio of graciously proportioned common areas"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartments",
+            "row": 6,
+            "column": "room_count",
+            "read_mutated": "7",
+            "read_original": "6",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Apartment Suite 634: bathroom_count 3 -> 2",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 14,
+          "primary_key": {
+            "apt_id": 15
+          },
+          "column": "bathroom_count",
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "suites like Suite 634 featuring three bathrooms",
+          "replace": "suites like Suite 634 featuring two bathrooms"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartments",
+            "row": 14,
+            "column": "bathroom_count",
+            "read_mutated": 2,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Guest 7 Mozell: last name Toy -> Halvorsen",
+      "cells": [
+        {
+          "table": "Guests",
+          "row": 6,
+          "primary_key": {
+            "guest_id": 7
+          },
+          "column": "guest_last_name",
+          "old": "Toy",
+          "new": "Halvorsen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Guests.md",
+          "find": "like Mozell Toy,",
+          "replace": "like Mozell Halvorsen,"
+        },
+        {
+          "file": "Guests.md",
+          "find": "Similarly, Mozell Toy and",
+          "replace": "Similarly, Mozell Halvorsen and"
+        },
+        {
+          "file": "Guests.md",
+          "find": "Likewise, Mozell Toy’s",
+          "replace": "Likewise, Mozell Halvorsen’s"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "Mozell Toy",
+          "replace": "Mozell Halvorsen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Guests",
+            "row": 6,
+            "column": "guest_last_name",
+            "read_mutated": "Halvorsen",
+            "read_original": "Toy",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Guest 11 Gregoria Schowalter: date_of_birth 2015-02-03 23:34:13 -> 2009-06-17 21:52:44",
+      "cells": [
+        {
+          "table": "Guests",
+          "row": 10,
+          "primary_key": {
+            "guest_id": 11
+          },
+          "column": "date_of_birth",
+          "old": "2015-02-03 23:34:13",
+          "new": "2009-06-17 21:52:44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Guests.md",
+          "find": "unfolds on the day following February 2, 2015, precisely thirty-four minutes after eleven PM and thirteen seconds thereafter",
+          "replace": "unfolds on the day following June 16, 2009, precisely fifty-two minutes after nine PM and forty-four seconds thereafter"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Guests",
+            "row": 10,
+            "column": "date_of_birth",
+            "read_mutated": "2009-06-17 21:52:44",
+            "read_original": "2015-02-03 23:34:13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020",
+        "t022"
+      ],
+      "summary": "Guest 14 Juvenal: last name Kautzer -> Pemberton; booking 401 status Provisional -> Confirmed",
+      "cells": [
+        {
+          "table": "Guests",
+          "row": 13,
+          "primary_key": {
+            "guest_id": 14
+          },
+          "column": "guest_last_name",
+          "old": "Kautzer",
+          "new": "Pemberton"
+        },
+        {
+          "table": "Apartment_Bookings",
+          "row": 5,
+          "primary_key": {
+            "apt_booking_id": 401
+          },
+          "column": "booking_status_code",
+          "old": "Provisional",
+          "new": "Confirmed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "the reservation for Suite 088 by Juvenal Kautzer exemplifies this provisional complexity in even starker terms, as it is documented with precision that the reservation is not confirmed nor cancelled, pinpointing its current status as provisional. This particular notation underscores the exactitude inherent in luxury booking systems where the ambiguity of pending confirmation persists without compromising the integrity of records.",
+          "replace": "the reservation for Suite 088 by Juvenal Pemberton stands apart from this provisional complexity in even starker terms, as it is documented with precision that the reservation is neither provisional nor cancelled, pinpointing its current status as confirmed. This particular notation underscores the exactitude inherent in luxury booking systems where the resolution of pending confirmation is recorded without compromising the integrity of records."
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "whether marked as confirmed like those for Else Roberts and Louvenia Crona, or provisionally pending as with Lou Grady, Juvenal Kautzer, and Tamia Mante,",
+          "replace": "whether marked as confirmed like those for Else Roberts, Louvenia Crona, and Juvenal Pemberton, or provisionally pending as with Lou Grady and Tamia Mante,"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "Juvenal Kautzer commenced",
+          "replace": "Juvenal Pemberton commenced"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "than Juvenal Kautzer, a",
+          "replace": "than Juvenal Pemberton, a"
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "Juvenal Kautzer's",
+          "replace": "Juvenal Pemberton's"
+        },
+        {
+          "file": "Guests.md",
+          "find": "distinguished Juvenal Kautzer, further",
+          "replace": "distinguished Juvenal Pemberton, further"
+        },
+        {
+          "file": "Guests.md",
+          "find": "and Juvenal Kautzer, while",
+          "replace": "and Juvenal Pemberton, while"
+        },
+        {
+          "file": "Guests.md",
+          "find": "Juvenal Kautzer was",
+          "replace": "Juvenal Pemberton was"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Juvenal Kautzer,",
+          "replace": "Juvenal Pemberton,"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Juvenal Kautzer maintains",
+          "replace": "Juvenal Pemberton maintains"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Juvenal Kautzer further",
+          "replace": "Juvenal Pemberton further"
+        },
+        {
+          "file": "View_Unit_Status.md",
+          "find": "The Kautzer case",
+          "replace": "The Pemberton case"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Guests",
+            "row": 13,
+            "column": "guest_last_name",
+            "read_mutated": "Pemberton",
+            "read_original": "Kautzer",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Apartment_Bookings",
+            "row": 5,
+            "column": "booking_status_code",
+            "read_mutated": "Confirmed",
+            "read_original": "Provisional",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Booking 343: end 2017-09-29 12:43:50 -> 2017-09-14 08:26:37",
+      "cells": [
+        {
+          "table": "Apartment_Bookings",
+          "row": 3,
+          "primary_key": {
+            "apt_booking_id": 343
+          },
+          "column": "booking_end_date",
+          "old": "2017-09-29 12:43:50",
+          "new": "2017-09-14 08:26:37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "Suite 749 is set to conclude on 2017-09-29 12:43:50",
+          "replace": "Suite 749 is set to conclude on 2017-09-14 08:26:37"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Bookings",
+            "row": 3,
+            "column": "booking_end_date",
+            "read_mutated": "2017-09-14 08:26:37",
+            "read_original": "2017-09-29 12:43:50",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Booking 577: start 2017-03-04 02:23:49 -> 2017-01-22 19:47:06",
+      "cells": [
+        {
+          "table": "Apartment_Bookings",
+          "row": 9,
+          "primary_key": {
+            "apt_booking_id": 577
+          },
+          "column": "booking_start_date",
+          "old": "2017-03-04 02:23:49",
+          "new": "2017-01-22 19:47:06"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "in Apt. 477 began at 2017-03-04 02:23:49",
+          "replace": "in Apt. 477 began at 2017-01-22 19:47:06"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Apartment_Bookings",
+            "row": 9,
+            "column": "booking_start_date",
+            "read_mutated": "2017-01-22 19:47:06",
+            "read_original": "2017-03-04 02:23:49",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Unit status Apt. 411 / booking 337: available_yn 0 -> 1 (Suite 693 booking now Pending, not Finalized)",
+      "cells": [
+        {
+          "table": "View_Unit_Status",
+          "row": 9,
+          "primary_key": {
+            "status_date": "2000-02-04 07:50:09"
+          },
+          "column": "available_yn",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Crucially, in this case, the reservation for Suite 693 is the only one not currently marked as 'Pending.' The gravitas of this distinction is underscored by the identity of the occupant in Suite 693: the guest associated with the Suite 693 booking is Lou Grady, occupying the unit corresponding physically to Apt. 411. Moreover, the booking here holds a status logged as 'Finalized,' signifying that payment for the stay has been successfully processed. Reflective of luxury market contingencies, this completed transaction renders the corresponding apartment no longer considered available.",
+          "replace": "Crucially, in this case, the reservation for Suite 693 is likewise still marked as 'Pending.' The weight of this detail is underscored by the identity of the guest in Suite 693: the guest associated with the Suite 693 booking is Lou Grady, whose booking corresponds physically to Apt. 411. Moreover, the booking here holds a status logged as 'Pending,' signifying that payment for the stay has not yet been processed. Reflective of luxury market contingencies, this unfinished transaction leaves the corresponding apartment still considered available."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "View_Unit_Status",
+            "row": 9,
+            "column": "available_yn",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Unit status Suite 645 / booking 497: available_yn 1 -> 0",
+      "cells": [
+        {
+          "table": "View_Unit_Status",
+          "row": 12,
+          "primary_key": {
+            "status_date": "2003-08-02 08:36:36"
+          },
+          "column": "available_yn",
+          "old": 1,
+          "new": 0
+        }
+      ],
+      "edits": [
+        {
+          "file": "View_Unit_Status.md",
+          "find": "linked to guest Keith Hoeger, indicate an available_yn status of 1, a cross-reference",
+          "replace": "linked to guest Keith Hoeger, indicate an available_yn status of 0, despite the apartment-level readiness of Apt. 859, a cross-reference"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "View_Unit_Status",
+            "row": 12,
+            "column": "available_yn",
+            "read_mutated": 0,
+            "read_original": 1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Unit status Apt. 837 / booking 920: available_yn 0 -> 1 (no adjacency hold for this reservation)",
+      "cells": [
+        {
+          "table": "View_Unit_Status",
+          "row": 16,
+          "primary_key": {
+            "status_date": "2012-11-24 13:39:37"
+          },
+          "column": "available_yn",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "View_Unit_Status.md",
+          "find": "Company policy dictates a temporary hold on adjacent units for specific reservation types, and due to this protocol, Apartment 837 is not currently available for new leases — a deliberate constraint that reflects the premium placed on discretion and uninterrupted enjoyment for guests whose profiles warrant elevated privacy considerations.",
+          "replace": "Company policy dictates a temporary hold on adjacent units only for specific reservation types, and since this reservation is not one of them, Apartment 837 remains open for new leases — a deliberate flexibility that reflects the property's judgment that this guest's profile does not warrant elevated privacy considerations."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "View_Unit_Status",
+            "row": 16,
+            "column": "available_yn",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Apartment Apt. 477: type Duplex -> Flat",
+      "cells": [
+        {
+          "table": "Apartments",
+          "row": 11,
+          "primary_key": {
+            "apt_id": 12
+          },
+          "column": "apt_type_code",
+          "old": "Duplex",
+          "new": "Flat"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Apartments.md",
+          "find": "Shifting focus to Barclay Tower, where the upscale duplex typology is represented by Apt. 477, categorized as a [Duplex], showcases how vertical integration within a single unit serves residents seeking multi-level privacy and spatial complexity. This dual-level configuration stands in harmony with the building’s overall luxury ethos, inviting comparisons with other residential designs characterized by vertical movement and internal zonal separation.",
+          "replace": "Shifting focus to Barclay Tower, where the upscale flat typology is represented by Apt. 477, categorized as a [Flat], showcases how horizontal continuity within a single unit serves residents seeking single-level ease and spatial clarity. This one-level configuration stands in harmony with the building’s overall luxury ethos, inviting comparisons with other residential designs characterized by uninterrupted movement and open zonal flow."
+        },
+        {
+          "file": "Apartment_Bookings.md",
+          "find": "which feature a double-height library finished in fumed oak",
+          "replace": "which feature a wide, light-filled library finished in fumed oak"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Edit 2 replaces a double-height library with a wide, light-filled library, changing architectural facts beyond apartment type. A flat can have a double-height library."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Edit 2 replaces a double-height library with a wide, light-filled library, changing architectural facts beyond apartment type. A flat can have a double-height library."
+        }
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Guest 9 Crystal Runolfsson: gender Female -> Male",
+      "cells": [
+        {
+          "table": "Guests",
+          "row": 8,
+          "primary_key": {
+            "guest_id": 9
+          },
+          "column": "gender_code",
+          "old": "Female",
+          "new": "Male"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Guests.md",
+          "find": "Among women, names like Crystal and Else Roberts affirm",
+          "replace": "Among women, names like Else Roberts affirm"
+        },
+        {
+          "file": "Guests.md",
+          "find": "asserted by Gregoria Schowalter, a rare male figure whose robust, angular design preferences reflect",
+          "replace": "asserted by Gregoria Schowalter and Crystal Runolfsson, rare male figures whose robust, angular design preferences reflect"
+        },
+        {
+          "file": "Guests.md",
+          "find": "with her birth time etched precisely at 4:22:58 AM",
+          "replace": "with his birth time etched precisely at 4:22:58 AM"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: Edit 2 also attributes robust, angular design preferences and an affinity for steel and concrete to Crystal; previously these described only Gregoria. These are additional facts beyond gender."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: Edit 2 also attributes robust, angular design preferences and an affinity for steel and concrete to Crystal; previously these described only Gregoria. These are additional facts beyond gender."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t010",
+      "reason": "Suite 749's Duplex type is derived from the building-wide statement that Columbus Square offers exclusively Duplex apartments, which also determines Apt. 859; changing it would require rewriting a rule shared with other records"
+    },
+    {
+      "target": "t015",
+      "reason": "Suite 634's Duplex type is derived from the building-wide statement (with the Penthouse distractor) that Biltmore Plaza exclusively features Duplex units, a rule shared with Suite 088"
+    },
+    {
+      "target": "t026",
+      "reason": "no statement in View_Unit_Status.md can be clearly tied to the (Apt. 187, booking 401) row; the Apt. 187 / Suite 634 alias chain is entangled with several other rows"
+    }
+  ]
+}

@@ -1,0 +1,2661 @@
+{
+  "case": "others/case2",
+  "variant": "variant-1",
+  "source": "dataset/others/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 74,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Actor 15 first name CUBA -> DORIAN",
+      "cells": [
+        {
+          "table": "actor",
+          "row": 31,
+          "primary_key": {
+            "actor_id": 15
+          },
+          "column": "first_name",
+          "old": "CUBA",
+          "new": "DORIAN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_actor.md",
+          "find": "assignments. Cuba Olivier is",
+          "replace": "assignments. Dorian Olivier is"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "example, Cuba Olivier is",
+          "replace": "example, Dorian Olivier is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "actor",
+            "row": 31,
+            "column": "first_name",
+            "read_mutated": "DORIAN",
+            "read_original": "CUBA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Actor 34 last name OLIVIER -> OPHULS (still starts with 'O' and is a director's surname)",
+      "cells": [
+        {
+          "table": "actor",
+          "row": 34,
+          "primary_key": {
+            "actor_id": 34
+          },
+          "column": "last_name",
+          "old": "OLIVIER",
+          "new": "OPHULS"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_actor.md",
+          "find": "actor Audrey Olivier was",
+          "replace": "actor Audrey Ophuls was"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "actress Audrey Olivier met",
+          "replace": "actress Audrey Ophuls met"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "affecting Audrey Olivier.",
+          "replace": "affecting Audrey Ophuls."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "actor",
+            "row": 34,
+            "column": "last_name",
+            "read_mutated": "OPHULS",
+            "read_original": "OLIVIER",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Actor 48 last name DAY-LEWIS -> HOLLOWAY",
+      "cells": [
+        {
+          "table": "actor",
+          "row": 36,
+          "primary_key": {
+            "actor_id": 48
+          },
+          "column": "last_name",
+          "old": "DAY-LEWIS",
+          "new": "HOLLOWAY"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_actor.md",
+          "find": "listed Frances Day-Lewis for",
+          "replace": "listed Frances Holloway for"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "subsequently, Frances Day-Lewis's",
+          "replace": "subsequently, Frances Holloway's"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "involved Frances Day-Lewis,",
+          "replace": "involved Frances Holloway,"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "as Frances Day-Lewis was",
+          "replace": "as Frances Holloway was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "actor",
+            "row": 36,
+            "column": "last_name",
+            "read_mutated": "HOLLOWAY",
+            "read_original": "DAY-LEWIS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Actor 124 last name BENING -> BRANDT",
+      "cells": [
+        {
+          "table": "actor",
+          "row": 43,
+          "primary_key": {
+            "actor_id": 124
+          },
+          "column": "last_name",
+          "old": "BENING",
+          "new": "BRANDT"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_actor.md",
+          "find": "included Scarlett Bening for",
+          "replace": "included Scarlett Brandt for"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "linking Scarlett Bening to",
+          "replace": "linking Scarlett Brandt to"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "actor",
+            "row": 43,
+            "column": "last_name",
+            "read_mutated": "BRANDT",
+            "read_original": "BENING",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Address 514: 1747 Rustenburg Place -> 629 Tarnovo Place",
+      "cells": [
+        {
+          "table": "address",
+          "row": 21,
+          "primary_key": {
+            "address_id": 514
+          },
+          "column": "address",
+          "old": "1747 Rustenburg Place",
+          "new": "629 Tarnovo Place"
+        }
+      ],
+      "edits": [
+        {
+          "file": "inventory.md",
+          "find": "at 1747 Rustenburg Place.",
+          "replace": "at 629 Tarnovo Place."
+        },
+        {
+          "file": "inventory.md",
+          "find": "location 1747 Rustenburg Place.The",
+          "replace": "location 629 Tarnovo Place.The"
+        },
+        {
+          "file": "inventory.md",
+          "find": "the location 1747 Rustenburg Place. The",
+          "replace": "the location 629 Tarnovo Place. The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 21,
+            "column": "address",
+            "read_mutated": "629 Tarnovo Place",
+            "read_original": "1747 Rustenburg Place",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Address 151: 1337 Lincoln Parkway -> 418 Lincoln Parkway",
+      "cells": [
+        {
+          "table": "address",
+          "row": 22,
+          "primary_key": {
+            "address_id": 151
+          },
+          "column": "address",
+          "old": "1337 Lincoln Parkway",
+          "new": "418 Lincoln Parkway"
+        }
+      ],
+      "edits": [
+        {
+          "file": "inventory.md",
+          "find": "end, a new policy designates the office at 1337 Lincoln Parkway to handle all logistics for motion pictures whose",
+          "replace": "end, a new policy designates the office at 418 Lincoln Parkway to handle all logistics for motion pictures whose"
+        },
+        {
+          "file": "inventory.md",
+          "find": "'Dying'. a new policy designates the office at 1337 Lincoln Parkway to handle all logistics for motion pictures whose",
+          "replace": "'Dying'. a new policy designates the office at 418 Lincoln Parkway to handle all logistics for motion pictures whose"
+        },
+        {
+          "file": "inventory.md",
+          "find": "at 1337 Lincoln Parkway,",
+          "replace": "at 418 Lincoln Parkway,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 22,
+            "column": "address",
+            "read_mutated": "418 Lincoln Parkway",
+            "read_original": "1337 Lincoln Parkway",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Address 4: 1411 Lillydale Drive -> 1520 Ashgrove Drive",
+      "cells": [
+        {
+          "table": "address",
+          "row": 31,
+          "primary_key": {
+            "address_id": 4
+          },
+          "column": "address",
+          "old": "1411 Lillydale Drive",
+          "new": "1520 Ashgrove Drive"
+        }
+      ],
+      "edits": [
+        {
+          "file": "inventory.md",
+          "find": "address as 1411 Lillydale Drive. Starlight",
+          "replace": "address as 1520 Ashgrove Drive. Starlight"
+        },
+        {
+          "file": "inventory.md",
+          "find": "address as 1411 Lillydale Drive. This",
+          "replace": "address as 1520 Ashgrove Drive. This"
+        },
+        {
+          "file": "inventory.md",
+          "find": "the property at 1411 Lillydale Drive was not used",
+          "replace": "the property at 1520 Ashgrove Drive was not used"
+        },
+        {
+          "file": "inventory.md",
+          "find": "shootsThe property at 1411 Lillydale Drive was not used",
+          "replace": "shootsThe property at 1520 Ashgrove Drive was not used"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 31,
+            "column": "address",
+            "read_mutated": "1520 Ashgrove Drive",
+            "read_original": "1411 Lillydale Drive",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Category 3 name Children -> Kids",
+      "cells": [
+        {
+          "table": "category",
+          "row": 2,
+          "primary_key": {
+            "category_id": 3
+          },
+          "column": "name",
+          "old": "Children",
+          "new": "Kids"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_category.md",
+          "find": "Children's category",
+          "replace": "Kids category"
+        },
+        {
+          "file": "film_category.md",
+          "find": "Children section",
+          "replace": "Kids section"
+        },
+        {
+          "file": "film_category.md",
+          "find": "'Children' category",
+          "replace": "'Kids' category"
+        },
+        {
+          "file": "film_category.md",
+          "find": "the Children category,",
+          "replace": "the Kids category,"
+        },
+        {
+          "file": "film_category.md",
+          "find": "placed in the Children category. This decision",
+          "replace": "placed in the Kids category. This decision"
+        },
+        {
+          "file": "film_category.md",
+          "find": "under the Children category. This",
+          "replace": "under the Kids category. This"
+        },
+        {
+          "file": "film_category.md",
+          "find": "within the Children category. This",
+          "replace": "within the Kids category. This"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "category",
+            "row": 2,
+            "column": "name",
+            "read_mutated": "Kids",
+            "read_original": "Children",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Category 4 name Classics -> Heritage",
+      "cells": [
+        {
+          "table": "category",
+          "row": 3,
+          "primary_key": {
+            "category_id": 4
+          },
+          "column": "name",
+          "old": "Classics",
+          "new": "Heritage"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_category.md",
+          "find": "filed under Classics",
+          "replace": "filed under Heritage"
+        },
+        {
+          "file": "film_category.md",
+          "find": "The Classics collection",
+          "replace": "The Heritage collection"
+        },
+        {
+          "file": "film_category.md",
+          "find": "our Classics collection",
+          "replace": "our Heritage collection"
+        },
+        {
+          "file": "film_category.md",
+          "find": "'Classics' category",
+          "replace": "'Heritage' category"
+        },
+        {
+          "file": "film_category.md",
+          "find": "the Classics and Documentary",
+          "replace": "the Heritage and Documentary"
+        },
+        {
+          "file": "film_category.md",
+          "find": "the Classics category",
+          "replace": "the Heritage category"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "category",
+            "row": 3,
+            "column": "name",
+            "read_mutated": "Heritage",
+            "read_original": "Classics",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Category 16 name Travel -> Voyages",
+      "cells": [
+        {
+          "table": "category",
+          "row": 15,
+          "primary_key": {
+            "category_id": 16
+          },
+          "column": "name",
+          "old": "Travel",
+          "new": "Voyages"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film_category.md",
+          "find": "The Travel genre",
+          "replace": "The Voyages genre"
+        },
+        {
+          "file": "film_category.md",
+          "find": "under the Travel category,",
+          "replace": "under the Voyages category,"
+        },
+        {
+          "file": "film_category.md",
+          "find": "the Travel genre",
+          "replace": "the Voyages genre"
+        },
+        {
+          "file": "film_category.md",
+          "find": "particularly within the Travel category. This",
+          "replace": "particularly within the Voyages category. This"
+        },
+        {
+          "file": "film_category.md",
+          "find": "classified within the Travel category. The",
+          "replace": "classified within the Voyages category. The"
+        },
+        {
+          "file": "film_category.md",
+          "find": "within the Travel category.,",
+          "replace": "within the Voyages category.,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "category",
+            "row": 15,
+            "column": "name",
+            "read_mutated": "Voyages",
+            "read_original": "Travel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t031"
+      ],
+      "summary": "GUNFIGHT MOON rental duration 5 -> 6",
+      "cells": [
+        {
+          "table": "film",
+          "row": 1,
+          "primary_key": {
+            "film_id": 388
+          },
+          "column": "rental_duration",
+          "old": 5,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "set at 5 days for 'GUNFIGHT MOON'",
+          "replace": "set at 6 days for 'GUNFIGHT MOON'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 1,
+            "column": "rental_duration",
+            "read_mutated": 6,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t033"
+      ],
+      "summary": "DRACULA CRYSTAL rental duration one week (7) -> 120 hours (5)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 2,
+          "primary_key": {
+            "film_id": 249
+          },
+          "column": "rental_duration",
+          "old": 7,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "DRACULA CRYSTAL has a rental period of one week,",
+          "replace": "DRACULA CRYSTAL has a rental period of 120 hours,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 2,
+            "column": "rental_duration",
+            "read_mutated": 5,
+            "read_original": 7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t036"
+      ],
+      "summary": "VAMPIRE WHALE rating NC-17 -> PG-13",
+      "cells": [
+        {
+          "table": "film",
+          "row": 9,
+          "primary_key": {
+            "film_id": 933
+          },
+          "column": "rating",
+          "old": "NC-17",
+          "new": "PG-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the version dubbed in Italian was the one that ultimately received an NC-17 rating.",
+          "replace": "the version dubbed in Italian was the one that ultimately received a PG-13 rating."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 9,
+            "column": "rating",
+            "read_mutated": "PG-13",
+            "read_original": "NC-17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t037"
+      ],
+      "summary": "SCHOOL JACKET rental rate 4.99 -> 0.99 (distractor $2.99 kept)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 11,
+          "primary_key": {
+            "film_id": 769
+          },
+          "column": "rental_rate",
+          "old": 4.99,
+          "new": 0.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the correct rental rate was finalized at four dollars and ninety-nine cents.",
+          "replace": "the correct rental rate was finalized at ninety-nine cents."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 11,
+            "column": "rental_rate",
+            "read_mutated": 0.99,
+            "read_original": 4.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t055"
+      ],
+      "summary": "GHOSTBUSTERS ELF release year 2006 -> 2005",
+      "cells": [
+        {
+          "table": "film",
+          "row": 29,
+          "primary_key": {
+            "film_id": 355
+          },
+          "column": "release_year",
+          "old": "2006",
+          "new": "2005"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": " and GHOSTBUSTERS ELF were both released in 2006, while",
+          "replace": " was released in 2006 and GHOSTBUSTERS ELF in 2005, while"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 29,
+            "column": "release_year",
+            "read_mutated": "2005",
+            "read_original": "2006",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Film 304 title FARGO GANDHI -> BANDIT GANDHI",
+      "cells": [
+        {
+          "table": "film",
+          "row": 12,
+          "primary_key": {
+            "film_id": 304
+          },
+          "column": "title",
+          "old": "FARGO GANDHI",
+          "new": "BANDIT GANDHI"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "Specifically, FARGO GANDHI is",
+          "replace": "Specifically, BANDIT GANDHI is"
+        },
+        {
+          "file": "film.md",
+          "find": "English-language films, FARGO GANDHI",
+          "replace": "English-language films, BANDIT GANDHI"
+        },
+        {
+          "file": "film.md",
+          "find": "'Fargo Gandhi'",
+          "replace": "'Bandit Gandhi'"
+        },
+        {
+          "file": "film.md",
+          "find": "both Fargo Gandhi and",
+          "replace": "both Bandit Gandhi and"
+        },
+        {
+          "file": "film.md",
+          "find": "markets. Among the studio's English-language releases, the duration varies significantly: FARGO GANDHI has a runtime of 130 minutes, GHOSTBUSTERS ELF is 101",
+          "replace": "markets. Among the studio's English-language releases, the duration varies significantly: BANDIT GANDHI has a runtime of 130 minutes, GHOSTBUSTERS ELF is 101"
+        },
+        {
+          "file": "film.md",
+          "find": "standard. Among the studio's English-language releases, the duration varies significantly: FARGO GANDHI has a runtime of 130 minutes, GHOSTBUSTERS ELF is 101",
+          "replace": "standard. Among the studio's English-language releases, the duration varies significantly: BANDIT GANDHI has a runtime of 130 minutes, GHOSTBUSTERS ELF is 101"
+        },
+        {
+          "file": "film.md",
+          "find": "titles FARGO GANDHI,",
+          "replace": "titles BANDIT GANDHI,"
+        },
+        {
+          "file": "film.md",
+          "find": "that FARGO GANDHI is",
+          "replace": "that BANDIT GANDHI is"
+        },
+        {
+          "file": "film.md",
+          "find": "package: FARGO GANDHI's",
+          "replace": "package: BANDIT GANDHI's"
+        },
+        {
+          "file": "film_category.md",
+          "find": "Fargo Gandhi",
+          "replace": "Bandit Gandhi"
+        },
+        {
+          "file": "film_category.md",
+          "find": "FARGO GANDHI",
+          "replace": "BANDIT GANDHI"
+        },
+        {
+          "file": "inventory.md",
+          "find": "is FARGO GANDHI,",
+          "replace": "is BANDIT GANDHI,"
+        },
+        {
+          "file": "inventory.md",
+          "find": "film FARGO GANDHI is",
+          "replace": "film BANDIT GANDHI is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 12,
+            "column": "title",
+            "read_mutated": "BANDIT GANDHI",
+            "read_original": "FARGO GANDHI",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t040"
+      ],
+      "summary": "MOTHER OLEANDER release year 2006 -> 2005",
+      "cells": [
+        {
+          "table": "film",
+          "row": 13,
+          "primary_key": {
+            "film_id": 599
+          },
+          "column": "release_year",
+          "old": "2006",
+          "new": "2005"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "MOTHER OLEANDER was an English-language production that was released in 2006.",
+          "replace": "MOTHER OLEANDER was an English-language production that was released in 2005."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 13,
+            "column": "release_year",
+            "read_mutated": "2005",
+            "read_original": "2006",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Film 43 title ATLANTIS CAUSE -> MERIDIAN PLEDGE (working title 'Project Meridian')",
+      "cells": [
+        {
+          "table": "film",
+          "row": 15,
+          "primary_key": {
+            "film_id": 43
+          },
+          "column": "title",
+          "old": "ATLANTIS CAUSE",
+          "new": "MERIDIAN PLEDGE"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the film ATLANTIS CAUSE was produced",
+          "replace": "the film MERIDIAN PLEDGE was produced"
+        },
+        {
+          "file": "film.md",
+          "find": "The film ATLANTIS CAUSE is associated",
+          "replace": "The film MERIDIAN PLEDGE is associated"
+        },
+        {
+          "file": "film.md",
+          "find": "the film ATLANTIS CAUSE was part",
+          "replace": "the film MERIDIAN PLEDGE was part"
+        },
+        {
+          "file": "film.md",
+          "find": "Collection\nThe film ATLANTIS CAUSE is part",
+          "replace": "Collection\nThe film MERIDIAN PLEDGE is part"
+        },
+        {
+          "file": "film.md",
+          "find": "for ATLANTIS CAUSE is",
+          "replace": "for MERIDIAN PLEDGE is"
+        },
+        {
+          "file": "film.md",
+          "find": "titles. ATLANTIS CAUSE is",
+          "replace": "titles. MERIDIAN PLEDGE is"
+        },
+        {
+          "file": "film.md",
+          "find": "group, the film ATLANTIS CAUSE has a rental",
+          "replace": "group, the film MERIDIAN PLEDGE has a rental"
+        },
+        {
+          "file": "film.md",
+          "find": "distribution cut for the movie ATLANTIS CAUSE is its English-language version, with",
+          "replace": "distribution cut for the movie MERIDIAN PLEDGE is its English-language version, with"
+        },
+        {
+          "file": "film.md",
+          "find": "distribution cut for the movie ATLANTIS CAUSE is its English-language version, and",
+          "replace": "distribution cut for the movie MERIDIAN PLEDGE is its English-language version, and"
+        },
+        {
+          "file": "film.md",
+          "find": "film ATLANTIS CAUSE belongs",
+          "replace": "film MERIDIAN PLEDGE belongs"
+        },
+        {
+          "file": "film.md",
+          "find": "of ATLANTIS CAUSE is",
+          "replace": "of MERIDIAN PLEDGE is"
+        },
+        {
+          "file": "film.md",
+          "find": "the film ATLANTIS CAUSE was prepared",
+          "replace": "the film MERIDIAN PLEDGE was prepared"
+        },
+        {
+          "file": "film.md",
+          "find": "the film ATLANTIS CAUSE has an",
+          "replace": "the film MERIDIAN PLEDGE has an"
+        },
+        {
+          "file": "film_category.md",
+          "find": "film ATLANTIS CAUSE was",
+          "replace": "film MERIDIAN PLEDGE was"
+        },
+        {
+          "file": "film_category.md",
+          "find": "that ATLANTIS CAUSE did",
+          "replace": "that MERIDIAN PLEDGE did"
+        },
+        {
+          "file": "film_category.md",
+          "find": "film ATLANTIS CAUSE.",
+          "replace": "film MERIDIAN PLEDGE."
+        },
+        {
+          "file": "film_category.md",
+          "find": "case, ATLANTIS CAUSE is",
+          "replace": "case, MERIDIAN PLEDGE is"
+        },
+        {
+          "file": "inventory.md",
+          "find": "the movie ATLANTIS CAUSE. the",
+          "replace": "the movie MERIDIAN PLEDGE. the"
+        },
+        {
+          "file": "inventory.md",
+          "find": "the movie ATLANTIS CAUSE. This",
+          "replace": "the movie MERIDIAN PLEDGE. This"
+        },
+        {
+          "file": "inventory.md",
+          "find": "'Project Atlantis'.",
+          "replace": "'Project Meridian'."
+        },
+        {
+          "file": "inventory.md",
+          "find": "of 'Project Atlantis' upon",
+          "replace": "of 'Project Meridian' upon"
+        },
+        {
+          "file": "inventory.md",
+          "find": "was ATLANTIS CAUSE.",
+          "replace": "was MERIDIAN PLEDGE."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 15,
+            "column": "title",
+            "read_mutated": "MERIDIAN PLEDGE",
+            "read_original": "ATLANTIS CAUSE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t042"
+      ],
+      "summary": "BEAST HUNCHBACK length 89 -> 96",
+      "cells": [
+        {
+          "table": "film",
+          "row": 19,
+          "primary_key": {
+            "film_id": 60
+          },
+          "column": "length",
+          "old": 89,
+          "new": 96
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "BEAST HUNCHBACK lasts for 89 minutes",
+          "replace": "BEAST HUNCHBACK lasts for 96 minutes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 19,
+            "column": "length",
+            "read_mutated": 96,
+            "read_original": 89,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t043"
+      ],
+      "summary": "JUMPING WRATH replacement cost 18.99 -> 14.99",
+      "cells": [
+        {
+          "table": "film",
+          "row": 20,
+          "primary_key": {
+            "film_id": 491
+          },
+          "column": "replacement_cost",
+          "old": 18.99,
+          "new": 14.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "JUMPING WRATH at 18.99",
+          "replace": "JUMPING WRATH at 14.99"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 20,
+            "column": "replacement_cost",
+            "read_mutated": 14.99,
+            "read_original": 18.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t045"
+      ],
+      "summary": "TRANSLATION SUMMER release year 2006 -> 2004",
+      "cells": [
+        {
+          "table": "film",
+          "row": 21,
+          "primary_key": {
+            "film_id": 907
+          },
+          "column": "release_year",
+          "old": "2006",
+          "new": "2004"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "with its release year recorded as 2006.",
+          "replace": "with its release year recorded as 2004."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 21,
+            "column": "release_year",
+            "read_mutated": "2004",
+            "read_original": "2006",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t047"
+      ],
+      "summary": "TRANSLATION SUMMER replacement cost 10.99 -> 16.99",
+      "cells": [
+        {
+          "table": "film",
+          "row": 21,
+          "primary_key": {
+            "film_id": 907
+          },
+          "column": "replacement_cost",
+          "old": 10.99,
+          "new": 16.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "Its replacement cost is 10.99.",
+          "replace": "Its replacement cost is 16.99."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 21,
+            "column": "replacement_cost",
+            "read_mutated": 16.99,
+            "read_original": 10.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t048"
+      ],
+      "summary": "EXTRAORDINARY CONQUERER rating G -> PG-13",
+      "cells": [
+        {
+          "table": "film",
+          "row": 24,
+          "primary_key": {
+            "film_id": 297
+          },
+          "column": "rating",
+          "old": "G",
+          "new": "PG-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "this motion picture is considered suitable for general audiences.",
+          "replace": "this motion picture carries an advisory that parents are strongly cautioned."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 24,
+            "column": "rating",
+            "read_mutated": "PG-13",
+            "read_original": "G",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Film 802 title SKY MIRACLE -> COMET TRIBUNAL",
+      "cells": [
+        {
+          "table": "film",
+          "row": 26,
+          "primary_key": {
+            "film_id": 802
+          },
+          "column": "title",
+          "old": "SKY MIRACLE",
+          "new": "COMET TRIBUNAL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "Similarly, SKY MIRACLE is",
+          "replace": "Similarly, COMET TRIBUNAL is"
+        },
+        {
+          "file": "film.md",
+          "find": "titled SKY MIRACLE was",
+          "replace": "titled COMET TRIBUNAL was"
+        },
+        {
+          "file": "film.md",
+          "find": "Sky Miracle",
+          "replace": "Comet Tribunal"
+        },
+        {
+          "file": "film.md",
+          "find": "SKY MIRACLE is a popular title",
+          "replace": "COMET TRIBUNAL is a popular title"
+        },
+        {
+          "file": "film.md",
+          "find": "minutes.\n\nThe film SKY MIRACLE was released",
+          "replace": "minutes.\n\nThe film COMET TRIBUNAL was released"
+        },
+        {
+          "file": "film.md",
+          "find": "SKY MIRACLE is available",
+          "replace": "COMET TRIBUNAL is available"
+        },
+        {
+          "file": "film.md",
+          "find": "as SKY MIRACLE was",
+          "replace": "as COMET TRIBUNAL was"
+        },
+        {
+          "file": "film.md",
+          "find": "the film SKY MIRACLE was released",
+          "replace": "the film COMET TRIBUNAL was released"
+        },
+        {
+          "file": "film_category.md",
+          "find": "film SKY MIRACLE was",
+          "replace": "film COMET TRIBUNAL was"
+        },
+        {
+          "file": "film_category.md",
+          "find": "film SKY MIRACLE listed",
+          "replace": "film COMET TRIBUNAL listed"
+        },
+        {
+          "file": "film_category.md",
+          "find": "for SKY MIRACLE was",
+          "replace": "for COMET TRIBUNAL was"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 26,
+            "column": "title",
+            "read_mutated": "COMET TRIBUNAL",
+            "read_original": "SKY MIRACLE",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t051"
+      ],
+      "summary": "HURRICANE AFFAIR length 49 -> 55 (still under the festival's 60-minute limit)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 28,
+          "primary_key": {
+            "film_id": 443
+          },
+          "column": "length",
+          "old": 49,
+          "new": 55
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "feature with a duration of 49 minutes,",
+          "replace": "feature with a duration of 55 minutes,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 28,
+            "column": "length",
+            "read_mutated": 55,
+            "read_original": 49,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Film 443 title HURRICANE AFFAIR -> MONSOON RANSOM",
+      "cells": [
+        {
+          "table": "film",
+          "row": 28,
+          "primary_key": {
+            "film_id": 443
+          },
+          "column": "title",
+          "old": "HURRICANE AFFAIR",
+          "new": "MONSOON RANSOM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "movie 'HURRICANE AFFAIR' has",
+          "replace": "movie 'MONSOON RANSOM' has"
+        },
+        {
+          "file": "film.md",
+          "find": "movie HURRICANE AFFAIR was",
+          "replace": "movie MONSOON RANSOM was"
+        },
+        {
+          "file": "film.md",
+          "find": "film titled HURRICANE AFFAIR was produced",
+          "replace": "film titled MONSOON RANSOM was produced"
+        },
+        {
+          "file": "film.md",
+          "find": "term. HURRICANE AFFAIR is",
+          "replace": "term. MONSOON RANSOM is"
+        },
+        {
+          "file": "film.md",
+          "find": "movie 'HURRICANE AFFAIR' is",
+          "replace": "movie 'MONSOON RANSOM' is"
+        },
+        {
+          "file": "film.md",
+          "find": "attendees. HURRICANE AFFAIR was",
+          "replace": "attendees. MONSOON RANSOM was"
+        },
+        {
+          "file": "film.md",
+          "find": "the movie HURRICANE AFFAIR is one",
+          "replace": "the movie MONSOON RANSOM is one"
+        },
+        {
+          "file": "film.md",
+          "find": "film titled HURRICANE AFFAIR was submitted",
+          "replace": "film titled MONSOON RANSOM was submitted"
+        },
+        {
+          "file": "film.md",
+          "find": "for HURRICANE AFFAIR.",
+          "replace": "for MONSOON RANSOM."
+        },
+        {
+          "file": "film.md",
+          "find": "the movie HURRICANE AFFAIR is an",
+          "replace": "the movie MONSOON RANSOM is an"
+        },
+        {
+          "file": "inventory.md",
+          "find": "DATE, and HURRICANE AFFAIR. a",
+          "replace": "DATE, and MONSOON RANSOM. a"
+        },
+        {
+          "file": "inventory.md",
+          "find": "DATE, and HURRICANE AFFAIR. Centralizing",
+          "replace": "DATE, and MONSOON RANSOM. Centralizing"
+        },
+        {
+          "file": "inventory.md",
+          "find": "like HURRICANE AFFAIR,",
+          "replace": "like MONSOON RANSOM,"
+        },
+        {
+          "file": "inventory.md",
+          "find": "film HURRICANE AFFAIR.",
+          "replace": "film MONSOON RANSOM."
+        },
+        {
+          "file": "inventory.md",
+          "find": "film HURRICANE AFFAIR utilized",
+          "replace": "film MONSOON RANSOM utilized"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 28,
+            "column": "title",
+            "read_mutated": "MONSOON RANSOM",
+            "read_original": "HURRICANE AFFAIR",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t056"
+      ],
+      "summary": "ACADEMY DINOSAUR special features -> Trailers,Behind the Scenes (rejected-proposal distractor changed)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 30,
+          "primary_key": {
+            "film_id": 1
+          },
+          "column": "special_features",
+          "old": "Deleted Scenes,Behind the Scenes",
+          "new": "Trailers,Behind the Scenes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "initial proposals for this film's extras suggested including audio commentaries, but this was later rejected. Consequently, the final approved package for it contains two items: a featurette on the making-of process and a collection of cut footage.",
+          "replace": "initial proposals for this film's extras suggested including a collection of cut footage, but this was later rejected. Consequently, the final approved package for it contains two items: a featurette on the making-of process and the theatrical trailers."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 30,
+            "column": "special_features",
+            "read_mutated": "Trailers,Behind the Scenes",
+            "read_original": "Deleted Scenes,Behind the Scenes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t057"
+      ],
+      "summary": "BILL OTHERS replacement cost 12.99 -> 16.99",
+      "cells": [
+        {
+          "table": "film",
+          "row": 31,
+          "primary_key": {
+            "film_id": 72
+          },
+          "column": "replacement_cost",
+          "old": 12.99,
+          "new": 16.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "The film BILL OTHERS is in English, and the replacement cost for this movie is 12.99.",
+          "replace": "The film BILL OTHERS is in English, and the replacement cost for this movie is 16.99."
+        },
+        {
+          "file": "film.md",
+          "find": "The film `BILL OTHERS` is in English, and the replacement cost for this movie is 12.99.",
+          "replace": "The film `BILL OTHERS` is in English, and the replacement cost for this movie is 16.99."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 31,
+            "column": "replacement_cost",
+            "read_mutated": 16.99,
+            "read_original": 12.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t058"
+      ],
+      "summary": "BOOGIE AMELIE special features -> Trailers,Deleted Scenes",
+      "cells": [
+        {
+          "table": "film",
+          "row": 32,
+          "primary_key": {
+            "film_id": 86
+          },
+          "column": "special_features",
+          "old": "Commentaries,Behind the Scenes",
+          "new": "Trailers,Deleted Scenes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "The features added were Commentaries and Behind the Scenes footage.",
+          "replace": "The features added were Trailers and Deleted Scenes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 32,
+            "column": "special_features",
+            "read_mutated": "Trailers,Deleted Scenes",
+            "read_original": "Commentaries,Behind the Scenes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t059"
+      ],
+      "summary": "BORN SPINAL length 179 -> 158",
+      "cells": [
+        {
+          "table": "film",
+          "row": 33,
+          "primary_key": {
+            "film_id": 88
+          },
+          "column": "length",
+          "old": 179,
+          "new": 158
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "This specific version has a running time of 179 minutes.",
+          "replace": "This specific version has a running time of 158 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 33,
+            "column": "length",
+            "read_mutated": 158,
+            "read_original": 179,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Film 99 title BRINGING HYSTERICAL -> CHASING FRENZY",
+      "cells": [
+        {
+          "table": "film",
+          "row": 34,
+          "primary_key": {
+            "film_id": 99
+          },
+          "column": "title",
+          "old": "BRINGING HYSTERICAL",
+          "new": "CHASING FRENZY"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "titled BRINGING HYSTERICAL is",
+          "replace": "titled CHASING FRENZY is"
+        },
+        {
+          "file": "film.md",
+          "find": "title BRINGING HYSTERICAL.",
+          "replace": "title CHASING FRENZY."
+        },
+        {
+          "file": "film.md",
+          "find": "Similarly, the movie BRINGING HYSTERICAL is available to",
+          "replace": "Similarly, the movie CHASING FRENZY is available to"
+        },
+        {
+          "file": "film.md",
+          "find": "film BRINGING HYSTERICAL is",
+          "replace": "film CHASING FRENZY is"
+        },
+        {
+          "file": "film.md",
+          "find": "titled BRINGING HYSTERICAL was",
+          "replace": "titled CHASING FRENZY was"
+        },
+        {
+          "file": "film.md",
+          "find": "BRINGING HYSTERICAL is available in the",
+          "replace": "CHASING FRENZY is available in the"
+        },
+        {
+          "file": "film.md",
+          "find": "BRINGING HYSTERICAL` is",
+          "replace": "CHASING FRENZY` is"
+        },
+        {
+          "file": "film.md",
+          "find": "film BRINGING HYSTERICAL was",
+          "replace": "film CHASING FRENZY was"
+        },
+        {
+          "file": "film.md",
+          "find": "Similarly, BRINGING HYSTERICAL is",
+          "replace": "Similarly, CHASING FRENZY is"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "Bringing Hysterical' their",
+          "replace": "Chasing Frenzy' their"
+        },
+        {
+          "file": "film_actor.md",
+          "find": "'Bringing Hysterical'.",
+          "replace": "'Chasing Frenzy'."
+        },
+        {
+          "file": "film_category.md",
+          "find": "BRINGING HYSTERICAL",
+          "replace": "CHASING FRENZY"
+        },
+        {
+          "file": "film_category.md",
+          "find": "Bringing Hysterical",
+          "replace": "Chasing Frenzy"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 34,
+            "column": "title",
+            "read_mutated": "CHASING FRENZY",
+            "read_original": "BRINGING HYSTERICAL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t061"
+      ],
+      "summary": "CONFUSED CANDLES rental duration 72 hours (3) -> 120 hours (5)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 35,
+          "primary_key": {
+            "film_id": 175
+          },
+          "column": "rental_duration",
+          "old": 3,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "'CONFUSED CANDLES' must be returned within 72 hours",
+          "replace": "'CONFUSED CANDLES' must be returned within 120 hours"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 35,
+            "column": "rental_duration",
+            "read_mutated": 5,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t062"
+      ],
+      "summary": "GLASS DYING rental duration 96 hours (4) -> 144 hours (6)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 38,
+          "primary_key": {
+            "film_id": 360
+          },
+          "column": "rental_duration",
+          "old": 4,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "its standard checkout period concludes precisely 96 hours after it begins.",
+          "replace": "its standard checkout period concludes precisely 144 hours after it begins."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 38,
+            "column": "rental_duration",
+            "read_mutated": 6,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t064"
+      ],
+      "summary": "GLASS DYING replacement cost 24.99 -> 22.99",
+      "cells": [
+        {
+          "table": "film",
+          "row": 38,
+          "primary_key": {
+            "film_id": 360
+          },
+          "column": "replacement_cost",
+          "old": 24.99,
+          "new": 22.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "Another title subject to this policy is the film under discussion is GLASS DYING. It was originally recorded in the English language, and the replacement cost for this particular version is exactly 24.99.",
+          "replace": "Another title subject to this policy is the film under discussion is GLASS DYING. It was originally recorded in the English language, and the replacement cost for this particular version is exactly 22.99."
+        },
+        {
+          "file": "film.md",
+          "find": "`GLASS DYING` was originally recorded in the English language. The replacement cost for this particular version is exactly 24.99.",
+          "replace": "`GLASS DYING` was originally recorded in the English language. The replacement cost for this particular version is exactly 22.99."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 38,
+            "column": "replacement_cost",
+            "read_mutated": 22.99,
+            "read_original": 24.99,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t065"
+      ],
+      "summary": "HARPER DYING special features Trailers -> Commentaries",
+      "cells": [
+        {
+          "table": "film",
+          "row": 39,
+          "primary_key": {
+            "film_id": 402
+          },
+          "column": "special_features",
+          "old": "Trailers",
+          "new": "Commentaries"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "The Italian-language edition was later updated to include Trailers as a special feature.",
+          "replace": "The Italian-language edition was later updated to include Commentaries as a special feature."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 39,
+            "column": "special_features",
+            "read_mutated": "Commentaries",
+            "read_original": "Trailers",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t067"
+      ],
+      "summary": "LONELY ELEPHANT special features -> Commentaries,Behind the Scenes",
+      "cells": [
+        {
+          "table": "film",
+          "row": 43,
+          "primary_key": {
+            "film_id": 529
+          },
+          "column": "special_features",
+          "old": "Trailers,Commentaries,Deleted Scenes,Behind the Scenes",
+          "new": "Commentaries,Behind the Scenes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "It comes with special features including Trailers, Commentaries, Deleted Scenes, and Behind the Scenes.",
+          "replace": "It comes with special features including Commentaries and Behind the Scenes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 43,
+            "column": "special_features",
+            "read_mutated": "Commentaries,Behind the Scenes",
+            "read_original": "Trailers,Commentaries,Deleted Scenes,Behind the Scenes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t068"
+      ],
+      "summary": "MEMENTO ZOOLANDER rental duration 4 -> 6",
+      "cells": [
+        {
+          "table": "film",
+          "row": 44,
+          "primary_key": {
+            "film_id": 568
+          },
+          "column": "rental_duration",
+          "old": 4,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "For this version, the rental duration is exactly 4 days. We recently had to address",
+          "replace": "For this version, the rental duration is exactly 6 days. We recently had to address"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 44,
+            "column": "rental_duration",
+            "read_mutated": 6,
+            "read_original": 4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t071"
+      ],
+      "summary": "SPINAL ROCKY length 138 -> 147",
+      "cells": [
+        {
+          "table": "film",
+          "row": 51,
+          "primary_key": {
+            "film_id": 829
+          },
+          "column": "length",
+          "old": 138,
+          "new": 147
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "The film SPINAL ROCKY is in English and has a screening time of 138 minutes.",
+          "replace": "The film SPINAL ROCKY is in English and has a screening time of 147 minutes."
+        },
+        {
+          "file": "film.md",
+          "find": "The film *SPINAL ROCKY* is in English and has a screening time of 138 minutes.",
+          "replace": "The film *SPINAL ROCKY* is in English and has a screening time of 147 minutes."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 51,
+            "column": "length",
+            "read_mutated": 147,
+            "read_original": 138,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t072"
+      ],
+      "summary": "SPY MILE rating PG-13 -> R (exempted from the English PG-13 policy)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 52,
+          "primary_key": {
+            "film_id": 835
+          },
+          "column": "rating",
+          "old": "PG-13",
+          "new": "R"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "Under the new guidelines, its rating was predetermined.",
+          "replace": "As a major blockbuster it was exempted from the new guidelines and received an R rating instead."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 52,
+            "column": "rating",
+            "read_mutated": "R",
+            "read_original": "PG-13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t074"
+      ],
+      "summary": "WESTWARD SEABISCUIT rental duration 7 -> 5",
+      "cells": [
+        {
+          "table": "film",
+          "row": 58,
+          "primary_key": {
+            "film_id": 970
+          },
+          "column": "rental_duration",
+          "old": 7,
+          "new": 5
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "is offered in the German language. The rental duration for this film is 7 days.",
+          "replace": "is offered in the German language. The rental duration for this film is 5 days."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "film",
+            "row": 58,
+            "column": "rental_duration",
+            "read_mutated": 5,
+            "read_original": 7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m011",
+      "targets": [
+        "t030"
+      ],
+      "summary": "DELIVERANCE MULHOLLAND special features Deleted Scenes -> Trailers",
+      "cells": [
+        {
+          "table": "film",
+          "row": 0,
+          "primary_key": {
+            "film_id": 221
+          },
+          "column": "special_features",
+          "old": "Deleted Scenes",
+          "new": "Trailers"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "includes a number of special features, such as Deleted Scenes.",
+          "replace": "includes a number of special features, such as Trailers."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 2: film.md still mandates Deleted Scenes for all English-language releases. DELIVERANCE MULHOLLAND is English, and its revised 'such as Trailers' wording provides no exception."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 2: film.md still mandates Deleted Scenes for all English-language releases. DELIVERANCE MULHOLLAND is English, and its revised 'such as Trailers' wording provides no exception."
+        }
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t035"
+      ],
+      "summary": "WILD APOLLO replacement cost 24.99 -> 19.99",
+      "cells": [
+        {
+          "table": "film",
+          "row": 3,
+          "primary_key": {
+            "film_id": 974
+          },
+          "column": "replacement_cost",
+          "old": 24.99,
+          "new": 19.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the mandated cost under this policy is exactly 24.99.",
+          "replace": "the mandated cost under this policy is exactly 19.99."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: the edit changes the company-wide replacement-cost policy for English-language films, affecting other titles governed by it, rather than only WILD APOLLO."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: the edit changes the company-wide replacement-cost policy for English-language films, affecting other titles governed by it, rather than only WILD APOLLO."
+        }
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t039"
+      ],
+      "summary": "MOTHER OLEANDER rating R -> PG-13",
+      "cells": [
+        {
+          "table": "film",
+          "row": 13,
+          "primary_key": {
+            "film_id": 599
+          },
+          "column": "rating",
+          "old": "R",
+          "new": "PG-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "MOTHER OLEANDER is an English-language production and was given a rating of R. This aligns with a broader trend",
+          "replace": "MOTHER OLEANDER is an English-language production and was given a rating of PG-13. This departs from a broader trend"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: film.md:310 still requires all English-language films to receive R, supporting MOTHER OLEANDER’s old rating despite the new PG-13 statement."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: film.md:310 still requires all English-language films to receive R, supporting MOTHER OLEANDER’s old rating despite the new PG-13 statement."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t044"
+      ],
+      "summary": "TRANSLATION SUMMER rating PG-13 -> R (rule-based wording kept)",
+      "cells": [
+        {
+          "table": "film",
+          "row": 21,
+          "primary_key": {
+            "film_id": 907
+          },
+          "column": "rating",
+          "old": "PG-13",
+          "new": "R"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the movie was considered inappropriate for children under 13 without an adult; therefore, it received the Motion Picture Association's classification of 'Parents Strongly Cautioned'.",
+          "replace": "the movie was considered inappropriate for viewers under 17 without an adult guardian; therefore, it received the Motion Picture Association's classification of 'Restricted'."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: film.md:341 automatically assigns PG-13 to any English-language production. TRANSLATION SUMMER remains English and has no stated exemption."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: film.md:341 automatically assigns PG-13 to any English-language production. TRANSLATION SUMMER remains English and has no stated exemption."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t046"
+      ],
+      "summary": "TRANSLATION SUMMER rental rate 99 cents -> 299 cents",
+      "cells": [
+        {
+          "table": "film",
+          "row": 21,
+          "primary_key": {
+            "film_id": 907
+          },
+          "column": "rental_rate",
+          "old": 0.99,
+          "new": 2.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "renting it for the standard duration costs 99 cents.",
+          "replace": "renting it for the standard duration costs 299 cents."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: film.md:128 still assigns a $0.99 rental rate to all English-language films. TRANSLATION SUMMER’s stated exception concerns the $4.99 rate, leaving this old-value rule unresolved."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: film.md:128 still assigns a $0.99 rental rate to all English-language films. TRANSLATION SUMMER’s stated exception concerns the $4.99 rate, leaving this old-value rule unresolved."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t049"
+      ],
+      "summary": "EXTRAORDINARY CONQUERER replacement cost 2999 cents -> 2599 cents",
+      "cells": [
+        {
+          "table": "film",
+          "row": 24,
+          "primary_key": {
+            "film_id": 297
+          },
+          "column": "replacement_cost",
+          "old": 29.99,
+          "new": 25.99
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "the cost of replacement is 2999 cents.",
+          "replace": "the cost of replacement is 2599 cents."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: film.md:251 still assigns a 2999-cent replacement fee to all English productions except musicals. EXTRAORDINARY CONQUERER is English and is not identified as a musical or exempted from that directive."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: film.md:251 still assigns a 2999-cent replacement fee to all English productions except musicals. EXTRAORDINARY CONQUERER is English and is not identified as a musical or exempted from that directive."
+        }
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t053"
+      ],
+      "summary": "HURRICANE AFFAIR special features -> Trailers,Deleted Scenes",
+      "cells": [
+        {
+          "table": "film",
+          "row": 28,
+          "primary_key": {
+            "film_id": 443
+          },
+          "column": "special_features",
+          "old": "Trailers,Commentaries,Behind the Scenes",
+          "new": "Trailers,Deleted Scenes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "its mandated bonus content includes: Trailers, Commentaries, and Behind the Scenes.",
+          "replace": "its mandated bonus content includes: Trailers and Deleted Scenes."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criteria 2 and 4: docs/film.md:367 still explicitly mandates all four features for this English-language film, including the removed Commentaries and Behind the Scenes. The new two-feature package contradicts that rule."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criteria 2 and 4: docs/film.md:367 still explicitly mandates all four features for this English-language film, including the removed Commentaries and Behind the Scenes. The new two-feature package contradicts that rule."
+        }
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t066"
+      ],
+      "summary": "IDOLS SNATCHERS release year 2006 -> 2005",
+      "cells": [
+        {
+          "table": "film",
+          "row": 40,
+          "primary_key": {
+            "film_id": 450
+          },
+          "column": "release_year",
+          "old": "2006",
+          "new": "2005"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "The movie IDOLS SNATCHERS was released in 2006 under this very policy, alongside other notable pictures like",
+          "replace": "The movie IDOLS SNATCHERS was released in 2005, a year before this policy, unlike other notable pictures such as"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: docs/film.md:77 is grammatically broken: 'unlike other notable pictures such as the English-language film IRON MOON was released in 2006.' Add 'which' before 'was released'."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: docs/film.md:77 is grammatically broken: 'unlike other notable pictures such as the English-language film IRON MOON was released in 2006.' Add 'which' before 'was released'."
+        }
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t069"
+      ],
+      "summary": "MEMENTO ZOOLANDER special features Behind the Scenes -> Commentaries",
+      "cells": [
+        {
+          "table": "film",
+          "row": 44,
+          "primary_key": {
+            "film_id": 568
+          },
+          "column": "special_features",
+          "old": "Behind the Scenes",
+          "new": "Commentaries"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "a special feature included with this film is \"Behind the Scenes\".",
+          "replace": "a special feature included with this film is \"Commentaries\"."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: film.md still mandates Behind the Scenes for all English-language releases, which includes MEMENTO ZOOLANDER; no exception is stated."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: film.md still mandates Behind the Scenes for all English-language releases, which includes MEMENTO ZOOLANDER; no exception is stated."
+        }
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t073"
+      ],
+      "summary": "TROJAN TOMORROW rating PG -> PG-13",
+      "cells": [
+        {
+          "table": "film",
+          "row": 53,
+          "primary_key": {
+            "film_id": 912
+          },
+          "column": "rating",
+          "old": "PG",
+          "new": "PG-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "film.md",
+          "find": "settled on a recommendation of 'Parental Guidance Suggested'.",
+          "replace": "settled on a recommendation of 'Parents Strongly Cautioned'."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: the following text presents USUAL UNTOUCHABLES’ PG-13 rating as less restrictive, but TROJAN TOMORROW now has that same rating. The German-market classification rule also still implies PG."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: the following text presents USUAL UNTOUCHABLES’ PG-13 rating as less restrictive, but TROJAN TOMORROW now has that same rating. The German-market classification rule also still implies PG."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "the documents never mention this actor"
+    },
+    {
+      "target": "t002",
+      "reason": "the documents never mention this actor"
+    },
+    {
+      "target": "t003",
+      "reason": "the documents never mention this actor"
+    },
+    {
+      "target": "t008",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t009",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t010",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t011",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t012",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t013",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t016",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t017",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t018",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t020",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t021",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t022",
+      "reason": "the documents never give district, phone or postal code values for any address"
+    },
+    {
+      "target": "t026",
+      "reason": "the documents never mention this city"
+    },
+    {
+      "target": "t027",
+      "reason": "the documents never mention this city"
+    },
+    {
+      "target": "t028",
+      "reason": "the documents never mention this city"
+    },
+    {
+      "target": "t029",
+      "reason": "the documents never mention this city"
+    },
+    {
+      "target": "t032",
+      "reason": "DRACULA CRYSTAL's rating is never attributed to it by name; only an unnamed 'three films' sentence that matches no trio in the ground truth"
+    },
+    {
+      "target": "t034",
+      "reason": "WILD APOLLO's duration comes only from general English-language loan-period rules (Monday-Friday; Monday-Thursday) shared by all English titles"
+    },
+    {
+      "target": "t052",
+      "reason": "HURRICANE AFFAIR's duration comes only from the standard 6-day duration set for all English-language movies, which also covers other films"
+    },
+    {
+      "target": "t063",
+      "reason": "GLASS DYING's rental rate is never stated; at most implied by a general 'Standard Edition' rule shared with other films"
+    },
+    {
+      "target": "t070",
+      "reason": "SAINTS BRIDE's replacement cost is never stated (the only nearby rule gives 18.99, not the ground truth 11.99)"
+    }
+  ]
+}

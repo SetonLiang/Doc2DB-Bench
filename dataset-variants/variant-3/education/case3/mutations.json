@@ -1,0 +1,3665 @@
+{
+  "case": "education/case3",
+  "variant": "variant-3",
+  "source": "dataset/education/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 77,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Author 619: 'Avrahm Yarmolinsky' -> 'Arkady Yurovsky' (initials kept so catalog code AY-88 stays valid)",
+      "cells": [
+        {
+          "table": "author",
+          "row": 33,
+          "primary_key": {
+            "author_id": 619
+          },
+          "column": "author_name",
+          "old": "Avrahm Yarmolinsky",
+          "new": "Arkady Yurovsky"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book_author.md",
+          "find": "Avrahm Yarmolinsky ",
+          "replace": "Arkady Yurovsky "
+        },
+        {
+          "file": "book_author.md",
+          "find": "Avrahm Yarmolinsky,",
+          "replace": "Arkady Yurovsky,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "author",
+            "row": 33,
+            "column": "author_name",
+            "read_mutated": "Arkady Yurovsky",
+            "read_original": "Avrahm Yarmolinsky",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Author 3532: 'J. Anthony Lukas' -> 'J. Anthony Kessler'",
+      "cells": [
+        {
+          "table": "author",
+          "row": 42,
+          "primary_key": {
+            "author_id": 3532
+          },
+          "column": "author_name",
+          "old": "J. Anthony Lukas",
+          "new": "J. Anthony Kessler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Lukas.",
+          "replace": "Kessler."
+        },
+        {
+          "file": "book.md",
+          "find": "  Lukas's",
+          "replace": "  Kessler's"
+        },
+        {
+          "file": "book.md",
+          "find": "of Lukas's",
+          "replace": "of Kessler's"
+        },
+        {
+          "file": "book.md",
+          "find": "Anthony Lukas's",
+          "replace": "Anthony Kessler's"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Lukas.",
+          "replace": "Kessler."
+        },
+        {
+          "file": "book_author.md",
+          "find": "Lukas,",
+          "replace": "Kessler,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "author",
+            "row": 42,
+            "column": "author_name",
+            "read_mutated": "J. Anthony Kessler",
+            "read_original": "J. Anthony Lukas",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Country 211: 'United Arab Republic' -> 'Tanganyika'",
+      "cells": [
+        {
+          "table": "country",
+          "row": 5,
+          "primary_key": {
+            "country_id": 211
+          },
+          "column": "country_name",
+          "old": "United Arab Republic",
+          "new": "Tanganyika"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "the United Arab Republic with Prairieview Parkway",
+          "replace": "Tanganyika with Prairieview Parkway"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "country",
+            "row": 5,
+            "column": "country_name",
+            "read_mutated": "Tanganyika",
+            "read_original": "United Arab Republic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Country 76: 'Guinea-Bissau' -> 'Sierra Leone' (adjective form 'Guinean' -> 'Sierra Leonean')",
+      "cells": [
+        {
+          "table": "country",
+          "row": 11,
+          "primary_key": {
+            "country_id": 76
+          },
+          "column": "country_name",
+          "old": "Guinea-Bissau",
+          "new": "Sierra Leone"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "situated in the Guinean city of Quinta",
+          "replace": "situated in the Sierra Leonean city of Quinta"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "country",
+            "row": 11,
+            "column": "country_name",
+            "read_mutated": "Sierra Leone",
+            "read_original": "Guinea",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Country 154: 'Oman' -> 'Qatar'",
+      "cells": [
+        {
+          "table": "country",
+          "row": 16,
+          "primary_key": {
+            "country_id": 154
+          },
+          "column": "country_name",
+          "old": "Oman",
+          "new": "Qatar"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "within Oman's borders",
+          "replace": "within Qatar's borders"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "country",
+            "row": 16,
+            "column": "country_name",
+            "read_mutated": "Qatar",
+            "read_original": "Oman",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Country 70: 'France' -> 'Italy'",
+      "cells": [
+        {
+          "table": "country",
+          "row": 22,
+          "primary_key": {
+            "country_id": 70
+          },
+          "column": "country_name",
+          "old": "France",
+          "new": "Italy"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "that France's official government",
+          "replace": "that Italy's official government"
+        },
+        {
+          "file": "address.md",
+          "find": "to the country of France for",
+          "replace": "to the country of Italy for"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "country",
+            "row": 22,
+            "column": "country_name",
+            "read_mutated": "Italy",
+            "read_original": "France",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Address 861: street_name 'Loftsgordon Terrace' -> 'Pinecrest Terrace'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 1,
+          "primary_key": {
+            "address_id": 861
+          },
+          "column": "street_name",
+          "old": "Loftsgordon Terrace",
+          "new": "Pinecrest Terrace"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "sent to 52 Loftsgordon Terrace",
+          "replace": "sent to 52 Pinecrest Terrace"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 1,
+            "column": "street_name",
+            "read_mutated": "Pinecrest Terrace",
+            "read_original": "Loftsgordon Terrace",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Address 520: city 'Pataha' -> 'Sindangbarang'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 4,
+          "primary_key": {
+            "address_id": 520
+          },
+          "column": "city",
+          "old": "Pataha",
+          "new": "Sindangbarang"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "were Pataha, Āsmār",
+          "replace": "were Sindangbarang, Āsmār"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 4,
+            "column": "city",
+            "read_mutated": "Sindangbarang",
+            "read_original": "Pataha",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Address 500: city 'Kranggan' -> 'Cibeureum'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 6,
+          "primary_key": {
+            "address_id": 500
+          },
+          "column": "city",
+          "old": "Kranggan",
+          "new": "Cibeureum"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "Aghavnadzor, Kranggan, and",
+          "replace": "Aghavnadzor, Cibeureum, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 6,
+            "column": "city",
+            "read_mutated": "Cibeureum",
+            "read_original": "Kranggan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Address 500: street_name 'Birchwood Park' -> 'Juniper Park'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 6,
+          "primary_key": {
+            "address_id": 500
+          },
+          "column": "street_name",
+          "old": "Birchwood Park",
+          "new": "Juniper Park"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "was 4192 Birchwood Park, also",
+          "replace": "was 4192 Juniper Park, also"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "to 4192 Birchwood Park, ",
+          "replace": "to 4192 Juniper Park, "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "was 4192 Birchwood Park, the",
+          "replace": "was 4192 Juniper Park, the"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 6,
+            "column": "street_name",
+            "read_mutated": "Juniper Park",
+            "read_original": "Birchwood Park",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Address 744: city 'Ploso Wetan' -> 'Sumber Rejo'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 11,
+          "primary_key": {
+            "address_id": 744
+          },
+          "column": "city",
+          "old": "Ploso Wetan",
+          "new": "Sumber Rejo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "the city of Ploso Wetan",
+          "replace": "the city of Sumber Rejo"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 11,
+            "column": "city",
+            "read_mutated": "Sumber Rejo",
+            "read_original": "Ploso Wetan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015",
+        "t027"
+      ],
+      "summary": "Kristin Weld block: customer 1809 first_name 'Kristin' -> 'Katrina' (same initial, email unchanged); address 430 street_number '660' -> '317'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 14,
+          "primary_key": {
+            "address_id": 430
+          },
+          "column": "street_number",
+          "old": "660",
+          "new": "317"
+        },
+        {
+          "table": "customer",
+          "row": 5,
+          "primary_key": {
+            "customer_id": 1809
+          },
+          "column": "first_name",
+          "old": "Kristin",
+          "new": "Katrina"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "Finch presents cases like that of Kristin Weld, where a single transaction for Kristin Weld involved two key details: the selection of Standard shipping and a delivery address of 660 Forest Dale TrailA single transaction for Kristin Weld involved two key details: the selection of Standard shipping and a delivery address of 660 Forest Dale Trail.A single transaction for Kristin Weld involved two key details: the selection of Standard shipping and a delivery address of 660 Forest Dale Trail..",
+          "replace": "Finch presents cases like that of Katrina Weld, where a single transaction for Katrina Weld involved two key details: the selection of Standard shipping and a delivery address of 317 Forest Dale TrailA single transaction for Katrina Weld involved two key details: the selection of Standard shipping and a delivery address of 317 Forest Dale Trail.A single transaction for Katrina Weld involved two key details: the selection of Standard shipping and a delivery address of 317 Forest Dale Trail.."
+        },
+        {
+          "file": "customer.md",
+          "find": "Kristin Weld's contact address",
+          "replace": "Katrina Weld's contact address"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 14,
+            "column": "street_number",
+            "read_mutated": "317",
+            "read_original": "660",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "customer",
+            "row": 5,
+            "column": "first_name",
+            "read_mutated": "Katrina",
+            "read_original": "Kristin",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Address 302: street_number '8173' -> '5296' (Anhalt Crossing)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 20,
+          "primary_key": {
+            "address_id": 302
+          },
+          "column": "street_number",
+          "old": "8173",
+          "new": "5296"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "8173 Anhalt Crossing",
+          "replace": "5296 Anhalt Crossing"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "8173 Anhalt Crossing,",
+          "replace": "5296 Anhalt Crossing,"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "address 8173 Anhalt Crossing) and",
+          "replace": "address 5296 Anhalt Crossing) and"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "address 8173 Anhalt Crossing) corroborating",
+          "replace": "address 5296 Anhalt Crossing) corroborating"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "8173 Anhalt Crossing,",
+          "replace": "5296 Anhalt Crossing,"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "8173 Anhalt Crossing.",
+          "replace": "5296 Anhalt Crossing."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 20,
+            "column": "street_number",
+            "read_mutated": "5296",
+            "read_original": "8173",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Address 309: street_number '896' -> '457' (Ronald Regan Pass)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 21,
+          "primary_key": {
+            "address_id": 309
+          },
+          "column": "street_number",
+          "old": "896",
+          "new": "457"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "was 896 Ronald Regan Pass. ",
+          "replace": "was 457 Ronald Regan Pass. "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "of 896 Ronald Regan Pass. ",
+          "replace": "of 457 Ronald Regan Pass. "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "896 Ronald Regan PassThe",
+          "replace": "457 Ronald Regan PassThe"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " 896 Ronald Regan Pass.The",
+          "replace": " 457 Ronald Regan Pass.The"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " 896 Ronald Regan Pass.,",
+          "replace": " 457 Ronald Regan Pass.,"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "is 896 Ronald Regan Pass, ",
+          "replace": "is 457 Ronald Regan Pass, "
+        },
+        {
+          "file": "customer_address.md",
+          "find": "at 896 Ronald Regan Pass, ",
+          "replace": "at 457 Ronald Regan Pass, "
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 21,
+            "column": "street_number",
+            "read_mutated": "457",
+            "read_original": "896",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Address 310: street_number '748' -> '263' (Morning Point)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 22,
+          "primary_key": {
+            "address_id": 310
+          },
+          "column": "street_number",
+          "old": "748",
+          "new": "263"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "at 748 Morning Point is",
+          "replace": "at 263 Morning Point is"
+        },
+        {
+          "file": "address.md",
+          "find": "address 748 Morning Point is",
+          "replace": "address 263 Morning Point is"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "748 Morning Point",
+          "replace": "263 Morning Point"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "he lives at 748 Morning Point",
+          "replace": "he lives at 263 Morning Point"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "is located at 748 Morning Point",
+          "replace": "is located at 263 Morning Point"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 22,
+            "column": "street_number",
+            "read_mutated": "263",
+            "read_original": "748",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Address 738: street_name 'Utah Center' -> 'Coolidge Center' (incl. the street's own zoning rule)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 36,
+          "primary_key": {
+            "address_id": 738
+          },
+          "column": "street_name",
+          "old": "Utah Center",
+          "new": "Coolidge Center"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": " Utah Center complex",
+          "replace": " Coolidge Center complex"
+        },
+        {
+          "file": "address.md",
+          "find": " Utah Center falls",
+          "replace": " Coolidge Center falls"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " Jacquelyn Thewlis's order was shipped to 831 Utah CenterJacquelyn Thewlis's order was shipped to 831 Utah CenterJacquelyn Thewlis's order was shipped to 831 ",
+          "replace": " Jacquelyn Thewlis's order was shipped to 831 Coolidge CenterJacquelyn Thewlis's order was shipped to 831 Coolidge CenterJacquelyn Thewlis's order was shipped to 831 "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Utah Center.",
+          "replace": "Coolidge Center."
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Utah Center,",
+          "replace": "Coolidge Center,"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Utah Center.",
+          "replace": "Coolidge Center."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 36,
+            "column": "street_name",
+            "read_mutated": "Coolidge Center",
+            "read_original": "Utah Center",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Address 762: city 'Bebedouro' -> 'Pirassununga'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 37,
+          "primary_key": {
+            "address_id": 762
+          },
+          "column": "city",
+          "old": "Bebedouro",
+          "new": "Pirassununga"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "the city of Bebedouro",
+          "replace": "the city of Pirassununga"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 37,
+            "column": "city",
+            "read_mutated": "Pirassununga",
+            "read_original": "Bebedouro",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022",
+        "t023"
+      ],
+      "summary": "Address 774: '558 Briar Crest Parkway' -> '731 Foxglove Parkway' (street_number and street_name)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 39,
+          "primary_key": {
+            "address_id": 774
+          },
+          "column": "street_name",
+          "old": "Briar Crest Parkway",
+          "new": "Foxglove Parkway"
+        },
+        {
+          "table": "address",
+          "row": 39,
+          "primary_key": {
+            "address_id": 774
+          },
+          "column": "street_number",
+          "old": "558",
+          "new": "731"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "558 Briar Crest Parkway",
+          "replace": "731 Foxglove Parkway"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "558 Briar Crest ParkwayA",
+          "replace": "731 Foxglove ParkwayA"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " 558 Briar Crest Parkway.A",
+          "replace": " 731 Foxglove Parkway.A"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " 558 Briar Crest Parkway..",
+          "replace": " 731 Foxglove Parkway.."
+        },
+        {
+          "file": "customer_address.md",
+          "find": "558 Briar Crest Parkway ",
+          "replace": "731 Foxglove Parkway "
+        },
+        {
+          "file": "customer_address.md",
+          "find": "558 Briar Crest Parkway,",
+          "replace": "731 Foxglove Parkway,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 39,
+            "column": "street_name",
+            "read_mutated": "Foxglove Parkway",
+            "read_original": "Briar Crest Parkway",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "address",
+            "row": 39,
+            "column": "street_number",
+            "read_mutated": "731",
+            "read_original": "558",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Address 888: city 'Bayantal' -> 'Evinayong'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 40,
+          "primary_key": {
+            "address_id": 888
+          },
+          "column": "city",
+          "old": "Bayantal",
+          "new": "Evinayong"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "the city of Bayantal is located",
+          "replace": "the city of Evinayong is located"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 40,
+            "column": "city",
+            "read_mutated": "Evinayong",
+            "read_original": "Bayantal",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Address 955: city 'Xinhua' -> 'Kara-Suu'",
+      "cells": [
+        {
+          "table": "address",
+          "row": 41,
+          "primary_key": {
+            "address_id": 955
+          },
+          "column": "city",
+          "old": "Xinhua",
+          "new": "Kara-Suu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "address.md",
+          "find": "within Kyrgyzstan is Xinhua,",
+          "replace": "within Kyrgyzstan is Kara-Suu,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "address",
+            "row": 41,
+            "column": "city",
+            "read_mutated": "Kara-Suu",
+            "read_original": "Xinhua",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Customer 852: first_name 'Lia' -> 'Leona' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 3,
+          "primary_key": {
+            "customer_id": 852
+          },
+          "column": "first_name",
+          "old": "Lia",
+          "new": "Leona"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "Lia Cleaton",
+          "replace": "Leona Cleaton"
+        },
+        {
+          "file": "customer.md",
+          "find": "Lia Cleaton",
+          "replace": "Leona Cleaton"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 3,
+            "column": "first_name",
+            "read_mutated": "Leona",
+            "read_original": "Lia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Customer 1776: email 'klorentzlj@columbia.edu' -> 'klorentzqv@brown.edu'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 13,
+          "primary_key": {
+            "customer_id": 1776
+          },
+          "column": "email",
+          "old": "klorentzlj@columbia.edu",
+          "new": "klorentzqv@brown.edu"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "klorentzlj@columbia.edu",
+          "replace": "klorentzqv@brown.edu"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 13,
+            "column": "email",
+            "read_mutated": "klorentzqv@brown.edu",
+            "read_original": "klorentzlj@columbia.edu",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Customer 783: email 'mhedgeleylq@fda.gov' -> 'mhedgeleyrw@nih.gov'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 17,
+          "primary_key": {
+            "customer_id": 783
+          },
+          "column": "email",
+          "old": "mhedgeleylq@fda.gov",
+          "new": "mhedgeleyrw@nih.gov"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "mhedgeleylq@fda.gov",
+          "replace": "mhedgeleyrw@nih.gov"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 17,
+            "column": "email",
+            "read_mutated": "mhedgeleyrw@nih.gov",
+            "read_original": "mhedgeleylq@fda.gov",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Customer 916: email 'cphelippf@aboutads.info' -> 'cphelipps@brightlane.info' (rule inputs: job title Financial -> Systems Analyst, domain aboutads -> brightlane)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 19,
+          "primary_key": {
+            "customer_id": 916
+          },
+          "column": "email",
+          "old": "cphelippf@aboutads.info",
+          "new": "cphelipps@brightlane.info"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "job title is 'Financial Analyst'",
+          "replace": "job title is 'Systems Analyst'"
+        },
+        {
+          "file": "customer.md",
+          "find": "email domain is aboutads.info.",
+          "replace": "email domain is brightlane.info."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 19,
+            "column": "email",
+            "read_mutated": "cphelipps@brightlane.info",
+            "read_original": "cphelippf@aboutads.info",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Customer 1993: first_name 'Norma' -> 'Nell' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 23,
+          "primary_key": {
+            "customer_id": 1993
+          },
+          "column": "first_name",
+          "old": "Norma",
+          "new": "Nell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "Norma Arminger.",
+          "replace": "Nell Arminger."
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Norma Arminger ",
+          "replace": "Nell Arminger "
+        },
+        {
+          "file": "customer.md",
+          "find": "Norma Arminger.",
+          "replace": "Nell Arminger."
+        },
+        {
+          "file": "customer.md",
+          "find": "Norma Arminger'",
+          "replace": "Nell Arminger'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 23,
+            "column": "first_name",
+            "read_mutated": "Nell",
+            "read_original": "Norma",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Customer 330: email 'jthewlis95@nydailynews.com' -> 'jthewlis27@nypost.com'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 26,
+          "primary_key": {
+            "customer_id": 330
+          },
+          "column": "email",
+          "old": "jthewlis95@nydailynews.com",
+          "new": "jthewlis27@nypost.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "jthewlis95@nydailynews.com",
+          "replace": "jthewlis27@nypost.com"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 26,
+            "column": "email",
+            "read_mutated": "jthewlis27@nypost.com",
+            "read_original": "jthewlis95@nydailynews.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t033",
+        "t034"
+      ],
+      "summary": "Customer 1195: 'Revkah Stronack' -> 'Rosalind Ashdown' (email follows the surname)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 27,
+          "primary_key": {
+            "customer_id": 1195
+          },
+          "column": "first_name",
+          "old": "Revkah",
+          "new": "Rosalind"
+        },
+        {
+          "table": "customer",
+          "row": 27,
+          "primary_key": {
+            "customer_id": 1195
+          },
+          "column": "last_name",
+          "old": "Stronack",
+          "new": "Ashdown"
+        },
+        {
+          "table": "customer",
+          "row": 27,
+          "primary_key": {
+            "customer_id": 1195
+          },
+          "column": "email",
+          "old": "rstronack5e@msn.com",
+          "new": "rashdown5e@msn.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": " an order was placed by a customer named Revkah Stronackan order was placed by a customer named Revkah Stronackan order was placed by a customer named ",
+          "replace": " an order was placed by a customer named Rosalind Ashdownan order was placed by a customer named Rosalind Ashdownan order was placed by a customer named "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Revkah Stronack.",
+          "replace": "Rosalind Ashdown."
+        },
+        {
+          "file": "customer.md",
+          "find": "Revkah Stronack, whose email address is rstronack5e@msn.com",
+          "replace": "Rosalind Ashdown, whose email address is rashdown5e@msn.com"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 27,
+            "column": "first_name",
+            "read_mutated": "Rosalind",
+            "read_original": "Revkah",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "customer",
+            "row": 27,
+            "column": "last_name",
+            "read_mutated": "Ashdown",
+            "read_original": "Stronack",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "customer",
+            "row": 27,
+            "column": "email",
+            "read_mutated": "rashdown5e@msn.com",
+            "read_original": "rstronack5e@msn.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Customer 127: last_name 'Syddall' -> 'Penhallow' (email follows)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 29,
+          "primary_key": {
+            "customer_id": 127
+          },
+          "column": "last_name",
+          "old": "Syddall",
+          "new": "Penhallow"
+        },
+        {
+          "table": "customer",
+          "row": 29,
+          "primary_key": {
+            "customer_id": 127
+          },
+          "column": "email",
+          "old": "fsyddall3i@google.es",
+          "new": "fpenhallow3i@google.es"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "for Forster Syddallan order placed",
+          "replace": "for Forster Penhallowan order placed"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "for Forster Syddallan order was",
+          "replace": "for Forster Penhallowan order was"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Syddall.",
+          "replace": "Penhallow."
+        },
+        {
+          "file": "cust_order.md",
+          "find": " the order by Forster Syddall occurred on 2020-03-",
+          "replace": " the order by Forster Penhallow occurred on 2020-03-"
+        },
+        {
+          "file": "cust_order.md",
+          "find": ",the order by Forster Syddall occurred on 2020-03-",
+          "replace": ",the order by Forster Penhallow occurred on 2020-03-"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "The order by Forster Syddall occurred on 2020-03",
+          "replace": "The order by Forster Penhallow occurred on 2020-03"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " the delivery for Forster Syddall's order was sent ",
+          "replace": " the delivery for Forster Penhallow's order was sent "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Lanethe delivery for Forster Syddall's order was sent",
+          "replace": "Lanethe delivery for Forster Penhallow's order was sent"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "LaneThe delivery for Forster Syddall's order was sent",
+          "replace": "LaneThe delivery for Forster Penhallow's order was sent"
+        },
+        {
+          "file": "customer.md",
+          "find": "Mr. Syddall can be reached via email at fsyddall3i@google.es",
+          "replace": "Mr. Penhallow can be reached via email at fpenhallow3i@google.es"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 29,
+            "column": "last_name",
+            "read_mutated": "Penhallow",
+            "read_original": "Syddall",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "customer",
+            "row": 29,
+            "column": "email",
+            "read_mutated": "fpenhallow3i@google.es",
+            "read_original": "fsyddall3i@google.es",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Customer 310: email 'nbuy8l@bravesites.com' -> 'nbuy41@sitesell.com'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 32,
+          "primary_key": {
+            "customer_id": 310
+          },
+          "column": "email",
+          "old": "nbuy8l@bravesites.com",
+          "new": "nbuy41@sitesell.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "nbuy8l@bravesites.com",
+          "replace": "nbuy41@sitesell.com"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 32,
+            "column": "email",
+            "read_mutated": "nbuy41@sitesell.com",
+            "read_original": "nbuy8l@bravesites.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Customer 310: first_name 'Neddie' -> 'Nolan' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 32,
+          "primary_key": {
+            "customer_id": 310
+          },
+          "column": "first_name",
+          "old": "Neddie",
+          "new": "Nolan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "Neddie Buy",
+          "replace": "Nolan Buy"
+        },
+        {
+          "file": "customer.md",
+          "find": "agencies. Neddie Buy's",
+          "replace": "agencies. Nolan Buy's"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Neddie Buy ",
+          "replace": "Nolan Buy "
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Neddie Buy,",
+          "replace": "Nolan Buy,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 32,
+            "column": "first_name",
+            "read_mutated": "Nolan",
+            "read_original": "Neddie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Customer 415: first_name 'Victoria' -> 'Vivienne' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 35,
+          "primary_key": {
+            "customer_id": 415
+          },
+          "column": "first_name",
+          "old": "Victoria",
+          "new": "Vivienne"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": " Victoria Moukes ",
+          "replace": " Vivienne Moukes "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "resides at 9 Lindbergh LaneVictoria Moukes resides at 9 Lindbergh LaneVictoria Moukes resides at 9 Lindbergh Lane,",
+          "replace": "resides at 9 Lindbergh LaneVivienne Moukes resides at 9 Lindbergh LaneVivienne Moukes resides at 9 Lindbergh Lane,"
+        },
+        {
+          "file": "customer.md",
+          "find": "Victoria Moukes",
+          "replace": "Vivienne Moukes"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "residences for Victoria Moukes",
+          "replace": "residences for Vivienne Moukes"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "locations for Victoria Moukes",
+          "replace": "locations for Vivienne Moukes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 35,
+            "column": "first_name",
+            "read_mutated": "Vivienne",
+            "read_original": "Victoria",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Customer 789: first_name 'Mano' -> 'Marlon' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 41,
+          "primary_key": {
+            "customer_id": 789
+          },
+          "column": "first_name",
+          "old": "Mano",
+          "new": "Marlon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "Mano Wilkinson",
+          "replace": "Marlon Wilkinson"
+        },
+        {
+          "file": "customer.md",
+          "find": "Mano Wilkinson",
+          "replace": "Marlon Wilkinson"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "customer's name is Mano Wilkinson",
+          "replace": "customer's name is Marlon Wilkinson"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "allocation for Mano Wilkinson",
+          "replace": "allocation for Marlon Wilkinson"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 41,
+            "column": "first_name",
+            "read_mutated": "Marlon",
+            "read_original": "Mano",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Customer 868: email 'gduffino3@sina.com.cn' -> 'gduffin57@126.com'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 43,
+          "primary_key": {
+            "customer_id": 868
+          },
+          "column": "email",
+          "old": "gduffino3@sina.com.cn",
+          "new": "gduffin57@126.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "listed as gduffino3@sina.com.cn",
+          "replace": "listed as gduffin57@126.com"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 43,
+            "column": "email",
+            "read_mutated": "gduffin57@126.com",
+            "read_original": "gduffino3@sina.com.cn",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Customer 1665: first_name 'Lorilee' -> 'Lucinda' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 55,
+          "primary_key": {
+            "customer_id": 1665
+          },
+          "column": "first_name",
+          "old": "Lorilee",
+          "new": "Lucinda"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "entries such as: Lorilee Agirre's",
+          "replace": "entries such as: Lucinda Agirre's"
+        },
+        {
+          "file": "customer_address.md",
+          "find": " and Lorilee Agirre, respectively",
+          "replace": " and Lucinda Agirre, respectively"
+        },
+        {
+          "file": "customer_address.md",
+          "find": " and Lorilee Agirre as",
+          "replace": " and Lucinda Agirre as"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 55,
+            "column": "first_name",
+            "read_mutated": "Lucinda",
+            "read_original": "Lorilee",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Customer 1687: first_name 'Patricia' -> 'Paulina' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 56,
+          "primary_key": {
+            "customer_id": 1687
+          },
+          "column": "first_name",
+          "old": "Patricia",
+          "new": "Paulina"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "a customer named Patricia.",
+          "replace": "a customer named Paulina."
+        },
+        {
+          "file": "cust_order.md",
+          "find": " Patricia Huban resides",
+          "replace": " Paulina Huban resides"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " Patricia Huban included",
+          "replace": " Paulina Huban included"
+        },
+        {
+          "file": "customer.md",
+          "find": "Patricia Huban",
+          "replace": "Paulina Huban"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Patricia Huban'",
+          "replace": "Paulina Huban'"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "Patricia Huban,",
+          "replace": "Paulina Huban,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 56,
+            "column": "first_name",
+            "read_mutated": "Paulina",
+            "read_original": "Patricia",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Order status 3: 'Delivery In Progress' -> 'Out For Delivery'",
+      "cells": [
+        {
+          "table": "order_status",
+          "row": 2,
+          "primary_key": {
+            "status_id": 3
+          },
+          "column": "status_value",
+          "old": "Delivery In Progress",
+          "new": "Out For Delivery"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_history.md",
+          "find": "'Delivery In Progress'the",
+          "replace": "'Out For Delivery'the"
+        },
+        {
+          "file": "order_history.md",
+          "find": "was 'Delivery In Progress'. ",
+          "replace": "was 'Out For Delivery'. "
+        },
+        {
+          "file": "order_history.md",
+          "find": "'Delivery In Progress'a",
+          "replace": "'Out For Delivery'a"
+        },
+        {
+          "file": "order_history.md",
+          "find": "status to 'Delivery In Progress'. The ",
+          "replace": "status to 'Out For Delivery'. The "
+        },
+        {
+          "file": "order_history.md",
+          "find": " the timestamp for the 'Delivery In Progress' status update was 2022-",
+          "replace": " the timestamp for the 'Out For Delivery' status update was 2022-"
+        },
+        {
+          "file": "order_history.md",
+          "find": "12the timestamp for the 'Delivery In Progress' status update was 2022",
+          "replace": "12the timestamp for the 'Out For Delivery' status update was 2022"
+        },
+        {
+          "file": "order_history.md",
+          "find": "is 'Delivery In Progress'. ",
+          "replace": "is 'Out For Delivery'. "
+        },
+        {
+          "file": "order_history.md",
+          "find": "to 'Delivery In Progress'. Similarly",
+          "replace": "to 'Out For Delivery'. Similarly"
+        },
+        {
+          "file": "order_history.md",
+          "find": " 'Delivery In Progress' recorded",
+          "replace": " 'Out For Delivery' recorded"
+        },
+        {
+          "file": "order_history.md",
+          "find": "updated to 'Delivery In Progress'. The ",
+          "replace": "updated to 'Out For Delivery'. The "
+        },
+        {
+          "file": "order_history.md",
+          "find": "to 'Delivery In Progress'. This",
+          "replace": "to 'Out For Delivery'. This"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_status",
+            "row": 2,
+            "column": "status_value",
+            "read_mutated": "Out For Delivery",
+            "read_original": "Delivery In Progress",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Book 4426 'Stormy Weather': isbn13 9780446677165 -> 9780446685238",
+      "cells": [
+        {
+          "table": "book",
+          "row": 10,
+          "primary_key": {
+            "book_id": 4426
+          },
+          "column": "isbn13",
+          "old": "9780446677165",
+          "new": "9780446685238"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "'Stormy Weather' is 9780446677165.",
+          "replace": "'Stormy Weather' is 9780446685238."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 10,
+            "column": "isbn13",
+            "read_mutated": "9780446685238",
+            "read_original": "9780446677165",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Book 4599: title 'Monkeewrench (Monkeewrench  #1)' -> 'Gearbreaker (Gearbreaker  #1)'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 12,
+          "primary_key": {
+            "book_id": 4599
+          },
+          "column": "title",
+          "old": "Monkeewrench (Monkeewrench  #1)",
+          "new": "Gearbreaker (Gearbreaker  #1)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "*Monkeewrench* and",
+          "replace": "*Gearbreaker* and"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Monkeewrench (Monkeewrench #1)*",
+          "replace": "Gearbreaker (Gearbreaker #1)*"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Monkeewrench (Monkeewrench #1)\"",
+          "replace": "Gearbreaker (Gearbreaker #1)\""
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 12,
+            "column": "title",
+            "read_mutated": "Gearbreaker (Gearbreaker #1)",
+            "read_original": "Monkeewrench (Monkeewrench #1)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Book 4639 'A Garden Of Vipers': publication_date 2007-02-06 -> 2007-03-20",
+      "cells": [
+        {
+          "table": "book",
+          "row": 13,
+          "primary_key": {
+            "book_id": 4639
+          },
+          "column": "publication_date",
+          "old": "2007-02-06",
+          "new": "2007-03-20"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "was released on February 6, 2007",
+          "replace": "was released on March 20, 2007"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 13,
+            "column": "publication_date",
+            "read_mutated": "2007-03-20",
+            "read_original": "2007-02-06",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Book 7386 'New X-Men: Omnibus': num_pages 1096 -> 1224 (two 548-page -> two 612-page parts)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 17,
+          "primary_key": {
+            "book_id": 7386
+          },
+          "column": "num_pages",
+          "old": 1096,
+          "new": 1224
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "composed of two 548-page parts",
+          "replace": "composed of two 612-page parts"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 17,
+            "column": "num_pages",
+            "read_mutated": 1224,
+            "read_original": 1096,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Book 7399: title 'Captivating: Unveiling the Mystery of a Woman's Soul' -> 'Radiant: Unveiling the Mystery of a Woman's Soul'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 18,
+          "primary_key": {
+            "book_id": 7399
+          },
+          "column": "title",
+          "old": "Captivating: Unveiling the Mystery of a Woman's Soul",
+          "new": "Radiant: Unveiling the Mystery of a Woman's Soul"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "book 'Captivating: Unveiling the Mystery of a Woman's Soul', a",
+          "replace": "book 'Radiant: Unveiling the Mystery of a Woman's Soul', a"
+        },
+        {
+          "file": "book.md",
+          "find": "book 'Captivating: Unveiling the Mystery of a Woman's Soul', presented",
+          "replace": "book 'Radiant: Unveiling the Mystery of a Woman's Soul', presented"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Captivating: Unveiling the Mystery of a Woman's Soul*",
+          "replace": "Radiant: Unveiling the Mystery of a Woman's Soul*"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Captivating: Unveiling the Mystery of a Woman's Soul'",
+          "replace": "Radiant: Unveiling the Mystery of a Woman's Soul'"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Captivating: Unveiling the Mystery of a Woman's Soul\"",
+          "replace": "Radiant: Unveiling the Mystery of a Woman's Soul\""
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 18,
+            "column": "title",
+            "read_mutated": "Radiant: Unveiling the Mystery of a Woman's Soul",
+            "read_original": "Captivating: Unveiling the Mystery of a Woman's Soul",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Book 8264 'The Iliad Books 8-9': isbn13 9780856686276 -> 9780852441732 (same hyphenation)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 20,
+          "primary_key": {
+            "book_id": 8264
+          },
+          "column": "isbn13",
+          "old": "9780856686276",
+          "new": "9780852441732"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "listed as 978-085-66862-76.",
+          "replace": "listed as 978-085-24417-32."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 20,
+            "column": "isbn13",
+            "read_mutated": "9780852441732",
+            "read_original": "9780856686276",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Book 9794 'The Unknown Sigrid Undset': publication_date 2001-12-31 -> 2001-12-24 (New Year's Eve -> Christmas Eve)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 24,
+          "primary_key": {
+            "book_id": 9794
+          },
+          "column": "publication_date",
+          "old": "2001-12-31",
+          "new": "2001-12-24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "on New Year's Eve, 2001",
+          "replace": "on Christmas Eve, 2001"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 24,
+            "column": "publication_date",
+            "read_mutated": "2001-12-24",
+            "read_original": "2001-12-31",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Book 10612 'The Anime Encyclopedia': num_pages 867 -> 891 (850 + 17 -> 850 + 41)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 25,
+          "primary_key": {
+            "book_id": 10612
+          },
+          "column": "num_pages",
+          "old": 867,
+          "new": 891
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Pp. 867. Cloth",
+          "replace": "Pp. 891. Cloth"
+        },
+        {
+          "file": "book.md",
+          "find": "with a further 17 pages are dedicated",
+          "replace": "with a further 41 pages are dedicated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 25,
+            "column": "num_pages",
+            "read_mutated": 891,
+            "read_original": 867,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t058"
+      ],
+      "summary": "Book 10867: title 'Graphic Design Now' -> 'Visual Signals Today'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 26,
+          "primary_key": {
+            "book_id": 10867
+          },
+          "column": "title",
+          "old": "Graphic Design Now",
+          "new": "Visual Signals Today"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": " book 'Graphic Design Now' was released",
+          "replace": " book 'Visual Signals Today' was released"
+        },
+        {
+          "file": "book.md",
+          "find": "Graphic Design Now*",
+          "replace": "Visual Signals Today*"
+        },
+        {
+          "file": "book.md",
+          "find": "Graphic Design Now\"",
+          "replace": "Visual Signals Today\""
+        },
+        {
+          "file": "book.md",
+          "find": " book 'Graphic Design Now' was published",
+          "replace": " book 'Visual Signals Today' was published"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Graphic Design Now*",
+          "replace": "Visual Signals Today*"
+        },
+        {
+          "file": "book_author.md",
+          "find": "Graphic Design Now\"",
+          "replace": "Visual Signals Today\""
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 26,
+            "column": "title",
+            "read_mutated": "Visual Signals Today",
+            "read_original": "Graphic Design Now",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Book 11104 'O Príncipe Caspian': num_pages 160 -> 232 (preliminary 180 kept as the distractor)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 28,
+          "primary_key": {
+            "book_id": 11104
+          },
+          "column": "num_pages",
+          "old": 160,
+          "new": 232
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "the confirmed page count is 160.",
+          "replace": "the confirmed page count is 232."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 28,
+            "column": "num_pages",
+            "read_mutated": 232,
+            "read_original": 160,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Book 1031: title 'The Third Man & The Fallen Idol' -> 'The Second Witness & The Fallen Lantern'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 34,
+          "primary_key": {
+            "book_id": 1031
+          },
+          "column": "title",
+          "old": "The Third Man & The Fallen Idol",
+          "new": "The Second Witness & The Fallen Lantern"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "'The Third Man & The Fallen Idol'.",
+          "replace": "'The Second Witness & The Fallen Lantern'."
+        },
+        {
+          "file": "book.md",
+          "find": " 'The Third Man & The Fallen Idol' published",
+          "replace": " 'The Second Witness & The Fallen Lantern' published"
+        },
+        {
+          "file": "book.md",
+          "find": " 'The Third Man & The Fallen Idol' in",
+          "replace": " 'The Second Witness & The Fallen Lantern' in"
+        },
+        {
+          "file": "order_line.md",
+          "find": "The Third Man & The Fallen Idol*",
+          "replace": "The Second Witness & The Fallen Lantern*"
+        },
+        {
+          "file": "order_line.md",
+          "find": "The Third Man & The Fallen Idol\"",
+          "replace": "The Second Witness & The Fallen Lantern\""
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 34,
+            "column": "title",
+            "read_mutated": "The Second Witness & The Fallen Lantern",
+            "read_original": "The Third Man & The Fallen Idol",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Book 1391 'The Portrait of a Lady': isbn13 9780141439631 -> 9780141442051",
+      "cells": [
+        {
+          "table": "book",
+          "row": 35,
+          "primary_key": {
+            "book_id": 1391
+          },
+          "column": "isbn13",
+          "old": "9780141439631",
+          "new": "9780141442051"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "assigned the ISBN 9780141439631",
+          "replace": "assigned the ISBN 9780141442051"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 35,
+            "column": "isbn13",
+            "read_mutated": "9780141442051",
+            "read_original": "9780141439631",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Book 2213: title 'How to Write a Damn Good Novel: ...' -> 'How to Write a Truly Gripping Novel: ...'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 36,
+          "primary_key": {
+            "book_id": 2213
+          },
+          "column": "title",
+          "old": "How to Write a Damn Good Novel: A Step-by-Step No Nonsense Guide to Dramatic Storytelling",
+          "new": "How to Write a Truly Gripping Novel: A Step-by-Step No Nonsense Guide to Dramatic Storytelling"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "How to Write a Damn Good Novel",
+          "replace": "How to Write a Truly Gripping Novel"
+        },
+        {
+          "file": "order_line.md",
+          "find": "*How to Write a Damn Good Novel:",
+          "replace": "*How to Write a Truly Gripping Novel:"
+        },
+        {
+          "file": "order_line.md",
+          "find": "'How to Write a Damn Good Novel:",
+          "replace": "'How to Write a Truly Gripping Novel:"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 36,
+            "column": "title",
+            "read_mutated": "How to Write a Truly Gripping Novel: A Step-by-Step No Nonsense Guide to Dramatic Storytelling",
+            "read_original": "How to Write a Damn Good Novel: A Step-by-Step No Nonsense Guide to Dramatic Storytelling",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Book 3644: title 'Another Bullshit Night in Suck City' -> 'Another Sleepless Night in Rust City'",
+      "cells": [
+        {
+          "table": "book",
+          "row": 39,
+          "primary_key": {
+            "book_id": 3644
+          },
+          "column": "title",
+          "old": "Another Bullshit Night in Suck City",
+          "new": "Another Sleepless Night in Rust City"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "'Another Bullshit Night in Suck City',",
+          "replace": "'Another Sleepless Night in Rust City',"
+        },
+        {
+          "file": "book.md",
+          "find": "'Another Bullshit Night in Suck City' ",
+          "replace": "'Another Sleepless Night in Rust City' "
+        },
+        {
+          "file": "order_line.md",
+          "find": "Another Bullshit Night in Suck City",
+          "replace": "Another Sleepless Night in Rust City"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 39,
+            "column": "title",
+            "read_mutated": "Another Sleepless Night in Rust City",
+            "read_original": "Another Bullshit Night in Suck City",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Book 4836 'Naked Conversations': num_pages 251 -> 279",
+      "cells": [
+        {
+          "table": "book",
+          "row": 41,
+          "primary_key": {
+            "book_id": 4836
+          },
+          "column": "num_pages",
+          "old": 251,
+          "new": 279
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "are 640, 421, 251,",
+          "replace": "are 640, 421, 279,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 41,
+            "column": "num_pages",
+            "read_mutated": 279,
+            "read_original": 251,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Book 6484 'Hooked: Film Writings 1985-1988': num_pages 528 -> 576",
+      "cells": [
+        {
+          "table": "book",
+          "row": 46,
+          "primary_key": {
+            "book_id": 6484
+          },
+          "column": "num_pages",
+          "old": 528,
+          "new": 576
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": " 528, 304, 1840",
+          "replace": " 576, 304, 1840"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 46,
+            "column": "num_pages",
+            "read_mutated": 576,
+            "read_original": 528,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Book 7590 'Missing Persons and Mistaken Identities': num_pages 304 -> 336",
+      "cells": [
+        {
+          "table": "book",
+          "row": 50,
+          "primary_key": {
+            "book_id": 7590
+          },
+          "column": "num_pages",
+          "old": 304,
+          "new": 336
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Crescent, 2008. Pp. 304.",
+          "replace": "Crescent, 2008. Pp. 336."
+        },
+        {
+          "file": "book.md",
+          "find": "was exactly 304 pages",
+          "replace": "was exactly 336 pages"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 50,
+            "column": "num_pages",
+            "read_mutated": 336,
+            "read_original": 304,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Book 7604: title 'The Odyssey (New Translations from Antiquity)' -> 'The Nostoi (New Translations from Antiquity)' (short forms in the review follow)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 51,
+          "primary_key": {
+            "book_id": 7604
+          },
+          "column": "title",
+          "old": "The Odyssey (New Translations from Antiquity)",
+          "new": "The Nostoi (New Translations from Antiquity)"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "The Odyssey (New Translations from Antiquity)",
+          "replace": "The Nostoi (New Translations from Antiquity)"
+        },
+        {
+          "file": "order_line.md",
+          "find": "The Odyssey (New Translations from Antiquity)*",
+          "replace": "The Nostoi (New Translations from Antiquity)*"
+        },
+        {
+          "file": "order_line.md",
+          "find": "book 'The Odyssey (New Translations from Antiquity)'. Given",
+          "replace": "book 'The Nostoi (New Translations from Antiquity)'. Given"
+        },
+        {
+          "file": "order_line.md",
+          "find": " list price for 'The Odyssey (New Translations from Antiquity)' is $10.46,",
+          "replace": " list price for 'The Nostoi (New Translations from Antiquity)' is $10.46,"
+        },
+        {
+          "file": "order_line.md",
+          "find": "book 'The Odyssey (New Translations from Antiquity)'. A",
+          "replace": "book 'The Nostoi (New Translations from Antiquity)'. A"
+        },
+        {
+          "file": "order_line.md",
+          "find": " list price for 'The Odyssey (New Translations from Antiquity)' is $10.46.",
+          "replace": " list price for 'The Nostoi (New Translations from Antiquity)' is $10.46."
+        },
+        {
+          "file": "order_line.md",
+          "find": "translation of *The Odyssey* has",
+          "replace": "translation of *The Nostoi* has"
+        },
+        {
+          "file": "order_line.md",
+          "find": "Wilson's *Odyssey*",
+          "replace": "Wilson's *Nostoi*"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 51,
+            "column": "title",
+            "read_mutated": "The Nostoi (New Translations from Antiquity)",
+            "read_original": "The Odyssey (New Translations from Antiquity)",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Book 9991 'Main Street': num_pages 560 -> 604 (11 sections of 50 -> 54 pages, plus 10)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 56,
+          "primary_key": {
+            "book_id": 9991
+          },
+          "column": "num_pages",
+          "old": 560,
+          "new": 604
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "2023. 560 pp.",
+          "replace": "2023. 604 pp."
+        },
+        {
+          "file": "book.md",
+          "find": "each of these sections is 50 pages long",
+          "replace": "each of these sections is 54 pages long"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "book",
+            "row": 56,
+            "column": "num_pages",
+            "read_mutated": 604,
+            "read_original": 560,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t071"
+      ],
+      "summary": "Order 1325 (Charis Henker): order_date 2020-12-16 09:39:21 -> 2020-12-18 11:47:52",
+      "cells": [
+        {
+          "table": "cust_order",
+          "row": 37,
+          "primary_key": {
+            "order_id": 1325
+          },
+          "column": "order_date",
+          "old": "2020-12-16 09:39:21",
+          "new": "2020-12-18 11:47:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "on 2020-12-16 at 09:39:21, ",
+          "replace": "on 2020-12-18 at 11:47:52, "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "methodOn 2020-12-16 at 09:39:21, ",
+          "replace": "methodOn 2020-12-18 at 11:47:52, "
+        },
+        {
+          "file": "cust_order.md",
+          "find": ".On 2020-12-16 at 09:39:21, the",
+          "replace": ".On 2020-12-18 at 11:47:52, the"
+        },
+        {
+          "file": "order_line.md",
+          "find": "at 09:39:21 on December 16, 2020.",
+          "replace": "at 11:47:52 on December 18, 2020."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "cust_order",
+            "row": 37,
+            "column": "order_date",
+            "read_mutated": "2020-12-18 11:47:52",
+            "read_original": "2020-12-16 09:39:21",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t073"
+      ],
+      "summary": "Order history 23855 (order 1724, Delivered): status_date 2020-05-05 01:38:08 -> 2020-05-07 19:22:41",
+      "cells": [
+        {
+          "table": "order_history",
+          "row": 5,
+          "primary_key": {
+            "history_id": 23855
+          },
+          "column": "status_date",
+          "old": "2020-05-05 01:38:08",
+          "new": "2020-05-07 19:22:41"
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_history.md",
+          "find": "was logged on May 5, 2020, at 01:38:08.",
+          "replace": "was logged on May 7, 2020, at 19:22:41."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_history",
+            "row": 5,
+            "column": "status_date",
+            "read_mutated": "2020-05-07 19:22:41",
+            "read_original": "2020-05-05 01:38:08",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Order line 6286 ('Another Bullshit Night in Suck City'): price 17.83 -> 16.91 (change from $20 bill 2.17 -> 3.09)",
+      "cells": [
+        {
+          "table": "order_line",
+          "row": 8,
+          "primary_key": {
+            "line_id": 6286
+          },
+          "column": "price",
+          "old": 17.83,
+          "new": 16.91
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_line.md",
+          "find": "yielding two dollars and seventeen cents in change",
+          "replace": "yielding three dollars and nine cents in change"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_line",
+            "row": 8,
+            "column": "price",
+            "read_mutated": 16.91,
+            "read_original": 17.83,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Order line 4962 ('Main Street'): price 9.93 -> 8.64",
+      "cells": [
+        {
+          "table": "order_line",
+          "row": 13,
+          "primary_key": {
+            "line_id": 4962
+          },
+          "column": "price",
+          "old": 9.93,
+          "new": 8.64
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_line.md",
+          "find": "officially updated to $9.93.",
+          "replace": "officially updated to $8.64."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_line",
+            "row": 13,
+            "column": "price",
+            "read_mutated": 8.64,
+            "read_original": 9.93,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t076"
+      ],
+      "summary": "Order line 3090 ('The Modern Mind'): price 18.02 -> 21.37",
+      "cells": [
+        {
+          "table": "order_line",
+          "row": 21,
+          "primary_key": {
+            "line_id": 3090
+          },
+          "column": "price",
+          "old": 18.02,
+          "new": 21.37
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_line.md",
+          "find": "this specific order was $18.02.",
+          "replace": "this specific order was $21.37."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_line",
+            "row": 21,
+            "column": "price",
+            "read_mutated": 21.37,
+            "read_original": 18.02,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Order line 6266 ('Nineteen Eighty-Four'): price 2.17 -> 1.79 (discount 0.33 -> 0.71 off $2.50)",
+      "cells": [
+        {
+          "table": "order_line",
+          "row": 24,
+          "primary_key": {
+            "line_id": 6266
+          },
+          "column": "price",
+          "old": 2.17,
+          "new": 1.79
+        }
+      ],
+      "edits": [
+        {
+          "file": "order_line.md",
+          "find": "a promotional discount of $0.33 was applied",
+          "replace": "a promotional discount of $0.71 was applied"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "order_line",
+            "row": 24,
+            "column": "price",
+            "read_mutated": 1.79,
+            "read_original": 2.17,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m013",
+      "targets": [
+        "t016",
+        "t042"
+      ],
+      "summary": "Fulton Circle / Jennilee Tuma block: address 287 street_name 'Fulton Circle' -> 'Ashbury Circle' (incl. the street's own Priority policy); customer 1127 last_name 'Tuma' -> 'Okafor' (email follows)",
+      "cells": [
+        {
+          "table": "address",
+          "row": 19,
+          "primary_key": {
+            "address_id": 287
+          },
+          "column": "street_name",
+          "old": "Fulton Circle",
+          "new": "Ashbury Circle"
+        },
+        {
+          "table": "customer",
+          "row": 49,
+          "primary_key": {
+            "customer_id": 1127
+          },
+          "column": "last_name",
+          "old": "Tuma",
+          "new": "Okafor"
+        },
+        {
+          "table": "customer",
+          "row": 49,
+          "primary_key": {
+            "customer_id": 1127
+          },
+          "column": "email",
+          "old": "jtuma3i@spotify.com",
+          "new": "jokafor3i@spotify.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "another initiative where a corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Fulton Circlea corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Fulton Circlea corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Fulton Circle. This has led to a noticeable increase in customer satisfaction for residents in that specific geographic cluster. ",
+          "replace": "another initiative where a corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Ashbury Circlea corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Ashbury Circlea corporate policy automatically upgrades any order to Priority shipping if the delivery address is on Ashbury Circle. This has led to a noticeable increase in customer satisfaction for residents in that specific geographic cluster. "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "For instance, an order was placed by a customer named Jennilee Tumaan order was placed by a customer named Jennilee Tumaan order was placed by a customer named Jennilee Tuma, and because the delivery address for Ms. Tuma's order was 81831 Fulton Circlethe delivery address for Ms. Tuma's order was 81831 Fulton Circlethe delivery address for Ms. Tuma's order was 81831 Fulton Circle, ",
+          "replace": "For instance, an order was placed by a customer named Jennilee Okaforan order was placed by a customer named Jennilee Okaforan order was placed by a customer named Jennilee Okafor, and because the delivery address for Ms. Okafor's order was 81831 Ashbury Circlethe delivery address for Ms. Okafor's order was 81831 Ashbury Circlethe delivery address for Ms. Okafor's order was 81831 Ashbury Circle, "
+        },
+        {
+          "file": "customer.md",
+          "find": "Jennilee Tuma's email address is listed as jtuma3i@spotify.com",
+          "replace": "Jennilee Okafor's email address is listed as jokafor3i@spotify.com"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "that Jennilee Tuma is the customer associated with the address 81831 Fulton Circle",
+          "replace": "that Jennilee Okafor is the customer associated with the address 81831 Ashbury Circle"
+        },
+        {
+          "file": "customer_address.md",
+          "find": "and Jennilee Tuma, whose address is 81831 Fulton Circle",
+          "replace": "and Jennilee Okafor, whose address is 81831 Ashbury Circle"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: cust_order.md changes the street-wide automatic Priority-shipping policy from Fulton Circle to Ashbury Circle. That rule determines order shipping methods beyond the listed address/customer facts."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: cust_order.md changes the street-wide automatic Priority-shipping policy from Fulton Circle to Ashbury Circle. That rule determines order shipping methods beyond the listed address/customer facts."
+        }
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Customer 868: first_name 'Gilligan' -> 'Gareth' (same initial, email unchanged)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 43,
+          "primary_key": {
+            "customer_id": 868
+          },
+          "column": "first_name",
+          "old": "Gilligan",
+          "new": "Gareth"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": " Gilligan Duffin selected 'Priority' as the shipping method for his ordersGilligan Duffin selected 'Priority' as the shipping method for his ordersGilligan Duffin selected 'Priority' as the shipping method for his orders.",
+          "replace": " Gareth Duffin selected 'Priority' as the shipping method for his ordersGareth Duffin selected 'Priority' as the shipping method for his ordersGareth Duffin selected 'Priority' as the shipping method for his orders."
+        },
+        {
+          "file": "cust_order.md",
+          "find": " the delivery address for Gilligan Duffin's packages is 501 Atwood Pointthe delivery address for Gilligan Duffin's packages is 501 Atwood Pointthe delivery address for Gilligan Duffin's packages is 501 Atwood Point.",
+          "replace": " the delivery address for Gareth Duffin's packages is 501 Atwood Pointthe delivery address for Gareth Duffin's packages is 501 Atwood Pointthe delivery address for Gareth Duffin's packages is 501 Atwood Point."
+        },
+        {
+          "file": "cust_order.md",
+          "find": "named Gilligan Duffin. ",
+          "replace": "named Gareth Duffin. "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "other Gilligan Duffin's",
+          "replace": "other Gareth Duffin's"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " the customer associated with this order was Gilligan Duffinthe customer associated with this order was Gilligan Duffinthe customer associated with this order was Gilligan Duffin, ",
+          "replace": " the customer associated with this order was Gareth Duffinthe customer associated with this order was Gareth Duffinthe customer associated with this order was Gareth Duffin, "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "Gilligan Duffin;",
+          "replace": "Gareth Duffin;"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " by Gilligan Duffin, an ",
+          "replace": " by Gareth Duffin, an "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "by Gilligan Duffin, and",
+          "replace": "by Gareth Duffin, and"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "by Gilligan Duffin. ",
+          "replace": "by Gareth Duffin. "
+        },
+        {
+          "file": "cust_order.md",
+          "find": "a customer named Gilligan Duffin, and that for",
+          "replace": "a customer named Gareth Duffin, and that for"
+        },
+        {
+          "file": "cust_order.md",
+          "find": " Gilligan Duffin and",
+          "replace": " Gareth Duffin and"
+        },
+        {
+          "file": "cust_order.md",
+          "find": "a customer named Gilligan Duffin, and that both",
+          "replace": "a customer named Gareth Duffin, and that both"
+        },
+        {
+          "file": "customer.md",
+          "find": "dialectology, Gilligan Duffin's",
+          "replace": "dialectology, Gareth Duffin's"
+        },
+        {
+          "file": "customer_address.md",
+          "find": " Gilligan Duffin is",
+          "replace": " Gareth Duffin is"
+        },
+        {
+          "file": "customer_address.md",
+          "find": " Gilligan Duffin resides",
+          "replace": " Gareth Duffin resides"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: cust_order.md:21 explicitly describes two different Gilligan Duffin customers. The edits rename both, including 'the other' customer, although only customer 868 is targeted."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: cust_order.md:21 explicitly describes two different Gilligan Duffin customers. The edits rename both, including 'the other' customer, although only customer 868 is targeted."
+        }
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Book 130 'Where the Red Fern Grows with Connections': isbn13 9780030547744 -> 9780030529146 (Jove English-language ISBN rule)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 0,
+          "primary_key": {
+            "book_id": 130
+          },
+          "column": "isbn13",
+          "old": "9780030547744",
+          "new": "9780030529146"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "is the ISBN 9780030547744",
+          "replace": "is the ISBN 9780030529146"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: book.md:7 changes the ISBN rule for all English-language Jove books, also affecting other records such as The Modern Mind and Not Just a Pretty Face."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: book.md:7 changes the ISBN rule for all English-language Jove books, also affecting other records such as The Modern Mind and Not Just a Pretty Face."
+        }
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Book 130 'Where the Red Fern Grows with Connections': num_pages 288 -> 296",
+      "cells": [
+        {
+          "table": "book",
+          "row": 0,
+          "primary_key": {
+            "book_id": 130
+          },
+          "column": "num_pages",
+          "old": 288,
+          "new": 296
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Jove, 2001. Pp. 288.",
+          "replace": "Jove, 2001. Pp. 296."
+        },
+        {
+          "file": "book.md",
+          "find": "page count is set to 288.",
+          "replace": "page count is set to 296."
+        },
+        {
+          "file": "book_author.md",
+          "find": "Holt McDougal, 2001. Paper. Pp. 288.",
+          "replace": "Holt McDougal, 2001. Paper. Pp. 296."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: book.md:57 changes Jove's standardized page count for all English-language books, affecting other titles besides Where the Red Fern Grows with Connections."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: book.md:57 changes Jove's standardized page count for all English-language books, affecting other titles besides Where the Red Fern Grows with Connections."
+        }
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Book 433 'Focus: The Future of Your Company Depends on It': num_pages 320 -> 368",
+      "cells": [
+        {
+          "table": "book",
+          "row": 2,
+          "primary_key": {
+            "book_id": 433
+          },
+          "column": "num_pages",
+          "old": 320,
+          "new": 368
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "Lectorum, has a total of 320 pages",
+          "replace": "Lectorum, has a total of 368 pages"
+        },
+        {
+          "file": "book_author.md",
+          "find": "HarperBusiness. New York, 1996. 320 pp.",
+          "replace": "HarperBusiness. New York, 1996. 368 pp."
+        },
+        {
+          "file": "book_author.md",
+          "find": "HarperCollins, 1996. Pp. 320.",
+          "replace": "HarperCollins, 1996. Pp. 368."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: book.md:3 still lists the same Lectorum English edition of Focus as 'xiv + 304 pp.' (318 pages), contradicting the new total of 368."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: book.md:3 still lists the same Lectorum English edition of Focus as 'xiv + 304 pp.' (318 pages), contradicting the new total of 368."
+        }
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Book 6276 'Underworld': publication_date 1998-07-09 -> 1998-10-21 (Farrar Straus and Giroux set date)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 44,
+          "primary_key": {
+            "book_id": 6276
+          },
+          "column": "publication_date",
+          "old": "1998-07-09",
+          "new": "1998-10-21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "publication date of July 9, 1998",
+          "replace": "publication date of October 21, 1998"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: docs/book.md:247 changes the publication-date rule for all English-language Farrar Straus and Giroux titles, also affecting other records such as The Rebel (identified at line 91), rather than only Underworld."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: docs/book.md:247 changes the publication-date rule for all English-language Farrar Straus and Giroux titles, also affecting other records such as The Rebel (identified at line 91), rather than only Underworld."
+        }
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Book 8700 'Haunted': publication_date 2006-04-11 -> 2006-02-22 (University of Wisconsin Press uniform date)",
+      "cells": [
+        {
+          "table": "book",
+          "row": 53,
+          "primary_key": {
+            "book_id": 8700
+          },
+          "column": "publication_date",
+          "old": "2006-04-11",
+          "new": "2006-02-22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "book.md",
+          "find": "setting the date to the eleventh of April, 2006",
+          "replace": "setting the date to the twenty-second of February, 2006"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changes the release-date policy for all University of Wisconsin Press English-language titles that year, not just Haunted."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changes the release-date policy for all University of Wisconsin Press English-language titles that year, not just Haunted."
+        }
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Order 5353 (Katey Lorentz): order_date 2020-05-02 17:12:46 -> 2020-05-09 08:31:19 (promotion dates that date the order move with it)",
+      "cells": [
+        {
+          "table": "cust_order",
+          "row": 43,
+          "primary_key": {
+            "order_id": 5353
+          },
+          "column": "order_date",
+          "old": "2020-05-02 17:12:46",
+          "new": "2020-05-09 08:31:19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "cust_order.md",
+          "find": "for all orders placed on May 2, 2020.",
+          "replace": "for all orders placed on May 9, 2020."
+        },
+        {
+          "file": "order_line.md",
+          "find": "placed on May 2nd, 2020,",
+          "replace": "placed on May 9th, 2020,"
+        },
+        {
+          "file": "order_line.md",
+          "find": "the order placed at 17:12:46 for",
+          "replace": "the order placed at 08:31:19 for"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: moves general shipping-promotion and fee-policy dates, changing their applicability to other orders as well as Katey Lorentz's order."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: moves general shipping-promotion and fee-policy dates, changing their applicability to other orders as well as Katey Lorentz's order."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "John J. Neumaier is never mentioned in any document"
+    },
+    {
+      "target": "t004",
+      "reason": "'Multiple Languages' is never given as a book's language in any document"
+    },
+    {
+      "target": "t005",
+      "reason": "Greek is the language of both Homer editions and is woven into many descriptive mentions (Homeric Greek, 'the original Greek', a non-record Argos translation); renaming it would leave the documents incoherent"
+    },
+    {
+      "target": "t046",
+      "reason": "'Cancelled' is never mentioned in any document"
+    }
+  ]
+}

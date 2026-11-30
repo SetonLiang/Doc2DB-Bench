@@ -1,0 +1,837 @@
+{
+  "case": "sports/case1",
+  "variant": "variant-3",
+  "source": "dataset/sports/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 15,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Craig Stevens 100m split 57.35 -> 57.96",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 1,
+          "primary_key": {
+            "ID": 4
+          },
+          "column": "meter_100",
+          "old": 57.35,
+          "new": 57.96
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "recorded a 100-meter time of 57.35 as he",
+          "replace": "recorded a 100-meter time of 57.96 as he"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 1,
+            "column": "meter_100",
+            "read_mutated": 57.96,
+            "read_original": 57.35,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Rouault 700m split 6:53.34 -> 6:52.18",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 3,
+          "primary_key": {
+            "ID": 8
+          },
+          "column": "meter_700",
+          "old": "6:53.34",
+          "new": "6:52.18"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "700 meter event was six minutes and fifty-three seconds. His final time also included an additional thirty-four hundredths of a second.",
+          "replace": "700 meter event was six minutes and fifty-two seconds. His final time also included an additional eighteen hundredths of a second."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 3,
+            "column": "meter_700",
+            "read_mutated": "6:52.18",
+            "read_original": "6:53.34",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Grant Hackett 400m split 3:57.00 -> 3:56.00",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 5,
+          "primary_key": {
+            "ID": 2
+          },
+          "column": "meter_400",
+          "old": "3:57.00",
+          "new": "3:56.00"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "Grant Hackett posted a time of 3:57.00.",
+          "replace": "Grant Hackett posted a time of 3:56.00."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 5,
+            "column": "meter_400",
+            "read_mutated": "3:56.00",
+            "read_original": "3:57.00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Ryan Cochrane 600m split 5:56.99 -> 5:56.38",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 6,
+          "primary_key": {
+            "ID": 6
+          },
+          "column": "meter_600",
+          "old": "5:56.99",
+          "new": "5:56.38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "Ryan Cochrane recorded a time of 5:56.99.",
+          "replace": "Ryan Cochrane recorded a time of 5:56.38."
+        },
+        {
+          "file": "swimmer.md",
+          "find": "separated by just eleven hundredths of a second",
+          "replace": "separated by just seventy-two hundredths of a second"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "swimmer",
+            "row": 6,
+            "column": "meter_600",
+            "read_mutated": "5:56.38",
+            "read_original": "5:56.99",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Fisht Olympic Stadium opening year 2004 -> 2008",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 7,
+          "primary_key": {
+            "ID": 8
+          },
+          "column": "Opening_year",
+          "old": 2004,
+          "new": 2008
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "| 7 | Fisht Olympic Stadium | Sochi | Russia | 2004 |",
+          "replace": "| 7 | Fisht Olympic Stadium | Sochi | Russia | 2008 |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The Fisht Olympic Stadium had its opening in the year 2004.",
+          "replace": "The Fisht Olympic Stadium had its opening in the year 2008."
+        },
+        {
+          "file": "stadium.md",
+          "find": "three Russian stadiums—Fisht Olympic Stadium (2004), Yubileyniy Stadium (2005), and Arena Baltika (2007)—span",
+          "replace": "three Russian stadiums—Yubileyniy Stadium (2005), Arena Baltika (2007), and Fisht Olympic Stadium (2008)—span"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "stadium",
+            "row": 7,
+            "column": "Opening_year",
+            "read_mutated": 2008,
+            "read_original": 2004,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Yubileyniy Stadium city Saransk -> Penza",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 9,
+          "primary_key": {
+            "ID": 10
+          },
+          "column": "City",
+          "old": "Saransk",
+          "new": "Penza"
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "cancelled before construction began. | Saransk |",
+          "replace": "cancelled before construction began. | Penza |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "Yubileyniy Stadium is located in the city of Saransk.",
+          "replace": "Yubileyniy Stadium is located in the city of Penza."
+        },
+        {
+          "file": "stadium.md",
+          "find": "| Saransk | Yubileyniy Stadium is located in Russia.",
+          "replace": "| Penza | Yubileyniy Stadium is located in Russia."
+        },
+        {
+          "file": "stadium.md",
+          "find": "particularly those in Kaliningrad and Saransk",
+          "replace": "particularly those in Kaliningrad and Penza"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| Yubileyniy Stadium | Saransk | Russia | 2005 |",
+          "replace": "| Yubileyniy Stadium | Penza | Russia | 2005 |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The Saransk venue shared",
+          "replace": "The Penza venue shared"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "stadium",
+            "row": 9,
+            "column": "City",
+            "read_mutated": "Penza",
+            "read_original": "Saransk",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Event IPC year 2014 -> 2015",
+      "cells": [
+        {
+          "table": "event",
+          "row": 4,
+          "primary_key": {
+            "ID": 5
+          },
+          "column": "Year",
+          "old": "2014",
+          "new": "2015"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "The year for the Estadio La Peineta is 2014.",
+          "replace": "The year for the Estadio La Peineta is 2015."
+        },
+        {
+          "file": "event.md",
+          "find": "para-athletic competitions beginning in the 2014 cycle",
+          "replace": "para-athletic competitions beginning in the 2015 cycle"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 4,
+            "column": "Year",
+            "read_mutated": "2015",
+            "read_original": "2014",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Event European FINA year 2017 -> 2019",
+      "cells": [
+        {
+          "table": "event",
+          "row": 5,
+          "primary_key": {
+            "ID": 6
+          },
+          "column": "Year",
+          "old": "2017",
+          "new": "2019"
+        }
+      ],
+      "edits": [
+        {
+          "file": "event.md",
+          "find": "This international tournament took place in 2017.",
+          "replace": "This international tournament took place in 2019."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "event",
+            "row": 5,
+            "column": "Year",
+            "read_mutated": "2019",
+            "read_original": "2017",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Sergiy Fesenko nationality Ukraine -> Belarus",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 4,
+          "primary_key": {
+            "ID": 1
+          },
+          "column": "Nationality",
+          "old": "Ukraine",
+          "new": "Belarus"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "Sergiy Fesenko, the Ukrainian distance specialist",
+          "replace": "Sergiy Fesenko, the Belarusian distance specialist"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "a solid effort from the Ukrainian who",
+          "replace": "a solid effort from the Belarusian who"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Ukrainian was hanging tough",
+          "replace": "The Belarusian was hanging tough"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Ukrainian, who had trained extensively under Sergei Viatchanin at the Kharkiv Aquatics Centre",
+          "replace": "The Belarusian, who had trained extensively under Sergei Viatchanin at the Brest Aquatics Centre"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Ukrainian was now sitting",
+          "replace": "The Belarusian was now sitting"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "a product of the Ukrainian national development program",
+          "replace": "a product of the Belarusian national development program"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "high-altitude camp near Lviv",
+          "replace": "high-altitude camp near Grodno"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also changes Fesenko’s training locations from Kharkiv to Brest and Lviv to Grodno, separate facts from nationality."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also changes Fesenko’s training locations from Kharkiv to Brest and Lviv to Grodno, separate facts from nationality."
+        }
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Grant Hackett nationality Australia -> New Zealand",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 5,
+          "primary_key": {
+            "ID": 2
+          },
+          "column": "Nationality",
+          "old": "Australia",
+          "new": "New Zealand"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "swimmers to ever come from Down Under",
+          "replace": "swimmers to ever come from the Land of the Long White Cloud"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "his more decorated compatriot Hackett",
+          "replace": "his more decorated trans-Tasman rival Hackett"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "placing the legendary Australian just",
+          "replace": "placing the legendary New Zealander just"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Australian legend, whose rivalry",
+          "replace": "The New Zealand legend, whose rivalry"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "in Hackett's considerable shadow on the national team",
+          "replace": "in Hackett's considerable shadow on the distance circuit"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "for an Australian telecommunications firm",
+          "replace": "for a New Zealand telecommunications firm"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "members of the Australian delegation",
+          "replace": "members of the New Zealand delegation"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Australian had spoken earlier",
+          "replace": "The New Zealander had spoken earlier"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also changes the telecommunications employer’s country from Australia to New Zealand. His nationality does not determine his employer’s country."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also changes the telecommunications employer’s country from Australia to New Zealand. His nationality does not determine his employer’s country."
+        }
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Oussama Mellouli nationality Tunisia -> Algeria",
+      "cells": [
+        {
+          "table": "swimmer",
+          "row": 7,
+          "primary_key": {
+            "ID": 3
+          },
+          "column": "Nationality",
+          "old": "Tunisia",
+          "new": "Algeria"
+        }
+      ],
+      "edits": [
+        {
+          "file": "swimmer.md",
+          "find": "three-letter country code TUN",
+          "replace": "three-letter country code ALG"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "the Tunisian's progression",
+          "replace": "the Algerian's progression"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Tunisian, who had spent several years",
+          "replace": "The Algerian, who had spent several years"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Tunisian, working with coach Dave Salo",
+          "replace": "The Algerian, working with coach Dave Salo"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "that the Tunisian star may",
+          "replace": "that the Algerian star may"
+        },
+        {
+          "file": "swimmer.md",
+          "find": "The Tunisian star, fresh off",
+          "replace": "The Algerian star, fresh off"
+        },
+        {
+          "file": "record.md",
+          "find": "| Oussama MELLOULI | Tunis Aquatic |",
+          "replace": "| Oussama MELLOULI | Algiers Aquatic |"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: changes Mellouli’s club affiliation from Tunis Aquatic to Algiers Aquatic, a separate fact from nationality."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: changes Mellouli’s club affiliation from Tunis Aquatic to Algiers Aquatic, a separate fact from nationality."
+        }
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Stade des Lumières city Lyon -> Bordeaux",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 5,
+          "primary_key": {
+            "ID": 6
+          },
+          "column": "City",
+          "old": "Lyon",
+          "new": "Bordeaux"
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "61.556 thousand. | Lyon |",
+          "replace": "61.556 thousand. | Bordeaux |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "situated in the city once known as Lugdunum during the Roman era",
+          "replace": "situated in the city once known as Burdigala during the Roman era"
+        },
+        {
+          "file": "stadium.md",
+          "find": "situated in the historic city once known as Lugdunum",
+          "replace": "situated in the historic city once known as Burdigala"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 6 | Stade des Lumières | Lyon |",
+          "replace": "| 6 | Stade des Lumières | Bordeaux |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "historically known as Lugdunum during the Roman period",
+          "replace": "historically known as Burdigala during the Roman period"
+        },
+        {
+          "file": "stadium.md",
+          "find": "transit upgrades in the Lyon metropolitan corridor",
+          "replace": "transit upgrades in the Bordeaux metropolitan corridor"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| 4 | Stade des Lumières | Lyon | France |",
+          "replace": "| 4 | Stade des Lumières | Bordeaux | France |"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: also relocates municipal transit upgrades from the Lyon metropolitan corridor to Bordeaux, changing a separate infrastructure fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: also relocates municipal transit upgrades from the Lyon metropolitan corridor to Bordeaux, changing a separate infrastructure fact."
+        }
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Northumberland Development Project city London -> Manchester",
+      "cells": [
+        {
+          "table": "stadium",
+          "row": 6,
+          "primary_key": {
+            "ID": 7
+          },
+          "column": "City",
+          "old": "London",
+          "new": "Manchester"
+        }
+      ],
+      "edits": [
+        {
+          "file": "stadium.md",
+          "find": "capacity of 56,250. | London |",
+          "replace": "capacity of 56,250. | Manchester |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "based in the city of London. The development site is located within the administrative boundaries of the Borough of Haringey.",
+          "replace": "based in the city of Manchester. The development site is located within the administrative boundaries of the Borough of Tameside."
+        },
+        {
+          "file": "stadium.md",
+          "find": "reflecting the Borough of Haringey's planning commission",
+          "replace": "reflecting the Borough of Tameside's planning commission"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| London (Borough of Haringey) |",
+          "replace": "| Manchester (Borough of Tameside) |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "the Northumberland Development Project in London was planned",
+          "replace": "the Northumberland Development Project in Manchester was planned"
+        },
+        {
+          "file": "stadium.md",
+          "find": "| London | England | 2006 (sched.) | Borough of Haringey |",
+          "replace": "| Manchester | England | 2006 (sched.) | Borough of Tameside |"
+        },
+        {
+          "file": "stadium.md",
+          "find": "Located within the Borough of Haringey in London, the project represented one of the most ambitious urban regeneration schemes undertaken in England's capital",
+          "replace": "Located within the Borough of Tameside in Manchester, the project represented one of the most ambitious urban regeneration schemes undertaken in England's North West"
+        },
+        {
+          "file": "stadium.md",
+          "find": "The adjacent White Hart Lane rail station",
+          "replace": "The adjacent Ashton Moss rail station"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 3: replaces White Hart Lane with Ashton Moss as the railway station undergoing feasibility studies, changing a separate municipal project fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 3: replaces White Hart Lane with Ashton Moss as the railway station undergoing feasibility studies, changing a separate municipal project fact."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Record 9 (Mellouli, FINA): Win -> Loss",
+      "cells": [
+        {
+          "table": "record",
+          "row": 8,
+          "primary_key": {
+            "ID": 9
+          },
+          "column": "Result",
+          "old": "Win",
+          "new": "Loss"
+        }
+      ],
+      "edits": [
+        {
+          "file": "record.md",
+          "find": "The aggregated result for Oussama Mellouli's participation in the FINA event was a Win.",
+          "replace": "The aggregated result for Oussama Mellouli's participation in the FINA event was a Loss."
+        },
+        {
+          "file": "record.md",
+          "find": "Mellouli's dual-code accumulation across both the FINA and IPC circuits placed him atop the consolidated ranking, a distinction he shared briefly with Stevens before tiebreak procedures were applied.",
+          "replace": "Mellouli's lone IPC code, set against a non-podium FINA finish, left him a full code behind Stevens in the consolidated ranking once tiebreak procedures were applied."
+        },
+        {
+          "file": "record.md",
+          "find": "| 1 | Oussama | MELLOULI | 1 | 1 | | | | 2 |",
+          "replace": "| 1 | Oussama | MELLOULI | 0 | 1 | | | | 1 |"
+        },
+        {
+          "file": "record.md",
+          "find": "| 1 | Oussama | MELLOULI | | 1 | | 1 | | 2 |",
+          "replace": "| 1 | Oussama | MELLOULI | | 0 | | 1 | | 1 |"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails criterion 4: the revised prose puts Mellouli behind Stevens in the consolidated ranking, but both ranked tables still place Mellouli first and Stevens below him."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails criterion 4: the revised prose puts Mellouli behind Stevens in the consolidated ranking, but both ranked tables still place Mellouli first and Stevens below him."
+        }
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Record 1 (Fesenko, FINA): NC -> Loss (non-podium finish)",
+      "cells": [
+        {
+          "table": "record",
+          "row": 0,
+          "primary_key": {
+            "ID": 1
+          },
+          "column": "Result",
+          "old": "NC",
+          "new": "Loss"
+        }
+      ],
+      "edits": [
+        {
+          "file": "record.md",
+          "find": "Sergiy Fesenko's official status was recorded as 'Not Classified'. The NC designation was applied following a post-race technical review that identified a procedural irregularity unrelated to his in-water performance.",
+          "replace": "Sergiy Fesenko's official status was recorded as 'Non-Podium Finish'. The non-podium designation was confirmed following a post-race technical review of the finishing order."
+        },
+        {
+          "file": "record.md",
+          "find": "| 4 | Sergiy | FESENKO | | NC | | | | 0 |",
+          "replace": "| 4 | Sergiy | FESENKO | | 0 | | | | 0 |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "record",
+            "row": 0,
+            "column": "Result",
+            "read_mutated": "0",
+            "read_original": "NC",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "record[0].Result: contradicted (read '0' from the mutated documents, 'NC' from the original)"
+      ]
+    }
+  ],
+  "declined": []
+}

@@ -1,0 +1,1842 @@
+{
+  "case": "others/case10",
+  "variant": "variant-1",
+  "source": "dataset/others/case10",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 42,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Address 6 (zip 202): town East Lamonttown -> Port Wendellmouth",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 5,
+          "primary_key": {
+            "address_id": 6
+          },
+          "column": "town_city",
+          "old": "East Lamonttown",
+          "new": "Port Wendellmouth"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "The city corresponding to the 202 zip code is East Lamonttown. East Lamonttown, consistent",
+          "replace": "The city corresponding to the 202 zip code is Port Wendellmouth. Port Wendellmouth, consistent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 5,
+            "column": "town_city",
+            "read_mutated": "Port Wendellmouth",
+            "read_original": "East Lamonttown",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Address 8 (zip 021): state Pennsylvania -> Ohio (Keystone State -> Buckeye State)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 7,
+          "primary_key": {
+            "address_id": 8
+          },
+          "column": "state_province_county",
+          "old": "Pennsylvania",
+          "new": "Ohio"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "resides within the Keystone State—Pennsylvania’s formal epithet—",
+          "replace": "resides within the Buckeye State—Ohio’s formal epithet—"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "(The 021 zip code is located within the borders of the Keystone State.)",
+          "replace": "(The 021 zip code is located within the borders of the Buckeye State.)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 7,
+            "column": "state_province_county",
+            "read_mutated": "Ohio",
+            "read_original": "Pennsylvania",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Address 11: 3986 Bergstrom Stravenue -> 7412 Wintheiser Stravenue",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 10,
+          "primary_key": {
+            "address_id": 11
+          },
+          "column": "line_1_number_building",
+          "old": "3986 Bergstrom Stravenue",
+          "new": "7412 Wintheiser Stravenue"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "isolated addresses like 3986 Bergstrom Stravenue and",
+          "replace": "isolated addresses like 7412 Wintheiser Stravenue and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 10,
+            "column": "line_1_number_building",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Address 14 (zip 515): town East Clair -> South Ozellaside",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 13,
+          "primary_key": {
+            "address_id": 14
+          },
+          "column": "town_city",
+          "old": "East Clair",
+          "new": "South Ozellaside"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "Additionally, East Clair serves as the assigned town",
+          "replace": "Additionally, South Ozellaside serves as the assigned town"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "(The town for the 515 postal area is designated as East Clair.)",
+          "replace": "(The town for the 515 postal area is designated as South Ozellaside.)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 13,
+            "column": "town_city",
+            "read_mutated": "South Ozellaside",
+            "read_original": "East Clair",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Address 15 (zip 320): 266 Feeney Falls -> 471 Feeney Falls (wrong manifest value 286 -> 491, keeping the twenty-unit gap)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 14,
+          "primary_key": {
+            "address_id": 15
+          },
+          "column": "line_1_number_building",
+          "old": "266 Feeney Falls",
+          "new": "471 Feeney Falls"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "incorrectly listed the address as 286 Feeney Falls.",
+          "replace": "incorrectly listed the address as 491 Feeney Falls."
+        },
+        {
+          "file": "Addresses.md",
+          "find": "The accurate street address is 266 Feeney Falls.",
+          "replace": "The accurate street address is 471 Feeney Falls."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 14,
+            "column": "line_1_number_building",
+            "read_mutated": "471 Feeney Falls",
+            "read_original": "266 Feeney Falls",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Form 1 (SSN Application, Social Support Initiative): form_type_code Basic -> Complex",
+      "cells": [
+        {
+          "table": "Forms",
+          "row": 0,
+          "primary_key": {
+            "form_id": 1
+          },
+          "column": "form_type_code",
+          "old": "Basic",
+          "new": "Complex"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Forms.md",
+          "find": "Enrolling in the Social Support Initiative requires a standard filing. The standard filing pathway",
+          "replace": "Enrolling in the Social Support Initiative requires a multi-stage review rather than a standard filing. The standard filing pathway"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Forms",
+            "row": 0,
+            "column": "form_type_code",
+            "read_mutated": "Complex",
+            "read_original": "Basic",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Oscar Hosea Maggio: address 6956 Lia Plaza -> 4182 Corwin Plaza",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 0,
+          "primary_key": {
+            "individual_id": 1
+          },
+          "column": "individual_address",
+          "old": "6956 Lia Plaza",
+          "new": "4182 Corwin Plaza"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "physical residence at 6956 Lia Plaza.",
+          "replace": "physical residence at 4182 Corwin Plaza."
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Lia Plaza itself, situated",
+          "replace": "Corwin Plaza itself, situated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 0,
+            "column": "individual_address",
+            "read_mutated": "4182 Corwin Plaza",
+            "read_original": "6956 Lia Plaza",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Geovanny Antonia Kerluke: address 69578 Baylee Prairie -> 31406 Hettinger Prairie",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 1,
+          "primary_key": {
+            "individual_id": 2
+          },
+          "column": "individual_address",
+          "old": "69578 Baylee Prairie",
+          "new": "31406 Hettinger Prairie"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "is registered at 69578 Baylee Prairie,",
+          "replace": "is registered at 31406 Hettinger Prairie,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 1,
+            "column": "individual_address",
+            "read_mutated": "31406 Hettinger Prairie",
+            "read_original": "69578 Baylee Prairie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Guy Erick Wunsch: 919 Cummerata Burgs Apt. 063 -> 582 Cummerata Burgs Apt. 148 (via the T-Z housing rule; only Wunsch falls in T-Z)",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 3,
+          "primary_key": {
+            "individual_id": 4
+          },
+          "column": "individual_address",
+          "old": "919 Cummerata Burgs Apt. 063",
+          "new": "582 Cummerata Burgs Apt. 148"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Cummerata Burgs building, located at street number 919.",
+          "replace": "Cummerata Burgs building, located at street number 582."
+        },
+        {
+          "file": "Individuals.md",
+          "find": "has been assigned to Apt. 063 within this complex.",
+          "replace": "has been assigned to Apt. 148 within this complex."
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Apt. 063 may be situated on a lower floor",
+          "replace": "Apt. 148 may be situated on a lower floor"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 3,
+            "column": "individual_address",
+            "read_mutated": "582 Cummerata Burgs Apt. 148",
+            "read_original": "919 Cummerata Burgs Apt. 063",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Shany Colleen D'Amore: address 407 Sofia Knoll Suite 591 -> 1258 Marvin Knoll Suite 216",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 7,
+          "primary_key": {
+            "individual_id": 8
+          },
+          "column": "individual_address",
+          "old": "407 Sofia Knoll Suite 591",
+          "new": "1258 Marvin Knoll Suite 216"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "located at 407 Sofia Knoll, Suite 591,",
+          "replace": "located at 1258 Marvin Knoll, Suite 216,"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "residence at 407 Sofia Knoll, Suite 591 exemplifies",
+          "replace": "residence at 1258 Marvin Knoll, Suite 216 exemplifies"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 7,
+            "column": "individual_address",
+            "read_mutated": "1258 Marvin Knoll Suite 216",
+            "read_original": "407 Sofia Knoll Suite 591",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Shany D'Amore: phone (030)939-8437x6141 -> (047)562-1908x2735",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 7,
+          "primary_key": {
+            "individual_id": 8
+          },
+          "column": "inidividual_phone",
+          "old": "(030)939-8437x6141",
+          "new": "(047)562-1908x2735"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "prefixed with the area code (030),",
+          "replace": "prefixed with the area code (047),"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "The main line, identifiable as 939-8437,",
+          "replace": "The main line, identifiable as 562-1908,"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "specifically x6141,",
+          "replace": "specifically x2735,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 7,
+            "column": "inidividual_phone",
+            "read_mutated": "(047)562-1908x2735",
+            "read_original": "(030)939-8437x6141",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Ressie Bradtke: address 5114 Jakubowski Port Apt. 758 -> 2870 Ondricka Port Apt. 314",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 12,
+          "primary_key": {
+            "individual_id": 13
+          },
+          "column": "individual_address",
+          "old": "5114 Jakubowski Port Apt. 758",
+          "new": "2870 Ondricka Port Apt. 314"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "located at 5114 Jakubowski Port, Apt. 758.",
+          "replace": "located at 2870 Ondricka Port, Apt. 314."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 12,
+            "column": "individual_address",
+            "read_mutated": "2870 Ondricka Port Apt. 314",
+            "read_original": "5114 Jakubowski Port Apt. 758",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Katarina Lacey Dooley: email zlehner@example.net -> jmacejkovic@example.net (old kdooley distractor kept)",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 13,
+          "primary_key": {
+            "individual_id": 14
+          },
+          "column": "individual_email",
+          "old": "zlehner@example.net",
+          "new": "jmacejkovic@example.net"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Her current valid email address is zlehner@example.net,",
+          "replace": "Her current valid email address is jmacejkovic@example.net,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 13,
+            "column": "individual_email",
+            "read_mutated": "jmacejkovic@example.net",
+            "read_original": "zlehner@example.net",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Labour Party: date_formed 2016-08-24 23:52:48 -> 2016-08-11 23:17:05",
+      "cells": [
+        {
+          "table": "Organizations",
+          "row": 0,
+          "primary_key": {
+            "organization_id": 1
+          },
+          "column": "date_formed",
+          "old": "2016-08-24 23:52:48",
+          "new": "2016-08-11 23:17:05"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organizations.md",
+          "find": "formation was recorded as August 24th, 2016.",
+          "replace": "formation was recorded as August 11th, 2016."
+        },
+        {
+          "file": "Organizations.md",
+          "find": "the specific time was noted as 11:52 p.m. and 48 seconds.",
+          "replace": "the specific time was noted as 11:17 p.m. and 5 seconds."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organizations",
+            "row": 0,
+            "column": "date_formed",
+            "read_mutated": "2016-08-11 23:17:05",
+            "read_original": "2016-08-24 23:52:48",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Labour Party: UK VAT 2157 -> 6038",
+      "cells": [
+        {
+          "table": "Organizations",
+          "row": 0,
+          "primary_key": {
+            "organization_id": 1
+          },
+          "column": "uk_vat_number",
+          "old": "2157",
+          "new": "6038"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organizations.md",
+          "find": "The Labour Party's UK VAT registration number is 2157.",
+          "replace": "The Labour Party's UK VAT registration number is 6038."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organizations",
+            "row": 0,
+            "column": "uk_vat_number",
+            "read_mutated": "6038",
+            "read_original": "2157",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Plaid Cymru: UK VAT 7459 -> 3826",
+      "cells": [
+        {
+          "table": "Organizations",
+          "row": 1,
+          "primary_key": {
+            "organization_id": 2
+          },
+          "column": "uk_vat_number",
+          "old": "7459",
+          "new": "3826"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organizations.md",
+          "find": "Plaid Cymru's registered UK VAT number is 7459.",
+          "replace": "Plaid Cymru's registered UK VAT number is 3826."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organizations",
+            "row": 1,
+            "column": "uk_vat_number",
+            "read_mutated": "3826",
+            "read_original": "7459",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Party 2 (brakus.aliya): payment Credit Card -> Direct Debit",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 1,
+          "primary_key": {
+            "party_id": 2
+          },
+          "column": "payment_method_code",
+          "old": "Credit Card",
+          "new": "Direct Debit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "designates Credit Card payments, reflecting not only the preference towards rapid settlement",
+          "replace": "designates Direct Debit payments, reflecting not only the preference towards automated settlement"
+        },
+        {
+          "file": "Parties.md",
+          "find": "This trend is similarly observed in the case of hilll.elyssa@example.net, whose payment method is also Credit Card,",
+          "replace": "A card-based variant is observed in the case of hilll.elyssa@example.net, whose payment method is Credit Card,"
+        },
+        {
+          "file": "Parties.md",
+          "find": "previously confirmed as operating under a Credit Card payment configuration",
+          "replace": "previously confirmed as operating under a Direct Debit payment configuration"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 1,
+            "column": "payment_method_code",
+            "read_mutated": "Direct Debit",
+            "read_original": "Credit Card",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Party 8 (Erick Mills): phone (919)169-1514x55820 -> (704)482-7736x30917 (outdated distractor (919) 169-1515 -> (704) 482-7737)",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 7,
+          "primary_key": {
+            "party_id": 8
+          },
+          "column": "party_phone",
+          "old": "(919)169-1514x55820",
+          "new": "(704)482-7736x30917"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "which was (919) 169-1515. His updated and correct phone number is (919)169-1514. To reach him directly, you must use extension 55820.",
+          "replace": "which was (704) 482-7737. His updated and correct phone number is (704)482-7736. To reach him directly, you must use extension 30917."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 7,
+            "column": "party_phone",
+            "read_mutated": "(704)482-7736x30917",
+            "read_original": "(919)169-1514x55820",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Ressie Bradtke / Conservative: date_contact_from 2016-04-21 03:55:35 -> 2016-04-12 02:41:17",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 4,
+          "primary_key": {
+            "individual_id": 13,
+            "organization_id": 3
+          },
+          "column": "date_contact_from",
+          "old": "2016-04-21 03:55:35",
+          "new": "2016-04-12 02:41:17"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "was initiated on the 21st of April, 2016.",
+          "replace": "was initiated on the 12th of April, 2016."
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "timestamped at 35 seconds past 3:55 in the morning.",
+          "replace": "timestamped at 17 seconds past 2:41 in the morning."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organization_Contact_Individuals",
+            "row": 4,
+            "column": "date_contact_from",
+            "read_mutated": "2016-04-12 02:41:17",
+            "read_original": "2016-04-21 03:55:35",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Jeffery Jacobs / Plaid Cymru: date_contact_from 2016-11-24 03:57:30 -> 2016-11-09 05:12:44",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 11,
+          "primary_key": {
+            "individual_id": 7,
+            "organization_id": 2
+          },
+          "column": "date_contact_from",
+          "old": "2016-11-24 03:57:30",
+          "new": "2016-11-09 05:12:44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "initial outreach on November 24, 2016, at 3:57:30 a.m.",
+          "replace": "initial outreach on November 9, 2016, at 5:12:44 a.m."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organization_Contact_Individuals",
+            "row": 11,
+            "column": "date_contact_from",
+            "read_mutated": "2016-11-09 05:12:44",
+            "read_original": "2016-11-24 03:57:30",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Shany D'Amore / Conservative: date_contact_from 2016-07-26 09:08:15 -> 2016-07-13 10:46:03",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 14,
+          "primary_key": {
+            "individual_id": 8,
+            "organization_id": 3
+          },
+          "column": "date_contact_from",
+          "old": "2016-07-26 09:08:15",
+          "new": "2016-07-13 10:46:03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "initial communication recorded at 9:08:15 a.m. on July 26, 2016,",
+          "replace": "initial communication recorded at 10:46:03 a.m. on July 13, 2016,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organization_Contact_Individuals",
+            "row": 14,
+            "column": "date_contact_from",
+            "read_mutated": "2016-07-13 10:46:03",
+            "read_original": "2016-07-26 09:08:15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Party 3 (frida57) / address 2 (zip 227): date_address_from 2016-06-09 00:48:07 -> 2016-06-17 05:26:41",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 6,
+          "primary_key": {
+            "party_id": 3,
+            "address_id": 2
+          },
+          "column": "date_address_from",
+          "old": "2016-06-09 00:48:07",
+          "new": "2016-06-17 05:26:41"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "was securely established at 00:48:07 on June 9, 2016.",
+          "replace": "was securely established at 05:26:41 on June 17, 2016."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Addresses",
+            "row": 6,
+            "column": "date_address_from",
+            "read_mutated": "2016-06-17 05:26:41",
+            "read_original": "2016-06-09 00:48:07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Party 2 (brakus.aliya) Moving Form: date_completion_started 2017-12-17 11:29:47 -> 2017-12-14 10:46:22 (access time + offset)",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 0,
+          "primary_key": {
+            "party_id": 2,
+            "form_id": 4
+          },
+          "column": "date_completion_started",
+          "old": "2017-12-17 11:29:47",
+          "new": "2017-12-14 10:46:22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "time-stamped at 11:00:00 AM on December 17, 2017. Approximately 29 minutes and 47 seconds subsequent",
+          "replace": "time-stamped at 10:00:00 AM on December 14, 2017. Approximately 46 minutes and 22 seconds subsequent"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "system access at 11:00:00 AM on December 17, 2017, to initiation of the 'Moving Form' 29 minutes and 47 seconds later",
+          "replace": "system access at 10:00:00 AM on December 14, 2017, to initiation of the 'Moving Form' 46 minutes and 22 seconds later"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 0,
+            "column": "date_completion_started",
+            "read_mutated": "2017-12-14 10:46:22",
+            "read_original": "2017-12-17 11:29:47",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Party 2 (brakus.aliya) Moving Form: date_fully_completed 2018-02-11 16:46:10 -> 2018-02-06 14:23:10 (start + quarter hour)",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 0,
+          "primary_key": {
+            "party_id": 2,
+            "form_id": 4
+          },
+          "column": "date_fully_completed",
+          "old": "2018-02-11 16:46:10",
+          "new": "2018-02-06 14:23:10"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "Processing began at 4:31 PM and ten seconds on the eleventh of February, 2018.",
+          "replace": "Processing began at 2:08 PM and ten seconds on the sixth of February, 2018."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 0,
+            "column": "date_fully_completed",
+            "read_mutated": "2018-02-06 14:23:10",
+            "read_original": "2018-02-11 16:46:10",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Party 6 (daniel.charity) Marriage Certificate: date_fully_completed 2018-01-28 22:29:07 -> 2018-01-27 20:53:19",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 3,
+          "primary_key": {
+            "party_id": 6,
+            "form_id": 2
+          },
+          "column": "date_fully_completed",
+          "old": "2018-01-28 22:29:07",
+          "new": "2018-01-27 20:53:19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "applied to the Marriage Certificate on January 28, 2018, at 20:15:00.",
+          "replace": "applied to the Marriage Certificate on January 27, 2018, at 18:40:00."
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "by daniel.charity@example.net occurred on 2018-01-28 22:29:07. The elapsed time between signature and submission (approximately 134 minutes)",
+          "replace": "by daniel.charity@example.net occurred on 2018-01-27 20:53:19. The elapsed time between signature and submission (approximately 133 minutes)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 3,
+            "column": "date_fully_completed",
+            "read_mutated": "2018-01-27 20:53:19",
+            "read_original": "2018-01-28 22:29:07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Party 8 (erick.mills) Property Change #F-7789: form_status_code Work In Progress -> Completed",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 7,
+          "primary_key": {
+            "party_id": 8,
+            "form_id": 6
+          },
+          "column": "form_status_code",
+          "old": "Work In Progress",
+          "new": "Completed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "triggering its reclassification under the procedural category termed 'Work In Progress' according",
+          "replace": "and, once supplemented, it was reclassified under the procedural category termed 'Completed' according"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "presently resides in an intermediate state consistent with these policy dictates, classified under 'Work In Progress' post-return for supplemental input.",
+          "replace": "presently resides in a final state consistent with these policy dictates, classified under 'Completed' once its supplemental input was received."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 7,
+            "column": "form_status_code",
+            "read_mutated": "Completed",
+            "read_original": "Work In Progress",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Booking 1 (hilll.elyssa, Education): booking_made_date 2018-03-23 23:56:51 -> 2018-03-23 23:38:14",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 0,
+          "primary_key": {
+            "booking_id": 1
+          },
+          "column": "booking_made_date",
+          "old": "2018-03-23 23:56:51",
+          "new": "2018-03-23 23:38:14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "precisely three minutes and nine seconds before the day ended.",
+          "replace": "precisely twenty-one minutes and forty-six seconds before the day ended."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 0,
+            "column": "booking_made_date",
+            "read_mutated": "2018-03-23 23:38:14",
+            "read_original": "2018-03-23 23:56:51",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Booking 9 (alanna.boehm, Welfare): booking_made_date 2018-03-24 10:17:36 -> 2018-03-24 09:31:52",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 8,
+          "primary_key": {
+            "booking_id": 9
+          },
+          "column": "booking_made_date",
+          "old": "2018-03-24 10:17:36",
+          "new": "2018-03-24 09:31:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "registering the booking 42 minutes and 24 seconds prior to 11:00 AM",
+          "replace": "registering the booking 28 minutes and 8 seconds prior to 10:00 AM"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "The confirmation was timestamped at 42 minutes and 24 seconds before 11:00 AM.",
+          "replace": "The confirmation was timestamped at 28 minutes and 8 seconds before 10:00 AM."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 8,
+            "column": "booking_made_date",
+            "read_mutated": "2018-03-24 09:31:52",
+            "read_original": "2018-03-24 10:17:36",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Party 1 (Enrico): email enrico09@example.com -> enrico.stamm@example.com",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 0,
+          "primary_key": {
+            "party_id": 1
+          },
+          "column": "party_email",
+          "old": "enrico09@example.com",
+          "new": "enrico.stamm@example.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "enrico09@example.com",
+          "replace": "enrico.stamm@example.com"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "with enrico09@example.com is catalogued",
+          "replace": "with enrico.stamm@example.com is catalogued"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "with enrico09@example.com, where",
+          "replace": "with enrico.stamm@example.com, where"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "email enrico09@example.com, and",
+          "replace": "email enrico.stamm@example.com, and"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "linked to enrico09@example.com does",
+          "replace": "linked to enrico.stamm@example.com does"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "net, enrico09@example.com, and",
+          "replace": "net, enrico.stamm@example.com, and"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "contact is enrico09@example.com, to",
+          "replace": "contact is enrico.stamm@example.com, to"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "contactable at enrico09@example.com, requested",
+          "replace": "contactable at enrico.stamm@example.com, requested"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "email enrico09@example.com was",
+          "replace": "email enrico.stamm@example.com was"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "Enrico (enrico09@example.com) inquired",
+          "replace": "Enrico (enrico.stamm@example.com) inquired"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 0,
+            "column": "party_email",
+            "read_mutated": "enrico.stamm@example.com",
+            "read_original": "enrico09@example.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Casper Mitchell: last name Kutch -> Brekke",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 2,
+          "primary_key": {
+            "individual_id": 3
+          },
+          "column": "individual_last_name",
+          "old": "Kutch",
+          "new": "Brekke"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Mitchell Kutch’s telephone",
+          "replace": "Mitchell Brekke’s telephone"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Mitchell Kutch uses",
+          "replace": "Mitchell Brekke uses"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Mitchell Kutch, whose",
+          "replace": "Mitchell Brekke, whose"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 2,
+            "column": "individual_last_name",
+            "read_mutated": "Brekke",
+            "read_original": "Kutch",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Daniella Jamel: last name Rogahn -> Hagenes (namesake Daniella Maria renamed too, keeping the disambiguation)",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 10,
+          "primary_key": {
+            "individual_id": 11
+          },
+          "column": "individual_last_name",
+          "old": "Rogahn",
+          "new": "Hagenes"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Jamel Rogahn is ",
+          "replace": "Jamel Hagenes is "
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Jamel Rogahn, whose",
+          "replace": "Jamel Hagenes, whose"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Daniella Rogahn resides",
+          "replace": "Daniella Hagenes resides"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Daniella Rogahn require",
+          "replace": "Daniella Hagenes require"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Daniella Rogahn: one",
+          "replace": "Daniella Hagenes: one"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn, the",
+          "replace": "Jamel Hagenes, the"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Maria Rogahn. This",
+          "replace": "Maria Hagenes. This"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn is the",
+          "replace": "Jamel Hagenes is the"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Maria Rogahn, by",
+          "replace": "Maria Hagenes, by"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Daniella Rogahn who",
+          "replace": "Daniella Hagenes who"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn, and",
+          "replace": "Jamel Hagenes, and"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn had",
+          "replace": "Jamel Hagenes had"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn and",
+          "replace": "Jamel Hagenes and"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "between Rogahn's Labour",
+          "replace": "between Hagenes's Labour"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "preceded Rogahn's Labour",
+          "replace": "preceded Hagenes's Labour"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn, identified",
+          "replace": "Jamel Hagenes, identified"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Jamel Rogahn. Rogahn",
+          "replace": "Jamel Hagenes. Hagenes"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "places Rogahn's final",
+          "replace": "places Hagenes's final"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 10,
+            "column": "individual_last_name",
+            "read_mutated": "Hagenes",
+            "read_original": "Rogahn",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Ressie Bradtke: middle name Alysson -> Annabel (initials RAB in PC-RAB-0318 kept)",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 12,
+          "primary_key": {
+            "individual_id": 13
+          },
+          "column": "individual_middle_name",
+          "old": "Alysson",
+          "new": "Annabel"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "instance, Ressie Alysson Bradtke can",
+          "replace": "instance, Ressie Annabel Bradtke can"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "case of Ressie Alysson Bradtke, who",
+          "replace": "case of Ressie Annabel Bradtke, who"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "from Ressie Alysson Bradtke ",
+          "replace": "from Ressie Annabel Bradtke "
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "period. Ressie Alysson Bradtke was",
+          "replace": "period. Ressie Annabel Bradtke was"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "illustrated by Ressie Alysson Bradtke, designated",
+          "replace": "illustrated by Ressie Annabel Bradtke, designated"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "engagement and Ressie Alysson Bradtke’s long",
+          "replace": "engagement and Ressie Annabel Bradtke’s long"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "with Ressie Alysson Bradtke, whose",
+          "replace": "with Ressie Annabel Bradtke, whose"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Separately, Ressie Alysson Bradtke's final",
+          "replace": "Separately, Ressie Annabel Bradtke's final"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 12,
+            "column": "individual_middle_name",
+            "read_mutated": "Annabel",
+            "read_original": "Alysson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m019",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Lafayette Rau / Conservative: date_contact_to 2018-03-12 07:55:28 -> 2018-03-19 06:14:52",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 2,
+          "primary_key": {
+            "individual_id": 10,
+            "organization_id": 3
+          },
+          "column": "date_contact_to",
+          "old": "2018-03-12 07:55:28",
+          "new": "2018-03-19 06:14:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "on March 12, 2018, at 7:55:28 in the morning, Rau was logged",
+          "replace": "on March 19, 2018, at 6:14:52 in the morning, Rau was logged"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Rule 4: The unchanged phrase “a little later” describes March 4, 2018 as later than the new March 19, 2018 contact date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Rule 4: The unchanged phrase “a little later” describes March 4, 2018 as later than the new March 19, 2018 contact date."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Party 5 (alanna.boehm) / address 7 (zip 215): date_address_from 2016-09-05 -> 2016-09-14 (time of day is not given in the documents and stays)",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 7,
+          "primary_key": {
+            "party_id": 5,
+            "address_id": 7
+          },
+          "column": "date_address_from",
+          "old": "2016-09-05 11:53:36",
+          "new": "2016-09-14 11:53:36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "residency in the 215 district from September 5, 2016,",
+          "replace": "residency in the 215 district from September 14, 2016,"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Rule 4: The revised September 14, 2016 residency is still described as “earlier” than the April 15, 2016 update, contradicting the chronology."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Rule 4: The revised September 14, 2016 residency is still described as “earlier” than the April 15, 2016 update, contradicting the chronology."
+        }
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t026",
+        "t027"
+      ],
+      "summary": "Party 7 (Lucinda): email lucinda83@example.org -> lucinda.marks@example.org; payment Direct Debit -> Credit Card",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 6,
+          "primary_key": {
+            "party_id": 7
+          },
+          "column": "party_email",
+          "old": "lucinda83@example.org",
+          "new": "lucinda.marks@example.org"
+        },
+        {
+          "table": "Parties",
+          "row": 6,
+          "primary_key": {
+            "party_id": 7
+          },
+          "column": "payment_method_code",
+          "old": "Direct Debit",
+          "new": "Credit Card"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "specialized payment arrangements such as Direct Debit for lucinda83@example.org or",
+          "replace": "specialized payment arrangements such as Credit Card billing for lucinda.marks@example.org or"
+        },
+        {
+          "file": "Parties.md",
+          "find": "Regarding the account associated with lucinda83@example.org, for which the designated payment method is Direct Debit,",
+          "replace": "Regarding the account associated with lucinda.marks@example.org, for which the designated payment method is Credit Card,"
+        },
+        {
+          "file": "Parties.md",
+          "find": "Direct Debit accounts, which represent approximately 18.6%",
+          "replace": "Credit Card accounts, which represent approximately 18.6%"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "under lucinda83@example.org was",
+          "replace": "under lucinda.marks@example.org was"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "user lucinda83@example.org was",
+          "replace": "user lucinda.marks@example.org was"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "party lucinda83@example.org’s requests",
+          "replace": "party lucinda.marks@example.org’s requests"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "for lucinda83@example.org, scheduled",
+          "replace": "for lucinda.marks@example.org, scheduled"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "submitted by lucinda83@example.org remains",
+          "replace": "submitted by lucinda.marks@example.org remains"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "from lucinda83@example.org was",
+          "replace": "from lucinda.marks@example.org was"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "email lucinda83@example.org. This",
+          "replace": "email lucinda.marks@example.org. This"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "email lucinda83@example.org. A system",
+          "replace": "email lucinda.marks@example.org. A system"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "submitted by lucinda83@example.org was",
+          "replace": "submitted by lucinda.marks@example.org was"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "submitted by lucinda83@example.org, and",
+          "replace": "submitted by lucinda.marks@example.org, and"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "from lucinda83@example.org contrasts",
+          "replace": "from lucinda.marks@example.org contrasts"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "states of lucinda83@example.org’s submissions",
+          "replace": "states of lucinda.marks@example.org’s submissions"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: Edit 3 changes a portfolio-wide statement about Direct Debit accounts’ 18.6% share and contact stability into a claim about Credit Card accounts (docs/Parties.md:42). This changes facts beyond Lucinda’s email and payment method."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: Edit 3 changes a portfolio-wide statement about Direct Debit accounts’ 18.6% share and contact stability into a claim about Credit Card accounts (docs/Parties.md:42). This changes facts beyond Lucinda’s email and payment method."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t006",
+      "reason": "service 6 is never individually identified in the documents; its name is a generic category shared with other services and fixed by catalogue-wide rules"
+    },
+    {
+      "target": "t007",
+      "reason": "service 7's type code is fixed by the 'primary service' / nominal-congruence rule that also ties it to the Property Change form; changing it would break shared rules"
+    },
+    {
+      "target": "t008",
+      "reason": "service 8 is never individually identified in the documents (no form or booking distinguishes it from the other Education/Education services)"
+    },
+    {
+      "target": "t009",
+      "reason": "service 9's name 'Health' is stated through several catalogue-wide Health/Education rules shared with other services; entangled"
+    },
+    {
+      "target": "t039",
+      "reason": "the only status values that fit VARCHAR(15) are 'Completed' and the old 'Not Started'; 'Completed' would contradict the statements that all of this party's forms except Property Change remain incomplete"
+    },
+    {
+      "target": "t033",
+      "reason": "documents disagree about party 15's 250-zip address type (called a residence in one place and an invoice address in another, with a timestamp from another row); no clean edit"
+    }
+  ]
+}

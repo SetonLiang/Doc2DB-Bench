@@ -1,0 +1,1618 @@
+{
+  "case": "finance/case7",
+  "variant": "variant-1",
+  "source": "dataset/finance/case7",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 34,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001",
+        "t002"
+      ],
+      "summary": "Address 5: city Gibsonfurt -> Lake Rosettaview, zip 873 -> 629",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 4,
+          "primary_key": {
+            "address_id": 5
+          },
+          "column": "city",
+          "old": "Gibsonfurt",
+          "new": "Lake Rosettaview"
+        },
+        {
+          "table": "Addresses",
+          "row": 4,
+          "primary_key": {
+            "address_id": 5
+          },
+          "column": "zip_postcode",
+          "old": "873",
+          "new": "629"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the Gibsonfurt, 873 location",
+          "replace": "the Lake Rosettaview, 629 location"
+        },
+        {
+          "file": "Customer_Address_History.md",
+          "find": "Melissa's residence is located in Gibsonfurt,",
+          "replace": "Melissa's residence is located in Lake Rosettaview,"
+        },
+        {
+          "file": "Customer_Address_History.md",
+          "find": "Her residency in Gibsonfurt, where the ZIP code for the Gibsonfurt address is 873,",
+          "replace": "Her residency in Lake Rosettaview, where the ZIP code for the Lake Rosettaview address is 629,"
+        },
+        {
+          "file": "Customer_Address_History.md",
+          "find": "Melissa's residency in Gibsonfurt, which has a zip code of 873,",
+          "replace": "Melissa's residency in Lake Rosettaview, which has a zip code of 629,"
+        },
+        {
+          "file": "Customer_Address_History.md",
+          "find": "her residency in Gibsonfurt concluded",
+          "replace": "her residency in Lake Rosettaview concluded"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 4,
+            "column": "city",
+            "read_mutated": "Lake Rosettaview",
+            "read_original": "Gibsonfurt",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Addresses",
+            "row": 4,
+            "column": "zip_postcode",
+            "read_mutated": "629",
+            "read_original": "873",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Address 8: city West Kaiatown -> North Odessaview",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 7,
+          "primary_key": {
+            "address_id": 8
+          },
+          "column": "city",
+          "old": "West Kaiatown",
+          "new": "North Odessaview"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the initial shipping manifest for West Kaiatown",
+          "replace": "the initial shipping manifest for North Odessaview"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "The initial shipping manifest for West Kaiatown",
+          "replace": "The initial shipping manifest for North Odessaview"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "operations. The updated and correct address for West Kaiatown",
+          "replace": "operations. The updated and correct address for North Odessaview"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "450. The updated and correct address for West Kaiatown",
+          "replace": "450. The updated and correct address for North Odessaview"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 7,
+            "column": "city",
+            "read_mutated": "North Odessaview",
+            "read_original": "West Kaiatown",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Address 11: line 1 70345 Marvin Glens Apt. 669 -> 81726 Okuneva Gardens Apt. 314",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 10,
+          "primary_key": {
+            "address_id": 11
+          },
+          "column": "line_1_number_building",
+          "old": "70345 Marvin Glens Apt. 669",
+          "new": "81726 Okuneva Gardens Apt. 314"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "70345 Marvin Glens Apt. 669,",
+          "replace": "81726 Okuneva Gardens Apt. 314,"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "70345 Marvin Glens Apt. 669.",
+          "replace": "81726 Okuneva Gardens Apt. 314."
+        },
+        {
+          "file": "Addresses.md",
+          "find": "70345 Marvin Glens Apt. 669 is",
+          "replace": "81726 Okuneva Gardens Apt. 314 is"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "the Marvin Glens property",
+          "replace": "the Okuneva Gardens property"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 10,
+            "column": "line_1_number_building",
+            "read_mutated": "81726 Okuneva Gardens Apt. 314",
+            "read_original": "70345 Marvin Glens Apt. 669",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Address 11 (Lake Katheryn): state Kentucky -> Tennessee",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 10,
+          "primary_key": {
+            "address_id": 11
+          },
+          "column": "state_province_county",
+          "old": "Kentucky",
+          "new": "Tennessee"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "Similarly, the Lake Katheryn apartments are located in Kentucky; this specific apartment complex is situated in the Bluegrass State. The dual presence in this state suggests a concentrated investment strategy.",
+          "replace": "By contrast, the Lake Katheryn apartments are located in Tennessee; this specific apartment complex is situated in the Volunteer State. The presence in these two neighboring states suggests a concentrated regional investment strategy."
+        },
+        {
+          "file": "Addresses.md",
+          "find": "while the Lake Katheryn apartments are also located in Kentucky, indicating a concentrated investment within that specific market. This dual-asset strategy in a single state allows",
+          "replace": "while the Lake Katheryn apartments are located in neighboring Tennessee, indicating a concentrated investment within that regional market. This dual-asset strategy across two adjacent states allows"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "situated in the Bluegrass State, a colloquialism for Kentucky, reinforcing",
+          "replace": "situated in the Volunteer State, a colloquialism for Tennessee, reinforcing"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "A deeper dive into the Kentucky holdings reveals",
+          "replace": "A deeper dive into the Kentucky and Tennessee holdings reveals"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 10,
+            "column": "state_province_county",
+            "read_mutated": "Tennessee",
+            "read_original": "Kentucky",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Address 14: city West Muriel -> South Ilianaberg",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 13,
+          "primary_key": {
+            "address_id": 14
+          },
+          "column": "city",
+          "old": "West Muriel",
+          "new": "South Ilianaberg"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the West Muriel",
+          "replace": "the South Ilianaberg"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "531. The West Muriel",
+          "replace": "531. The South Ilianaberg"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "growth. The West Muriel",
+          "replace": "growth. The South Ilianaberg"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "Northwest. The West Muriel",
+          "replace": "Northwest. The South Ilianaberg"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "for West Muriel",
+          "replace": "for South Ilianaberg"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 13,
+            "column": "city",
+            "read_mutated": "South Ilianaberg",
+            "read_original": "West Muriel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Product 3 (priced 10268.85297069): name Apple -> Sony",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 2,
+          "primary_key": {
+            "product_id": 3
+          },
+          "column": "product_name",
+          "old": "Apple",
+          "new": "Sony"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "while at a different market tier, the Apple product, priced at 10268.85297069,",
+          "replace": "while in a competing line, the Sony product, priced at 10268.85297069,"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "Lela's purchase of an Apple hardware product on August 2, 1997",
+          "replace": "Lela's purchase of a Sony hardware product on August 2, 1997"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 2,
+            "column": "product_name",
+            "read_mutated": "Sony",
+            "read_original": "Apple",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Product 7 (Apple): price 450.39232520498 -> 812.64017395021",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 6,
+          "primary_key": {
+            "product_id": 7
+          },
+          "column": "product_price",
+          "old": 450.39232520498,
+          "new": 812.64017395021
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "is priced at 450.39232520498.",
+          "replace": "is priced at 812.64017395021."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 6,
+            "column": "product_price",
+            "read_mutated": 812.64017395021,
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Product 8 (priced 4446237.9177554): name Sony -> Dell",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 7,
+          "primary_key": {
+            "product_id": 8
+          },
+          "column": "product_name",
+          "old": "Sony",
+          "new": "Dell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "The product line under review is identified as a Sony is a physical, tangible computing product priced at 4446237.9177554",
+          "replace": "A rival product line under review is identified as Dell, a physical, tangible computing product priced at 4446237.9177554"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 7,
+            "column": "product_name",
+            "read_mutated": "Dell",
+            "read_original": "Sony",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Product 12 (priced 593.80519929985): name gucci -> prada",
+      "cells": [
+        {
+          "table": "Products",
+          "row": 11,
+          "primary_key": {
+            "product_id": 12
+          },
+          "column": "product_name",
+          "old": "gucci",
+          "new": "prada"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products.md",
+          "find": "assigned to the Gucci item priced at 593.80519929985",
+          "replace": "assigned to the Prada item priced at 593.80519929985"
+        },
+        {
+          "file": "Products.md",
+          "find": "To this end, this Gucci product falls",
+          "replace": "To this end, this Prada product falls"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "for the order of gucci merchandise placed by Sterling",
+          "replace": "for the order of prada merchandise placed by Sterling"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "Caterina for a Gucci product on January 17, 2003,",
+          "replace": "Caterina for a Prada product on January 17, 2003,"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "The Gucci brand also attracted other buyers with similar order sizes,",
+          "replace": "The Gucci brand attracted buyers with similar order sizes,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products",
+            "row": 11,
+            "column": "product_name",
+            "read_mutated": "prada",
+            "read_original": "gucci",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Order item 10 (Caterina, order 4): quantity 5 -> 6",
+      "cells": [
+        {
+          "table": "Order_Items",
+          "row": 9,
+          "primary_key": {
+            "order_item_id": 10
+          },
+          "column": "order_quantity",
+          "old": "5",
+          "new": "6"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "was for a quantity of 5.",
+          "replace": "was for a quantity of 6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Items",
+            "row": 9,
+            "column": "order_quantity",
+            "read_mutated": "6",
+            "read_original": "5",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Customer Kayley: address 636 Chanelle Isle Apt. 846 -> 2849 Wintheiser Lodge Apt. 517",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "customer_address",
+          "old": "636 Chanelle Isle Apt. 846",
+          "new": "2849 Wintheiser Lodge Apt. 517"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Kayley's residence is located at 636 Chanelle Isle,",
+          "replace": "Kayley's residence is located at 2849 Wintheiser Lodge,"
+        },
+        {
+          "file": "Customers.md",
+          "find": "Kayley's residence at 636 Chanelle Isle is further specified as Apartment 846.",
+          "replace": "Kayley's residence at 2849 Wintheiser Lodge is further specified as Apartment 517."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "customer_address",
+            "read_mutated": "2849 Wintheiser Lodge Apt. 517",
+            "read_original": "636 Chanelle Isle Apt. 846",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Customer Kayley: payment Credit Card -> Direct Debit",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "payment_method_code",
+          "old": "Credit Card",
+          "new": "Direct Debit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "For her purchase, Kayley used a credit card. This trend was consistent across",
+          "replace": "Kayley was an exception, paying through a Direct Debit from her bank account. The credit trend was otherwise consistent across"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "payment_method_code",
+            "read_mutated": "Direct Debit",
+            "read_original": "Credit Card",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Customer Buford: address 650 Spencer Way Apt. 584 -> 3317 Gutkowski Parkway Apt. 208",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 2,
+          "primary_key": {
+            "customer_id": 3
+          },
+          "column": "customer_address",
+          "old": "650 Spencer Way Apt. 584",
+          "new": "3317 Gutkowski Parkway Apt. 208"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "650 Spencer Way Apt. 584",
+          "replace": "3317 Gutkowski Parkway Apt. 208"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 2,
+            "column": "customer_address",
+            "read_mutated": "3317 Gutkowski Parkway Apt. 208",
+            "read_original": "650 Spencer Way Apt. 584",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Customer 8: name Brenna -> Juliana",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 7,
+          "primary_key": {
+            "customer_id": 8
+          },
+          "column": "customer_name",
+          "old": "Brenna",
+          "new": "Juliana"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "transactions, Brenna",
+          "replace": "transactions, Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "example, Brenna",
+          "replace": "example, Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "campaigns. Brenna",
+          "replace": "campaigns. Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "for Brenna",
+          "replace": "for Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "the best number to reach Brenna",
+          "replace": "the best number to reach Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "The best number to reach Brenna",
+          "replace": "The best number to reach Juliana"
+        },
+        {
+          "file": "Customers.md",
+          "find": "and Brenna",
+          "replace": "and Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Brenna (Carli",
+          "replace": "Juliana (Carli"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "for Brenna is",
+          "replace": "for Juliana is"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "customer Brenna",
+          "replace": "customer Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "'Brenna",
+          "replace": "'Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Brenna, has the",
+          "replace": "Juliana, has the"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "for Brenna,",
+          "replace": "for Juliana,"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Brenna has",
+          "replace": "Juliana has"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "as Brenna, can",
+          "replace": "as Juliana, can"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "alias Brenna is",
+          "replace": "alias Juliana is"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Brenna Kunze.",
+          "replace": "Juliana Kunze."
+        },
+        {
+          "file": "Contacts.md",
+          "find": "uses the alias Brenna",
+          "replace": "uses the alias Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "by Brenna",
+          "replace": "by Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "friends as Brenna, has",
+          "replace": "friends as Juliana, has"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "1-279-181-8737. Brenna",
+          "replace": "1-279-181-8737. Juliana"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "named Brenna is",
+          "replace": "named Juliana is"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 7,
+            "column": "customer_name",
+            "read_mutated": "Juliana",
+            "read_original": "Brenna",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Customer Cleo: address 91702 Hilpert Pines Suite 177 -> 48215 Schowalter Courts Suite 630",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "customer_address",
+          "old": "91702 Hilpert Pines Suite 177",
+          "new": "48215 Schowalter Courts Suite 630"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "91702 Hilpert Pines Suite 177",
+          "replace": "48215 Schowalter Courts Suite 630"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 9,
+            "column": "customer_address",
+            "read_mutated": "48215 Schowalter Courts Suite 630",
+            "read_original": "91702 Hilpert Pines Suite 177",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Customer Cleo: email xrosenbaum@example.org -> dwehner@example.org",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "customer_email",
+          "old": "xrosenbaum@example.org",
+          "new": "dwehner@example.org"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "xrosenbaum@example.org",
+          "replace": "dwehner@example.org"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 9,
+            "column": "customer_email",
+            "read_mutated": "dwehner@example.org",
+            "read_original": "xrosenbaum@example.org",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Customer Shany: payment Direct Debit -> Credit Card",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 10,
+          "primary_key": {
+            "customer_id": 11
+          },
+          "column": "payment_method_code",
+          "old": "Direct Debit",
+          "new": "Credit Card"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "The account for Shany's account, the payment method is set to Direct Debit. This trend is consistent",
+          "replace": "Shany's account is an exception, with the payment method set to Credit Card. The automated trend is otherwise consistent"
+        },
+        {
+          "file": "Customers.md",
+          "find": "her account is configured for Direct Debit, aligning with the automated payment cohort.",
+          "replace": "her account is configured for Credit Card, aligning with the credit-based payment cohort."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 10,
+            "column": "payment_method_code",
+            "read_mutated": "Credit Card",
+            "read_original": "Direct Debit",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Customer Madaline: payment Credit Card -> Direct Debit",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "payment_method_code",
+          "old": "Credit Card",
+          "new": "Direct Debit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Similarly, for her purchase, Madaline opted to use her Credit Card.",
+          "replace": "Madaline, by contrast, opted to use a Direct Debit from her bank account."
+        },
+        {
+          "file": "Customers.md",
+          "find": "confirms a preference for credit card payments.",
+          "replace": "confirms a preference for Direct Debit payments."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "payment_method_code",
+            "read_mutated": "Direct Debit",
+            "read_original": "Credit Card",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Contact 1 (Cierra, Caterina): last name Collins -> Hartmann",
+      "cells": [
+        {
+          "table": "Contacts",
+          "row": 0,
+          "primary_key": {
+            "contact_id": 1
+          },
+          "column": "last_name",
+          "old": "Collins",
+          "new": "Hartmann"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Contacts.md",
+          "find": "name Collins",
+          "replace": "name Hartmann"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "both Collins",
+          "replace": "both Hartmann"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Caterina Collins",
+          "replace": "Caterina Hartmann"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Contacts",
+            "row": 0,
+            "column": "last_name",
+            "read_mutated": "Hartmann",
+            "read_original": "Collins",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Contact 4 (Orion): first name Gustave -> Rosalind",
+      "cells": [
+        {
+          "table": "Contacts",
+          "row": 3,
+          "primary_key": {
+            "contact_id": 4
+          },
+          "column": "first_name",
+          "old": "Gustave",
+          "new": "Rosalind"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Contacts.md",
+          "find": "has the first name Gustave.",
+          "replace": "has the first name Rosalind."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Contacts",
+            "row": 3,
+            "column": "first_name",
+            "read_mutated": "Hellen",
+            "read_original": "Hellen",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Contact 8 (Adella, Cecelia): last name Streich -> Marquardt",
+      "cells": [
+        {
+          "table": "Contacts",
+          "row": 7,
+          "primary_key": {
+            "contact_id": 8
+          },
+          "column": "last_name",
+          "old": "Streich",
+          "new": "Marquardt"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Contacts.md",
+          "find": "name Streich",
+          "replace": "name Marquardt"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "for Cecelia Streich",
+          "replace": "for Cecelia Marquardt"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Streich's",
+          "replace": "Marquardt's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Contacts",
+            "row": 7,
+            "column": "last_name",
+            "read_mutated": "Marquardt",
+            "read_original": "Streich",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Contact 14 (Kunze): first name Amani -> Theodora",
+      "cells": [
+        {
+          "table": "Contacts",
+          "row": 13,
+          "primary_key": {
+            "contact_id": 14
+          },
+          "column": "first_name",
+          "old": "Amani",
+          "new": "Theodora"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Contacts.md",
+          "find": "has the first name Amani.",
+          "replace": "has the first name Theodora."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Contacts",
+            "row": 13,
+            "column": "first_name",
+            "read_mutated": "Theodora",
+            "read_original": "Amani",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Address history row 18 (Cheyenne, address 12): date_to 2018-03-11 21:40:52 -> 2018-03-04 19:52:07",
+      "cells": [
+        {
+          "table": "Customer_Address_History",
+          "row": 17,
+          "primary_key": {},
+          "column": "date_to",
+          "old": "2018-03-11 21:40:52",
+          "new": "2018-03-04 19:52:07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Address_History.md",
+          "find": "concluded on 2018-03-11 21:40:52.",
+          "replace": "concluded on 2018-03-04 19:52:07."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Address_History",
+            "row": 17,
+            "column": "date_to",
+            "read_mutated": "2018-03-19 10:10:53",
+            "read_original": "2018-03-19 10:10:53",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Order 2 (Sterling, 1976): status Part -> Completed",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 1,
+          "primary_key": {
+            "order_id": 2
+          },
+          "column": "order_status_code",
+          "old": "Part",
+          "new": "Completed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Orders.md",
+          "find": "| Sterling | May 28, 1976 | Part |",
+          "replace": "| Sterling | May 28, 1976 | Complete |"
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "A review of Sterling's history shows they placed a total of two orders with the 'Part' status. The first of these was recorded on May 28, 1976, at 15:02:44, with the second following on January 3, 1985, at 05:22:09. These partial fulfillment events, separated by nearly a decade, suggest a recurring need for specialized or back-ordered components.",
+          "replace": "A review of Sterling's history shows two orders of note. The first, recorded on May 28, 1976, at 15:02:44, was fully shipped, while the second, on January 3, 1985, at 05:22:09, carried the 'Part' status. This partial fulfillment event, nearly a decade later, suggests a need for specialized or back-ordered components."
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "revealed a consistent pattern across his two transactions, one placed on 1976-05-28 and another on 1985-01-03. The internal system flag for both orders, signifying a 'partially fulfilled' status, is the code 'Part'.",
+          "replace": "revealed a split across his two transactions, one placed on 1976-05-28 and another on 1985-01-03. The internal system flag for the earlier order, signifying a 'fully fulfilled' status, is the code 'Completed', while the later order carries the 'partially fulfilled' code 'Part'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 1,
+            "column": "order_status_code",
+            "read_mutated": "Completed",
+            "read_original": "Part",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Order 3 (Cheyenne): date 1979-03-29 02:47:13 -> 1981-08-14 11:26:38",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 2,
+          "primary_key": {
+            "order_id": 3
+          },
+          "column": "order_date",
+          "old": "1979-03-29 02:47:13",
+          "new": "1981-08-14 11:26:38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Orders.md",
+          "find": "finalized on 1979-03-29 02:47:13",
+          "replace": "finalized on 1981-08-14 11:26:38"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "was placed on 1979-03-29;",
+          "replace": "was placed on 1981-08-14;"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "on March 29, 1979, Cheyenne's",
+          "replace": "on August 14, 1981, Cheyenne's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 2,
+            "column": "order_date",
+            "read_mutated": "1981-08-14 11:26:38",
+            "read_original": "1979-03-29 02:47:13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Order 6 (Caterina, 1972): status Part -> Completed",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 5,
+          "primary_key": {
+            "order_id": 6
+          },
+          "column": "order_status_code",
+          "old": "Part",
+          "new": "Completed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Orders.md",
+          "find": "| Caterina | March 17, 1972 | Part |",
+          "replace": "| Caterina | March 17, 1972 | Completed |"
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "Caterina's account shows a 'Part' status on an order",
+          "replace": "Caterina's account shows a 'Completed' status on an order"
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "is documented with an order status categorized as 'Part'. This particular status code often indicates a split shipment, a common practice for multi-item orders. Subsequently, Caterina's order was placed on January 17th, 2003, and for this transaction, the order's status was recorded as 'Part' as well, suggesting a recurring pattern in her",
+          "replace": "is documented with an order status categorized as 'Completed'. This particular status code indicates the order shipped in full rather than as a split shipment. Subsequently, Caterina's order was placed on January 17th, 2003, and for this transaction, the order's status was recorded as 'Part', suggesting a change in her"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 5,
+            "column": "order_status_code",
+            "read_mutated": "Completed",
+            "read_original": "Part",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Order 9 (Lela, 2016): status Completed -> Part",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 8,
+          "primary_key": {
+            "order_id": 9
+          },
+          "column": "order_status_code",
+          "old": "Completed",
+          "new": "Part"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "a completed order, placed by Lela on September 17, 2016,",
+          "replace": "an order with a 'Part' status, placed by Lela on September 17, 2016,"
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "Similarly, Lela's order has a status code of 'Completed', adding to the volume of successfully closed transactions in our dataset. However, not all of Lela's interactions were as straightforward. Another order was placed by the customer Lela, but for this specific transaction, the status of Lela's order was Part. This duality",
+          "replace": "Lela's order, however, has a status code of 'Part', adding to the volume of partially fulfilled transactions in our dataset. Her other interaction followed the same pattern. Another order was placed by the customer Lela, and for this specific transaction, the status of Lela's order was also Part. This repetition"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 8,
+            "column": "order_status_code",
+            "read_mutated": "Part",
+            "read_original": "Completed",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Order 14 (Buford): date 1979-07-13 17:19:40 -> 1983-02-21 09:48:15",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 13,
+          "primary_key": {
+            "order_id": 14
+          },
+          "column": "order_date",
+          "old": "1979-07-13 17:19:40",
+          "new": "1983-02-21 09:48:15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Orders.md",
+          "find": "placed on 1979-07-13 17:19:40",
+          "replace": "placed on 1983-02-21 09:48:15"
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "'jcrew' product on July 13, 1979.",
+          "replace": "'jcrew' product on February 21, 1983."
+        },
+        {
+          "file": "Order_Items.md",
+          "find": "This particular transaction from 1979 occurred",
+          "replace": "This particular transaction from 1983 occurred"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 13,
+            "column": "order_date",
+            "read_mutated": "1983-02-21 09:48:15",
+            "read_original": "1979-07-13 17:19:40",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Order 15 (Kayley, 2007): status Completed -> Part",
+      "cells": [
+        {
+          "table": "Customer_Orders",
+          "row": 14,
+          "primary_key": {
+            "order_id": 15
+          },
+          "column": "order_status_code",
+          "old": "Completed",
+          "new": "Part"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Items.md",
+          "find": "the final status of the order is 'Completed'. Completed orders represent successful transactions that have passed through all stages of fulfillment without cancellation or return flags.",
+          "replace": "the final status of the order is 'Part'. Part orders represent transactions that were only partially fulfilled, with some items split off or backordered."
+        },
+        {
+          "file": "Customer_Orders.md",
+          "find": "This particular order is logged without any flags indicating fulfillment issues. In contrast, the status code",
+          "replace": "This particular order is logged with a flag indicating a split shipment. Likewise, the status code"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Orders",
+            "row": 14,
+            "column": "order_status_code",
+            "read_mutated": "Part",
+            "read_original": "Completed",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m022",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Contact 12 (Shyann, Cheyenne): last name Hills -> Runolfsson",
+      "cells": [
+        {
+          "table": "Contacts",
+          "row": 11,
+          "primary_key": {
+            "contact_id": 12
+          },
+          "column": "last_name",
+          "old": "Hills",
+          "new": "Runolfsson"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Contacts.md",
+          "find": "is Hills",
+          "replace": "is Runolfsson"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "individual, Cheyenne Hills",
+          "replace": "individual, Cheyenne Runolfsson"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "name Hills",
+          "replace": "name Runolfsson"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "Shyann Hills",
+          "replace": "Shyann Runolfsson"
+        },
+        {
+          "file": "Contacts.md",
+          "find": "from Cheyenne Hills",
+          "replace": "from Cheyenne Runolfsson"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: Contacts.md explicitly distinguishes Shyann Hills from Cheyenne Hills as separate individuals, but the edits change both surnames to Runolfsson, changing another person's fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: Contacts.md explicitly distinguishes Shyann Hills from Cheyenne Hills as separate individuals, but the edits change both surnames to Runolfsson, changing another person's fact."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t006",
+      "reason": "country of Estaland is tied to its US state (Idaho) and to several unattributed 'located in the USA' statements; changing it would need the state changed too"
+    },
+    {
+      "target": "t008",
+      "reason": "type code follows a brand-wide rule (all Apple products are Hardware) that also determines other products' values"
+    },
+    {
+      "target": "t016",
+      "reason": "the name Cheyenne is the linking key for this customer across all six documents (~34 mentions, entangled with contacts, address history and orders)"
+    }
+  ]
+}

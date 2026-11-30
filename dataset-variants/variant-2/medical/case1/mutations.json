@@ -1,0 +1,501 @@
+{
+  "case": "medical/case1",
+  "variant": "variant-2",
+  "source": "dataset/medical/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 10,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Physician John Dorian SSN 111111111 -> 116427193",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 0,
+          "primary_key": {
+            "EmployeeID": 1
+          },
+          "column": "SSN",
+          "old": 111111111,
+          "new": 116427193
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "John Dorian's official Social Security Number is recorded as 111-11-1111.",
+          "replace": "John Dorian's official Social Security Number is recorded as 116-42-7193."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 0,
+            "column": "SSN",
+            "read_mutated": 116427193,
+            "read_original": 111111111,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Physician Keith Dudemeister Position 'MD Resident' -> 'Junior Resident'",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 7,
+          "primary_key": {
+            "EmployeeID": 8
+          },
+          "column": "Position",
+          "old": "MD Resident",
+          "new": "Junior Resident"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "the value listed in the 'Position' field is 'MD Resident'.",
+          "replace": "the value listed in the 'Position' field is 'Junior Resident'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 7,
+            "column": "Position",
+            "read_mutated": "Junior Resident",
+            "read_original": "MD Resident",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Patient 100000004 name 'Dennis Doe' -> 'Martin Kessler' (every mention renamed)",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 3,
+          "primary_key": {
+            "SSN": 100000004
+          },
+          "column": "Name",
+          "old": "Dennis Doe",
+          "new": "Martin Kessler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "in Dennis Doe's",
+          "replace": "in Martin Kessler's"
+        },
+        {
+          "file": "Patient.md",
+          "find": "monitoring. Dennis Doe's",
+          "replace": "monitoring. Martin Kessler's"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Dennis Doe has",
+          "replace": "Martin Kessler has"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Dennis Doe is",
+          "replace": "Martin Kessler is"
+        },
+        {
+          "file": "Patient.md",
+          "find": "members. Dennis Doe's",
+          "replace": "members. Martin Kessler's"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Dennis Doe,",
+          "replace": "Martin Kessler,"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "directive, Dennis Doe was",
+          "replace": "directive, Martin Kessler was"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Dennis Doe.",
+          "replace": "Martin Kessler."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Dennis Doe in",
+          "replace": "Martin Kessler in"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "patient Dennis Doe was located",
+          "replace": "patient Martin Kessler was located"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "patient Dennis Doe was 10:00",
+          "replace": "patient Martin Kessler was 10:00"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Dennis Doe on",
+          "replace": "Martin Kessler on"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "applied; Dennis Doe was",
+          "replace": "applied; Martin Kessler was"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "named Dennis Doe was",
+          "replace": "named Martin Kessler was"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "C. Mr. Doe's",
+          "replace": "C. Mr. Kessler's"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "visit. Mr. Doe's",
+          "replace": "visit. Mr. Kessler's"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "as Mr. Doe's",
+          "replace": "as Mr. Kessler's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 3,
+            "column": "Name",
+            "read_mutated": "Martin Kessler",
+            "read_original": "Dennis Doe",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Nurse Carla Espinosa SSN 111111110 -> 111111482 (corrected-record description rewritten; 111-11-1111 distractor kept)",
+      "cells": [
+        {
+          "table": "Nurse",
+          "row": 0,
+          "primary_key": {
+            "EmployeeID": 101
+          },
+          "column": "SSN",
+          "old": 111111110,
+          "new": 111111482
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nurse.md",
+          "find": "the correct number begins with a sequence of eight '1's. To be precise, her SSN ends with the number ten.",
+          "replace": "the correct number begins with a sequence of six '1's. To be precise, her SSN ends with the number four hundred eighty-two."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nurse",
+            "row": 0,
+            "column": "SSN",
+            "read_mutated": 111111482,
+            "read_original": 111111110,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Nurse Laverne Roberts Registered 1 -> 0 (her state license lapsed, like Paul Flowers's)",
+      "cells": [
+        {
+          "table": "Nurse",
+          "row": 1,
+          "primary_key": {
+            "EmployeeID": 102
+          },
+          "column": "Registered",
+          "old": 1,
+          "new": 0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nurse.md",
+          "find": "A review of personnel files identified one discrepancy requiring administrative follow-up. Paul Flowers's state nursing license was not active during the last verification.",
+          "replace": "A review of personnel files identified two discrepancies requiring administrative follow-up. Paul Flowers's state nursing license was not active during the last verification, and Laverne Roberts's state nursing license had likewise lapsed."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nurse",
+            "row": 1,
+            "column": "Registered",
+            "read_mutated": false,
+            "read_original": true,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Appointment 26548913 (Grace Ritchie, 2008-04-24) End 11:00 -> 11:30; stated duration one hour -> ninety minutes so Start stays 10:00",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 1,
+          "primary_key": {
+            "AppointmentID": 26548913
+          },
+          "column": "End",
+          "old": "2008-04-24 11:00",
+          "new": "2008-04-24 11:30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "concluded at 11:00 AM on April 24, 2008. The total duration of this appointment was one hour, which is the standard observation period for this patient cohort.",
+          "replace": "concluded at 11:30 AM on April 24, 2008. The total duration of this appointment was ninety minutes, longer than the standard observation period for this patient cohort."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "concluded at 11 in the morning on April 24, 2008.",
+          "replace": "concluded at 11:30 in the morning on April 24, 2008."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 1,
+            "column": "End",
+            "read_mutated": "2008-04-24 11:30",
+            "read_original": "2008-04-24 11:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Appointment 76983231 (John Smith with Dr. Turk, 2008-04-26 noon) ExaminationRoom C -> B",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 6,
+          "primary_key": {
+            "AppointmentID": 76983231
+          },
+          "column": "ExaminationRoom",
+          "old": "C",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "a different physician was assigned supervisory duties for the room to accommodate scheduling demands. Patient John Smith was assigned to Examination Room C. Dr. Christopher Turk was the physician responsible for all patients in Examination Room C for the afternoon block.",
+          "replace": "a different physician was assigned supervisory duties for another room to accommodate scheduling demands. Patient John Smith was assigned to Examination Room B. Dr. Christopher Turk was the physician responsible for all patients in Examination Room B for the afternoon block."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "John Smith was assigned to Examination Room C on April 26, 2008,",
+          "replace": "John Smith was assigned to Examination Room B on April 26, 2008,"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "a different physician was assigned to the same location for a subsequent patient. Dr. Christopher Turk was the physician assigned to Examination Room C during that same time period.",
+          "replace": "a different physician was assigned to another location for a subsequent patient. Dr. Christopher Turk was the physician assigned to Examination Room B during that same time period."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 6,
+            "column": "ExaminationRoom",
+            "read_mutated": "B",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Appointment 86213939 (Dr. Clock + Nurse Roberts exception) End 2008-04-21 11:00 -> 11:30: exception duration one hour -> ninety minutes",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 7,
+          "primary_key": {
+            "AppointmentID": 86213939
+          },
+          "column": "End",
+          "old": "2008-04-21 11:00",
+          "new": "2008-04-21 11:30"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "these exceptional appointments were instead set to last exactly one hour.",
+          "replace": "these exceptional appointments were instead set to last exactly ninety minutes."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Therefore, the one-hour duration rule superseded",
+          "replace": "Therefore, the ninety-minute duration rule superseded"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 7,
+            "column": "End",
+            "read_mutated": "2008-04-21 11:30",
+            "read_original": "2008-04-21 11:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Patient John Smith phone 555-0256 -> 555-0384",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 0,
+          "primary_key": {
+            "SSN": 100000001
+          },
+          "column": "Phone",
+          "old": "555-0256",
+          "new": "555-0384"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "His direct line is 555.0256 for urgent",
+          "replace": "His direct line is 555.0384 for urgent"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 0,
+            "column": "Phone",
+            "read_mutated": "555.0384",
+            "read_original": "555-0256",
+            "verdict": "contradicted"
+          }
+        ]
+      },
+      "rejected_by": "blind",
+      "problems": [
+        "Patient[0].Phone: contradicted (read '555.0384' from the mutated documents, '555-0256' from the original)"
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "John Wen's Surgery affiliation is fixed by the leadership rule and by the rule that an employee's main role is always primary; his General Medicine row is already 0 via a statement shared with Turk, so making Surgery non-primary would leave him with no primary affiliation, contradicting those rules (flipping both would require editing a shared statement)."
+    }
+  ]
+}

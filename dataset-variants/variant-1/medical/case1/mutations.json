@@ -1,0 +1,525 @@
+{
+  "case": "medical/case1",
+  "variant": "variant-1",
+  "source": "dataset/medical/case1",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 10,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Christopher Turk position: Surgical Attending Physician -> Surgical Consulting Physician",
+      "cells": [
+        {
+          "table": "Physician",
+          "row": 2,
+          "primary_key": {
+            "EmployeeID": 3
+          },
+          "column": "Position",
+          "old": "Surgical Attending Physician",
+          "new": "Surgical Consulting Physician"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Physician.md",
+          "find": "The base title for this senior role is 'Attending Physician'.",
+          "replace": "The base title for this senior role is 'Consulting Physician'."
+        },
+        {
+          "file": "Physician.md",
+          "find": "Other physicians holding this senior rank include Todd Quinlan",
+          "replace": "Other senior physicians in the department include Todd Quinlan"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Physician",
+            "row": 2,
+            "column": "Position",
+            "read_mutated": "Surgery Consulting Physician",
+            "read_original": "Surgery Attending Physician",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Department 3 name: Psychiatry -> Behavioral Medicine",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 2,
+          "primary_key": {
+            "DepartmentID": 3
+          },
+          "column": "Name",
+          "old": "Psychiatry",
+          "new": "Behavioral Medicine"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Affiliated_With.md",
+          "find": "administratively part of the Psychiatry department.",
+          "replace": "administratively part of the Behavioral Medicine department."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 2,
+            "column": "Name",
+            "read_mutated": "Behavioral Medicine",
+            "read_original": "Psychiatry",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "John Smith address: 42 Foobar Lane -> 68 Foobar Lane",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 0,
+          "primary_key": {
+            "SSN": 100000001
+          },
+          "column": "Address",
+          "old": "42 Foobar Lane",
+          "new": "68 Foobar Lane"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "his office located at forty-two Foobar Lane.",
+          "replace": "his office located at sixty-eight Foobar Lane."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 0,
+            "column": "Address",
+            "read_mutated": "68 Foobar Lane",
+            "read_original": "42 Foobar Lane",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Patient 100000003 name: Random J. Patient -> Lionel T. Bramwell",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 2,
+          "primary_key": {
+            "SSN": 100000003
+          },
+          "column": "Name",
+          "old": "Random J. Patient",
+          "new": "Lionel T. Bramwell"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "involving patient Random J. Patient, nurse Paul Flowers",
+          "replace": "involving patient Lionel T. Bramwell, nurse Paul Flowers"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "the appointment for Random J. Patient with physician",
+          "replace": "the appointment for Lionel T. Bramwell with physician"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "records confirm that Random J. Patient was seen",
+          "replace": "records confirm that Lionel T. Bramwell was seen"
+        },
+        {
+          "file": "Appointment.md",
+          "find": "consulted on Random J. Patient's case",
+          "replace": "consulted on Lionel T. Bramwell's case"
+        },
+        {
+          "file": "Patient.md",
+          "find": "the file for Random J. Patient, a participant",
+          "replace": "the file for Lionel T. Bramwell, a participant"
+        },
+        {
+          "file": "Patient.md",
+          "find": "as was the case for Random J. Patient.",
+          "replace": "as was the case for Lionel T. Bramwell."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Random J. Patient's care is overseen",
+          "replace": "Lionel T. Bramwell's care is overseen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 2,
+            "column": "Name",
+            "read_mutated": "Lionel T. Bramwell",
+            "read_original": "Random J. Patient",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Carla Espinosa Registered: 1 -> 0 (has not passed the board exam)",
+      "cells": [
+        {
+          "table": "Nurse",
+          "row": 0,
+          "primary_key": {
+            "EmployeeID": 101
+          },
+          "column": "Registered",
+          "old": 1,
+          "new": 0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nurse.md",
+          "find": "Documentation on file confirms compliance for senior staff members.",
+          "replace": "Documentation on file was also reviewed for senior staff members."
+        },
+        {
+          "file": "Nurse.md",
+          "find": "Specifically, Carla Espinosa's file confirms she successfully passed the state nursing board examination.",
+          "replace": "Specifically, Carla Espinosa's file confirms she has not yet passed the state nursing board examination."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nurse",
+            "row": 0,
+            "column": "Registered",
+            "read_mutated": false,
+            "read_original": true,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Paul Flowers Registered: 0 -> 1 (license active, exam passed)",
+      "cells": [
+        {
+          "table": "Nurse",
+          "row": 2,
+          "primary_key": {
+            "EmployeeID": 103
+          },
+          "column": "Registered",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Nurse.md",
+          "find": "A review of personnel files identified one discrepancy requiring administrative follow-up. Paul Flowers's state nursing license was not active during the last verification. A formal notification of this finding was issued to the site's Human Resources department for remediation.",
+          "replace": "A review of personnel files identified no licensing discrepancy requiring administrative follow-up. Paul Flowers's state nursing license was confirmed active during the last verification, and his file confirms he passed the state nursing board examination. A formal notification of this finding was issued to the site's Human Resources department for their records."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Nurse",
+            "row": 2,
+            "column": "Registered",
+            "read_mutated": true,
+            "read_original": false,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Grace Ritchie's April 24 appointment room: B -> D (Delta Ward)",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 1,
+          "primary_key": {
+            "AppointmentID": 26548913
+          },
+          "column": "ExaminationRoom",
+          "old": "B",
+          "new": "D"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "Room A is referred to as 'Alpha Ward' and Room B is designated 'Bravo Ward'.",
+          "replace": "Room A is referred to as 'Alpha Ward', Room B is designated 'Bravo Ward', and Room D is designated 'Delta Ward'."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Their consultation took place in Bravo Ward. The full record indicates that the consultation in Examination Room B for patient Grace Ritchie",
+          "replace": "Their consultation on April 24, 2008 took place in Delta Ward. The full record indicates that a later consultation in Examination Room B for patient Grace Ritchie"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 1,
+            "column": "ExaminationRoom",
+            "read_mutated": "D",
+            "read_original": "B",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "John Smith/Dorian/Roberts appointment on 2008-04-25: 10:00-11:00 -> 14:00-15:00",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 2,
+          "primary_key": {
+            "AppointmentID": 36549879
+          },
+          "column": "Start",
+          "old": "2008-04-25 10:00",
+          "new": "2008-04-25 14:00"
+        },
+        {
+          "table": "Appointment",
+          "row": 2,
+          "primary_key": {
+            "AppointmentID": 36549879
+          },
+          "column": "End",
+          "old": "2008-04-25 11:00",
+          "new": "2008-04-25 15:00"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "was scheduled to begin at ten in the morning on April 25, 2008.",
+          "replace": "was scheduled to begin at two in the afternoon on April 25, 2008."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "Records confirm that the appointment ended at 11:00 on 2008-04-25.",
+          "replace": "Records confirm that the appointment ended at 15:00 on 2008-04-25."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 2,
+            "column": "Start",
+            "read_mutated": "2008-04-25 14:00",
+            "read_original": "2008-04-25 10:00",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Appointment",
+            "row": 2,
+            "column": "End",
+            "read_mutated": "2008-04-25 15:00",
+            "read_original": "2008-04-25 11:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "John Smith/Turk Room C appointment on 2008-04-26: 12:00-13:00 -> 15:00-16:00",
+      "cells": [
+        {
+          "table": "Appointment",
+          "row": 6,
+          "primary_key": {
+            "AppointmentID": 76983231
+          },
+          "column": "Start",
+          "old": "2008-04-26 12:00",
+          "new": "2008-04-26 15:00"
+        },
+        {
+          "table": "Appointment",
+          "row": 6,
+          "primary_key": {
+            "AppointmentID": 76983231
+          },
+          "column": "End",
+          "old": "2008-04-26 13:00",
+          "new": "2008-04-26 16:00"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Appointment.md",
+          "find": "The appointment in that room was set for noon on April 26th, 2008.",
+          "replace": "The appointment in that room was set for three in the afternoon on April 26th, 2008."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "for a one-hour block ending at 13:00.",
+          "replace": "for a one-hour block ending at 16:00."
+        },
+        {
+          "file": "Appointment.md",
+          "find": "John Smith was scheduled for an appointment at noon on April 26, 2008.",
+          "replace": "John Smith was scheduled for an appointment at three in the afternoon on April 26, 2008."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Appointment",
+            "row": 6,
+            "column": "Start",
+            "read_mutated": "2008-04-26 15:00",
+            "read_original": "2008-04-26 12:00",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Appointment",
+            "row": 6,
+            "column": "End",
+            "read_mutated": "2008-04-26 16:00",
+            "read_original": "2008-04-26 13:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "John Dorian's General Medicine affiliation: primary (1) -> not primary (0)",
+      "cells": [
+        {
+          "table": "Affiliated_With",
+          "row": 0,
+          "primary_key": {
+            "Physician": 1,
+            "Department": 1
+          },
+          "column": "PrimaryAffiliation",
+          "old": 1,
+          "new": 0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Affiliated_With.md",
+          "find": "J.D.'s main role is within the General Medicine department.",
+          "replace": "J.D.'s role within the General Medicine department is not his primary affiliation."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 1: 'not his primary affiliation' does not establish code 0. Affiliated_With.md defines secondary affiliation as 2 and reserves 0 for provisional records awaiting review."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 1: 'not his primary affiliation' does not establish code 0. Affiliated_With.md defines secondary affiliation as 2 and reserves 0 for provisional records awaiting review."
+        }
+      }
+    }
+  ],
+  "declined": []
+}

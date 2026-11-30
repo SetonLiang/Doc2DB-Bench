@@ -1,0 +1,1539 @@
+{
+  "case": "finance/case10",
+  "variant": "variant-3",
+  "source": "dataset/finance/case10",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 34,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Address 92283 Lora Forges Suite 322: zip 271 -> 358",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 0,
+          "primary_key": {
+            "address_id": 1
+          },
+          "column": "zip_postcode",
+          "old": "271",
+          "new": "358"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "The zip code associated with the Lora Forges address is 271.",
+          "replace": "The zip code associated with the Lora Forges address is 358."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 0,
+            "column": "zip_postcode",
+            "read_mutated": "358",
+            "read_original": "271",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Address 203 Joseph Hills: zip 960 (950 + 10) -> 880 (870 + 10)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 5,
+          "primary_key": {
+            "address_id": 6
+          },
+          "column": "zip_postcode",
+          "old": "960",
+          "new": "880"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the district where 203 Joseph Hills is located is 950.",
+          "replace": "the district where 203 Joseph Hills is located is 870."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 5,
+            "column": "zip_postcode",
+            "read_mutated": "880",
+            "read_original": "960",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Address 3720 Pagac Hollow Apt. 131: zip 234 -> 619",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 8,
+          "primary_key": {
+            "address_id": 9
+          },
+          "column": "zip_postcode",
+          "old": "234",
+          "new": "619"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "the zip code for the 3720 Pagac Hollow Apt. 131 property is 234.",
+          "replace": "the zip code for the 3720 Pagac Hollow Apt. 131 property is 619."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 8,
+            "column": "zip_postcode",
+            "read_mutated": "619",
+            "read_original": "234",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Address 11 city Flossiefurt -> West Kendraville",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 10,
+          "primary_key": {
+            "address_id": 11
+          },
+          "column": "city",
+          "old": "Flossiefurt",
+          "new": "West Kendraville"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "of Flossiefurt",
+          "replace": "of West Kendraville"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "and Flossiefurt",
+          "replace": "and West Kendraville"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 10,
+            "column": "city",
+            "read_mutated": "West Kendraville",
+            "read_original": "Flossiefurt",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Address 2060 Hilpert Forge: state Michigan (two-peninsula clue) -> Florida (Atlantic + Gulf coastline clue)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 11,
+          "primary_key": {
+            "address_id": 12
+          },
+          "column": "state_province_county",
+          "old": "Michigan",
+          "new": "Florida"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "it is the only state in the United States that consists of two distinct peninsulas.",
+          "replace": "it is the only state in the United States with coastline on both the Atlantic Ocean and the Gulf of Mexico."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 11,
+            "column": "state_province_county",
+            "read_mutated": "Florida",
+            "read_original": null,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Address 8701 Myrtis Ranch: zip 940 (digits 9,4,0) -> 720 (digits 7,2,0)",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 13,
+          "primary_key": {
+            "address_id": 14
+          },
+          "column": "zip_postcode",
+          "old": "940",
+          "new": "720"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "sets the first digit of its postal code to '9'",
+          "replace": "sets the first digit of its postal code to '7'"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "corresponds to the second digit, which is '4'",
+          "replace": "corresponds to the second digit, which is '2'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 13,
+            "column": "zip_postcode",
+            "read_mutated": "720",
+            "read_original": "940",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Ron Emard became customer 2011-04-25 22:20:35 -> 2011-06-13 20:47:13 (relative wording kept)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "date_became_customer",
+          "old": "2011-04-25 22:20:35",
+          "new": "2011-06-13 20:47:13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "at the precise start of day on April 26th, 2011.",
+          "replace": "at the precise start of day on June 14th, 2011."
+        },
+        {
+          "file": "Customers.md",
+          "find": "exactly 1 hour, 39 minutes, and 25 seconds after",
+          "replace": "exactly 3 hours, 12 minutes, and 47 seconds after"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "date_became_customer",
+            "read_mutated": "2011-06-13 20:47:13",
+            "read_original": "2011-04-25 22:20:35",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Emmanuel Reilly became customer 2013-11-29 06:15:22 -> 2013-08-22 05:48:37",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 6,
+          "primary_key": {
+            "customer_id": 7
+          },
+          "column": "date_became_customer",
+          "old": "2013-11-29 06:15:22",
+          "new": "2013-08-22 05:48:37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Emmanuel Reilly's customer account was created on November 29th, 2013.",
+          "replace": "Emmanuel Reilly's customer account was created on August 22nd, 2013."
+        },
+        {
+          "file": "Customers.md",
+          "find": "logged at six-fifteen and twenty-two seconds in the morning",
+          "replace": "logged at five-forty-eight and thirty-seven seconds in the morning"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 6,
+            "column": "date_became_customer",
+            "read_mutated": "2013-08-22 05:48:37",
+            "read_original": "2013-11-29 06:15:22",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Lila Howe email leann.hamill@example.org -> marisa.dicki@example.org",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 9,
+          "primary_key": {
+            "customer_id": 10
+          },
+          "column": "customer_email",
+          "old": "leann.hamill@example.org",
+          "new": "marisa.dicki@example.org"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "leann.hamill@example.org",
+          "replace": "marisa.dicki@example.org"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 9,
+            "column": "customer_email",
+            "read_mutated": "marisa.dicki@example.org",
+            "read_original": "leann.hamill@example.org",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Amalia Hudson DDS became customer 2014-02-25 19:39:51 -> 2014-03-18 18:24:37 (relative chain kept)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 10,
+          "primary_key": {
+            "customer_id": 11
+          },
+          "column": "date_became_customer",
+          "old": "2014-02-25 19:39:51",
+          "new": "2014-03-18 18:24:37"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "finalized on the evening of February 25, 2014, precisely four hours before the day concluded",
+          "replace": "finalized on the evening of March 18, 2014, precisely five hours before the day concluded"
+        },
+        {
+          "file": "Customers.md",
+          "find": "generated twenty minutes prior to that moment",
+          "replace": "generated thirty-five minutes prior to that moment"
+        },
+        {
+          "file": "Customers.md",
+          "find": "logged nine seconds before the notification",
+          "replace": "logged twenty-three seconds before the notification"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 10,
+            "column": "date_became_customer",
+            "read_mutated": "2014-03-18 18:24:37",
+            "read_original": "2014-02-25 19:39:51",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Verda Streich phone 06730471330 -> 06521839204",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 11,
+          "primary_key": {
+            "customer_id": 12
+          },
+          "column": "customer_phone",
+          "old": "06730471330",
+          "new": "06521839204"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "06730 471330",
+          "replace": "06521 839204"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 11,
+            "column": "customer_phone",
+            "read_mutated": "06521839204",
+            "read_original": "06730471330",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Patience Yundt became customer 2017-03-25 18:48:04 -> 2017-01-09 15:26:31",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 12,
+          "primary_key": {
+            "customer_id": 13
+          },
+          "column": "date_became_customer",
+          "old": "2017-03-25 18:48:04",
+          "new": "2017-01-09 15:26:31"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "created on the twenty-fifth of March, 2017.",
+          "replace": "created on the ninth of January, 2017."
+        },
+        {
+          "file": "Customers.md",
+          "find": "timestamped at exactly 18:48 and four seconds.",
+          "replace": "timestamped at exactly 15:26 and thirty-one seconds."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 12,
+            "column": "date_became_customer",
+            "read_mutated": "2017-01-09 15:26:31",
+            "read_original": "2017-03-25 18:48:04",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Order 1 date 2018-03-02 23:26:19 -> 2018-03-03 20:14:52 (all references)",
+      "cells": [
+        {
+          "table": "Actual_Orders",
+          "row": 0,
+          "primary_key": {
+            "actual_order_id": 1
+          },
+          "column": "actual_order_date",
+          "old": "2018-03-02 23:26:19",
+          "new": "2018-03-03 20:14:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Actual_Orders.md",
+          "find": "the order placed on 2018-03-02 at 23:26:19",
+          "replace": "the order placed on 2018-03-03 at 20:14:52"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "2018-03-02 23:26:19,",
+          "replace": "2018-03-03 20:14:52,"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "2018-03-02 23:26:19 and",
+          "replace": "2018-03-03 20:14:52 and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Actual_Orders",
+            "row": 0,
+            "column": "actual_order_date",
+            "read_mutated": "2018-03-03 20:14:52",
+            "read_original": "2018-03-02 23:26:19",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Order 9 status Success -> Cancel",
+      "cells": [
+        {
+          "table": "Actual_Orders",
+          "row": 8,
+          "primary_key": {
+            "actual_order_id": 9
+          },
+          "column": "order_status_code",
+          "old": "Success",
+          "new": "Cancel"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Actual_Orders.md",
+          "find": "Further evidence of system health is seen where the order placed on 2018-03-13 at 05:43:25 was a success. In this case, as with many others, the transaction was finalized without any complications.",
+          "replace": "One exception is the order placed on 2018-03-13 at 05:43:25, whose final status was 'Cancel'. In this case, unlike many others, the transaction was not finalized."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Actual_Orders",
+            "row": 8,
+            "column": "order_status_code",
+            "read_mutated": "Cancel",
+            "read_original": "Success",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Order 14 status Cancel -> Success",
+      "cells": [
+        {
+          "table": "Actual_Orders",
+          "row": 13,
+          "primary_key": {
+            "actual_order_id": 14
+          },
+          "column": "order_status_code",
+          "old": "Cancel",
+          "new": "Success"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Actual_Orders.md",
+          "find": "at 11:24:59 was subsequently cancelled. Such cancellations often correlate",
+          "replace": "at 11:24:59 was, by contrast, processed successfully. Actual cancellations often correlate"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Actual_Orders",
+            "row": 13,
+            "column": "order_status_code",
+            "read_mutated": "Success",
+            "read_original": "Cancel",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Annabell Walsh at 045 Marquardt Village Suite 484: address_type House -> Flat",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 1,
+          "primary_key": {},
+          "column": "address_type",
+          "old": "House",
+          "new": "Flat"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "is categorized as a private residence.",
+          "replace": "is categorized as a Flat."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 1,
+            "column": "address_type",
+            "read_mutated": "Flat",
+            "read_original": "House",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Emmanuel Reilly at 41099 Crist Prairie Suite 507: address_type Flat -> House",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 6,
+          "primary_key": {},
+          "column": "address_type",
+          "old": "Flat",
+          "new": "House"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "In contrast to these single-family dwellings, we also track multi-tenant properties.",
+          "replace": "The same single-family classification extends to other tracked properties."
+        },
+        {
+          "file": "Customer_Addresses.md",
+          "find": "is categorized as an apartment.",
+          "replace": "is categorized as a House."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 6,
+            "column": "address_type",
+            "read_mutated": "House",
+            "read_original": "Flat",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Emmanuel Reilly at 41099 Crist Prairie Suite 507: date_from 2016-08-17 17:45:20 -> 2015-04-09 13:22:07",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 6,
+          "primary_key": {},
+          "column": "date_from",
+          "old": "2016-08-17 17:45:20",
+          "new": "2015-04-09 13:22:07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "since 2016-08-17 17:45:20.",
+          "replace": "since 2015-04-09 13:22:07."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 6,
+            "column": "date_from",
+            "read_mutated": "2015-04-09 13:22:07",
+            "read_original": "2016-08-17 17:45:20",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Emmanuel Reilly at 41099 Crist Prairie Suite 507: date_to 2018-03-16 14:09:24 -> 2018-03-08 09:51:36",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 6,
+          "primary_key": {},
+          "column": "date_to",
+          "old": "2018-03-16 14:09:24",
+          "new": "2018-03-08 09:51:36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "concluded on 2018-03-16 14:09:24.",
+          "replace": "concluded on 2018-03-08 09:51:36."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 6,
+            "column": "date_to",
+            "read_mutated": "2018-03-08 09:51:36",
+            "read_original": "2018-03-16 14:09:24",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Jaden Lang at 3720 Pagac Hollow Apt. 131: address_type House -> Flat",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 7,
+          "primary_key": {},
+          "column": "address_type",
+          "old": "House",
+          "new": "Flat"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "Jaden Lang's address at 3720 Pagac Hollow Apt. 131 is a House.",
+          "replace": "Jaden Lang's address at 3720 Pagac Hollow Apt. 131 is a Flat."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 7,
+            "column": "address_type",
+            "read_mutated": "Flat",
+            "read_original": "House",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Keenan Kuhic at 203 Joseph Hills: date_to 2018-03-05 01:34:02 -> 2018-03-11 16:52:19",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 13,
+          "primary_key": {},
+          "column": "date_to",
+          "old": "2018-03-05 01:34:02",
+          "new": "2018-03-11 16:52:19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "the termination date for this association as 2018-03-05 01:34:02.",
+          "replace": "the termination date for this association as 2018-03-11 16:52:19."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 13,
+            "column": "date_to",
+            "read_mutated": "2018-03-11 16:52:19",
+            "read_original": "2018-03-05 01:34:02",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Verda Streich at 045 Marquardt Village: date_to 2018-03-09 05:05:17 -> 2018-03-04 06:41:58 (wrong-date distractor moved to March 5)",
+      "cells": [
+        {
+          "table": "Customer_Addresses",
+          "row": 14,
+          "primary_key": {},
+          "column": "date_to",
+          "old": "2018-03-09 05:05:17",
+          "new": "2018-03-04 06:41:58"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customer_Addresses.md",
+          "find": "flagged the residency termination for March 10, 2018,",
+          "replace": "flagged the residency termination for March 5, 2018,"
+        },
+        {
+          "file": "Customer_Addresses.md",
+          "find": "05:05:17 on March 9, 2018",
+          "replace": "06:41:58 on March 4, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customer_Addresses",
+            "row": 14,
+            "column": "date_to",
+            "read_mutated": "2018-03-04 06:41:58",
+            "read_original": "2018-03-09 05:05:17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Route 1 name 'Torphy Ltd' -> 'Kshlerin LLC'",
+      "cells": [
+        {
+          "table": "Delivery_Routes",
+          "row": 0,
+          "primary_key": {
+            "route_id": 1
+          },
+          "column": "route_name",
+          "old": "Torphy Ltd",
+          "new": "Kshlerin LLC"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Delivery_Route_Locations.md",
+          "find": "the delivery route for Torphy Ltd includes",
+          "replace": "the delivery route for Kshlerin LLC includes"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Delivery_Routes",
+            "row": 0,
+            "column": "route_name",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Truck Frida licence 58110 -> 64297",
+      "cells": [
+        {
+          "table": "Trucks",
+          "row": 0,
+          "primary_key": {
+            "truck_id": 1
+          },
+          "column": "truck_licence_number",
+          "old": "58110",
+          "new": "64297"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Trucks.md",
+          "find": "Frida's truck license number is 58110",
+          "replace": "Frida's truck license number is 64297"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Trucks",
+            "row": 0,
+            "column": "truck_licence_number",
+            "read_mutated": "64297",
+            "read_original": "58110",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Rogelio phone (539)655-7194x3276 -> (418)372-8051x6409 (component wording kept)",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 3,
+          "primary_key": {
+            "employee_id": 4
+          },
+          "column": "employee_phone",
+          "old": "(539)655-7194x3276",
+          "new": "(418)372-8051x6409"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "an area code of 539, a prefix of 655, a line number of 7194, and an extension which is 3276.",
+          "replace": "an area code of 418, a prefix of 372, a line number of 8051, and an extension which is 6409."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 3,
+            "column": "employee_phone",
+            "read_mutated": "(418)372-8051x6409",
+            "read_original": "(539)655-7194x3276",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Delivery (27 City Rd, order 1, Rogelio/Holly) status On Road -> Delivered",
+      "cells": [
+        {
+          "table": "Order_Deliveries",
+          "row": 1,
+          "primary_key": {},
+          "column": "delivery_status_code",
+          "old": "On Road",
+          "new": "Delivered"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Deliveries.md",
+          "find": "was confirmed to be en route.",
+          "replace": "was confirmed as Delivered."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Deliveries",
+            "row": 1,
+            "column": "delivery_status_code",
+            "read_mutated": "Delivered",
+            "read_original": "On Road",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Delivery (27 City Rd, order 3, Kacie/Randy) status Ready -> On Road",
+      "cells": [
+        {
+          "table": "Order_Deliveries",
+          "row": 2,
+          "primary_key": {},
+          "column": "delivery_status_code",
+          "old": "Ready",
+          "new": "On Road"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Deliveries.md",
+          "find": "had its status confirmed as 'Ready'.",
+          "replace": "had its status confirmed as 'On Road'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Deliveries",
+            "row": 2,
+            "column": "delivery_status_code",
+            "read_mutated": "On Road",
+            "read_original": "Ready",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Delivery (34 Benz St, order 4, Kacie/Randy) date 2018-03-01 00:50:45 -> 2018-03-03 22:22:23 (offset before order time kept)",
+      "cells": [
+        {
+          "table": "Order_Deliveries",
+          "row": 14,
+          "primary_key": {},
+          "column": "delivery_date",
+          "old": "2018-03-01 00:50:45",
+          "new": "2018-03-03 22:22:23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Deliveries.md",
+          "find": "20 days, 44 minutes, and 7 seconds prior",
+          "replace": "17 days, 3 hours, 12 minutes, and 29 seconds prior"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Order_Deliveries",
+            "row": 14,
+            "column": "delivery_date",
+            "read_mutated": "2018-03-03 22:22:23",
+            "read_original": "2018-03-01 00:50:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Location 73 Nancy Av name 'Streich Group' -> 'Quigley Group' (all mentions)",
+      "cells": [
+        {
+          "table": "Delivery_Route_Locations",
+          "row": 4,
+          "primary_key": {
+            "location_code": "73 Nancy Av"
+          },
+          "column": "location_name",
+          "old": "Streich Group",
+          "new": "Quigley Group"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Delivery_Route_Locations.md",
+          "find": "Streich Group.",
+          "replace": "Quigley Group."
+        },
+        {
+          "file": "Delivery_Route_Locations.md",
+          "find": "Streich Group's",
+          "replace": "Quigley Group's"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "The Streich Group",
+          "replace": "The Quigley Group"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group facility.",
+          "replace": "Quigley Group facility."
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group was",
+          "replace": "Quigley Group was"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "at the Streich Group",
+          "replace": "at the Quigley Group"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "to Streich Group",
+          "replace": "to Quigley Group"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "the Streich Group on",
+          "replace": "the Quigley Group on"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group location on",
+          "replace": "Quigley Group location on"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group delivery",
+          "replace": "Quigley Group delivery"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group,",
+          "replace": "Quigley Group,"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Streich Group location, one",
+          "replace": "Quigley Group location, one"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "for Streich Group",
+          "replace": "for Quigley Group"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Delivery_Route_Locations",
+            "row": 4,
+            "column": "location_name",
+            "read_mutated": "Quigley Group",
+            "read_original": "Streich Group",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Truck 4 name Kaya -> Mabel (all mentions)",
+      "cells": [
+        {
+          "table": "Trucks",
+          "row": 3,
+          "primary_key": {
+            "truck_id": 4
+          },
+          "column": "truck_details",
+          "old": "Kaya",
+          "new": "Mabel"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Trucks.md",
+          "find": "for Kaya's truck",
+          "replace": "for Mabel's truck"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Kaya truck,",
+          "replace": "Mabel truck,"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "The Kaya",
+          "replace": "The Mabel"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "Kaya truck and",
+          "replace": "Mabel truck and"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "'Kaya",
+          "replace": "'Mabel"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Trucks",
+            "row": 3,
+            "column": "truck_details",
+            "read_mutated": "Mabel",
+            "read_original": "Kaya",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Employee 13 name Jovani -> Leopold (all mentions)",
+      "cells": [
+        {
+          "table": "Employees",
+          "row": 12,
+          "primary_key": {
+            "employee_id": 13
+          },
+          "column": "employee_name",
+          "old": "Jovani",
+          "new": "Leopold"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Employees.md",
+          "find": "example, Jovani",
+          "replace": "example, Leopold"
+        },
+        {
+          "file": "Employees.md",
+          "find": "for Jovani",
+          "replace": "for Leopold"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "to Jovani",
+          "replace": "to Leopold"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "shipment, Jovani",
+          "replace": "shipment, Leopold"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "employee Jovani",
+          "replace": "employee Leopold"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "examination. Jovani",
+          "replace": "examination. Leopold"
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "and Jovani",
+          "replace": "and Leopold"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Employees",
+            "row": 12,
+            "column": "employee_name",
+            "read_mutated": "Leopold",
+            "read_original": "Jovani",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m028",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Delivery (34 Benz St, order 14, Lew/Deon) status Delivered -> On Road",
+      "cells": [
+        {
+          "table": "Order_Deliveries",
+          "row": 5,
+          "primary_key": {},
+          "column": "delivery_status_code",
+          "old": "Delivered",
+          "new": "On Road"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Deliveries.md",
+          "find": "at 11:24:59, was confirmed as Delivered.",
+          "replace": "at 11:24:59, was confirmed as On Road."
+        },
+        {
+          "file": "Order_Deliveries.md",
+          "find": "was logged as complete at 2018-03-12 20:45:27",
+          "replace": "was logged at 2018-03-12 20:45:27"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Order_Deliveries.md still describes Lew/Deon's timestamp as part of the 'completion logs', supporting Delivered despite removing 'as complete'."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Order_Deliveries.md still describes Lew/Deon's timestamp as part of the 'completion logs', supporting Delivered despite removing 'as complete'."
+        }
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Delivery (73 Nancy Av, order 6, Lew/Rosamond) date 2018-03-22 22:09:56 -> 2018-03-19 21:37:14",
+      "cells": [
+        {
+          "table": "Order_Deliveries",
+          "row": 6,
+          "primary_key": {},
+          "column": "delivery_date",
+          "old": "2018-03-22 22:09:56",
+          "new": "2018-03-19 21:37:14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Order_Deliveries.md",
+          "find": "2018-03-22 22:09:56",
+          "replace": "2018-03-19 21:37:14"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 4: The surrounding rule requires standard deliveries 22 days after ordering, with only Eino exempt. Lew's shipment is described as standard; that rule yields 2018-04-03 05:33:57, contradicting the new date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 4: The surrounding rule requires standard deliveries 22 days after ordering, with only Eino exempt. Lew's shipment is described as standard; that rule yields 2018-04-03 05:33:57, contradicting the new date."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t024",
+      "reason": "the documents never mention route 9 'Gorczany Group'"
+    }
+  ]
+}

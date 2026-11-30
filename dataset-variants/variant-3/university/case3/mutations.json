@@ -1,0 +1,1799 @@
+{
+  "case": "university/case3",
+  "variant": "variant-3",
+  "source": "dataset/university/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 28,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Professor Van Thieu (Biology): highest degree Ph.D. -> M.S.",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 1,
+          "primary_key": {},
+          "column": "PROF_HIGH_DEGREE",
+          "old": "Ph.D.",
+          "new": "M.S."
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "who works in the Biology department, holds a Ph.D.",
+          "replace": "who works in the Biology department, holds an M.S."
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "His credential file was found to be fully compliant with the university's 'TD' standard, and no corrections were necessary.",
+          "replace": "His credential file was found to be accurate as recorded, and no corrections were necessary."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 1,
+            "column": "PROF_HIGH_DEGREE",
+            "read_mutated": "M.S.",
+            "read_original": "Ph.D.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Professor Annelise Ritula: office AAK 201 -> AAK 214",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 2,
+          "primary_key": {},
+          "column": "PROF_OFFICE",
+          "old": "AAK 201",
+          "new": "AAK 214"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "located in the AAK building, room 201.",
+          "replace": "located in the AAK building, room 214."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 2,
+            "column": "PROF_OFFICE",
+            "read_mutated": "AAK 214",
+            "read_original": "AAK 201",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Professor Peter Rob: highest degree Ph.D. -> DBA",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 4,
+          "primary_key": {},
+          "column": "PROF_HIGH_DEGREE",
+          "old": "Ph.D.",
+          "new": "DBA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "This record was later corrected to reflect that the faculty member holds the university's designated 'terminal research degree'.",
+          "replace": "This record was later corrected to reflect that the faculty member holds a Doctor of Business Administration (DBA) rather than the university's designated 'terminal research degree'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 4,
+            "column": "PROF_HIGH_DEGREE",
+            "read_mutated": "DBA",
+            "read_original": "Ph.D.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Professor Ralph Matler: office KLR 284 -> KLR 290",
+      "cells": [
+        {
+          "table": "PROFESSOR",
+          "row": 8,
+          "primary_key": {},
+          "column": "PROF_OFFICE",
+          "old": "KLR 284",
+          "new": "KLR 290"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "is assigned to office KLR 284 and",
+          "replace": "is assigned to office KLR 290 and"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "works out of office KLR 284,",
+          "replace": "works out of office KLR 290,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "whose office is KLR 284 (ext. 2851)",
+          "replace": "whose office is KLR 290 (ext. 2851)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "PROFESSOR",
+            "row": 8,
+            "column": "PROF_OFFICE",
+            "read_mutated": "KLR 290",
+            "read_original": "KLR 284",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Enrollment of Bowser in class 10014 (ACCT-211): grade C -> B",
+      "cells": [
+        {
+          "table": "ENROLL",
+          "row": 0,
+          "primary_key": {
+            "CLASS_CODE": "10014",
+            "STU_NUM": 321452
+          },
+          "column": "ENROLL_GRADE",
+          "old": "C",
+          "new": "B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "ENROLL.md",
+          "find": "William Bowser was evaluated with an 'Average' performance rating, which the registrar officially maps to the letter grade C.",
+          "replace": "William Bowser was evaluated with an 'Above Average' performance rating, which the registrar officially maps to the letter grade B."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "ENROLL",
+            "row": 0,
+            "column": "ENROLL_GRADE",
+            "read_mutated": "B",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Enrollment of Bowser in class 10021 (QM-261): grade C -> D",
+      "cells": [
+        {
+          "table": "ENROLL",
+          "row": 4,
+          "primary_key": {
+            "CLASS_CODE": "10021",
+            "STU_NUM": 321452
+          },
+          "column": "ENROLL_GRADE",
+          "old": "C",
+          "new": "D"
+        }
+      ],
+      "edits": [
+        {
+          "file": "ENROLL.md",
+          "find": "William Bowser received a qualitative evaluation of 'Average'.",
+          "replace": "William Bowser received a qualitative evaluation of 'Below Average', which the grading system maps to an enrollment grade of D."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "ENROLL",
+            "row": 4,
+            "column": "ENROLL_GRADE",
+            "read_mutated": "D",
+            "read_original": "C",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Class 10019 (Melanie Smith, CIS-220 sec. 3): time MWF 10:00-10:50 a.m. -> MWF 1:00-1:50 p.m.",
+      "cells": [
+        {
+          "table": "CLASS",
+          "row": 7,
+          "primary_key": {
+            "CLASS_CODE": "10019"
+          },
+          "column": "CLASS_TIME",
+          "old": "MWF 10:00-10:50 a.m.",
+          "new": "MWF 1:00-1:50 p.m."
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "course is MWF 10:00-10:50 a.m. This mid-morning slot has proven popular, as it falls neatly between the early statistics sessions and the late-morning offerings in other departments.",
+          "replace": "course is MWF 1:00-1:50 p.m. This early-afternoon slot has proven popular, as it falls neatly after the lunch break and before the late-afternoon offerings in other departments."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "to Melanie Smith's mid-morning computing course",
+          "replace": "to Melanie Smith's early-afternoon computing course"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "CLASS",
+            "row": 7,
+            "column": "CLASS_TIME",
+            "read_mutated": "MWF 1:00-1:50 p.m.",
+            "read_original": "MWF 10:00-10:50 a.m.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Course ACCT-211: description 'Accounting I' -> 'Principles of Accounting'",
+      "cells": [
+        {
+          "table": "COURSE",
+          "row": 0,
+          "primary_key": {
+            "CRS_CODE": "ACCT-211"
+          },
+          "column": "CRS_DESCRIPTION",
+          "old": "Accounting I",
+          "new": "Principles of Accounting"
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "course Accounting I.",
+          "replace": "course Principles of Accounting."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "For the Accounting I course, Professor",
+          "replace": "For the Principles of Accounting course, Professor"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "For the Accounting I course, instructor",
+          "replace": "For the Principles of Accounting course, instructor"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "\nThe Accounting I course taught",
+          "replace": "\nThe Principles of Accounting course taught"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "for the Accounting I course. His",
+          "replace": "for the Principles of Accounting course. His"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "The Accounting I course,",
+          "replace": "The Principles of Accounting course,"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "their Accounting I requirement",
+          "replace": "their Principles of Accounting requirement"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "of the Accounting I course, with",
+          "replace": "of the Principles of Accounting course, with"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "for the Accounting I course. For",
+          "replace": "for the Principles of Accounting course. For"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Meanwhile, the Accounting I course, taught",
+          "replace": "Meanwhile, the Principles of Accounting course, taught"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "of Accounting I now",
+          "replace": "of Principles of Accounting now"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "is 'Accounting I'. The",
+          "replace": "is 'Principles of Accounting'. The"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "titled 'Accounting I'. The 'Accounting I' course",
+          "replace": "titled 'Principles of Accounting'. The 'Principles of Accounting' course"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "introductory Accounting I course,",
+          "replace": "introductory Principles of Accounting course,"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "both Accounting I and",
+          "replace": "both Principles of Accounting and"
+        },
+        {
+          "file": "COURSE.md",
+          "find": "from Accounting I through",
+          "replace": "from Principles of Accounting through"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "COURSE",
+            "row": 0,
+            "column": "CRS_DESCRIPTION",
+            "read_mutated": "Principles of Accounting",
+            "read_original": "Accounting I",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Department Accounting: address KLR 211, Box 52 -> KLR 236, Box 47",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 0,
+          "primary_key": {
+            "DEPT_CODE": "ACCT"
+          },
+          "column": "DEPT_ADDRESS",
+          "old": "KLR 211, Box 52",
+          "new": "KLR 236, Box 47"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "is routed to box number fifty-two. This mailbox is physically located in suite two-one-one of the KLR building.",
+          "replace": "is routed to box number forty-seven. This mailbox is physically located in suite two-three-six of the KLR building."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "main office in suite two-one-one of the KLR building",
+          "replace": "main office in suite two-three-six of the KLR building"
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "correspondence routed through Box fifty-two.",
+          "replace": "correspondence routed through Box forty-seven."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 0,
+            "column": "DEPT_ADDRESS",
+            "read_mutated": "KLR 236, Box 47",
+            "read_original": "KLR 211, Box 52",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Department Marketing/Management: address KLR 126, Box 55 -> KLR 148, Box 59",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 8,
+          "primary_key": {
+            "DEPT_CODE": "MKT/MGT"
+          },
+          "column": "DEPT_ADDRESS",
+          "old": "KLR 126, Box 55",
+          "new": "KLR 148, Box 59"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "is assigned the identifier KLR one hundred twenty-six.",
+          "replace": "is assigned the identifier KLR one hundred forty-eight."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "designated as Box fifty-five.",
+          "replace": "designated as Box fifty-nine."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "department in KLR one hundred twenty-six.",
+          "replace": "department in KLR one hundred forty-eight."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 8,
+            "column": "DEPT_ADDRESS",
+            "read_mutated": "KLR 148, Box 59",
+            "read_original": "KLR 126, Box 55",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Department Sociology: address BBG 208, Box 132 -> BBG 243, Box 119",
+      "cells": [
+        {
+          "table": "DEPARTMENT",
+          "row": 10,
+          "primary_key": {
+            "DEPT_CODE": "SOC"
+          },
+          "column": "DEPT_ADDRESS",
+          "old": "BBG 208, Box 132",
+          "new": "BBG 243, Box 119"
+        }
+      ],
+      "edits": [
+        {
+          "file": "DEPARTMENT.md",
+          "find": "the Sociology department is located in room BBG 208. The mailing address for the Sociology department is Box 132.",
+          "replace": "the Sociology department is located in room BBG 243. The mailing address for the Sociology department is Box 119."
+        },
+        {
+          "file": "DEPARTMENT.md",
+          "find": "Located in room BBG 208 with mail directed to Box 132,",
+          "replace": "Located in room BBG 243 with mail directed to Box 119,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "DEPARTMENT",
+            "row": 10,
+            "column": "DEPT_ADDRESS",
+            "read_mutated": "BBG 243, Box 119",
+            "read_original": "BBG 208, Box 132",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Employee 155 Annelise Ritula: date of birth 1957-5-24 -> 1959-2-11",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 4,
+          "primary_key": {
+            "EMP_NUM": 155
+          },
+          "column": "EMP_DOB",
+          "old": "1957-5-24",
+          "new": "1959-2-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Annelise Ritula's date of birth is May 24, 1957.",
+          "replace": "Annelise Ritula's date of birth is February 11, 1959."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 4,
+            "column": "EMP_DOB",
+            "read_mutated": "1959-02-11",
+            "read_original": "1957-05-24",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Employee 191 Dexter: first name Willa -> Greta",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 8,
+          "primary_key": {
+            "EMP_NUM": 191
+          },
+          "column": "EMP_FNAME",
+          "old": "Willa",
+          "new": "Greta"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "department, Willa Dexter has",
+          "replace": "department, Greta Dexter has"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "spring. Willa Dexter,",
+          "replace": "spring. Greta Dexter,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Willa Dexter is",
+          "replace": "Professor Greta Dexter is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Willa Dexter mentors",
+          "replace": "Professor Greta Dexter mentors"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Willa Dexter,",
+          "replace": "department, Greta Dexter,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "by Willa Dexter is",
+          "replace": "by Greta Dexter is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "employee Willa Dexter. Willa Dexter's",
+          "replace": "employee Greta Dexter. Greta Dexter's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "sections, Willa Dexter's",
+          "replace": "sections, Greta Dexter's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Willa Dexter of",
+          "replace": "Professor Greta Dexter of"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Willa Dexter's",
+          "replace": "Professor Greta Dexter's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "o'clock. Willa Dexter's",
+          "replace": "o'clock. Greta Dexter's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "protocols. Willa Dexter's",
+          "replace": "protocols. Greta Dexter's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "decade, Willa Dexter's",
+          "replace": "decade, Greta Dexter's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "granularity. Willa Dexter's",
+          "replace": "granularity. Greta Dexter's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 8,
+            "column": "EMP_FNAME",
+            "read_mutated": "Greta",
+            "read_original": "Willa",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Employee 335 Okomoto: date of birth 1944-3-3 -> 1945-6-5",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 9,
+          "primary_key": {
+            "EMP_NUM": 335
+          },
+          "column": "EMP_DOB",
+          "old": "1944-3-3",
+          "new": "1945-6-5"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "born on March 3, 1944. His tenure with the company started just two days before the 31-year and 5-month anniversary of his birth",
+          "replace": "born on June 5, 1945. His tenure with the company started just four days before the 30-year and 2-month anniversary of his birth"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "birth is March 3, 1944.",
+          "replace": "birth is June 5, 1945."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Born just two years after",
+          "replace": "Born less than a year after"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "spanning birth years from 1944 through 1973",
+          "replace": "spanning birth years from 1945 through 1973"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 9,
+            "column": "EMP_DOB",
+            "read_mutated": "1945-06-05",
+            "read_original": "1944-03-03",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Employee 165 Kathryn Williamson: date of birth 1968-11-17 -> 1966-10-23",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 12,
+          "primary_key": {
+            "EMP_NUM": 165
+          },
+          "column": "EMP_DOB",
+          "old": "1968-11-17",
+          "new": "1966-10-23"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Kathryn Williamson's date of birth is November 17, 1968.",
+          "replace": "Kathryn Williamson's date of birth is October 23, 1966."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 12,
+            "column": "EMP_DOB",
+            "read_mutated": "1966-10-23",
+            "read_original": "1968-11-17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Employee 126 James Ardano: job code CLRK -> TECH",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 13,
+          "primary_key": {
+            "EMP_NUM": 126
+          },
+          "column": "EMP_JOBCODE",
+          "old": "CLRK",
+          "new": "TECH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "James Ardano's job code is CLRK, a classification that positions him within the administrative support tier, meaning his scheduling interactions are limited to clerical coordination rather than direct instructional booking.",
+          "replace": "James Ardano's job code is TECH, a classification that positions him within the technical support tier, meaning his scheduling interactions are limited to laboratory and equipment coordination rather than direct instructional booking."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "placing her in the same administrative classification as Ardano and underscoring",
+          "replace": "placing her in the administrative classification and underscoring"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "As a clerk-coded employee, Ardano's role intersects with scheduling logistics through administrative processing of room reservation forms and timetable updates.",
+          "replace": "As a technician-coded employee, Ardano's role intersects with scheduling logistics through equipment preparation for reserved rooms and timetable updates."
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ardano, also classified under the CLRK job code with an employment start date of October 1, 1994, serves a complementary administrative function to Williamson.",
+          "replace": "Ardano, classified under the TECH job code with an employment start date of October 1, 1994, serves a complementary technical function to Williamson."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 13,
+            "column": "EMP_JOBCODE",
+            "read_mutated": "TECH",
+            "read_original": "CLRK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Employee 425 Ralph Matler: middle initial F -> T",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 14,
+          "primary_key": {
+            "EMP_NUM": 425
+          },
+          "column": "EMP_INITIAL",
+          "old": "F",
+          "new": "T"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ralph Matler's initial is F.",
+          "replace": "Ralph Matler's initial is T."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "EMPLOYEE",
+            "row": 14,
+            "column": "EMP_INITIAL",
+            "read_mutated": "T",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Student 321452 (Donelly, Biology): class So -> Jr",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 0,
+          "primary_key": {
+            "STU_NUM": 321452
+          },
+          "column": "STU_CLASS",
+          "old": "So",
+          "new": "Jr"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "Having completed exactly one academic year, Ronald is currently undertaking his second year of study.",
+          "replace": "Having completed exactly two academic years, Ronald is currently undertaking his third year of study."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 0,
+            "column": "STU_CLASS",
+            "read_mutated": "Jr",
+            "read_original": "So",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Student 324257 (Van Thieu, CIS): initial K -> R",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_INIT",
+          "old": "K",
+          "new": "R"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "responsible for the student whose first initial is K.",
+          "replace": "responsible for the student whose first initial is R."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 1,
+            "column": "STU_INIT",
+            "read_mutated": "R",
+            "read_original": "K",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Student 324257 Anne: last name Smithson -> Halvorsen",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 1,
+          "primary_key": {
+            "STU_NUM": 324257
+          },
+          "column": "STU_LNAME",
+          "old": "Smithson",
+          "new": "Halvorsen"
+        }
+      ],
+      "edits": [
+        {
+          "file": "ENROLL.md",
+          "find": "QM-261, Anne Smithson was",
+          "replace": "QM-261, Anne Halvorsen was"
+        },
+        {
+          "file": "ENROLL.md",
+          "find": "Anne Smithson's grade for the course ACCT-211",
+          "replace": "Anne Halvorsen's grade for the course ACCT-211"
+        },
+        {
+          "file": "ENROLL.md",
+          "find": "syllabus. Anne Smithson's",
+          "replace": "syllabus. Anne Halvorsen's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "STUDENT",
+            "row": 1,
+            "column": "STU_LNAME",
+            "read_mutated": "Halvorsen",
+            "read_original": "Smithson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Class 10021 (Ramso, QM-261 sec. 1): time MWF 8:00-8:50 a.m. -> MWF 7:30-8:20 a.m.",
+      "cells": [
+        {
+          "table": "CLASS",
+          "row": 9,
+          "primary_key": {
+            "CLASS_CODE": "10021"
+          },
+          "column": "CLASS_TIME",
+          "old": "MWF 8:00-8:50 a.m.",
+          "new": "MWF 7:30-8:20 a.m."
+        }
+      ],
+      "edits": [
+        {
+          "file": "CLASS.md",
+          "find": "with each session running from 8:00 until 8:50.",
+          "replace": "with each session running from 7:30 until 8:20."
+        },
+        {
+          "file": "CLASS.md",
+          "find": "The campus dining hall begins serving breakfast at 7:15 a.m.",
+          "replace": "The campus dining hall begins serving breakfast at 6:45 a.m."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: Edit 2 also changes the dining hall’s breakfast opening time from 7:15 to 6:45 a.m., an unrelated fact."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: Edit 2 also changes the dining hall’s breakfast opening time from 7:15 to 6:45 a.m., an unrelated fact."
+        }
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Employee 110 Thieu: first name Van -> Minh",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 5,
+          "primary_key": {
+            "EMP_NUM": 110
+          },
+          "column": "EMP_FNAME",
+          "old": "Van",
+          "new": "Minh"
+        }
+      ],
+      "edits": [
+        {
+          "file": "PROFESSOR.md",
+          "find": "that Van Thieu,",
+          "replace": "that Minh Thieu,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "level. Van Thieu's",
+          "replace": "level. Minh Thieu's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "division, Van Thieu is",
+          "replace": "division, Minh Thieu is"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Van Thieu,",
+          "replace": "Professor Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "the employee Van Thieu is uniquely",
+          "replace": "the employee Minh Thieu is uniquely"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "to Van Thieu's",
+          "replace": "to Minh Thieu's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "confirm that Van Thieu is currently",
+          "replace": "confirm that Minh Thieu is currently"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "The employee records for Van Thieu",
+          "replace": "The employee records for Minh Thieu"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "role Van Thieu holds",
+          "replace": "role Minh Thieu holds"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "assigned to the Accounting department is Van.",
+          "replace": "assigned to the Accounting department is Minh."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Van Thieu's",
+          "replace": "department, Minh Thieu's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "and Van Thieu's",
+          "replace": "and Minh Thieu's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Van Thieu oversaw",
+          "replace": "department, Minh Thieu oversaw"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "confirm that Van Thieu is an",
+          "replace": "confirm that Minh Thieu is an"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "whose first name is Van,",
+          "replace": "whose first name is Minh,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "with Van Thieu lists",
+          "replace": "with Minh Thieu lists"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Van Thieu,",
+          "replace": "department, Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "curricula. Van Thieu,",
+          "replace": "curricula. Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "like Van Thieu.",
+          "replace": "like Minh Thieu."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Van Thieu is",
+          "replace": "department, Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "hours for Van Thieu in the",
+          "replace": "hours for Minh Thieu in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "has the first name Van. Van Thieu's",
+          "replace": "has the first name Minh. Minh Thieu's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "\nVan Thieu is",
+          "replace": "\nMinh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "employee. Van Thieu is",
+          "replace": "employee. Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department. Van Thieu is",
+          "replace": "department. Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "multiple staff members named Van,",
+          "replace": "multiple staff members named Minh,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "specific Van Thieu we",
+          "replace": "specific Minh Thieu we"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "units. Van Thieu,",
+          "replace": "units. Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "the Van Thieu from",
+          "replace": "the Minh Thieu from"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "to Van Thieu in",
+          "replace": "to Minh Thieu in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "value for Van Thieu in the",
+          "replace": "value for Minh Thieu in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "3.10, Van Thieu,",
+          "replace": "3.10, Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "analysis, Van Thieu is",
+          "replace": "analysis, Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "named Van Thieu,",
+          "replace": "named Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "named Van Thieu who",
+          "replace": "named Minh Thieu who"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "'V.T.'",
+          "replace": "'M.T.'"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "that V.T. is",
+          "replace": "that M.T. is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "review, V.T. was",
+          "replace": "review, M.T. was"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "that Van Thieu's",
+          "replace": "that Minh Thieu's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "assignment, Van Thieu,",
+          "replace": "assignment, Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "reconciliation. Van Thieu,",
+          "replace": "reconciliation. Minh Thieu,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "where V.T.'s",
+          "replace": "where M.T.'s"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "fifty-six. Van Thieu is",
+          "replace": "fifty-six. Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "and Van Thieu is",
+          "replace": "and Minh Thieu is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "In this capacity, Van serves",
+          "replace": "In this capacity, Minh serves"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Van's work-study phone",
+          "replace": "Minh's work-study phone"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "rates. Van Thieu's",
+          "replace": "rates. Minh Thieu's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "statistics. Van Thieu is",
+          "replace": "statistics. Minh Thieu is"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "program. Van Thieu's",
+          "replace": "program. Minh Thieu's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "\nVan Thieu was",
+          "replace": "\nMinh Thieu was"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 3: Edit 34 also renames the explicitly different Marketing student from Van Thieu to Minh Thieu, changing another person’s name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 3: Edit 34 also renames the explicitly different Marketing student from Van Thieu to Minh Thieu, changing another person’s name."
+        }
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Employee 335 Ronald: last name Okomoto -> Nakagawa",
+      "cells": [
+        {
+          "table": "EMPLOYEE",
+          "row": 9,
+          "primary_key": {
+            "EMP_NUM": 335
+          },
+          "column": "EMP_LNAME",
+          "old": "Okomoto",
+          "new": "Nakagawa"
+        }
+      ],
+      "edits": [
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ronald Okomoto by",
+          "replace": "Ronald Nakagawa by"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Frank. Okomoto's",
+          "replace": "Frank. Nakagawa's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "period. Ronald Okomoto's job",
+          "replace": "period. Ronald Nakagawa's job"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "PROF. Okomoto's",
+          "replace": "PROF. Nakagawa's"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ronald Okomoto was",
+          "replace": "Ronald Nakagawa was"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Ronald Okomoto's date of",
+          "replace": "Ronald Nakagawa's date of"
+        },
+        {
+          "file": "EMPLOYEE.md",
+          "find": "Okomoto, she represents",
+          "replace": "Nakagawa, she represents"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "divisions, Ronald Okomoto is an",
+          "replace": "divisions, Ronald Nakagawa is an"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "for Ronald Okomoto's association",
+          "replace": "for Ronald Nakagawa's association"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Okomoto's",
+          "replace": "Professor Nakagawa's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "surname Okomoto across",
+          "replace": "surname Nakagawa across"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "only Okomoto officially",
+          "replace": "only Nakagawa officially"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "the Okomoto in",
+          "replace": "the Nakagawa in"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Mr. Okomoto.",
+          "replace": "Mr. Nakagawa."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "that Mr. Okomoto's 65th",
+          "replace": "that Mr. Nakagawa's 65th"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "department, Ronald Okomoto is registered",
+          "replace": "department, Ronald Nakagawa is registered"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "regarding Mr. Okomoto's assignment",
+          "replace": "regarding Mr. Nakagawa's assignment"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "surname Okomoto.",
+          "replace": "surname Nakagawa."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Ronald Okomoto accumulated",
+          "replace": "Ronald Nakagawa accumulated"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "indicated that Okomoto's course",
+          "replace": "indicated that Nakagawa's course"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "responsibilities, Ronald Okomoto is an",
+          "replace": "responsibilities, Ronald Nakagawa is an"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "for Ronald Okomoto in the",
+          "replace": "for Ronald Nakagawa in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Okomoto serves",
+          "replace": "Professor Nakagawa serves"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Ronald Okomoto.",
+          "replace": "Ronald Nakagawa."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Professor Okomoto.",
+          "replace": "Professor Nakagawa."
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "\nRonald Okomoto is assigned",
+          "replace": "\nRonald Nakagawa is assigned"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "by Ronald Okomoto in the",
+          "replace": "by Ronald Nakagawa in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "underscores Okomoto's",
+          "replace": "underscores Nakagawa's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "of Ronald Okomoto, who",
+          "replace": "of Ronald Nakagawa, who"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "as Professor R.O. is",
+          "replace": "as Professor R.N. is"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "alias Professor R.O. belongs",
+          "replace": "alias Professor R.N. belongs"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "last name Okomoto. For",
+          "replace": "last name Nakagawa. For"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "on Okomoto's",
+          "replace": "on Nakagawa's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "that Okomoto serves",
+          "replace": "that Nakagawa serves"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "assignment, Ronald Okomoto is affiliated",
+          "replace": "assignment, Ronald Nakagawa is affiliated"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "for Okomoto's",
+          "replace": "for Nakagawa's"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "for Ronald Okomoto's student",
+          "replace": "for Ronald Nakagawa's student"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "confirmed that Okomoto's summer",
+          "replace": "confirmed that Nakagawa's summer"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "with Ronald Okomoto's work",
+          "replace": "with Ronald Nakagawa's work"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "faculty, Ronald Okomoto is an",
+          "replace": "faculty, Ronald Nakagawa is an"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "For Ronald Okomoto in the",
+          "replace": "For Ronald Nakagawa in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "However, Okomoto maintains",
+          "replace": "However, Nakagawa maintains"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "story. Ronald Okomoto is known",
+          "replace": "story. Ronald Nakagawa is known"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "demonstrating that Okomoto's transfer",
+          "replace": "demonstrating that Nakagawa's transfer"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "records, Ronald Okomoto is an",
+          "replace": "records, Ronald Nakagawa is an"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "67. Ronald Okomoto's presence",
+          "replace": "67. Ronald Nakagawa's presence"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "Ronald Okomoto works",
+          "replace": "Ronald Nakagawa works"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "member Ronald Okomoto in the",
+          "replace": "member Ronald Nakagawa in the"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "employee Ronald Okomoto is 2231,",
+          "replace": "employee Ronald Nakagawa is 2231,"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "named Ronald Okomoto, who",
+          "replace": "named Ronald Nakagawa, who"
+        },
+        {
+          "file": "STUDENT.md",
+          "find": "student Ronald Okomoto in their",
+          "replace": "student Ronald Nakagawa in their"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Ronald Okomoto of",
+          "replace": "Ronald Nakagawa of"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Ronald Okomoto (Ph.D.,",
+          "replace": "Ronald Nakagawa (Ph.D.,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Dr. Okomoto has",
+          "replace": "Dr. Nakagawa has"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Ronald Okomoto (office",
+          "replace": "Ronald Nakagawa (office"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "While Okomoto's",
+          "replace": "While Nakagawa's"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Professor Okomoto,",
+          "replace": "Professor Nakagawa,"
+        },
+        {
+          "file": "PROFESSOR.md",
+          "find": "Ronald Okomoto in",
+          "replace": "Ronald Nakagawa in"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Ronald Okomoto is",
+          "replace": "Ronald Nakagawa is"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "registry. Okomoto's",
+          "replace": "registry. Nakagawa's"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "by Ronald Okomoto, is",
+          "replace": "by Ronald Nakagawa, is"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "Ronald Okomoto's",
+          "replace": "Ronald Nakagawa's"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "instructor Ronald Okomoto, has",
+          "replace": "instructor Ronald Nakagawa, has"
+        },
+        {
+          "file": "CLASS.md",
+          "find": "meetings. Ronald Okomoto, known",
+          "replace": "meetings. Ronald Nakagawa, known"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edits 50–51 also rename the explicitly different History student. Edit 11 changes the surname assertion about multiple employees beyond employee 335."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edits 50–51 also rename the explicitly different History student. Edit 11 changes the surname assertion about multiple employees beyond employee 335."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Student 324258 (Van Thieu, Accounting): initial (none) -> W",
+      "cells": [
+        {
+          "table": "STUDENT",
+          "row": 2,
+          "primary_key": {
+            "STU_NUM": 324258
+          },
+          "column": "STU_INIT",
+          "old": "",
+          "new": "W"
+        }
+      ],
+      "edits": [
+        {
+          "file": "STUDENT.md",
+          "find": "do not contain a student initial. This absence initially raised questions",
+          "replace": "list a student initial of W. This entry initially raised questions"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: STUDENT.md:9 states the new initial W but subsequently says the official STU_INIT for the same Accounting assignment was corrected to B."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: STUDENT.md:9 states the new initial W but subsequently says the official STU_INIT for the same Accounting assignment was corrected to B."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t013",
+      "reason": "Sociology's A&SCI code is derived from the joint Arts-and-Sciences faculty formula; the only alternative (BUS) is implausible for a Sociology department"
+    },
+    {
+      "target": "t016",
+      "reason": "Ronald Donelly is a PROFESSOR-table member described as a professor throughout; any other job code would contradict his professor record"
+    },
+    {
+      "target": "t019",
+      "reason": "Ronald Okomoto is a PROFESSOR-table member described as a professor throughout; any other job code would contradict his professor record"
+    },
+    {
+      "target": "t028",
+      "reason": "the documents never give this student's first name; the only 'John Smith' is a distractor 'from Mathematics' (this student is in English)"
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "case": "others/case7",
+  "variant": "variant-3",
+  "source": "dataset/others/case7",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 16,
+  "mutations": [
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Shaoxing regional population 4,912,200 -> 5,286,400",
+      "cells": [
+        {
+          "table": "city",
+          "row": 7,
+          "primary_key": {
+            "City_ID": 8
+          },
+          "column": "Regional_Population",
+          "old": 4912200,
+          "new": 5286400
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The regional population for the city of Shaoxing in Zhejiang is 4,912,200.",
+          "replace": "The regional population for the city of Shaoxing in Zhejiang is 5,286,400."
+        },
+        {
+          "file": "city.md",
+          "find": "The regional population for the city of Shaoxing in Zhejiang is 4,912,200, a demographic figure",
+          "replace": "The regional population for the city of Shaoxing in Zhejiang is 5,286,400, a demographic figure"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 7,
+            "column": "Regional_Population",
+            "read_mutated": 5286400,
+            "read_original": 4912200,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Changzhou regional population 4591972 -> 4268509",
+      "cells": [
+        {
+          "table": "city",
+          "row": 8,
+          "primary_key": {
+            "City_ID": 9
+          },
+          "column": "Regional_Population",
+          "old": 4591972,
+          "new": 4268509
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The specific regional population of Changzhou is 4591972.",
+          "replace": "The specific regional population of Changzhou is 4268509."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 8,
+            "column": "Regional_Population",
+            "read_mutated": 4268509,
+            "read_original": 4591972,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Taizhou (Zhejiang) GDP 279.49 -> 312.86",
+      "cells": [
+        {
+          "table": "city",
+          "row": 11,
+          "primary_key": {
+            "City_ID": 12
+          },
+          "column": "GDP",
+          "old": 279.49,
+          "new": 312.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The GDP of this city is recorded as 279.49.",
+          "replace": "The GDP of this city is recorded as 312.86."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 11,
+            "column": "GDP",
+            "read_mutated": 312.86,
+            "read_original": 279.49,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Match 5 (4 April 1993) competition 1994 FIFA World Cup qualification -> Friendly match",
+      "cells": [
+        {
+          "table": "match",
+          "row": 4,
+          "primary_key": {
+            "Match_ID": 5
+          },
+          "column": "Competition",
+          "old": "1994 FIFA World Cup qualification",
+          "new": "Friendly match"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "Moving forward chronologically within the same qualification cycle, a match took place on 4 April 1993. The competition for this match was the 1994 FIFA World Cup qualification. The April 1993 date places this fixture in what appears to have been a later round of the same qualifying competition, consistent with the typical progression of CONCACAF's multi-stage elimination format.",
+          "replace": "Moving forward chronologically, a match took place on 4 April 1993 that stood outside the qualification cycle. The competition for this match was a Friendly match. The April 1993 date places this fixture in an interval between qualifying rounds, consistent with CONCACAF's practice of permitting bilateral friendlies during breaks in its multi-stage elimination format."
+        },
+        {
+          "file": "match.md",
+          "find": "The Salvadoran delegation's participation in the April round has been",
+          "replace": "The Salvadoran delegation's participation in the April friendly has been"
+        },
+        {
+          "file": "match.md",
+          "find": "the match was duly registered under the 1994 World Cup qualification heading,",
+          "replace": "the match was duly registered under the friendly match heading,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "match",
+            "row": 4,
+            "column": "Competition",
+            "read_mutated": "Friendly match",
+            "read_original": "1994 FIFA World Cup qualification",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Match 5 (4 April 1993) result 2–1 -> 3–2",
+      "cells": [
+        {
+          "table": "match",
+          "row": 4,
+          "primary_key": {
+            "Match_ID": 5
+          },
+          "column": "Result",
+          "old": "2–1",
+          "new": "3–2"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "The match held on 4 April 1993 ended with a scoreline of two to one.",
+          "replace": "The match held on 4 April 1993 ended with a scoreline of three to two."
+        },
+        {
+          "file": "match.md",
+          "find": "ultimately documents the 2-1 scoreline as dispositive.",
+          "replace": "ultimately documents the 3-2 scoreline as dispositive."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "match",
+            "row": 4,
+            "column": "Result",
+            "read_mutated": "3-2",
+            "read_original": "2-1",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Match 6 (23 July 2000) result 7–1 -> 6–1",
+      "cells": [
+        {
+          "table": "match",
+          "row": 5,
+          "primary_key": {
+            "Match_ID": 6
+          },
+          "column": "Result",
+          "old": "7–1",
+          "new": "6–1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "match.md",
+          "find": "the match concluded with seven goals for the winning side",
+          "replace": "the match concluded with six goals for the winning side"
+        },
+        {
+          "file": "match.md",
+          "find": "written using an en dash as 7–1.",
+          "replace": "written using an en dash as 6–1."
+        },
+        {
+          "file": "match.md",
+          "find": "correction to the authoritative 7–1 scoreline",
+          "replace": "correction to the authoritative 6–1 scoreline"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "match",
+            "row": 5,
+            "column": "Result",
+            "read_mutated": "6–1",
+            "read_original": "7–1",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Shanghai Apr 18.9 -> 20.2 (Station Alpha primary mid-spring value; March/May distractors kept)",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Apr",
+          "old": 18.9,
+          "new": 20.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "a primary mid-spring value of 18.9, and a May reading",
+          "replace": "a primary mid-spring value of 20.2, and a May reading"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 0,
+            "column": "Apr",
+            "read_mutated": 20.2,
+            "read_original": 18.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Nanjing Mar 26.1 -> 24.7 (STI 23.9 -> 22.5); April remark adjusted",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 1,
+          "primary_key": {
+            "City_ID": 2
+          },
+          "column": "Mar",
+          "old": 26.1,
+          "new": 24.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "in March, the recorded value for Nanjing (Jiangsu) was 26.1. This figure, when subjected to the STI derivation formula, would yield an index value of 23.9,",
+          "replace": "in March, the recorded value for Nanjing (Jiangsu) was 24.7. This figure, when subjected to the STI derivation formula, would yield an index value of 22.5,"
+        },
+        {
+          "file": "temperature.md",
+          "find": "This April figure, which mirrors the March reading previously reported for the same municipality,",
+          "replace": "This April figure, which sits only modestly above the March reading previously reported for the same municipality,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 1,
+            "column": "Mar",
+            "read_mutated": 24.7,
+            "read_original": 26.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Hangzhou Dec 20.0 -> 17.6",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 2,
+          "primary_key": {
+            "City_ID": 3
+          },
+          "column": "Dec",
+          "old": 20.0,
+          "new": 17.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "the recorded Dec value was exactly 20.0.",
+          "replace": "the recorded Dec value was exactly 17.6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 2,
+            "column": "Dec",
+            "read_mutated": 17.6,
+            "read_original": 20.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Suzhou Nov 28.9 -> 25.4; Jinhua coincidence remark adjusted",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 3,
+          "primary_key": {
+            "City_ID": 4
+          },
+          "column": "Nov",
+          "old": 28.9,
+          "new": 25.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "The recorded data for Nov for this automatically linked zone is exactly 28.9.",
+          "replace": "The recorded data for Nov for this automatically linked zone is exactly 25.4."
+        },
+        {
+          "file": "temperature.md",
+          "find": "The coincidence of this figure with the Suzhou Zone A value has prompted",
+          "replace": "The divergence of this figure from the Suzhou Zone A value has prompted"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 3,
+            "column": "Nov",
+            "read_mutated": 25.4,
+            "read_original": 28.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Nantong Dec 20.0 -> 17.1",
+      "cells": [
+        {
+          "table": "temperature",
+          "row": 6,
+          "primary_key": {
+            "City_ID": 7
+          },
+          "column": "Dec",
+          "old": 20.0,
+          "new": 17.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "temperature.md",
+          "find": "the specific value registered for Dec in the city of Nantong (Jiangsu) was exactly 20.0.",
+          "replace": "the specific value registered for Dec in the city of Nantong (Jiangsu) was exactly 17.1."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "temperature",
+            "row": 6,
+            "column": "Dec",
+            "read_mutated": 17.1,
+            "read_original": 20.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Shanghai regional population 23,019,148 -> 24,386,517 (written out in words)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 0,
+          "primary_key": {
+            "City_ID": 1
+          },
+          "column": "Regional_Population",
+          "old": 23019148,
+          "new": 24386517
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "exactly twenty-three point zero one nine one four eight million residents",
+          "replace": "exactly twenty-four point three eight six five one seven million residents"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: city.md still says Shanghai's per-capita output exceeds every Zhejiang/Jiangsu prefecture-level municipality. The new population yields about 78,714 yuan per person, below Hangzhou's 80,592 and Zhoushan's 79,026."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: city.md still says Shanghai's per-capita output exceeds every Zhejiang/Jiangsu prefecture-level municipality. The new population yields about 78,714 yuan per person, below Hangzhou's 80,592 and Zhoushan's 79,026."
+        }
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "City 5 name Ningbo ( Zhejiang ) -> Zhoushan ( Zhejiang )",
+      "cells": [
+        {
+          "table": "city",
+          "row": 4,
+          "primary_key": {
+            "City_ID": 5
+          },
+          "column": "City",
+          "old": "Ningbo ( Zhejiang )",
+          "new": "Zhoushan ( Zhejiang )"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The regional population of the city of Ningbo, located in Zhejiang province, is 7,605,689.\\(^{89}\\) Ningbo's demographic profile",
+          "replace": "The regional population of the city of Zhoushan, located in Zhejiang province, is 7,605,689.\\(^{89}\\) Zhoushan's demographic profile"
+        },
+        {
+          "file": "city.md",
+          "find": "the expansion of the Ningbo-Zhoushan Port,",
+          "replace": "the expansion of the Zhoushan Port,"
+        },
+        {
+          "file": "city.md",
+          "find": "made specific reference to Ningbo's population dynamics",
+          "replace": "made specific reference to Zhoushan's population dynamics"
+        },
+        {
+          "file": "city.md",
+          "find": "The gross domestic product of Ningbo in Zhejiang was officially recorded",
+          "replace": "The gross domestic product of Zhoushan in Zhejiang was officially recorded"
+        },
+        {
+          "file": "city.md",
+          "find": "The regional population of the city of Ningbo, located in Zhejiang province, is 7,605,689, and the ratio",
+          "replace": "The regional population of the city of Zhoushan, located in Zhejiang province, is 7,605,689, and the ratio"
+        },
+        {
+          "file": "city.md",
+          "find": "Ningbo's port infrastructure, which handles",
+          "replace": "Zhoushan's port infrastructure, which handles"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: edit 2 also renames 'Ningbo-Zhoushan Port' to 'Zhoushan Port'. The port's name is a separate fact from City_ID 5's city name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: edit 2 also renames 'Ningbo-Zhoushan Port' to 'Zhoushan Port'. The port's name is a separate fact from City_ID 5's city name."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t003",
+      "reason": "the city name Wuxi is the join key for the temperature and hosting_city documents and appears about 48 times across three documents, many in duplicated sentences and Wuxi-specific landmarks; too entangled for a clean rename"
+    },
+    {
+      "target": "t007",
+      "reason": "match 3 shares the date 23 July 1992 with match 4; the documents describe the two as twin fixtures of that date everywhere (venue, scores, competition) and hosting_city.md ties host cities to matches by this date, so one match's date cannot be changed cleanly"
+    },
+    {
+      "target": "t008",
+      "reason": "the venue of the 23 July 1992 fixtures is stated jointly for both matches 3 and 4 (and as a single event on that date), so match 4's venue cannot be changed without rewriting match 3's"
+    }
+  ]
+}

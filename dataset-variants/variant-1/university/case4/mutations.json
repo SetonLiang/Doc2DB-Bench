@@ -1,0 +1,2761 @@
+{
+  "case": "university/case4",
+  "variant": "variant-1",
+  "source": "dataset/university/case4",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 66,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Student Shiela Jones (1003): LName Jones -> Jaworski (keeps the 'J' enrollment rule)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 11,
+          "primary_key": {
+            "StuID": 1003
+          },
+          "column": "LName",
+          "old": "Jones",
+          "new": "Jaworski"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones,",
+          "replace": "Shiela Jaworski,"
+        },
+        {
+          "file": "Student.md",
+          "find": "Shiela Jones is",
+          "replace": "Shiela Jaworski is"
+        },
+        {
+          "file": "Student.md",
+          "find": "| Shiela Jones",
+          "replace": "| Shiela Jaworski"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "Shiela Jones",
+          "replace": "Shiela Jaworski"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 11,
+            "column": "LName",
+            "read_mutated": "Jaworski",
+            "read_original": "Jones",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Student Susan Lee: age 16 -> 18 (double her age nine years ago)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 13,
+          "primary_key": {
+            "StuID": 1015
+          },
+          "column": "Age",
+          "old": 16,
+          "new": 18
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "whose current age is exactly double what it was eight years ago",
+          "replace": "whose current age is exactly double what it was nine years ago"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 13,
+            "column": "Age",
+            "read_mutated": 18,
+            "read_original": 16,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Student Stacy Prater: age 18 -> 21",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 16,
+          "primary_key": {
+            "StuID": 1024
+          },
+          "column": "Age",
+          "old": 18,
+          "new": 21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Also in this group is Stacy Prater, who is 18 years old.",
+          "replace": "Older than this group is Stacy Prater, who is 21 years old."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 16,
+            "column": "Age",
+            "read_mutated": 21,
+            "read_original": 18,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Student Derek Lee (1010): LName Lee -> Varga",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 20,
+          "primary_key": {
+            "StuID": 1010
+          },
+          "column": "LName",
+          "old": "Lee",
+          "new": "Varga"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Derek Lee's",
+          "replace": "Derek Varga's"
+        },
+        {
+          "file": "Student.md",
+          "find": "on Derek Lee",
+          "replace": "on Derek Varga"
+        },
+        {
+          "file": "Student.md",
+          "find": "| Derek Lee",
+          "replace": "| Derek Varga"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 20,
+            "column": "LName",
+            "read_mutated": "Varga",
+            "read_original": "Lee",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Student Paul Brody: age 18 -> 21 (age of majority in his jurisdiction twenty-one)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 21,
+          "primary_key": {
+            "StuID": 1027
+          },
+          "column": "Age",
+          "old": 18,
+          "new": 21
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "the age of majority is set at eighteen.",
+          "replace": "the age of majority is set at twenty-one."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 21,
+            "column": "Age",
+            "read_mutated": 21,
+            "read_original": 18,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Student David Adams (1011): Fname David -> Marcus",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 26,
+          "primary_key": {
+            "StuID": 1011
+          },
+          "column": "Fname",
+          "old": "David",
+          "new": "Marcus"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "David Adams is",
+          "replace": "Marcus Adams is"
+        },
+        {
+          "file": "Student.md",
+          "find": "David Adams.",
+          "replace": "Marcus Adams."
+        },
+        {
+          "file": "Student.md",
+          "find": "| David Adams",
+          "replace": "| Marcus Adams"
+        },
+        {
+          "file": "Student.md",
+          "find": "David Adams's",
+          "replace": "Marcus Adams's"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "David Adams earned",
+          "replace": "Marcus Adams earned"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "David Adams | MICROPROCESSOR",
+          "replace": "Marcus Adams | MICROPROCESSOR"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "A | · David Adams",
+          "replace": "A | · Marcus Adams"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "David Adams | CONTROL",
+          "replace": "Marcus Adams | CONTROL"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "David Adams was a",
+          "replace": "Marcus Adams was a"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 26,
+            "column": "Fname",
+            "read_mutated": "Marcus",
+            "read_original": "David",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Student Bruce Wilson: city London (LON, airport LHR) -> Milan (MIL, airport MXP)",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 27,
+          "primary_key": {
+            "StuID": 1017
+          },
+          "column": "city_code",
+          "old": "LON",
+          "new": "MIL"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "| Bruce Wilson | Is a resident of London. | LHR |",
+          "replace": "| Bruce Wilson | Is a resident of Milan. | MXP |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 27,
+            "column": "city_code",
+            "read_mutated": "MXP",
+            "read_original": "LHR",
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Student Lisa Cheng (1030): LName Cheng -> Moravec",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 28,
+          "primary_key": {
+            "StuID": 1030
+          },
+          "column": "LName",
+          "old": "Cheng",
+          "new": "Moravec"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "of Lisa Cheng",
+          "replace": "of Lisa Moravec"
+        },
+        {
+          "file": "Student.md",
+          "find": "· Lisa Cheng",
+          "replace": "· Lisa Moravec"
+        },
+        {
+          "file": "Student.md",
+          "find": "| Lisa Cheng",
+          "replace": "| Lisa Moravec"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Student",
+            "row": 28,
+            "column": "LName",
+            "read_mutated": "Moravec",
+            "read_original": "Cheng",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Faculty Jerry Prince: phone 5106 -> 5342 (memo typo 5108 -> 5348)",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 0,
+          "primary_key": {
+            "FacID": 9514
+          },
+          "column": "Phone",
+          "old": 5106,
+          "new": 5342
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "| Prince, Jerry | 5106 | · A memo initially listed Jerry Prince's phone extension as 5108. <br> · However, a correction was issued, clarifying that his actual extension is 5106. |",
+          "replace": "| Prince, Jerry | 5342 | · A memo initially listed Jerry Prince's phone extension as 5348. <br> · However, a correction was issued, clarifying that his actual extension is 5342. |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 0,
+            "column": "Phone",
+            "read_mutated": 5342,
+            "read_original": 5106,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014",
+        "t015"
+      ],
+      "summary": "Faculty 1082 Mark Giuliano -> Thomas Kessler (Fname and Lname)",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 2,
+          "primary_key": {
+            "FacID": 1082
+          },
+          "column": "Fname",
+          "old": "Mark",
+          "new": "Thomas"
+        },
+        {
+          "table": "Faculty",
+          "row": 2,
+          "primary_key": {
+            "FacID": 1082
+          },
+          "column": "Lname",
+          "old": "Giuliano",
+          "new": "Kessler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "Mark Giuliano |",
+          "replace": "Thomas Kessler |"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Mark Giuliano is",
+          "replace": "Thomas Kessler is"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "example, Mark Giuliano",
+          "replace": "example, Thomas Kessler"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "facility, Mark Giuliano",
+          "replace": "facility, Thomas Kessler"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "instance, Professor Mark Giuliano",
+          "replace": "instance, Professor Thomas Kessler"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Mark Giuliano is a faculty member.",
+          "replace": "Thomas Kessler is a faculty member."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 2,
+            "column": "Fname",
+            "read_mutated": "Thomas",
+            "read_original": "Mark",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Faculty",
+            "row": 2,
+            "column": "Lname",
+            "read_mutated": "Kessler",
+            "read_original": "Giuliano",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Faculty Brian Hughes: rank AssocProf -> Professor",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 3,
+          "primary_key": {
+            "FacID": 9199
+          },
+          "column": "Rank",
+          "old": "AssocProf",
+          "new": "Professor"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "Brian Hughes | Associate Professor",
+          "replace": "Brian Hughes | Professor"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "updates his rank to Associate Professor. According to university policy, corrections from the provost's office supersede any prior directory listings and serve as the official record. All faculty",
+          "replace": "updates his rank to full Professor. According to university policy, corrections from the provost's office supersede any prior directory listings and serve as the official record. All faculty"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "updates his rank to Associate Professor. According to university policy, corrections from the provost's office supersede any prior directory listings and serve as the official record. Frederick",
+          "replace": "updates his rank to full Professor. According to university policy, corrections from the provost's office supersede any prior directory listings and serve as the official record. Frederick"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 3,
+            "column": "Rank",
+            "read_mutated": "Professor",
+            "read_original": "AssocProf",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Faculty Michael Brent: phone 9373 -> 9418",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 6,
+          "primary_key": {
+            "FacID": 8989
+          },
+          "column": "Phone",
+          "old": 9373,
+          "new": 9418
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "Michael Brent's direct line can be reached at extension 93-73.",
+          "replace": "Michael Brent's direct line can be reached at extension 94-18."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 6,
+            "column": "Phone",
+            "read_mutated": 9418,
+            "read_original": 9373,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Faculty David Yarowsky: room 324 -> 317",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 10,
+          "primary_key": {
+            "FacID": 2192
+          },
+          "column": "Room",
+          "old": "324",
+          "new": "317"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "David Yarowsky's office is in room 324.",
+          "replace": "David Yarowsky's office is in room 317."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 10,
+            "column": "Room",
+            "read_mutated": "317",
+            "read_original": "324",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t024",
+        "t025"
+      ],
+      "summary": "Faculty 6925 Pablo Iglesias -> Pablo Ferreira; room 119 -> 142",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 15,
+          "primary_key": {
+            "FacID": 6925
+          },
+          "column": "Lname",
+          "old": "Iglesias",
+          "new": "Ferreira"
+        },
+        {
+          "table": "Faculty",
+          "row": 15,
+          "primary_key": {
+            "FacID": 6925
+          },
+          "column": "Room",
+          "old": "119",
+          "new": "142"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "corrected to reflect his actual placement in room 119.",
+          "replace": "corrected to reflect his actual placement in room 142."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "This particular office is shared by multiple faculty members, including Mr. Iglesias.",
+          "replace": "This particular office is shared by multiple faculty members."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Iglesias is an",
+          "replace": "Ferreira is an"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "as Pablo Iglesias",
+          "replace": "as Pablo Ferreira"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Iglesias is 2021.",
+          "replace": "Ferreira is 2021."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Iglesias was",
+          "replace": "Ferreira was"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Iglesias,",
+          "replace": "Ferreira,"
+        },
+        {
+          "file": "Course.md",
+          "find": "Pablo Iglesias was",
+          "replace": "Pablo Ferreira was"
+        },
+        {
+          "file": "Course.md",
+          "find": "Iglesias's work",
+          "replace": "Ferreira's work"
+        },
+        {
+          "file": "Course.md",
+          "find": "Prof. Iglesias",
+          "replace": "Prof. Ferreira"
+        },
+        {
+          "file": "Course.md",
+          "find": "Iglesias is",
+          "replace": "Ferreira is"
+        },
+        {
+          "file": "Course.md",
+          "find": "by Professor Iglesias",
+          "replace": "by Professor Ferreira"
+        },
+        {
+          "file": "Course.md",
+          "find": "Iglesias of",
+          "replace": "Ferreira of"
+        },
+        {
+          "file": "Course.md",
+          "find": "Iglesias's final,",
+          "replace": "Ferreira's final,"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Iglesias",
+          "replace": "Ferreira"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 15,
+            "column": "Lname",
+            "read_mutated": "Ferreira",
+            "read_original": "Iglesias",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Faculty",
+            "row": 15,
+            "column": "Room",
+            "read_mutated": "142",
+            "read_original": "119",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Faculty Steven Salzberg: room 324A -> 316B",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 18,
+          "primary_key": {
+            "FacID": 8741
+          },
+          "column": "Room",
+          "old": "324A",
+          "new": "316B"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "office is located in room number 324. To account for an adjoining private study, his office designation is appended with the letter 'A'.",
+          "replace": "office is located in room number 316. To account for an adjoining private study, his office designation is appended with the letter 'B'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 18,
+            "column": "Room",
+            "read_mutated": "316B",
+            "read_original": "324A",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Faculty 4432 Burzio: Fname Luigi -> Matteo",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 20,
+          "primary_key": {
+            "FacID": 4432
+          },
+          "column": "Fname",
+          "old": "Luigi",
+          "new": "Matteo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "including Luigi Burzio",
+          "replace": "including Matteo Burzio"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "that Luigi Burzio",
+          "replace": "that Matteo Burzio"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Luigi Burzio's",
+          "replace": "Matteo Burzio's"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "protocol, Luigi Burzio",
+          "replace": "protocol, Matteo Burzio"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "example, Luigi Burzio",
+          "replace": "example, Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "exist. Professor Luigi Burzio",
+          "replace": "exist. Professor Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "department, Professor Luigi Burzio's teaching",
+          "replace": "department, Professor Matteo Burzio's teaching"
+        },
+        {
+          "file": "Course.md",
+          "find": "Luigi Burzio has",
+          "replace": "Matteo Burzio has"
+        },
+        {
+          "file": "Course.md",
+          "find": "specifically taught by Luigi Burzio",
+          "replace": "specifically taught by Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "Luigi Burzio teaches the course 'Sound",
+          "replace": "Matteo Burzio teaches the course 'Sound"
+        },
+        {
+          "file": "Course.md",
+          "find": "Science department, Luigi Burzio's teaching",
+          "replace": "Science department, Matteo Burzio's teaching"
+        },
+        {
+          "file": "Course.md",
+          "find": "course. Professor Luigi Burzio",
+          "replace": "course. Professor Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "those in the Cognitive Science department, Luigi Burzio",
+          "replace": "those in the Cognitive Science department, Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "Luigi Burzio teaches the course 'FORMAL",
+          "replace": "Matteo Burzio teaches the course 'FORMAL"
+        },
+        {
+          "file": "Course.md",
+          "find": "instance, Professor Luigi Burzio",
+          "replace": "instance, Professor Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "personnel. Professor Luigi Burzio",
+          "replace": "personnel. Professor Matteo Burzio"
+        },
+        {
+          "file": "Course.md",
+          "find": "Luigi Burzio requires",
+          "replace": "Matteo Burzio requires"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Luigi Burzio",
+          "replace": "Matteo Burzio"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 20,
+            "column": "Fname",
+            "read_mutated": "Matteo",
+            "read_original": "Luigi",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Faculty 7712 Awerbuch: Fname Baruch -> Ezra",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 22,
+          "primary_key": {
+            "FacID": 7712
+          },
+          "column": "Fname",
+          "old": "Baruch",
+          "new": "Ezra"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "and Baruch Awerbuch",
+          "replace": "and Ezra Awerbuch"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Baruch Awerbuch was a",
+          "replace": "Ezra Awerbuch was a"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Baruch Awerbuch's phone",
+          "replace": "Ezra Awerbuch's phone"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "corridor, Baruch Awerbuch",
+          "replace": "corridor, Ezra Awerbuch"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Baruch Awerbuch's office",
+          "replace": "Ezra Awerbuch's office"
+        },
+        {
+          "file": "Course.md",
+          "find": "Baruch Awerbuch is the",
+          "replace": "Ezra Awerbuch is the"
+        },
+        {
+          "file": "Course.md",
+          "find": "Baruch Awerbuch teaches",
+          "replace": "Ezra Awerbuch teaches"
+        },
+        {
+          "file": "Course.md",
+          "find": "as Baruch Awerbuch",
+          "replace": "as Ezra Awerbuch"
+        },
+        {
+          "file": "Course.md",
+          "find": "Baruch Awerbuch holds",
+          "replace": "Ezra Awerbuch holds"
+        },
+        {
+          "file": "Course.md",
+          "find": "Dr. Baruch Awerbuch",
+          "replace": "Dr. Ezra Awerbuch"
+        },
+        {
+          "file": "Course.md",
+          "find": "Baruch Awerbuch's",
+          "replace": "Ezra Awerbuch's"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Baruch Awerbuch is Computer Science. Professor",
+          "replace": "Ezra Awerbuch is Computer Science. Professor"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Baruch Awerbuch is Computer Science. William",
+          "replace": "Ezra Awerbuch is Computer Science. William"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 22,
+            "column": "Fname",
+            "read_mutated": "Ezra",
+            "read_original": "Baruch",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Faculty 2028 Brody: Fname William -> Harold",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 24,
+          "primary_key": {
+            "FacID": 2028
+          },
+          "column": "Fname",
+          "old": "William",
+          "new": "Harold"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "Likewise, William Brody",
+          "replace": "Likewise, Harold Brody"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "William Brody.",
+          "replace": "Harold Brody."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "listed William Brody",
+          "replace": "listed Harold Brody"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "and William Brody",
+          "replace": "and Harold Brody"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "William Brody,",
+          "replace": "Harold Brody,"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "William Brody and Brian Hughes are in ECE. These",
+          "replace": "Harold Brody and Brian Hughes are in ECE. These"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "William Brody and Brian Hughes are in ECE. In",
+          "replace": "Harold Brody and Brian Hughes are in ECE. In"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 24,
+            "column": "Fname",
+            "read_mutated": "Harold",
+            "read_original": "William",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Faculty 9191 Oliver Collins -> Oliver Whitaker",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 28,
+          "primary_key": {
+            "FacID": 9191
+          },
+          "column": "Lname",
+          "old": "Collins",
+          "new": "Whitaker"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "Oliver Collins.",
+          "replace": "Oliver Whitaker."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "to Oliver Collins",
+          "replace": "to Oliver Whitaker"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "| Oliver Collins",
+          "replace": "| Oliver Whitaker"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Oliver Collins was",
+          "replace": "Oliver Whitaker was"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Oliver Collins's",
+          "replace": "Oliver Whitaker's"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Oliver Collins",
+          "replace": "Oliver Whitaker"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Collins, Oliver | Phone:",
+          "replace": "Whitaker, Oliver | Phone:"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Collins, Oliver | Not",
+          "replace": "Whitaker, Oliver | Not"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Faculty",
+            "row": 28,
+            "column": "Lname",
+            "read_mutated": "Whitaker",
+            "read_original": "Collins",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Department English: phone 7544 -> 7563",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 5,
+          "primary_key": {
+            "DNO": 60
+          },
+          "column": "DPhone",
+          "old": 7544,
+          "new": 7563
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "For the Department of English, the direct extension is 7544.",
+          "replace": "For the Department of English, the direct extension is 7563."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 5,
+            "column": "DPhone",
+            "read_mutated": 7563,
+            "read_original": 7544,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Department English: room 146 -> 162",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 5,
+          "primary_key": {
+            "DNO": 60
+          },
+          "column": "Room",
+          "old": "146",
+          "new": "162"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "| English | AS | 146 |",
+          "replace": "| English | AS | 162 |"
+        },
+        {
+          "file": "Department.md",
+          "find": "confirming the correct location is room 146.",
+          "replace": "confirming the correct location is room 162."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 5,
+            "column": "Room",
+            "read_mutated": "162",
+            "read_original": "146",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Department History: building Gilman -> Mergenthaler",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 8,
+          "primary_key": {
+            "DNO": 100
+          },
+          "column": "Building",
+          "old": "Gilman",
+          "new": "Mergenthaler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "The Department of History is located in the Gilman building. ",
+          "replace": ""
+        },
+        {
+          "file": "Department.md",
+          "find": "The Economics department is housed in the Mergenthaler building as well.",
+          "replace": "The Economics department and the Department of History are housed in the Mergenthaler building as well."
+        },
+        {
+          "file": "Department.md",
+          "find": "For the Department of History, the correct contact number is 7575;",
+          "replace": "For the Department of History, which is housed outside Gilman in Mergenthaler Hall, the correct contact number is 7575;"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 8,
+            "column": "Building",
+            "read_mutated": "Mergenthaler",
+            "read_original": "Gilman",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Department History: room 312 -> 427",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 8,
+          "primary_key": {
+            "DNO": 100
+          },
+          "column": "Room",
+          "old": "312",
+          "new": "427"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "| History | AS | 312 | · The office for the History department is located on the third floor. <br> · The last two digits of the office's room number are 12. |",
+          "replace": "| History | AS | 427 | · The office for the History department is located on the fourth floor. <br> · The last two digits of the office's room number are 27. |"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 8,
+            "column": "Room",
+            "read_mutated": "427",
+            "read_original": "312",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Department Near Eastern Studies: building Gilman -> Mergenthaler (by elimination)",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 10,
+          "primary_key": {
+            "DNO": 130
+          },
+          "column": "Building",
+          "old": "Gilman",
+          "new": "Mergenthaler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "the Department of Near Eastern Studies is not located in Mergenthaler Hall.",
+          "replace": "the Department of Near Eastern Studies is not located in Gilman Hall."
+        },
+        {
+          "file": "Department.md",
+          "find": "Therefore, by process of elimination, it is situated in the building named for the first president, Gilman Hall. Several other key departments share this location:",
+          "replace": "Therefore, by process of elimination, it is situated in Mergenthaler Hall. Several other key departments are located in the building named for the first president, Gilman Hall:"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 10,
+            "column": "Building",
+            "read_mutated": "Mergenthaler",
+            "read_original": "Gilman",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Department Philosophy: phone 7524 -> 7531",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 12,
+          "primary_key": {
+            "DNO": 150
+          },
+          "column": "DPhone",
+          "old": 7524,
+          "new": 7531
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "the direct phone extension for the Philosophy department is 7524.",
+          "replace": "the direct phone extension for the Philosophy department is 7531."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 12,
+            "column": "DPhone",
+            "read_mutated": 7531,
+            "read_original": 7524,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Department Computer Science: building NEB -> Latrobe",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 25,
+          "primary_key": {
+            "DNO": 600
+          },
+          "column": "Building",
+          "old": "NEB",
+          "new": "Latrobe"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "Nearby, the Computer Science department is headquartered in the New Engineering Building. The Chemical",
+          "replace": "The Computer Science department is also headquartered in the Latrobe building. Nearby, the Chemical"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Department",
+            "row": 25,
+            "column": "Building",
+            "read_mutated": "Latrobe",
+            "read_original": "NEB",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Member_of William Byrne in ECE: Primary -> Secondary",
+      "cells": [
+        {
+          "table": "Member_of",
+          "row": 11,
+          "primary_key": {},
+          "column": "Appt_Type",
+          "old": "Primary",
+          "new": "Secondary"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Member_of.md",
+          "find": "where his role with the department is classified as his Primary appointment.",
+          "replace": "where his role with the department is classified as his Secondary appointment."
+        },
+        {
+          "file": "Member_of.md",
+          "find": "His role with the department is classified as his Primary appointment.",
+          "replace": "His role with the department is classified as his Secondary appointment."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Member_of",
+            "row": 11,
+            "column": "Appt_Type",
+            "read_mutated": "Secondary",
+            "read_original": "Primary",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Course TOPICS IN OPERATIONS RESEARCH: credits 3 -> 4",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 0,
+          "primary_key": {
+            "CID": "550.750"
+          },
+          "column": "Credits",
+          "old": 3,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "the TOPICS IN OPERATIONS RESEARCH course is worth 3 credits.",
+          "replace": "the TOPICS IN OPERATIONS RESEARCH course is worth 4 credits."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 0,
+            "column": "Credits",
+            "read_mutated": 4,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Course FORMAL METHODS IN COGNITIVE SCIENCE: credits 3 -> 4",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 1,
+          "primary_key": {
+            "CID": "050.670"
+          },
+          "column": "Credits",
+          "old": 3,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "'Formal Methods in Cognitive Science', which is allocated 3 credits.",
+          "replace": "'Formal Methods in Cognitive Science', which is allocated 4 credits."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 1,
+            "column": "Credits",
+            "read_mutated": 4,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Course 050.427: name THE HISTORY OF ROMANCE LANGUAGES -> ROMANCE DIALECTS AND VARIATION",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 5,
+          "primary_key": {
+            "CID": "050.427"
+          },
+          "column": "CName",
+          "old": "THE HISTORY OF ROMANCE LANGUAGES",
+          "new": "ROMANCE DIALECTS AND VARIATION"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "that specific course is THE HISTORY OF ROMANCE LANGUAGES.",
+          "replace": "that specific course is ROMANCE DIALECTS AND VARIATION."
+        },
+        {
+          "file": "Course.md",
+          "find": "the course titled 'THE HISTORY OF ROMANCE LANGUAGES'",
+          "replace": "the course titled 'ROMANCE DIALECTS AND VARIATION'"
+        },
+        {
+          "file": "Course.md",
+          "find": "'The History of Romance Languages' is one such offering",
+          "replace": "'Romance Dialects and Variation' is one such offering"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 5,
+            "column": "CName",
+            "read_mutated": "ROMANCE DIALECTS AND VARIATION",
+            "read_original": "THE HISTORY OF ROMANCE LANGUAGES",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Course 050.427 (Romance seminar): credits 3 -> 2",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 5,
+          "primary_key": {
+            "CID": "050.427"
+          },
+          "column": "Credits",
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "Professor Burzio's course is notable in that it is worth 3 credits",
+          "replace": "Professor Burzio's course is notable in that it is worth 2 credits"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 5,
+            "column": "Credits",
+            "read_mutated": 2,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Course DIGITAL SIGNAL PROCESSING: days MTW -> MW",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 6,
+          "primary_key": {
+            "CID": "520.435"
+          },
+          "column": "Days",
+          "old": "MTW",
+          "new": "MW"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "this particular class convenes on Mondays, Tuesdays, and Wednesdays.",
+          "replace": "this particular class convenes on Mondays and Wednesdays."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 6,
+            "column": "Days",
+            "read_mutated": "MW",
+            "read_original": "MTW",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Course DIGITAL SIGNAL PROCESSING: hours 11 -> 13",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 6,
+          "primary_key": {
+            "CID": "520.435"
+          },
+          "column": "Hours",
+          "old": "11",
+          "new": "13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "has allocated a total of eleven hours per week for its instruction.",
+          "replace": "has allocated a total of thirteen hours per week for its instruction."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 6,
+            "column": "Hours",
+            "read_mutated": "13",
+            "read_original": "11",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Course DATABASE SYSTEMS: credits 3 -> 4",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 7,
+          "primary_key": {
+            "CID": "600.315"
+          },
+          "column": "Credits",
+          "old": 3,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "the course grants 3 credits upon completion.",
+          "replace": "the course grants 4 credits upon completion."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 7,
+            "column": "Credits",
+            "read_mutated": 4,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Course COMPUTER SYSTEMS: days MTW -> ThF",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 13,
+          "primary_key": {
+            "CID": "600.433"
+          },
+          "column": "Days",
+          "old": "MTW",
+          "new": "ThF"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "he is responsible for teaching the course on COMPUTER SYSTEMS, for which the class has a schedule of MTW.",
+          "replace": "he is responsible for teaching the course on COMPUTER SYSTEMS, which is the exception to this pattern: the class has a schedule of ThF."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 13,
+            "column": "Days",
+            "read_mutated": "ThF",
+            "read_original": "MTW",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Course CONTROL SYSTEMS: hours 10 -> 12",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 16,
+          "primary_key": {
+            "CID": "520.353"
+          },
+          "column": "Hours",
+          "old": "10",
+          "new": "12"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "adjusted workload was set at ten hours.",
+          "replace": "adjusted workload was set at twelve hours."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 16,
+            "column": "Hours",
+            "read_mutated": "12",
+            "read_original": "10",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Course LANGUAGE AND MIND: credits 3 -> 4",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 19,
+          "primary_key": {
+            "CID": "050.102"
+          },
+          "column": "Credits",
+          "old": 3,
+          "new": 4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": ", is worth 3 credits. In addition to this offering",
+          "replace": ", is worth 4 credits. In addition to this offering"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 19,
+            "column": "Credits",
+            "read_mutated": 4,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Course LANGUAGE AND MIND: days MTW -> TTh",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 19,
+          "primary_key": {
+            "CID": "050.102"
+          },
+          "column": "Days",
+          "old": "MTW",
+          "new": "TTh"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "'LANGUAGE AND MIND' course is scheduled for classes on Monday, Tuesday, and Wednesday.",
+          "replace": "'LANGUAGE AND MIND' course is scheduled for classes on Tuesday and Thursday."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 19,
+            "column": "Days",
+            "read_mutated": "TTh",
+            "read_original": "MTW",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Course 520.213: name CIRCUITS -> ELECTRIC NETWORKS",
+      "cells": [
+        {
+          "table": "Course",
+          "row": 25,
+          "primary_key": {
+            "CID": "520.213"
+          },
+          "column": "CName",
+          "old": "CIRCUITS",
+          "new": "ELECTRIC NETWORKS"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Course.md",
+          "find": "CIRCUITS course.",
+          "replace": "ELECTRIC NETWORKS course."
+        },
+        {
+          "file": "Course.md",
+          "find": "CIRCUITS course is",
+          "replace": "ELECTRIC NETWORKS course is"
+        },
+        {
+          "file": "Course.md",
+          "find": "CIRCUITS course within",
+          "replace": "ELECTRIC NETWORKS course within"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "CIRCUITS.",
+          "replace": "ELECTRIC NETWORKS."
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "The CIRCUITS",
+          "replace": "The ELECTRIC NETWORKS"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "the CIRCUITS",
+          "replace": "the ELECTRIC NETWORKS"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Course",
+            "row": 25,
+            "column": "CName",
+            "read_mutated": "ELECTRIC NETWORKS",
+            "read_original": "CIRCUITS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Enrolled_in Bruce Wilson, NUMERICAL ANALYSIS: B -> C+",
+      "cells": [
+        {
+          "table": "Enrolled_in",
+          "row": 13,
+          "primary_key": {},
+          "column": "Grade",
+          "old": "B",
+          "new": "C+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Enrolled_in.md",
+          "find": "Bruce Wilson's grade, for instance, was a B.",
+          "replace": "Bruce Wilson's grade, for instance, was a C+."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Enrolled_in",
+            "row": 13,
+            "column": "Grade",
+            "read_mutated": "C+",
+            "read_original": "B",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Enrolled_in Mark Schwartz, DATABASE SYSTEMS: B- -> C+",
+      "cells": [
+        {
+          "table": "Enrolled_in",
+          "row": 16,
+          "primary_key": {},
+          "column": "Grade",
+          "old": "B-",
+          "new": "C+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Enrolled_in.md",
+          "find": "Mark Schwartz: DATABASE SYSTEMS | B-",
+          "replace": "Mark Schwartz: DATABASE SYSTEMS | C+"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "the grade recorded for the former was a B-,",
+          "replace": "the grade recorded for the former was a C+,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Enrolled_in",
+            "row": 16,
+            "column": "Grade",
+            "read_mutated": "C+",
+            "read_original": "B-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t065"
+      ],
+      "summary": "Enrolled_in Michael Leighton, DISTRIBUTED SYSTEMS: C- -> B-",
+      "cells": [
+        {
+          "table": "Enrolled_in",
+          "row": 19,
+          "primary_key": {},
+          "column": "Grade",
+          "old": "C-",
+          "new": "B-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Enrolled_in.md",
+          "find": "Michael Leighton received for DISTRIBUTED SYSTEMS was a C-.",
+          "replace": "Michael Leighton received for DISTRIBUTED SYSTEMS was a B-."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Enrolled_in",
+            "row": 19,
+            "column": "Grade",
+            "read_mutated": "B-",
+            "read_original": "C-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Enrolled_in David Shieber, COMPUTER SYSTEM FUNDAMENTALS: B -> A-",
+      "cells": [
+        {
+          "table": "Enrolled_in",
+          "row": 25,
+          "primary_key": {},
+          "column": "Grade",
+          "old": "B",
+          "new": "A-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Enrolled_in.md",
+          "find": "| David Shieber | COMPUTER SYSTEM FUNDAMENTALS | B |",
+          "replace": "| David Shieber | COMPUTER SYSTEM FUNDAMENTALS | A- |"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "The grade that this student received was a B.",
+          "replace": "The grade that this student received was an A-."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Enrolled_in",
+            "row": 25,
+            "column": "Grade",
+            "read_mutated": "A-",
+            "read_original": "B",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Student Linda Smith (1001): LName Smith -> Whitcombe",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 15,
+          "primary_key": {
+            "StuID": 1001
+          },
+          "column": "LName",
+          "old": "Smith",
+          "new": "Whitcombe"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Linda Smith,",
+          "replace": "Linda Whitcombe,"
+        },
+        {
+          "file": "Student.md",
+          "find": "| Linda Smith",
+          "replace": "| Linda Whitcombe"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "Linda Smith was",
+          "replace": "Linda Whitcombe was"
+        },
+        {
+          "file": "Enrolled_in.md",
+          "find": "Linda Smith's",
+          "replace": "Linda Whitcombe's"
+        },
+        {
+          "file": "Minor_in.md",
+          "find": "Linda Smith,",
+          "replace": "Linda Whitcombe,"
+        },
+        {
+          "file": "Minor_in.md",
+          "find": "Linda Smith recently",
+          "replace": "Linda Whitcombe recently"
+        },
+        {
+          "file": "Minor_in.md",
+          "find": "to Linda Smith",
+          "replace": "to Linda Whitcombe"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 2: Student.md:41 retains 'Ms. Smith' without clearly identifying her as Sarah rather than the renamed Linda."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 2: Student.md:41 retains 'Ms. Smith' without clearly identifying her as Sarah rather than the renamed Linda."
+        }
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Student Sarah Smith: age 20 -> 23",
+      "cells": [
+        {
+          "table": "Student",
+          "row": 18,
+          "primary_key": {
+            "StuID": 1031
+          },
+          "column": "Age",
+          "old": 20,
+          "new": 23
+        }
+      ],
+      "edits": [
+        {
+          "file": "Student.md",
+          "find": "Sarah Smith, who is 20 years old.",
+          "replace": "Sarah Smith, who is 23 years old."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: Sarah's new age of 23 contradicts the same paragraph's claim that Ian Thornton, aged 264 months (22), is the oldest participant."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: Sarah's new age of 23 contradicts the same paragraph's claim that Ian Thornton, aged 264 months (22), is the oldest participant."
+        }
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Faculty Brian Hughes: building Barton -> NEB",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 3,
+          "primary_key": {
+            "FacID": 9199
+          },
+          "column": "Building",
+          "old": "Barton",
+          "new": "NEB"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "and Brian Hughes is assigned to the Barton building., were also situated there.",
+          "replace": ", were also situated there, while Brian Hughes is assigned to the New Engineering Building."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criterion 4: The rewritten sentence in Faculty.md:110 is malformed: 'including Jerry Prince is based in the Barton building. , were also situated there'."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criterion 4: The rewritten sentence in Faculty.md:110 is malformed: 'including Jerry Prince is based in the Barton building. , were also situated there'."
+        }
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018",
+        "t019",
+        "t031",
+        "t032",
+        "t046"
+      ],
+      "summary": "Faculty 9922 Leslie Hall -> Miriam Hall, room 288 -> 266; Faculty 9823 Jong-Shi Pang -> Jong-Shi Liang, rank Professor -> AssocProf; Member_of Gerald Masson in CS Primary -> Secondary (bundled: they share a duplicated sentence)",
+      "cells": [
+        {
+          "table": "Faculty",
+          "row": 4,
+          "primary_key": {
+            "FacID": 9922
+          },
+          "column": "Fname",
+          "old": "Leslie",
+          "new": "Miriam"
+        },
+        {
+          "table": "Faculty",
+          "row": 4,
+          "primary_key": {
+            "FacID": 9922
+          },
+          "column": "Room",
+          "old": "288",
+          "new": "266"
+        },
+        {
+          "table": "Faculty",
+          "row": 27,
+          "primary_key": {
+            "FacID": 9823
+          },
+          "column": "Lname",
+          "old": "Pang",
+          "new": "Liang"
+        },
+        {
+          "table": "Faculty",
+          "row": 27,
+          "primary_key": {
+            "FacID": 9823
+          },
+          "column": "Rank",
+          "old": "Professor",
+          "new": "AssocProf"
+        },
+        {
+          "table": "Member_of",
+          "row": 2,
+          "primary_key": {},
+          "column": "Appt_Type",
+          "old": "Primary",
+          "new": "Secondary"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Faculty.md",
+          "find": "in a separate assignment, Leslie Hall was assigned to room 288.",
+          "replace": "in a separate assignment, Miriam Hall was assigned to room 266."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Wilson Rugh was granted a full professorship and that Jong-Shi Pang's academic appointment is a full professorship.",
+          "replace": "Wilson Rugh was granted a full professorship, while Jong-Shi Liang's academic appointment is an associate professorship."
+        },
+        {
+          "file": "Member_of.md",
+          "find": "This principle is applied consistently across the institution. Several faculty members hold primary appointments across various departments: Gerald Masson, Yair Amir, and David Yarowsky are in Computer Science; Leslie Hall and Jong-Shi Pang are in Mathematical Sciences;",
+          "replace": "This principle is applied consistently across the institution. Several faculty members hold primary appointments across various departments: Yair Amir and David Yarowsky are in Computer Science; Miriam Hall and Jong-Shi Liang are in Mathematical Sciences;"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "Her core academic discipline is Computer Science. Several faculty members hold primary appointments across various departments: Gerald Masson, Yair Amir, and David Yarowsky are in Computer Science; Leslie Hall and Jong-Shi Pang are in Mathematical Sciences;",
+          "replace": "Her core academic discipline is Computer Science. Several faculty members hold primary appointments across various departments: Yair Amir and David Yarowsky are in Computer Science; Miriam Hall and Jong-Shi Liang are in Mathematical Sciences;"
+        },
+        {
+          "file": "Member_of.md",
+          "find": "In contrast to these primary roles, Michael Brent's appointment type within the Computer Science department is designated as Secondary.",
+          "replace": "In contrast to these primary roles, the appointment types of Michael Brent and Gerald Masson within the Computer Science department are designated as Secondary."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Leslie Hall |",
+          "replace": "Miriam Hall |"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Leslie Hall holds",
+          "replace": "Miriam Hall holds"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "for Leslie Hall",
+          "replace": "for Miriam Hall"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Leslie Hall is",
+          "replace": "Miriam Hall is"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "| Leslie Hall",
+          "replace": "| Miriam Hall"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "logic, Leslie Hall",
+          "replace": "logic, Miriam Hall"
+        },
+        {
+          "file": "Course.md",
+          "find": "Leslie Hall was",
+          "replace": "Miriam Hall was"
+        },
+        {
+          "file": "Course.md",
+          "find": "Leslie Hall is the instructor for the course titled",
+          "replace": "Miriam Hall is the instructor for the course titled"
+        },
+        {
+          "file": "Course.md",
+          "find": "Leslie Hall is the instructor for the course 'Topics",
+          "replace": "Miriam Hall is the instructor for the course 'Topics"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Hall, Leslie",
+          "replace": "Hall, Miriam"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Jong-Shi Pang.",
+          "replace": "Jong-Shi Liang."
+        },
+        {
+          "file": "Faculty.md",
+          "find": "for Jong-Shi Pang",
+          "replace": "for Jong-Shi Liang"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "as Jong-Shi Pang",
+          "replace": "as Jong-Shi Liang"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Jong-Shi Pang's office",
+          "replace": "Jong-Shi Liang's office"
+        },
+        {
+          "file": "Course.md",
+          "find": "department. Professor Jong-Shi Pang",
+          "replace": "department. Professor Jong-Shi Liang"
+        },
+        {
+          "file": "Course.md",
+          "find": "department, Jong-Shi Pang",
+          "replace": "department, Jong-Shi Liang"
+        },
+        {
+          "file": "Course.md",
+          "find": "Therefore, Professor Jong-Shi Pang",
+          "replace": "Therefore, Professor Jong-Shi Liang"
+        },
+        {
+          "file": "Course.md",
+          "find": "unit, Professor Jong-Shi Pang",
+          "replace": "unit, Professor Jong-Shi Liang"
+        },
+        {
+          "file": "Course.md",
+          "find": "programs. Professor Jong-Shi Pang",
+          "replace": "programs. Professor Jong-Shi Liang"
+        },
+        {
+          "file": "Course.md",
+          "find": "Jong-Shi Pang is affiliated",
+          "replace": "Jong-Shi Liang is affiliated"
+        },
+        {
+          "file": "Faculty.md",
+          "find": "Mr. Pang",
+          "replace": "Mr. Liang"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Criteria 2 and 4: Course.md still establishes Computer Science as Gerald Masson's teaching department, while Member_of.md classifies affiliations determined by main teaching responsibilities as Primary. That rule remains unreconciled with his new Secondary designation."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Criteria 2 and 4: Course.md still establishes Computer Science as Gerald Masson's teaching department, while Member_of.md classifies affiliations determined by main teaching responsibilities as Primary. That rule remains unreconciled with his new Secondary designation."
+        }
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t042",
+        "t043"
+      ],
+      "summary": "Department 200: name Psychology -> Neuroscience; room 223 -> 251",
+      "cells": [
+        {
+          "table": "Department",
+          "row": 16,
+          "primary_key": {
+            "DNO": 200
+          },
+          "column": "DName",
+          "old": "Psychology",
+          "new": "Neuroscience"
+        },
+        {
+          "table": "Department",
+          "row": 16,
+          "primary_key": {
+            "DNO": 200
+          },
+          "column": "Room",
+          "old": "223",
+          "new": "251"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Department.md",
+          "find": "Also in this division, the Psychology department is in room 223.",
+          "replace": "Also in this division, the Neuroscience department is in room 251."
+        },
+        {
+          "file": "Department.md",
+          "find": "and the Psychology",
+          "replace": "and the Neuroscience"
+        },
+        {
+          "file": "Department.md",
+          "find": "Psychology | AS",
+          "replace": "Neuroscience | AS"
+        },
+        {
+          "file": "Department.md",
+          "find": "Elsewhere, the Psychology",
+          "replace": "Elsewhere, the Neuroscience"
+        },
+        {
+          "file": "Department.md",
+          "find": "Psychology | 7055",
+          "replace": "Neuroscience | 7055"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: docs/Department.md:33 still lists Neuroscience's office as room 144 in the definitive office-location table, contradicting room 251 at line 39. Neither location is marked as outdated or a different office."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: docs/Department.md:33 still lists Neuroscience's office as room 144 in the definitive office-location table, contradicting room 251 at line 39. Neither location is marked as outdated or a different office."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t001",
+      "reason": "Eric Brown's sex is stated directly and backed by his masculine given name; making the record female would be implausible for the record"
+    },
+    {
+      "target": "t004",
+      "reason": "Susan Lee's sex rests on the 'Ms. Lee' honorific and feminine name/pronouns; switching to 'Mr. Lee' would collide with Derek Lee and leave the value ambiguous"
+    },
+    {
+      "target": "t020",
+      "reason": "Scheinerman's room is only 'inferred under a defined rule' whose logic the documents do not give; no text states 288"
+    },
+    {
+      "target": "t022",
+      "reason": "Robert Frank's sex is carried by the masculine given name, 'Mr. Frank' and several pronouns across documents; a female value would be implausible for the record"
+    },
+    {
+      "target": "t029",
+      "reason": "Howard Weinert's sex is carried by honorifics and pronouns across Faculty, Course and Member_of docs plus a masculine given name; a female value would be implausible"
+    },
+    {
+      "target": "t033",
+      "reason": "Jong-Shi Pang's sex is implied by many he/his pronouns across Course.md and honorifics in Faculty.md; too entangled for a clean flip"
+    },
+    {
+      "target": "t035",
+      "reason": "Wilson Rugh's room is only 'inferred under a defined rule' that the documents never spell out; no text states 119"
+    },
+    {
+      "target": "t044",
+      "reason": "Biomedical Engineering's EN division is implied in several places (EN paragraph, the EN building paragraph, the Whiting School of Engineering table); entangled"
+    },
+    {
+      "target": "t047",
+      "reason": "Stacey Jones's Primary appointment follows from the core-discipline rule restated in duplicated passages; changing it would require rewriting that rule's application"
+    },
+    {
+      "target": "t051",
+      "reason": "The documents never give DISTRIBUTED SYSTEMS' hours"
+    },
+    {
+      "target": "t058",
+      "reason": "CONTROL SYSTEMS' 3 credits also follow from the ECE rule that courses with 'Systems' in the title get 3 credits, which governs other courses"
+    }
+  ]
+}

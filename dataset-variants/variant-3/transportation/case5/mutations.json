@@ -1,0 +1,4901 @@
+{
+  "case": "transportation/case5",
+  "variant": "variant-3",
+  "source": "dataset/transportation/case5",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 103,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Saar Enterprises revenue $47.403613M -> $42.871956M",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 0,
+          "primary_key": {
+            "cust_id": 314
+          },
+          "column": "annual_revenue",
+          "old": 47403613,
+          "new": 42871956
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "$47.403613 million",
+          "replace": "$42.871956 million"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 0,
+            "column": "annual_revenue",
+            "read_mutated": 42871956,
+            "read_original": 47403613,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Harry's Hot Rod retailer -> wholesaler",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 2,
+          "primary_key": {
+            "cust_id": 493
+          },
+          "column": "cust_type",
+          "old": "retailer",
+          "new": "wholesaler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "Likewise, Harry's Hot Rod Auto & Truck Accessories is classified as a retailer",
+          "replace": "By contrast, Harry's Hot Rod Auto & Truck Accessories is classified as a wholesaler"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 2,
+            "column": "cust_type",
+            "read_mutated": "wholesaler",
+            "read_original": "retailer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Harry's Hot Rod phone -> (972) 641-3357",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 2,
+          "primary_key": {
+            "cust_id": 493
+          },
+          "column": "phone",
+          "old": "(972) 263-8080",
+          "new": "(972) 641-3357"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(972) 263-8080",
+          "replace": "(972) 641-3357"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 2,
+            "column": "phone",
+            "read_mutated": "(972) 641-3357",
+            "read_original": "(972) 263-8080",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "NW RV Supply manufacturer -> wholesaler",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 11,
+          "primary_key": {
+            "cust_id": 931
+          },
+          "column": "cust_type",
+          "old": "manufacturer",
+          "new": "wholesaler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "several other businesses, as NW RV Supply is classified as a manufacturer, ",
+          "replace": "other businesses, as "
+        },
+        {
+          "file": "customer.md",
+          "find": "NW RV Supply is located in the city of Springfield",
+          "replace": "NW RV Supply, a wholesaler, is located in the city of Springfield"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 11,
+            "column": "cust_type",
+            "read_mutated": "wholesaler",
+            "read_original": "manufacturer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "NW RV Supply phone -> (541) 688-2174",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 11,
+          "primary_key": {
+            "cust_id": 931
+          },
+          "column": "phone",
+          "old": "(541) 746-9092",
+          "new": "(541) 688-2174"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(541) 746-9092",
+          "replace": "(541) 688-2174"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 11,
+            "column": "phone",
+            "read_mutated": "(541) 688-2174",
+            "read_original": "(541) 746-9092",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Ziebart manufacturer -> retailer",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 13,
+          "primary_key": {
+            "cust_id": 1092
+          },
+          "column": "cust_type",
+          "old": "manufacturer",
+          "new": "retailer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "Ziebart's customer type is manufacturer, and ",
+          "replace": ""
+        },
+        {
+          "file": "customer.md",
+          "find": "and Ziebart has an annual revenue of",
+          "replace": "and Ziebart, which operates as a retailer, has an annual revenue of"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 13,
+            "column": "cust_type",
+            "read_mutated": "retailer",
+            "read_original": "manufacturer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Alec's Truck Accessories state FL -> KY (Plantation, Kentucky)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 14,
+          "primary_key": {
+            "cust_id": 1391
+          },
+          "column": "state",
+          "old": "FL",
+          "new": "KY"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "All Professional Trailers, Alec's Truck Accessories, and ",
+          "replace": "All Professional Trailers and "
+        },
+        {
+          "file": "customer.md",
+          "find": "Alec's Truck Accessories is based in the city of Plantation,",
+          "replace": "Alec's Truck Accessories is based in the city of Plantation in the state of KY,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 14,
+            "column": "state",
+            "read_mutated": "KY",
+            "read_original": "FL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Spillar phone -> (512) 388-6105",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 17,
+          "primary_key": {
+            "cust_id": 1769
+          },
+          "column": "phone",
+          "old": "(512) 244-2224",
+          "new": "(512) 388-6105"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(512) 244-2224",
+          "replace": "(512) 388-6105"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 17,
+            "column": "phone",
+            "read_mutated": "(512) 388-6105",
+            "read_original": "(512) 244-2224",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Spillar state TX -> AZ (Round Rock, Arizona)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 17,
+          "primary_key": {
+            "cust_id": 1769
+          },
+          "column": "state",
+          "old": "TX",
+          "new": "AZ"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "and it is also where Spillar Custom Hitches Inc is a business located in the state of TX.",
+          "replace": "while, further west, Spillar Custom Hitches Inc is a business located in the state of AZ."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 17,
+            "column": "state",
+            "read_mutated": "AZ",
+            "read_original": "TX",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "So Cal Trailer Repair revenue -> 38,629,417",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 19,
+          "primary_key": {
+            "cust_id": 2001
+          },
+          "column": "annual_revenue",
+          "old": 45173186,
+          "new": 38629417
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "$45,173,186",
+          "replace": "$38,629,417"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 19,
+            "column": "annual_revenue",
+            "read_mutated": 38629417,
+            "read_original": 45173186,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "HYD Products address -> 2875 Calle Quetzal",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 22,
+          "primary_key": {
+            "cust_id": 2348
+          },
+          "column": "address",
+          "old": "3601 Calle Tecate",
+          "new": "2875 Calle Quetzal"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "3601 Calle Tecate",
+          "replace": "2875 Calle Quetzal"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 22,
+            "column": "address",
+            "read_mutated": "2875 Calle Quetzal",
+            "read_original": "3601 Calle Tecate",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "HYD Products city Camarillo -> Moorpark",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 22,
+          "primary_key": {
+            "cust_id": 2348
+          },
+          "column": "city",
+          "old": "Camarillo",
+          "new": "Moorpark"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "city of Camarillo",
+          "replace": "city of Moorpark"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 22,
+            "column": "city",
+            "read_mutated": "Moorpark",
+            "read_original": "Camarillo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "RV Specialists revenue 35,000,000+4,448,581 -> 35,000,000+2,917,264 = 37,917,264",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 23,
+          "primary_key": {
+            "cust_id": 2388
+          },
+          "column": "annual_revenue",
+          "old": 39448581,
+          "new": 37917264
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "$4,448,581",
+          "replace": "$2,917,264"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 23,
+            "column": "annual_revenue",
+            "read_mutated": 37917264,
+            "read_original": 39448581,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Sunguard state LA -> CO (Lafayette, Colorado)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 24,
+          "primary_key": {
+            "cust_id": 2420
+          },
+          "column": "state",
+          "old": "LA",
+          "new": "CO"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "In Louisiana, the business",
+          "replace": "In Colorado, the business"
+        },
+        {
+          "file": "customer.md",
+          "find": "situated in the state of Louisiana.",
+          "replace": "situated in the state of Colorado."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 24,
+            "column": "state",
+            "read_mutated": "CO",
+            "read_original": "LA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Pacific Service Center zip 97211 -> 97217 (anonymous mention)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 25,
+          "primary_key": {
+            "cust_id": 2503
+          },
+          "column": "zip",
+          "old": 97211.0,
+          "new": 97217.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "zip code on file is 97211.0",
+          "replace": "zip code on file is 97217.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 25,
+            "column": "zip",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Hawkins revenue $46.957859M -> $41.286034M",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 27,
+          "primary_key": {
+            "cust_id": 2799
+          },
+          "column": "annual_revenue",
+          "old": 46957859,
+          "new": 41286034
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "$46.957859 million",
+          "replace": "$41.286034 million"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 27,
+            "column": "annual_revenue",
+            "read_mutated": 41286034,
+            "read_original": 46957859,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Mid Town Rent-A-Car city Longmont -> Frederick",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 29,
+          "primary_key": {
+            "cust_id": 3023
+          },
+          "column": "city",
+          "old": "Longmont",
+          "new": "Frederick"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "city of Longmont",
+          "replace": "city of Frederick"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 29,
+            "column": "city",
+            "read_mutated": "Frederick",
+            "read_original": "Longmont",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Tmp Truck & Trailer phone -> (432) 563-8140",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 30,
+          "primary_key": {
+            "cust_id": 3161
+          },
+          "column": "phone",
+          "old": "(432) 620-9777",
+          "new": "(432) 563-8140"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(432) 620-9777",
+          "replace": "(432) 563-8140"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 30,
+            "column": "phone",
+            "read_mutated": "(432) 563-8140",
+            "read_original": "(432) 620-9777",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t026",
+        "t027"
+      ],
+      "summary": "City Wash Corp city/state Chicago, IL -> Hammond, IN",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 31,
+          "primary_key": {
+            "cust_id": 3174
+          },
+          "column": "city",
+          "old": "Chicago",
+          "new": "Hammond"
+        },
+        {
+          "table": "customer",
+          "row": 31,
+          "primary_key": {
+            "cust_id": 3174
+          },
+          "column": "state",
+          "old": "IL",
+          "new": "IN"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "The city of Chicago is home to multiple companies, including City Wash Corp is a business based in Chicago and ",
+          "replace": "City Wash Corp is a business based in Hammond, while "
+        },
+        {
+          "file": "customer.md",
+          "find": "City Wash Corp operates out of the state of IL.",
+          "replace": "City Wash Corp operates out of the state of IN."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 31,
+            "column": "city",
+            "read_mutated": "Hammond",
+            "read_original": "Chicago",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "customer",
+            "row": 31,
+            "column": "state",
+            "read_mutated": "IN",
+            "read_original": "IL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Sunbelt address -> 1650 West Oak Ridge Road",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 34,
+          "primary_key": {
+            "cust_id": 3354
+          },
+          "column": "address",
+          "old": "880 West Landstreet Road",
+          "new": "1650 West Oak Ridge Road"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "880 West Landstreet Road",
+          "replace": "1650 West Oak Ridge Road"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 34,
+            "column": "address",
+            "read_mutated": "1650 West Oak Ridge Road",
+            "read_original": "880 West Landstreet Road",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Sunbelt retailer -> wholesaler",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 34,
+          "primary_key": {
+            "cust_id": 3354
+          },
+          "column": "cust_type",
+          "old": "retailer",
+          "new": "wholesaler"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "Sunbelt Transport Refrigeration is classified as a retailer.",
+          "replace": "Sunbelt Transport Refrigeration is classified as a wholesaler."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 34,
+            "column": "cust_type",
+            "read_mutated": "wholesaler",
+            "read_original": "retailer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Trailer & RV Parts Warehouse zip 97504 -> 97501",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 35,
+          "primary_key": {
+            "cust_id": 3360
+          },
+          "column": "zip",
+          "old": 97504.0,
+          "new": 97501.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "Warehouse is 97504.",
+          "replace": "Warehouse is 97501."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 35,
+            "column": "zip",
+            "read_mutated": 97501.0,
+            "read_original": 97504.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Interstate Transmission phone -> (602) 954-3170",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 37,
+          "primary_key": {
+            "cust_id": 3537
+          },
+          "column": "phone",
+          "old": "(602) 277-5523",
+          "new": "(602) 954-3170"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(602) 277-5523",
+          "replace": "(602) 954-3170"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 37,
+            "column": "phone",
+            "read_mutated": "(602) 954-3170",
+            "read_original": "(602) 277-5523",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Interstate Transmission zip 85016 -> 85008",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 37,
+          "primary_key": {
+            "cust_id": 3537
+          },
+          "column": "zip",
+          "old": 85016.0,
+          "new": 85008.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "Factory is 85016.",
+          "replace": "Factory is 85008."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 37,
+            "column": "zip",
+            "read_mutated": 85008.0,
+            "read_original": 85016.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Electropedic Beds zip 91505 -> 91502 (anonymous mention)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 39,
+          "primary_key": {
+            "cust_id": 3786
+          },
+          "column": "zip",
+          "old": 91505.0,
+          "new": 91502.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "business is 91505.0",
+          "replace": "business is 91502.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 39,
+            "column": "zip",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Line-X of Metairie city Kenner -> Harahan",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 44,
+          "primary_key": {
+            "cust_id": 4347
+          },
+          "column": "city",
+          "old": "Kenner",
+          "new": "Harahan"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "city of Kenner",
+          "replace": "city of Harahan"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 44,
+            "column": "city",
+            "read_mutated": "Harahan",
+            "read_original": "Kenner",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Line-X of Metairie phone -> (504) 837-2614",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 44,
+          "primary_key": {
+            "cust_id": 4347
+          },
+          "column": "phone",
+          "old": "(504) 463-3090",
+          "new": "(504) 837-2614"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "(504) 463-3090",
+          "replace": "(504) 837-2614"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 44,
+            "column": "phone",
+            "read_mutated": "(504) 837-2614",
+            "read_original": "(504) 463-3090",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Texas Wrecker wholesaler -> manufacturer (retailer distractor kept)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 45,
+          "primary_key": {
+            "cust_id": 4353
+          },
+          "column": "cust_type",
+          "old": "wholesaler",
+          "new": "manufacturer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "correct operational status as a wholesaler",
+          "replace": "correct operational status as a manufacturer"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 45,
+            "column": "cust_type",
+            "read_mutated": "manufacturer",
+            "read_original": "wholesaler",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Southern Camper phone (228) 896-4742 -> (228) 432-1867",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 46,
+          "primary_key": {
+            "cust_id": 4469
+          },
+          "column": "phone",
+          "old": "(228) 896-4742",
+          "new": "(228) 432-1867"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "exchange is 896",
+          "replace": "exchange is 432"
+        },
+        {
+          "file": "customer.md",
+          "find": "line number is 4742",
+          "replace": "line number is 1867"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 46,
+            "column": "phone",
+            "read_mutated": "(228) 432-1867",
+            "read_original": "(228) 896-4742",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Line X Spray-On manufacturer -> retailer",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 47,
+          "primary_key": {
+            "cust_id": 4767
+          },
+          "column": "cust_type",
+          "old": "manufacturer",
+          "new": "retailer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "and Line X Spray-On Truck Bedliner & Truck Accessories is categorized as a manufacturer.",
+          "replace": "while Line X Spray-On Truck Bedliner & Truck Accessories is instead categorized as a retailer."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 47,
+            "column": "cust_type",
+            "read_mutated": "retailer",
+            "read_original": "manufacturer",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer 'Southern Pride RV Specialist' renamed 'Palmetto Pride RV Specialist'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 7,
+          "primary_key": {
+            "cust_id": 721
+          },
+          "column": "cust_name",
+          "old": "Southern Pride RV Specialist",
+          "new": "Palmetto Pride RV Specialist"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "revenue for Southern Pride",
+          "replace": "revenue for Palmetto Pride"
+        },
+        {
+          "file": "customer.md",
+          "find": "entity Southern Pride",
+          "replace": "entity Palmetto Pride"
+        },
+        {
+          "file": "customer.md",
+          "find": "address for Southern Pride",
+          "replace": "address for Palmetto Pride"
+        },
+        {
+          "file": "customer.md",
+          "find": "sector, Southern Pride",
+          "replace": "sector, Palmetto Pride"
+        },
+        {
+          "file": "customer.md",
+          "find": "Southern Pride RV Specialist;",
+          "replace": "Palmetto Pride RV Specialist;"
+        },
+        {
+          "file": "customer.md",
+          "find": "Southern Pride RV Specialist's",
+          "replace": "Palmetto Pride RV Specialist's"
+        },
+        {
+          "file": "customer.md",
+          "find": "number for Southern Pride",
+          "replace": "number for Palmetto Pride"
+        },
+        {
+          "file": "shipment.md",
+          "find": "for Southern Pride",
+          "replace": "for Palmetto Pride"
+        },
+        {
+          "file": "shipment.md",
+          "find": "customer Southern Pride",
+          "replace": "customer Palmetto Pride"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 7,
+            "column": "cust_name",
+            "read_mutated": "Palmetto Pride RV Specialist",
+            "read_original": "Southern Pride RV Specialist",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Customer 'Universal Products & Service' renamed 'Crestline Products & Service'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 9,
+          "primary_key": {
+            "cust_id": 770
+          },
+          "column": "cust_name",
+          "old": "Universal Products & Service",
+          "new": "Crestline Products & Service"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "revenue for Universal Products",
+          "replace": "revenue for Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "type for Universal Products",
+          "replace": "type for Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "address for Universal Products",
+          "replace": "address for Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "entities: Universal Products",
+          "replace": "entities: Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "both Universal Products",
+          "replace": "both Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "postal code for Universal Products",
+          "replace": "postal code for Crestline Products"
+        },
+        {
+          "file": "customer.md",
+          "find": "area code for Universal Products",
+          "replace": "area code for Crestline Products"
+        },
+        {
+          "file": "shipment.md",
+          "find": "for Universal Products",
+          "replace": "for Crestline Products"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the Universal Products",
+          "replace": "the Crestline Products"
+        },
+        {
+          "file": "shipment.md",
+          "find": "customer Universal Products",
+          "replace": "customer Crestline Products"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 9,
+            "column": "cust_name",
+            "read_mutated": "Crestline Products & Service",
+            "read_original": "Universal Products & Service",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Customer 'Klett & Sons Repair' renamed 'Brannock & Sons Repair'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 15,
+          "primary_key": {
+            "cust_id": 1591
+          },
+          "column": "cust_name",
+          "old": "Klett & Sons Repair",
+          "new": "Brannock & Sons Repair"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "include Klett &",
+          "replace": "include Brannock &"
+        },
+        {
+          "file": "customer.md",
+          "find": "Klett & Sons Repair is classified",
+          "replace": "Brannock & Sons Repair is classified"
+        },
+        {
+          "file": "customer.md",
+          "find": "the Klett &",
+          "replace": "the Brannock &"
+        },
+        {
+          "file": "customer.md",
+          "find": "Klett & Sons Repair is located",
+          "replace": "Brannock & Sons Repair is located"
+        },
+        {
+          "file": "customer.md",
+          "find": "CA, and Klett &",
+          "replace": "CA, and Brannock &"
+        },
+        {
+          "file": "customer.md",
+          "find": "Additionally, Klett &",
+          "replace": "Additionally, Brannock &"
+        },
+        {
+          "file": "customer.md",
+          "find": "for Klett &",
+          "replace": "for Brannock &"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Klett & Sons Repair,",
+          "replace": "Brannock & Sons Repair,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to Klett &",
+          "replace": "to Brannock &"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Klett & Sons Repair.",
+          "replace": "Brannock & Sons Repair."
+        },
+        {
+          "file": "shipment.md",
+          "find": "Klett & Sons Repair was",
+          "replace": "Brannock & Sons Repair was"
+        },
+        {
+          "file": "shipment.md",
+          "find": "shipment for Klett &",
+          "replace": "shipment for Brannock &"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 15,
+            "column": "cust_name",
+            "read_mutated": "Brannock & Sons Repair",
+            "read_original": "Klett & Sons Repair",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Customer 'Lyn Trucking' renamed 'Kessler Trucking'",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 33,
+          "primary_key": {
+            "cust_id": 3346
+          },
+          "column": "cust_name",
+          "old": "Lyn Trucking",
+          "new": "Kessler Trucking"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "for Lyn Trucking",
+          "replace": "for Kessler Trucking"
+        },
+        {
+          "file": "customer.md",
+          "find": "Leasing, Lyn Trucking",
+          "replace": "Leasing, Kessler Trucking"
+        },
+        {
+          "file": "customer.md",
+          "find": "Drive. Lyn Trucking",
+          "replace": "Drive. Kessler Trucking"
+        },
+        {
+          "file": "customer.md",
+          "find": "Lyn Trucking's headquarters",
+          "replace": "Kessler Trucking's headquarters"
+        },
+        {
+          "file": "customer.md",
+          "find": "Lyn Trucking is a",
+          "replace": "Kessler Trucking is a"
+        },
+        {
+          "file": "customer.md",
+          "find": "Lyn Trucking;",
+          "replace": "Kessler Trucking;"
+        },
+        {
+          "file": "customer.md",
+          "find": "reach Lyn Trucking",
+          "replace": "reach Kessler Trucking"
+        },
+        {
+          "file": "shipment.md",
+          "find": "customer Lyn Trucking",
+          "replace": "customer Kessler Trucking"
+        },
+        {
+          "file": "shipment.md",
+          "find": "for Lyn Trucking",
+          "replace": "for Kessler Trucking"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Lyn Trucking delivery",
+          "replace": "Kessler Trucking delivery"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "customer",
+            "row": 33,
+            "column": "cust_name",
+            "read_mutated": "Kessler Trucking",
+            "read_original": "Lyn Trucking",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t041"
+      ],
+      "summary": "City Gardena: state California -> Oregon",
+      "cells": [
+        {
+          "table": "city",
+          "row": 2,
+          "primary_key": {
+            "city_id": 115
+          },
+          "column": "state",
+          "old": "California",
+          "new": "Oregon"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "the city of Gardena is located in the state of California, and the city of La Habra is located in California as well",
+          "replace": "the city of Gardena is located in the state of Oregon, while the city of La Habra is located in California"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 2,
+            "column": "state",
+            "read_mutated": "Oregon",
+            "read_original": "California",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t042"
+      ],
+      "summary": "City West Haven renamed Merrow Point",
+      "cells": [
+        {
+          "table": "city",
+          "row": 8,
+          "primary_key": {
+            "city_id": 165
+          },
+          "column": "city_name",
+          "old": "West Haven",
+          "new": "Merrow Point"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "city of West Haven is situated",
+          "replace": "city of Merrow Point is situated"
+        },
+        {
+          "file": "city.md",
+          "find": "population of West Haven is recorded",
+          "replace": "population of Merrow Point is recorded"
+        },
+        {
+          "file": "city.md",
+          "find": "and West Haven covers",
+          "replace": "and Merrow Point covers"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to West Haven,",
+          "replace": "to Merrow Point,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "in West Haven.",
+          "replace": "in Merrow Point."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 8,
+            "column": "city_name",
+            "read_mutated": "Merrow Point",
+            "read_original": "West Haven",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t043"
+      ],
+      "summary": "City Lake Forest: population 58,707 -> 61,392",
+      "cells": [
+        {
+          "table": "city",
+          "row": 10,
+          "primary_key": {
+            "city_id": 188
+          },
+          "column": "population",
+          "old": 58707,
+          "new": 61392
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Lake Forest has a population of 58,707",
+          "replace": "Lake Forest has a population of 61,392"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 10,
+            "column": "population",
+            "read_mutated": 61392,
+            "read_original": 58707,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t044"
+      ],
+      "summary": "City Diamond Bar renamed Coyote Flats",
+      "cells": [
+        {
+          "table": "city",
+          "row": 12,
+          "primary_key": {
+            "city_id": 206
+          },
+          "column": "city_name",
+          "old": "Diamond Bar",
+          "new": "Coyote Flats"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "and the city of Diamond Bar. One",
+          "replace": "and the city of Coyote Flats. One"
+        },
+        {
+          "file": "city.md",
+          "find": "include Diamond Bar",
+          "replace": "include Coyote Flats"
+        },
+        {
+          "file": "city.md",
+          "find": "the city of Diamond Bar has a population",
+          "replace": "the city of Coyote Flats has a population"
+        },
+        {
+          "file": "city.md",
+          "find": "the city of Diamond Bar covers",
+          "replace": "the city of Coyote Flats covers"
+        },
+        {
+          "file": "shipment.md",
+          "find": "destination in Diamond Bar,",
+          "replace": "destination in Coyote Flats,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "truck to Diamond Bar,",
+          "replace": "truck to Coyote Flats,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 12,
+            "column": "city_name",
+            "read_mutated": "Coyote Flats",
+            "read_original": "Diamond Bar",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t045"
+      ],
+      "summary": "City Sunrise: area 18.2 -> 16.4 sq mi",
+      "cells": [
+        {
+          "table": "city",
+          "row": 18,
+          "primary_key": {
+            "city_id": 244
+          },
+          "column": "area",
+          "old": 18.2,
+          "new": 16.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Allentown has a total area of 17.7 square miles, the city of Sunrise spans a total area of 18.2 square miles, and",
+          "replace": "Allentown has a total area of 17.7 square miles, and"
+        },
+        {
+          "file": "city.md",
+          "find": "the city of Racine covers a total area of 15.5 square miles.",
+          "replace": "the city of Racine covers a total area of 15.5 square miles, and the city of Sunrise spans a total area of 16.4 square miles."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 18,
+            "column": "area",
+            "read_mutated": 16.4,
+            "read_original": 18.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t046"
+      ],
+      "summary": "City Orem renamed Timpview",
+      "cells": [
+        {
+          "table": "city",
+          "row": 19,
+          "primary_key": {
+            "city_id": 246
+          },
+          "column": "city_name",
+          "old": "Orem",
+          "new": "Timpview"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "both the city of Orem",
+          "replace": "both the city of Timpview"
+        },
+        {
+          "file": "city.md",
+          "find": "the city of Orem has a population",
+          "replace": "the city of Timpview has a population"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Orem has a total area",
+          "replace": "city of Timpview has a total area"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the city of Orem.",
+          "replace": "the city of Timpview."
+        },
+        {
+          "file": "shipment.md",
+          "find": "was Orem,",
+          "replace": "was Timpview,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 19,
+            "column": "city_name",
+            "read_mutated": "Timpview",
+            "read_original": "Orem",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t047"
+      ],
+      "summary": "City New Bedford: state Massachusetts -> New Hampshire",
+      "cells": [
+        {
+          "table": "city",
+          "row": 23,
+          "primary_key": {
+            "city_id": 273
+          },
+          "column": "state",
+          "old": "Massachusetts",
+          "new": "New Hampshire"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "New Bedford, located in Massachusetts",
+          "replace": "New Bedford, located in New Hampshire"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 23,
+            "column": "state",
+            "read_mutated": "New Hampshire",
+            "read_original": "Massachusetts",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t048"
+      ],
+      "summary": "City Layton renamed Kaysfield",
+      "cells": [
+        {
+          "table": "city",
+          "row": 24,
+          "primary_key": {
+            "city_id": 284
+          },
+          "column": "city_name",
+          "old": "Layton",
+          "new": "Kaysfield"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Layton, a city in the state of Utah",
+          "replace": "Kaysfield, a city in the state of Utah"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Layton, which has a population",
+          "replace": "city of Kaysfield, which has a population"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Layton, which has a total area",
+          "replace": "city of Kaysfield, which has a total area"
+        },
+        {
+          "file": "shipment.md",
+          "find": "destined for Layton",
+          "replace": "destined for Kaysfield"
+        },
+        {
+          "file": "shipment.md",
+          "find": "arrived in Layton",
+          "replace": "arrived in Kaysfield"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 24,
+            "column": "city_name",
+            "read_mutated": "Kaysfield",
+            "read_original": "Layton",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t049"
+      ],
+      "summary": "City Waukesha: population 64,825 -> 71,946",
+      "cells": [
+        {
+          "table": "city",
+          "row": 25,
+          "primary_key": {
+            "city_id": 296
+          },
+          "column": "population",
+          "old": 64825,
+          "new": 71946
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Waukesha, which is 64,825",
+          "replace": "Waukesha, which is 71,946"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 25,
+            "column": "population",
+            "read_mutated": 71946,
+            "read_original": 64825,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t050",
+        "t051"
+      ],
+      "summary": "City Sunnyvale renamed Alder Grove; area 21.9 -> 22.7 sq mi",
+      "cells": [
+        {
+          "table": "city",
+          "row": 27,
+          "primary_key": {
+            "city_id": 307
+          },
+          "column": "city_name",
+          "old": "Sunnyvale",
+          "new": "Alder Grove"
+        },
+        {
+          "table": "city",
+          "row": 27,
+          "primary_key": {
+            "city_id": 307
+          },
+          "column": "area",
+          "old": 21.9,
+          "new": 22.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "the city of Sunnyvale. In",
+          "replace": "the city of Alder Grove. In"
+        },
+        {
+          "file": "city.md",
+          "find": "population of Sunnyvale is",
+          "replace": "population of Alder Grove is"
+        },
+        {
+          "file": "city.md",
+          "find": "include Sunnyvale",
+          "replace": "include Alder Grove"
+        },
+        {
+          "file": "city.md",
+          "find": "the city of Sunnyvale has a total area of 21.9",
+          "replace": "the city of Alder Grove has a total area of 22.7"
+        },
+        {
+          "file": "shipment.md",
+          "find": "was Sunnyvale,",
+          "replace": "was Alder Grove,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "sent to Sunnyvale.",
+          "replace": "sent to Alder Grove."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 27,
+            "column": "city_name",
+            "read_mutated": "Alder Grove",
+            "read_original": "Sunnyvale",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "city",
+            "row": 27,
+            "column": "area",
+            "read_mutated": 22.7,
+            "read_original": 21.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t052"
+      ],
+      "summary": "City Waukegan renamed Kessling",
+      "cells": [
+        {
+          "table": "city",
+          "row": 28,
+          "primary_key": {
+            "city_id": 322
+          },
+          "column": "city_name",
+          "old": "Waukegan",
+          "new": "Kessling"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "as is Waukegan,",
+          "replace": "as is Kessling,"
+        },
+        {
+          "file": "city.md",
+          "find": "and Waukegan;",
+          "replace": "and Kessling;"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Waukegan spans",
+          "replace": "city of Kessling spans"
+        },
+        {
+          "file": "shipment.md",
+          "find": "driven to Waukegan",
+          "replace": "driven to Kessling"
+        },
+        {
+          "file": "shipment.md",
+          "find": "city of Waukegan.",
+          "replace": "city of Kessling."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 28,
+            "column": "city_name",
+            "read_mutated": "Kessling",
+            "read_original": "Waukegan",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t053"
+      ],
+      "summary": "City Meriden: population 58,244 -> 53,917",
+      "cells": [
+        {
+          "table": "city",
+          "row": 29,
+          "primary_key": {
+            "city_id": 328
+          },
+          "column": "population",
+          "old": 58244,
+          "new": 53917
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Meriden is 58,244",
+          "replace": "Meriden is 53,917"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 29,
+            "column": "population",
+            "read_mutated": 53917,
+            "read_original": 58244,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t054"
+      ],
+      "summary": "City Loveland: state Colorado -> Wyoming",
+      "cells": [
+        {
+          "table": "city",
+          "row": 30,
+          "primary_key": {
+            "city_id": 344
+          },
+          "column": "state",
+          "old": "Colorado",
+          "new": "Wyoming"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Loveland is situated in Colorado.",
+          "replace": "Loveland is situated in Wyoming."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 30,
+            "column": "state",
+            "read_mutated": "Wyoming",
+            "read_original": "Colorado",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t055"
+      ],
+      "summary": "City Kalamazoo renamed Portridge",
+      "cells": [
+        {
+          "table": "city",
+          "row": 31,
+          "primary_key": {
+            "city_id": 345
+          },
+          "column": "city_name",
+          "old": "Kalamazoo",
+          "new": "Portridge"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "city of Kalamazoo is located",
+          "replace": "city of Portridge is located"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Kalamazoo has a population",
+          "replace": "city of Portridge has a population"
+        },
+        {
+          "file": "city.md",
+          "find": "and Kalamazoo, as the city of Kalamazoo covers",
+          "replace": "and Portridge, as the city of Portridge covers"
+        },
+        {
+          "file": "shipment.md",
+          "find": "transported to Kalamazoo",
+          "replace": "transported to Portridge"
+        },
+        {
+          "file": "shipment.md",
+          "find": "city of Kalamazoo occurred",
+          "replace": "city of Portridge occurred"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 31,
+            "column": "city_name",
+            "read_mutated": "Portridge",
+            "read_original": "Kalamazoo",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t056"
+      ],
+      "summary": "City Temecula: area 26.3 -> 25.4 sq mi",
+      "cells": [
+        {
+          "table": "city",
+          "row": 32,
+          "primary_key": {
+            "city_id": 360
+          },
+          "column": "area",
+          "old": 26.3,
+          "new": 25.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Temecula spans a total area of 26.3",
+          "replace": "Temecula spans a total area of 25.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 32,
+            "column": "area",
+            "read_mutated": 25.4,
+            "read_original": 26.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t057",
+        "t058",
+        "t059"
+      ],
+      "summary": "City Antioch renamed Delmar Bay; state California -> Washington; area 26.9 -> 29.4 sq mi (20 land + 9.4 water)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 34,
+          "primary_key": {
+            "city_id": 368
+          },
+          "column": "city_name",
+          "old": "Antioch",
+          "new": "Delmar Bay"
+        },
+        {
+          "table": "city",
+          "row": 34,
+          "primary_key": {
+            "city_id": 368
+          },
+          "column": "state",
+          "old": "California",
+          "new": "Washington"
+        },
+        {
+          "table": "city",
+          "row": 34,
+          "primary_key": {
+            "city_id": 368
+          },
+          "column": "area",
+          "old": 26.9,
+          "new": 29.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Antioch is a city located within the state of California, ",
+          "replace": ""
+        },
+        {
+          "file": "city.md",
+          "find": "city of Antioch has a population",
+          "replace": "city of Delmar Bay has a population"
+        },
+        {
+          "file": "city.md",
+          "find": "In Antioch, Antioch's jurisdiction",
+          "replace": "In Delmar Bay, a city located within the state of Washington, Delmar Bay's jurisdiction"
+        },
+        {
+          "file": "city.md",
+          "find": "Antioch's primary land area",
+          "replace": "Delmar Bay's primary land area"
+        },
+        {
+          "file": "city.md",
+          "find": "within Antioch's limits spans 6.9",
+          "replace": "within Delmar Bay's limits spans 9.4"
+        },
+        {
+          "file": "shipment.md",
+          "find": "destination was Antioch;",
+          "replace": "destination was Delmar Bay;"
+        },
+        {
+          "file": "shipment.md",
+          "find": "city of Antioch.",
+          "replace": "city of Delmar Bay."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 34,
+            "column": "city_name",
+            "read_mutated": "Delmar Bay",
+            "read_original": "Antioch",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "city",
+            "row": 34,
+            "column": "state",
+            "read_mutated": "Washington",
+            "read_original": "California",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "city",
+            "row": 34,
+            "column": "area",
+            "read_mutated": 29.4,
+            "read_original": 26.9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t060"
+      ],
+      "summary": "City Terre Haute: state Indiana -> Ohio",
+      "cells": [
+        {
+          "table": "city",
+          "row": 36,
+          "primary_key": {
+            "city_id": 400
+          },
+          "column": "state",
+          "old": "Indiana",
+          "new": "Ohio"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "The state of Indiana contains both the city of Terre Haute is located in the state of Indiana and Evansville",
+          "replace": "The city of Terre Haute is located in the state of Ohio, and Evansville"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 36,
+            "column": "state",
+            "read_mutated": "Ohio",
+            "read_original": "Indiana",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t061"
+      ],
+      "summary": "City Joliet: area 38.1 -> 39.6 sq mi",
+      "cells": [
+        {
+          "table": "city",
+          "row": 43,
+          "primary_key": {
+            "city_id": 457
+          },
+          "column": "area",
+          "old": 38.1,
+          "new": 39.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Joliet's total area is 38.1",
+          "replace": "Joliet's total area is 39.6"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 43,
+            "column": "area",
+            "read_mutated": 39.6,
+            "read_original": 38.1,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t062"
+      ],
+      "summary": "City Cary: population 94,536 -> 87,213",
+      "cells": [
+        {
+          "table": "city",
+          "row": 47,
+          "primary_key": {
+            "city_id": 480
+          },
+          "column": "population",
+          "old": 94536,
+          "new": 87213
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Cary is home to 94,536",
+          "replace": "Cary is home to 87,213"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 47,
+            "column": "population",
+            "read_mutated": 87213,
+            "read_original": 94536,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t063"
+      ],
+      "summary": "City Grand Rapids renamed Thornapple",
+      "cells": [
+        {
+          "table": "city",
+          "row": 50,
+          "primary_key": {
+            "city_id": 497
+          },
+          "column": "city_name",
+          "old": "Grand Rapids",
+          "new": "Thornapple"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "city of Grand Rapids is located",
+          "replace": "city of Thornapple is located"
+        },
+        {
+          "file": "city.md",
+          "find": "and Grand Rapids,",
+          "replace": "and Thornapple,"
+        },
+        {
+          "file": "city.md",
+          "find": "area of Grand Rapids is 44.6",
+          "replace": "area of Thornapple is 44.6"
+        },
+        {
+          "file": "shipment.md",
+          "find": "was Grand Rapids,",
+          "replace": "was Thornapple,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to Grand Rapids by",
+          "replace": "to Thornapple by"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 50,
+            "column": "city_name",
+            "read_mutated": "Thornapple",
+            "read_original": "Grand Rapids",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t064"
+      ],
+      "summary": "City Pueblo: state Colorado -> New Mexico",
+      "cells": [
+        {
+          "table": "city",
+          "row": 52,
+          "primary_key": {
+            "city_id": 501
+          },
+          "column": "state",
+          "old": "Colorado",
+          "new": "New Mexico"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Pueblo is situated within Colorado",
+          "replace": "Pueblo is situated within New Mexico"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 52,
+            "column": "state",
+            "read_mutated": "New Mexico",
+            "read_original": "Colorado",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t065",
+        "t066"
+      ],
+      "summary": "City Irvine renamed Las Palmitas; population 143,072 -> 168,419",
+      "cells": [
+        {
+          "table": "city",
+          "row": 53,
+          "primary_key": {
+            "city_id": 508
+          },
+          "column": "city_name",
+          "old": "Irvine",
+          "new": "Las Palmitas"
+        },
+        {
+          "table": "city",
+          "row": 53,
+          "primary_key": {
+            "city_id": 508
+          },
+          "column": "population",
+          "old": 143072,
+          "new": 168419
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "city of Irvine is located",
+          "replace": "city of Las Palmitas is located"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Irvine has a population of 143,072",
+          "replace": "city of Las Palmitas has a population of 168,419"
+        },
+        {
+          "file": "city.md",
+          "find": "city of Irvine is 46.2",
+          "replace": "city of Las Palmitas is 46.2"
+        },
+        {
+          "file": "shipment.md",
+          "find": "transported to Irvine",
+          "replace": "transported to Las Palmitas"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Inc to Irvine",
+          "replace": "Inc to Las Palmitas"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 53,
+            "column": "city_name",
+            "read_mutated": "Las Palmitas",
+            "read_original": "Irvine",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "city",
+            "row": 53,
+            "column": "population",
+            "read_mutated": 168419,
+            "read_original": 143072,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t067"
+      ],
+      "summary": "City Stockton: area 54.7 -> 55.9 sq mi",
+      "cells": [
+        {
+          "table": "city",
+          "row": 58,
+          "primary_key": {
+            "city_id": 537
+          },
+          "column": "area",
+          "old": 54.7,
+          "new": 55.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Stockton, which covers an area of 54.7",
+          "replace": "Stockton, which covers an area of 55.9"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 58,
+            "column": "area",
+            "read_mutated": 55.9,
+            "read_original": 54.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t069"
+      ],
+      "summary": "City St. Petersburg: population 248,232 -> 263,518 (initial-estimate distractor 246,000 -> 261,000)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 63,
+          "primary_key": {
+            "city_id": 566
+          },
+          "column": "population",
+          "old": 248232,
+          "new": 263518
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "approximately 246,000",
+          "replace": "approximately 261,000"
+        },
+        {
+          "file": "city.md",
+          "find": "stands at 248,232",
+          "replace": "stands at 263,518"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 63,
+            "column": "population",
+            "read_mutated": 263518,
+            "read_original": 248232,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t070"
+      ],
+      "summary": "City Denton: population 80,537 -> 92,164",
+      "cells": [
+        {
+          "table": "city",
+          "row": 65,
+          "primary_key": {
+            "city_id": 570
+          },
+          "column": "population",
+          "old": 80537,
+          "new": 92164
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Denton is 80,537",
+          "replace": "Denton is 92,164"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 65,
+            "column": "population",
+            "read_mutated": 92164,
+            "read_original": 80537,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t071"
+      ],
+      "summary": "City Louisville renamed Harrowgate",
+      "cells": [
+        {
+          "table": "city",
+          "row": 66,
+          "primary_key": {
+            "city_id": 572
+          },
+          "column": "city_name",
+          "old": "Louisville",
+          "new": "Harrowgate"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Kentucky, Louisville is",
+          "replace": "Kentucky, Harrowgate is"
+        },
+        {
+          "file": "city.md",
+          "find": "changes, Louisville's",
+          "replace": "changes, Harrowgate's"
+        },
+        {
+          "file": "city.md",
+          "find": "miles, Louisville has",
+          "replace": "miles, Harrowgate has"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to Louisville.",
+          "replace": "to Harrowgate."
+        },
+        {
+          "file": "shipment.md",
+          "find": "the shipment was Louisville, and it",
+          "replace": "the shipment was Harrowgate, and it"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the shipment was Louisville, and this",
+          "replace": "the shipment was Harrowgate, and this"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 66,
+            "column": "city_name",
+            "read_mutated": "Harrowgate",
+            "read_original": "Louisville",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t072"
+      ],
+      "summary": "City Victorville: state California -> Nevada",
+      "cells": [
+        {
+          "table": "city",
+          "row": 71,
+          "primary_key": {
+            "city_id": 591
+          },
+          "column": "state",
+          "old": "California",
+          "new": "Nevada"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "California contains the city of Victorville and the city of Palmdale",
+          "replace": "Nevada contains the city of Victorville and California contains the city of Palmdale"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 71,
+            "column": "state",
+            "read_mutated": "Nevada",
+            "read_original": "California",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t073"
+      ],
+      "summary": "City Corpus Christi: area 154.6 -> 141.4 sq mi (136 sq mi land + 3,456 acres water = 5.4 sq mi)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 80,
+          "primary_key": {
+            "city_id": 664
+          },
+          "column": "area",
+          "old": 154.6,
+          "new": 141.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "a 150 square mile section",
+          "replace": "a 136 square mile section"
+        },
+        {
+          "file": "city.md",
+          "find": "2,944 acres of water",
+          "replace": "3,456 acres of water"
+        },
+        {
+          "file": "city.md",
+          "find": "equates to 4.6 square miles, bringing its total area to 154.6",
+          "replace": "equates to 5.4 square miles, bringing its total area to 141.4"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 80,
+            "column": "area",
+            "read_mutated": 141.4,
+            "read_original": 154.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t074"
+      ],
+      "summary": "City Huntsville: state Alabama -> Tennessee (nickname form: Volunteer State)",
+      "cells": [
+        {
+          "table": "city",
+          "row": 82,
+          "primary_key": {
+            "city_id": 666
+          },
+          "column": "state",
+          "old": "Alabama",
+          "new": "Tennessee"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Also in that state, the city of Huntsville is situated in the state commonly referred to as the Heart of Dixie",
+          "replace": "Elsewhere, the city of Huntsville is situated in the state commonly referred to as the Volunteer State"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 82,
+            "column": "state",
+            "read_mutated": "Tennessee",
+            "read_original": "Alabama",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t075"
+      ],
+      "summary": "City Colorado Springs renamed Pinecrest Junction",
+      "cells": [
+        {
+          "table": "city",
+          "row": 84,
+          "primary_key": {
+            "city_id": 673
+          },
+          "column": "city_name",
+          "old": "Colorado Springs",
+          "new": "Pinecrest Junction"
+        }
+      ],
+      "edits": [
+        {
+          "file": "city.md",
+          "find": "Oklahoma, Colorado Springs is",
+          "replace": "Oklahoma, Pinecrest Junction is"
+        },
+        {
+          "file": "city.md",
+          "find": "population of Colorado Springs is 360,890,",
+          "replace": "population of Pinecrest Junction is 360,890,"
+        },
+        {
+          "file": "city.md",
+          "find": "area of Colorado Springs is 185.8",
+          "replace": "area of Pinecrest Junction is 185.8"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to Colorado Springs by",
+          "replace": "to Pinecrest Junction by"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to Colorado Springs,",
+          "replace": "to Pinecrest Junction,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "city",
+            "row": 84,
+            "column": "city_name",
+            "read_mutated": "Pinecrest Junction",
+            "read_original": "Colorado Springs",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t083"
+      ],
+      "summary": "shipment row 2 ship_date -> 2016-03-09",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 2,
+          "primary_key": {
+            "ship_id": 1025
+          },
+          "column": "ship_date",
+          "old": "2016-03-17",
+          "new": "2016-03-09"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "took place on March 17, 2016",
+          "replace": "took place on March 9, 2016"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 2,
+            "column": "ship_date",
+            "read_mutated": "2016-03-09",
+            "read_original": "2016-03-17",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t084"
+      ],
+      "summary": "shipment row 8 weight -> 4518.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 8,
+          "primary_key": {
+            "ship_id": 1754
+          },
+          "column": "weight",
+          "old": 3672.0,
+          "new": 4518.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "had a weight of 3672.0",
+          "replace": "had a weight of 4518.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 8,
+            "column": "weight",
+            "read_mutated": 4518.0,
+            "read_original": 3672.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t085"
+      ],
+      "summary": "shipment row 12 weight -> 2967.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 12,
+          "primary_key": {
+            "ship_id": 1913
+          },
+          "column": "weight",
+          "old": 3843.0,
+          "new": 2967.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "goods was 3843.0",
+          "replace": "goods was 2967.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 12,
+            "column": "weight",
+            "read_mutated": 2967.0,
+            "read_original": 3843.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t086"
+      ],
+      "summary": "shipment row 14 ship_date -> 2016-04-11",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 14,
+          "primary_key": {
+            "ship_id": 1089
+          },
+          "column": "ship_date",
+          "old": "2016-05-19",
+          "new": "2016-04-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "the nineteenth of May, two thousand sixteen",
+          "replace": "the eleventh of April, two thousand sixteen"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 14,
+            "column": "ship_date",
+            "read_mutated": "2016-04-11",
+            "read_original": "2016-05-19",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t087"
+      ],
+      "summary": "shipment row 16 weight -> 5182.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 16,
+          "primary_key": {
+            "ship_id": 1432
+          },
+          "column": "weight",
+          "old": 4338.0,
+          "new": 5182.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 4338.0",
+          "replace": "shipment was 5182.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 16,
+            "column": "weight",
+            "read_mutated": 5182.0,
+            "read_original": 4338.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t088"
+      ],
+      "summary": "shipment row 37 weight -> 2734.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 37,
+          "primary_key": {
+            "ship_id": 1890
+          },
+          "column": "weight",
+          "old": 1899.0,
+          "new": 2734.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 1899.0",
+          "replace": "shipment was 2734.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 37,
+            "column": "weight",
+            "read_mutated": 2734.0,
+            "read_original": 1899.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t089"
+      ],
+      "summary": "shipment row 44 ship_date -> 2016-10-21",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 44,
+          "primary_key": {
+            "ship_id": 1348
+          },
+          "column": "ship_date",
+          "old": "2016-11-13",
+          "new": "2016-10-21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 2016-11-13",
+          "replace": "shipment was 2016-10-21"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 44,
+            "column": "ship_date",
+            "read_mutated": "2016-10-21",
+            "read_original": "2016-11-13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t090"
+      ],
+      "summary": "shipment row 48 ship_date -> 2017-10-12",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 48,
+          "primary_key": {
+            "ship_id": 1781
+          },
+          "column": "ship_date",
+          "old": "2017-09-05",
+          "new": "2017-10-12"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 2017-09-05",
+          "replace": "shipment was 2017-10-12"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 48,
+            "column": "ship_date",
+            "read_mutated": "2017-10-12",
+            "read_original": "2017-09-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t091"
+      ],
+      "summary": "shipment row 49 weight -> 1287.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 49,
+          "primary_key": {
+            "ship_id": 1344
+          },
+          "column": "weight",
+          "old": 1944.0,
+          "new": 1287.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment being 1944.0",
+          "replace": "shipment being 1287.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 49,
+            "column": "weight",
+            "read_mutated": 1287.0,
+            "read_original": 1944.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t092"
+      ],
+      "summary": "shipment row 51 weight -> 3051.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 51,
+          "primary_key": {
+            "ship_id": 1094
+          },
+          "column": "weight",
+          "old": 2160.0,
+          "new": 3051.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "weight of 2160.0",
+          "replace": "weight of 3051.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 51,
+            "column": "weight",
+            "read_mutated": 3051.0,
+            "read_original": 2160.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t093"
+      ],
+      "summary": "shipment row 58 weight -> 3108.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 58,
+          "primary_key": {
+            "ship_id": 1270
+          },
+          "column": "weight",
+          "old": 2106.0,
+          "new": 3108.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "cargo was 2106.0",
+          "replace": "cargo was 3108.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 58,
+            "column": "weight",
+            "read_mutated": 3108.0,
+            "read_original": 2106.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t094"
+      ],
+      "summary": "shipment row 66 weight -> 4863.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 66,
+          "primary_key": {
+            "ship_id": 1080
+          },
+          "column": "weight",
+          "old": 5715.0,
+          "new": 4863.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment 1080 was 5715.0",
+          "replace": "shipment 1080 was 4863.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 66,
+            "column": "weight",
+            "read_mutated": 4863.0,
+            "read_original": 5715.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t095"
+      ],
+      "summary": "shipment row 70 ship_date -> 2017-05-27",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 70,
+          "primary_key": {
+            "ship_id": 1643
+          },
+          "column": "ship_date",
+          "old": "2017-05-31",
+          "new": "2017-05-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "May 31, 2017",
+          "replace": "May 27, 2017"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 70,
+            "column": "ship_date",
+            "read_mutated": "2017-05-27",
+            "read_original": "2017-05-31",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m081",
+      "targets": [
+        "t096"
+      ],
+      "summary": "shipment row 72 ship_date -> 2017-10-03",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 72,
+          "primary_key": {
+            "ship_id": 1882
+          },
+          "column": "ship_date",
+          "old": "2017-11-10",
+          "new": "2017-10-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "being 2017-11-10",
+          "replace": "being 2017-10-03"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 72,
+            "column": "ship_date",
+            "read_mutated": "2017-10-03",
+            "read_original": "2017-11-10",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m082",
+      "targets": [
+        "t097"
+      ],
+      "summary": "shipment row 73 weight -> 1215.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 73,
+          "primary_key": {
+            "ship_id": 1370
+          },
+          "column": "weight",
+          "old": 738.0,
+          "new": 1215.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "weight was 738.0 lbs",
+          "replace": "weight was 1215.0 lbs"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 73,
+            "column": "weight",
+            "read_mutated": 1215.0,
+            "read_original": 738.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m083",
+      "targets": [
+        "t098"
+      ],
+      "summary": "shipment row 76 ship_date -> 2017-06-13",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 76,
+          "primary_key": {
+            "ship_id": 1721
+          },
+          "column": "ship_date",
+          "old": "2017-07-24",
+          "new": "2017-06-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "July 24, 2017",
+          "replace": "June 13, 2017"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 76,
+            "column": "ship_date",
+            "read_mutated": "2017-06-13",
+            "read_original": "2017-07-24",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m084",
+      "targets": [
+        "t099"
+      ],
+      "summary": "shipment row 84 ship_date -> 2017-09-18",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 84,
+          "primary_key": {
+            "ship_id": 1875
+          },
+          "column": "ship_date",
+          "old": "2017-11-05",
+          "new": "2017-09-18"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "occurred on November 5, 2017",
+          "replace": "occurred on September 18, 2017"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 84,
+            "column": "ship_date",
+            "read_mutated": "2017-09-18",
+            "read_original": "2017-11-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m085",
+      "targets": [
+        "t100"
+      ],
+      "summary": "shipment row 86 weight -> 3596.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 86,
+          "primary_key": {
+            "ship_id": 1103
+          },
+          "column": "weight",
+          "old": 4329.0,
+          "new": 3596.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 4329.0",
+          "replace": "shipment was 3596.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 86,
+            "column": "weight",
+            "read_mutated": 3596.0,
+            "read_original": 4329.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m086",
+      "targets": [
+        "t101"
+      ],
+      "summary": "shipment row 88 weight -> 7046.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 88,
+          "primary_key": {
+            "ship_id": 1914
+          },
+          "column": "weight",
+          "old": 6129.0,
+          "new": 7046.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment 1914 was 6129.0",
+          "replace": "shipment 1914 was 7046.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 88,
+            "column": "weight",
+            "read_mutated": 7046.0,
+            "read_original": 6129.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m087",
+      "targets": [
+        "t102"
+      ],
+      "summary": "shipment row 90 weight -> 2853.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 90,
+          "primary_key": {
+            "ship_id": 1650
+          },
+          "column": "weight",
+          "old": 3717.0,
+          "new": 2853.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 3717.0",
+          "replace": "shipment was 2853.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 90,
+            "column": "weight",
+            "read_mutated": 2853.0,
+            "read_original": 3717.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m088",
+      "targets": [
+        "t103"
+      ],
+      "summary": "shipment row 92 weight -> 12618.0",
+      "cells": [
+        {
+          "table": "shipment",
+          "row": 92,
+          "primary_key": {
+            "ship_id": 1373
+          },
+          "column": "weight",
+          "old": 14472.0,
+          "new": 12618.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "shipment was 14472.0",
+          "replace": "shipment was 12618.0"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "shipment",
+            "row": 92,
+            "column": "weight",
+            "read_mutated": 12618.0,
+            "read_original": 14472.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m089",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Adel Al-Alawi zip 38106 -> 38117 (moved out of the 38106 group clause)",
+      "cells": [
+        {
+          "table": "driver",
+          "row": 4,
+          "primary_key": {
+            "driver_id": 24
+          },
+          "column": "zip_code",
+          "old": 38106,
+          "new": 38117
+        }
+      ],
+      "edits": [
+        {
+          "file": "driver.md",
+          "find": "residence is 38106, Adel Al-Alawi's address is in the 38106 zip code, and Alina Chircu lives within the 38106 zip code.",
+          "replace": "residence is 38106 and Alina Chircu lives within the 38106 zip code, while Adel Al-Alawi's address is in the 38117 zip code."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "driver",
+            "row": 4,
+            "column": "zip_code",
+            "read_mutated": 38117,
+            "read_original": 38106,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m090",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Leszek Kieltyka phone (901) 386-9194 -> (901) 372-5816",
+      "cells": [
+        {
+          "table": "driver",
+          "row": 5,
+          "primary_key": {
+            "driver_id": 25
+          },
+          "column": "phone",
+          "old": "(901) 386-9194",
+          "new": "(901) 372-5816"
+        }
+      ],
+      "edits": [
+        {
+          "file": "driver.md",
+          "find": "(901) 386-9194",
+          "replace": "(901) 372-5816"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "driver",
+            "row": 5,
+            "column": "phone",
+            "read_mutated": "(901) 372-5816",
+            "read_original": "(901) 386-9194",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m091",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Kristie Sims zip 38127 -> 38141",
+      "cells": [
+        {
+          "table": "driver",
+          "row": 9,
+          "primary_key": {
+            "driver_id": 29
+          },
+          "column": "zip_code",
+          "old": 38127,
+          "new": 38141
+        }
+      ],
+      "edits": [
+        {
+          "file": "driver.md",
+          "find": "Sims's zip code is 38127",
+          "replace": "Sims's zip code is 38141"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "driver",
+            "row": 9,
+            "column": "zip_code",
+            "read_mutated": 38141,
+            "read_original": 38127,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m092",
+      "targets": [
+        "t076"
+      ],
+      "summary": "driver Zachery Hicks last name -> Whitlock",
+      "cells": [
+        {
+          "table": "driver",
+          "row": 3,
+          "primary_key": {
+            "driver_id": 23
+          },
+          "column": "last_name",
+          "old": "Hicks",
+          "new": "Whitlock"
+        }
+      ],
+      "edits": [
+        {
+          "file": "driver.md",
+          "find": "Mr. Hicks",
+          "replace": "Mr. Whitlock"
+        },
+        {
+          "file": "driver.md",
+          "find": "file: Zachery Hicks",
+          "replace": "file: Zachery Whitlock"
+        },
+        {
+          "file": "driver.md",
+          "find": "and Zachery Hicks",
+          "replace": "and Zachery Whitlock"
+        },
+        {
+          "file": "driver.md",
+          "find": "city: Zachery Hicks",
+          "replace": "city: Zachery Whitlock"
+        },
+        {
+          "file": "driver.md",
+          "find": "Hicks listed",
+          "replace": "Whitlock listed"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks using a 2006",
+          "replace": "Whitlock using a 2006"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks The driver for this shipment was Zachery Hicks The",
+          "replace": "Whitlock The driver for this shipment was Zachery Whitlock The"
+        },
+        {
+          "file": "shipment.md",
+          "find": "was Zachery Hicks,",
+          "replace": "was Zachery Whitlock,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the shipment was Zachery Hicks",
+          "replace": "the shipment was Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "driver Zachery Hicks using a 2008",
+          "replace": "driver Zachery Whitlock using a 2008"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Driver Zachery Hicks",
+          "replace": "Driver Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks. The",
+          "replace": "Whitlock. The"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Mr. Hicks",
+          "replace": "Mr. Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks in a 2007",
+          "replace": "Whitlock in a 2007"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks in a 2010",
+          "replace": "Whitlock in a 2010"
+        },
+        {
+          "file": "shipment.md",
+          "find": "transported by Zachery Hicks",
+          "replace": "transported by Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the delivery was Zachery Hicks",
+          "replace": "the delivery was Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks, the",
+          "replace": "Whitlock, the"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks, and the",
+          "replace": "Whitlock, and the"
+        },
+        {
+          "file": "shipment.md",
+          "find": "this delivery was Zachery Hicks",
+          "replace": "this delivery was Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks in a 2009",
+          "replace": "Whitlock in a 2009"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks, for",
+          "replace": "Whitlock, for"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks, who",
+          "replace": "Whitlock, who"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks was",
+          "replace": "Whitlock was"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks;",
+          "replace": "Whitlock;"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks using a 2010",
+          "replace": "Whitlock using a 2010"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks. Hicks",
+          "replace": "Whitlock. Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the driver Zachery Hicks",
+          "replace": "the driver Zachery Whitlock"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Hicks, operating",
+          "replace": "Whitlock, operating"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "driver",
+            "row": 3,
+            "column": "last_name",
+            "read_mutated": "Whitlock",
+            "read_original": "Hicks",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m093",
+      "targets": [
+        "t080"
+      ],
+      "summary": "driver Kristie Sims first name -> Darlene",
+      "cells": [
+        {
+          "table": "driver",
+          "row": 9,
+          "primary_key": {
+            "driver_id": 29
+          },
+          "column": "first_name",
+          "old": "Kristie",
+          "new": "Darlene"
+        }
+      ],
+      "edits": [
+        {
+          "file": "driver.md",
+          "find": "Elsewhere, Kristie",
+          "replace": "Elsewhere, Darlene"
+        },
+        {
+          "file": "driver.md",
+          "find": "Kristie Sims lives",
+          "replace": "Darlene Sims lives"
+        },
+        {
+          "file": "driver.md",
+          "find": "Finally, Kristie",
+          "replace": "Finally, Darlene"
+        },
+        {
+          "file": "driver.md",
+          "find": "code, Kristie",
+          "replace": "code, Darlene"
+        },
+        {
+          "file": "driver.md",
+          "find": "for Kristie",
+          "replace": "for Darlene"
+        },
+        {
+          "file": "driver.md",
+          "find": "recorded Kristie",
+          "replace": "recorded Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims.\n\nThe",
+          "replace": "Darlene Sims.\n\nThe"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Driver Kristie",
+          "replace": "Driver Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims in a 2009",
+          "replace": "Darlene Sims in a 2009"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims in a 2006 Mack truck. For",
+          "replace": "Darlene Sims in a 2006 Mack truck. For"
+        },
+        {
+          "file": "shipment.md",
+          "find": "cargo handled by Kristie",
+          "replace": "cargo handled by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "driver was Kristie",
+          "replace": "driver was Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "task was Kristie",
+          "replace": "task was Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "The delivery was handled by Kristie Sims, who drove a 2008",
+          "replace": "The delivery was handled by Darlene Sims, who drove a 2008"
+        },
+        {
+          "file": "shipment.md",
+          "find": "by Kristie Sims driving",
+          "replace": "by Darlene Sims driving"
+        },
+        {
+          "file": "shipment.md",
+          "find": "delivery was driven by Kristie",
+          "replace": "delivery was driven by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "delivery was Kristie Sims,",
+          "replace": "delivery was Darlene Sims,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Stockton by Kristie",
+          "replace": "Stockton by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims;",
+          "replace": "Darlene Sims;"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims to",
+          "replace": "Darlene Sims to"
+        },
+        {
+          "file": "shipment.md",
+          "find": "truck, driver Kristie",
+          "replace": "truck, driver Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims on",
+          "replace": "Darlene Sims on"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims and",
+          "replace": "Darlene Sims and"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims in a 2006 Mack truck. The",
+          "replace": "Darlene Sims in a 2006 Mack truck. The"
+        },
+        {
+          "file": "shipment.md",
+          "find": "year, Kristie",
+          "replace": "year, Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "the delivery was handled by Kristie",
+          "replace": "the delivery was handled by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Meriden by Kristie",
+          "replace": "Meriden by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims, who drove a 2010",
+          "replace": "Darlene Sims, who drove a 2010"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Kristie Sims using",
+          "replace": "Darlene Sims using"
+        },
+        {
+          "file": "shipment.md",
+          "find": "to driver Kristie",
+          "replace": "to driver Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "job, Kristie",
+          "replace": "job, Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "and driven by Kristie",
+          "replace": "and driven by Darlene"
+        },
+        {
+          "file": "shipment.md",
+          "find": "with Kristie",
+          "replace": "with Darlene"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "driver",
+            "row": 9,
+            "column": "first_name",
+            "read_mutated": "Darlene",
+            "read_original": "Kristie",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m094",
+      "targets": [
+        "t082"
+      ],
+      "summary": "truck 5 (2008 Mack) make -> Volvo",
+      "cells": [
+        {
+          "table": "truck",
+          "row": 4,
+          "primary_key": {
+            "truck_id": 5
+          },
+          "column": "make",
+          "old": "Mack",
+          "new": "Volvo"
+        }
+      ],
+      "edits": [
+        {
+          "file": "shipment.md",
+          "find": "transported via a Mack truck",
+          "replace": "transported via a Volvo truck"
+        },
+        {
+          "file": "shipment.md",
+          "find": "2008 Mack,",
+          "replace": "2008 Volvo,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "2008 Mack truck. The",
+          "replace": "2008 Volvo truck. The"
+        },
+        {
+          "file": "shipment.md",
+          "find": "used was a 2008 Mack",
+          "replace": "used was a 2008 Volvo"
+        },
+        {
+          "file": "shipment.md",
+          "find": "2008 Mack truck, with",
+          "replace": "2008 Volvo truck, with"
+        },
+        {
+          "file": "shipment.md",
+          "find": "operated a 2008 Mack",
+          "replace": "operated a 2008 Volvo"
+        },
+        {
+          "file": "shipment.md",
+          "find": "Al-Alawi in a 2008 Mack truck,",
+          "replace": "Al-Alawi in a 2008 Volvo truck,"
+        },
+        {
+          "file": "shipment.md",
+          "find": "2008 Mack on",
+          "replace": "2008 Volvo on"
+        },
+        {
+          "file": "shipment.md",
+          "find": "2008 Mack truck.\n\nThe",
+          "replace": "2008 Volvo truck.\n\nThe"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "truck",
+            "row": 4,
+            "column": "make",
+            "read_mutated": "Volvo",
+            "read_original": "Mack",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Southern Pride revenue $46.797354M -> $39.512847M",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 7,
+          "primary_key": {
+            "cust_id": 721
+          },
+          "column": "annual_revenue",
+          "old": 46797354,
+          "new": 39512847
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "$46.797354 million",
+          "replace": "$39.512847 million"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1: customer.md attributes the new revenue to Palmetto Pride RV Specialist, without identifying it as Southern Pride RV Specialist."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1: customer.md attributes the new revenue to Palmetto Pride RV Specialist, without identifying it as Southern Pride RV Specialist."
+        }
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Klett & Sons Repair address 1505 South Bluff Road -> 2320 South Vail Avenue",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 15,
+          "primary_key": {
+            "cust_id": 1591
+          },
+          "column": "address",
+          "old": "1505 South Bluff Road",
+          "new": "2320 South Vail Avenue"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "street named Bluff Road; the building's specific number is one thousand, five hundred and five,",
+          "replace": "street named Vail Avenue; the building's specific number is two thousand, three hundred and twenty,"
+        },
+        {
+          "file": "customer.md",
+          "find": "this particular road is designated",
+          "replace": "this particular avenue is designated"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1: customer.md attributes the new address to Brannock & Sons Repair, without identifying it as Klett & Sons Repair."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1: customer.md attributes the new address to Brannock & Sons Repair, without identifying it as Klett & Sons Repair."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Marlin Ingram RV Center state AL -> WV (Montgomery, West Virginia)",
+      "cells": [
+        {
+          "table": "customer",
+          "row": 18,
+          "primary_key": {
+            "cust_id": 1775
+          },
+          "column": "state",
+          "old": "AL",
+          "new": "WV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "customer.md",
+          "find": "RV Center is located in the state of AL.",
+          "replace": "RV Center is located in the state of WV."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: customer.md still places Marlin Ingram in Montgomery, which city.md places in Alabama. The documents do not clearly distinguish a separate Montgomery in West Virginia."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: customer.md still places Marlin Ingram in Montgomery, which city.md places in Alabama. The documents do not clearly distinguish a separate Montgomery in West Virginia."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t013",
+      "reason": "Klett & Sons' manufacturer type is stated only inside a shared 'this classification also applies to several other businesses' list whose other members (NW RV Supply, Ziebart) are already being changed; changing it too would dissolve the list"
+    },
+    {
+      "target": "t039",
+      "reason": "state MS is entangled: the city Biloxi exists only in Mississippi and the phone text says 'Mississippi's 228 area code'; no plausible clean new state"
+    },
+    {
+      "target": "t068",
+      "reason": "the documents never state Garland's state (city.md's state roster is truncated at '<r5' before Garland/McKinney/Overland Park/Gulfport would appear)"
+    },
+    {
+      "target": "t079",
+      "reason": "Gale Oneal's city is tied to group statements (zip paragraph 'Completing their Memphis, TN addresses ... Other residents are spread across the city: ... Gale Oneal lives in the 38114 zip code') and his zip 38114 is a Memphis zip; changing only the city leaves the documents implying Memphis"
+    }
+  ]
+}

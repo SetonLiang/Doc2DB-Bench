@@ -1,0 +1,1380 @@
+{
+  "case": "transportation/case3",
+  "variant": "variant-2",
+  "source": "dataset/transportation/case3",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 35,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Airline 5251 name: UM Airlines -> Tavria Airlines",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 0,
+          "primary_key": {
+            "alid": 5251
+          },
+          "column": "name",
+          "old": "UM Airlines",
+          "new": "Tavria Airlines"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>UM Airlines</td><td>For",
+          "replace": "<tr><td>Tavria Airlines</td><td>For"
+        },
+        {
+          "file": "airlines.md",
+          "find": "ticketing, UM Airlines utilized",
+          "replace": "ticketing, Tavria Airlines utilized"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>UM Airlines</td><td>UF</td><td>UKM</td><td>UM Airlines is",
+          "replace": "<tr><td>Tavria Airlines</td><td>UF</td><td>UKM</td><td>Tavria Airlines is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>R-0</td><td>UM Airlines</td><td>UF</td><td>UKM</td><td>UKRAINE",
+          "replace": "<tr><td>R-0</td><td>Tavria Airlines</td><td>UF</td><td>UKM</td><td>UKRAINE"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline UM Airlines is",
+          "replace": "airline Tavria Airlines is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>UM Airlines</td><td>Ukraine</td><td>UM Airlines is",
+          "replace": "<tr><td>Tavria Airlines</td><td>Ukraine</td><td>Tavria Airlines is"
+        },
+        {
+          "file": "airlines.md",
+          "find": "rowspan=\"1\">UM Airlines</td>",
+          "replace": "rowspan=\"1\">Tavria Airlines</td>"
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>UM Air</td><td>UF</td>",
+          "replace": "<tr><td>Tavria Air</td><td>UF</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 0,
+            "column": "name",
+            "read_mutated": "Tavria Airlines",
+            "read_original": "UM Airlines",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Aero Charter callsign: GASLIGHT -> GALEWIND (phonetic spelling)",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 1,
+          "primary_key": {
+            "alid": 912
+          },
+          "column": "callsign",
+          "old": "GASLIGHT",
+          "new": "GALEWIND"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Golf, Alfa, Sierra, Lima, India, Golf, Hotel, Tango",
+          "replace": "Golf, Alfa, Lima, Echo, Whiskey, India, November, Delta"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 1,
+            "column": "callsign",
+            "read_mutated": "GALEWIND",
+            "read_original": "GASLIGHT",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Kostromskie avialinii IATA: K1 -> Z8",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 3,
+          "primary_key": {
+            "alid": 9344
+          },
+          "column": "iata",
+          "old": "K1",
+          "new": "Z8"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "designator K1 to",
+          "replace": "designator Z8 to"
+        },
+        {
+          "file": "airlines.md",
+          "find": "avialinii</td><td>K1</td><td>KOQ</td><td>The",
+          "replace": "avialinii</td><td>Z8</td><td>KOQ</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "designator K1 and",
+          "replace": "designator Z8 and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 3,
+            "column": "iata",
+            "read_mutated": "Z8",
+            "read_original": "K1",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Great Lakes (GX) country: Canada -> Tanzania",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 4,
+          "primary_key": {
+            "alid": 19986
+          },
+          "column": "country",
+          "old": "Canada",
+          "new": "Tanzania"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "Great Lakes (GX) is incorporated in Canada.",
+          "replace": "Great Lakes (GX) is incorporated in Tanzania."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>Canada</td><td>Great Lakes Airlines is a defunct American regional airline.",
+          "replace": "<td>Tanzania</td><td>Great Lakes Airlines is a defunct East African regional airline."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td rowspan=\"1\">Great Lakes</td>\n<td rowspan=\"1\">Canada</td>",
+          "replace": "<td rowspan=\"1\">Great Lakes</td>\n<td rowspan=\"1\">Tanzania</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 4,
+            "column": "country",
+            "read_mutated": "Tanzania",
+            "read_original": "Canada",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Safarilink Aviation ICAO: XLK -> SFV",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 7,
+          "primary_key": {
+            "alid": 4845
+          },
+          "column": "icao",
+          "old": "XLK",
+          "new": "SFV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "is XLK.",
+          "replace": "is SFV."
+        },
+        {
+          "file": "airlines.md",
+          "find": "Aviation</td><td>XLK</td><td>Africa</td><td>The",
+          "replace": "Aviation</td><td>SFV</td><td>Africa</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Aviation</td><td>—</td><td>XLK</td><td>SAFARILINK</td><td>Safarilink",
+          "replace": "Aviation</td><td>—</td><td>SFV</td><td>SAFARILINK</td><td>Safarilink"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 7,
+            "column": "icao",
+            "read_mutated": "SFV",
+            "read_original": "XLK",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Allegiant Air IATA: G4 -> Q9 (also the airline code of route 29079)",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 8,
+          "primary_key": {
+            "alid": 35
+          },
+          "column": "iata",
+          "old": "G4",
+          "new": "Q9"
+        },
+        {
+          "table": "routes",
+          "row": 1,
+          "primary_key": {
+            "rid": 29079
+          },
+          "column": "airline",
+          "old": "G4",
+          "new": "Q9"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "is G4.</td><td>The",
+          "replace": "is Q9.</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Air</td><td>G4</td><td>The",
+          "replace": "Air</td><td>Q9</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Air</td><td>G4</td><td>AAY</td><td>ALLEGIANT</td><td>Allegiant",
+          "replace": "Air</td><td>Q9</td><td>AAY</td><td>ALLEGIANT</td><td>Allegiant"
+        },
+        {
+          "file": "airlines.md",
+          "find": "rowspan=\"1\">G4</td>",
+          "replace": "rowspan=\"1\">Q9</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "as G4.",
+          "replace": "as Q9."
+        },
+        {
+          "file": "routes.md",
+          "find": "is G4.",
+          "replace": "is Q9."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 8,
+            "column": "iata",
+            "read_mutated": "Q9",
+            "read_original": "G4",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "routes",
+            "row": 1,
+            "column": "airline",
+            "read_mutated": "Q9",
+            "read_original": "G4",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Alitalia callsign: ALITALIA -> AZZURRA",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 9,
+          "primary_key": {
+            "alid": 596
+          },
+          "column": "callsign",
+          "old": "ALITALIA",
+          "new": "AZZURRA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "callsign ALITALIA for",
+          "replace": "callsign AZZURRA for"
+        },
+        {
+          "file": "airlines.md",
+          "find": "is ALITALIA.",
+          "replace": "is AZZURRA."
+        },
+        {
+          "file": "airlines.md",
+          "find": "callsign ALITALIA.",
+          "replace": "callsign AZZURRA."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<tr><td>R-9</td><td>Alitalia</td><td>AZ</td><td>AZA</td><td>ALITALIA</td><td>Alitalia",
+          "replace": "<tr><td>R-9</td><td>Alitalia</td><td>AZ</td><td>AZA</td><td>AZZURRA</td><td>Alitalia"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 9,
+            "column": "callsign",
+            "read_mutated": "AZZURRA",
+            "read_original": "ALITALIA",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Delta Air Lines ICAO: DAL -> DLX (distractor DEL kept)",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 11,
+          "primary_key": {
+            "alid": 2009
+          },
+          "column": "icao",
+          "old": "DAL",
+          "new": "DLX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "is DAL.</td><td>Delta",
+          "replace": "is DLX.</td><td>Delta"
+        },
+        {
+          "file": "airlines.md",
+          "find": "airline is DAL. Operators",
+          "replace": "airline is DLX. Operators"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Lines</td><td>DAL</td><td>The",
+          "replace": "Lines</td><td>DLX</td><td>The"
+        },
+        {
+          "file": "airlines.md",
+          "find": "Lines</td><td>DL</td><td>DAL</td><td>DELTA</td><td>Delta",
+          "replace": "Lines</td><td>DL</td><td>DLX</td><td>DELTA</td><td>Delta"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 11,
+            "column": "icao",
+            "read_mutated": "DLX",
+            "read_original": "DAL",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "easyJet callsign: EASY -> ZEST",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 12,
+          "primary_key": {
+            "alid": 2297
+          },
+          "column": "callsign",
+          "old": "EASY",
+          "new": "ZEST"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "identifier 'EASY'.",
+          "replace": "identifier 'ZEST'."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td>EZY</td><td>EASY</td>",
+          "replace": "<td>EZY</td><td>ZEST</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 12,
+            "column": "callsign",
+            "read_mutated": "ZEST",
+            "read_original": "EASY",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t010"
+      ],
+      "summary": "easyJet country: United Kingdom -> Ireland",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 12,
+          "primary_key": {
+            "alid": 2297
+          },
+          "column": "country",
+          "old": "United Kingdom",
+          "new": "Ireland"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "The airline easyJet is incorporated in the United Kingdom.",
+          "replace": "The airline easyJet is incorporated in Ireland."
+        },
+        {
+          "file": "airlines.md",
+          "find": "<td rowspan=\"1\">United Kingdom</td>",
+          "replace": "<td rowspan=\"1\">Ireland</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airlines",
+            "row": 12,
+            "column": "country",
+            "read_mutated": "Ireland",
+            "read_original": "United Kingdom",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Entebbe x: 32.44350051879883 -> 32.61980056762695",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 0,
+          "primary_key": {
+            "apid": 1187
+          },
+          "column": "x",
+          "old": 32.44350051879883,
+          "new": 32.61980056762695
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "The airport's latitude is 32.44350051879883 degrees.",
+          "replace": "The airport's latitude is 32.61980056762695 degrees."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>AF-East</td><td>32.4435</td>",
+          "replace": "<td>AF-East</td><td>32.6198</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "recorded at 32.4435 degrees.",
+          "replace": "recorded at 32.6198 degrees."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>0.0424</td><td>32.4435</td>",
+          "replace": "<td>0.0424</td><td>32.6198</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 0,
+            "column": "x",
+            "read_mutated": 32.61980056762695,
+            "read_original": 32.44350051879883,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Abu Dhabi IATA: AUH -> UDH",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 4,
+          "primary_key": {
+            "apid": 2179
+          },
+          "column": "iata",
+          "old": "AUH",
+          "new": "UDH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "code AUH.</td></tr>",
+          "replace": "code UDH.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>AUH</td><td>The",
+          "replace": "Airport</td><td>UDH</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 4,
+            "column": "iata",
+            "read_mutated": "UDH",
+            "read_original": "AUH",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Sultan Syarif Kasim II airport city: Pekanbaru -> Dumai",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 5,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "city",
+          "old": "Pekanbaru",
+          "new": "Dumai"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "of Pekanbaru.",
+          "replace": "of Dumai."
+        },
+        {
+          "file": "airports.md",
+          "find": "serves Pekanbaru,",
+          "replace": "serves Dumai,"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>Pekanbaru</td><td>Indonesia</td><td>The",
+          "replace": "Airport</td><td>Dumai</td><td>Indonesia</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 5,
+            "column": "city",
+            "read_mutated": "Dumai",
+            "read_original": "Pekanbaru",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Sultan Syarif Kasim II airport IATA: PKU -> SQK",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 5,
+          "primary_key": {
+            "apid": 3273
+          },
+          "column": "iata",
+          "old": "PKU",
+          "new": "SQK"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "as PKU.</td></tr>",
+          "replace": "as SQK.</td></tr>"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>PKU</td><td>The",
+          "replace": "Airport</td><td>SQK</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 5,
+            "column": "iata",
+            "read_mutated": "SQK",
+            "read_original": "PKU",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Atlanta x: -84.4281005859375 -> -84.36589813232422",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 8,
+          "primary_key": {
+            "apid": 3682
+          },
+          "column": "x",
+          "old": -84.4281005859375,
+          "new": -84.36589813232422
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-84.4281005859375",
+          "replace": "-84.36589813232422"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>NA-East</td><td>-84.4281</td>",
+          "replace": "<td>NA-East</td><td>-84.3659</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 8,
+            "column": "x",
+            "read_mutated": -84.36589813232422,
+            "read_original": -84.4281005859375,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Honolulu x: -157.9219970703125 -> -158.072998046875",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 9,
+          "primary_key": {
+            "apid": 3728
+          },
+          "column": "x",
+          "old": -157.9219970703125,
+          "new": -158.072998046875
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-157.9219970703125",
+          "replace": "-158.072998046875"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 9,
+            "column": "x",
+            "read_mutated": -158.072998046875,
+            "read_original": -157.9219970703125,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Ngurah Rai elevation: 14 ft -> 33 ft",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "elevation",
+          "old": 14,
+          "new": 33
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "<td>WADD</td>\n<td>Ngurah Rai (Bali) International Airport</td>\n<td>14</td>",
+          "replace": "<td>WADD</td>\n<td>Ngurah Rai (Bali) International Airport</td>\n<td>33</td>"
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>14</td><td>~4.3</td><td>Ngurah Rai International Airport has an official elevation of 14 feet above sea level. This elevation is equivalent to approximately 4.3 meters.",
+          "replace": "<td>33</td><td>~10.1</td><td>Ngurah Rai International Airport has an official elevation of 33 feet above sea level. This elevation is equivalent to approximately 10.1 meters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "elevation",
+            "read_mutated": 33,
+            "read_original": 14,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Ngurah Rai y: -8.7481698989868 -> -8.80153000354767",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 11,
+          "primary_key": {
+            "apid": 3940
+          },
+          "column": "y",
+          "old": -8.7481698989868,
+          "new": -8.80153000354767
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-8.7481698989868",
+          "replace": "-8.80153000354767"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 11,
+            "column": "y",
+            "read_mutated": -8.80153000354767,
+            "read_original": -8.7481698989868,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Stavanger IATA: SVG -> SJV",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 13,
+          "primary_key": {
+            "apid": 666
+          },
+          "column": "iata",
+          "old": "SVG",
+          "new": "SJV"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "code SVG for",
+          "replace": "code SJV for"
+        },
+        {
+          "file": "airports.md",
+          "find": "Sola</td><td>SVG</td><td>The",
+          "replace": "Sola</td><td>SJV</td><td>The"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 13,
+            "column": "iata",
+            "read_mutated": "SJV",
+            "read_original": "SVG",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Los Angeles ICAO: KLAX -> KQLX",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 19,
+          "primary_key": {
+            "apid": 3484
+          },
+          "column": "icao",
+          "old": "KLAX",
+          "new": "KQLX"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "(LAX/KLAX)</td><td>The",
+          "replace": "(LAX/KQLX)</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "Airport</td><td>KLAX /",
+          "replace": "Airport</td><td>KQLX /"
+        },
+        {
+          "file": "airports.md",
+          "find": "code KLAX.",
+          "replace": "code KQLX."
+        },
+        {
+          "file": "airports.md",
+          "find": "<td>KLAX</td>",
+          "replace": "<td>KQLX</td>"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 19,
+            "column": "icao",
+            "read_mutated": "KQLX",
+            "read_original": "KLAX",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Cincinnati y: 39.0488014221 -> 39.1374015808",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 20,
+          "primary_key": {
+            "apid": 3488
+          },
+          "column": "y",
+          "old": 39.0488014221,
+          "new": 39.1374015808
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "America</td><td>39.0488014221</td><td>The",
+          "replace": "America</td><td>39.1374015808</td><td>The"
+        },
+        {
+          "file": "airports.md",
+          "find": "is 39.0488014221.",
+          "replace": "is 39.1374015808."
+        },
+        {
+          "file": "airports.md",
+          "find": "approximately 39.05 degrees",
+          "replace": "approximately 39.14 degrees"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 20,
+            "column": "y",
+            "read_mutated": 39.1374015808,
+            "read_original": 39.0488014221,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Hector elevation: 902 ft (274.93 m) -> 943 ft (287.43 m)",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 23,
+          "primary_key": {
+            "apid": 4292
+          },
+          "column": "elevation",
+          "old": 902,
+          "new": 943
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "Hector International Airport is recorded as 274.93 meters.",
+          "replace": "Hector International Airport is recorded as 287.43 meters."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 23,
+            "column": "elevation",
+            "read_mutated": 943,
+            "read_original": 902,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Hector x: -96.81580352783203 -> -96.73570251464844",
+      "cells": [
+        {
+          "table": "airports",
+          "row": 23,
+          "primary_key": {
+            "apid": 4292
+          },
+          "column": "x",
+          "old": -96.81580352783203,
+          "new": -96.73570251464844
+        }
+      ],
+      "edits": [
+        {
+          "file": "airports.md",
+          "find": "-96.81580352783203",
+          "replace": "-96.73570251464844"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "airports",
+            "row": 23,
+            "column": "x",
+            "read_mutated": -96.73570251464844,
+            "read_original": -96.81580352783203,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Route 36725 src_ap: record takes the ICAO code, IAH -> KIAH",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 3,
+          "primary_key": {
+            "rid": 36725
+          },
+          "column": "src_ap",
+          "old": "IAH",
+          "new": "KIAH"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "Hartsfield Jackson Atlanta International Airport (ATL)</td>\n<td>IAH</td>",
+          "replace": "Hartsfield Jackson Atlanta International Airport (ATL)</td>\n<td>KIAH</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "The flight's data record requires the 3-letter IATA code for the `src_ap` field. Therefore, the source airport code is entered as IAH.",
+          "replace": "The flight's data record requires the 4-letter ICAO code for the `src_ap` field. Therefore, the source airport code is entered as KIAH."
+        },
+        {
+          "file": "routes.md",
+          "find": "and the flight's data record requires the 3-letter IATA code for the `src_ap` field.",
+          "replace": "and the flight's data record requires the 4-letter ICAO code for the `src_ap` field."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 3,
+            "column": "src_ap",
+            "read_mutated": "KIAH",
+            "read_original": "IAH",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Route 892 airline identifier: 3 -> 8 (obsolete 5 kept)",
+      "cells": [
+        {
+          "table": "routes",
+          "row": 4,
+          "primary_key": {
+            "rid": 892
+          },
+          "column": "airline",
+          "old": "3",
+          "new": "8"
+        }
+      ],
+      "edits": [
+        {
+          "file": "routes.md",
+          "find": "listing the airline identifier as 3.",
+          "replace": "listing the airline identifier as 8."
+        },
+        {
+          "file": "routes.md",
+          "find": "<td>Sichuan Airlines</td>\n<td>3</td>",
+          "replace": "<td>Sichuan Airlines</td>\n<td>8</td>"
+        },
+        {
+          "file": "routes.md",
+          "find": "now correctly recorded as 3.",
+          "replace": "now correctly recorded as 8."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "routes",
+            "row": 4,
+            "column": "airline",
+            "read_mutated": "8",
+            "read_original": "3",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m011",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Royal Air Maroc active: Y -> N",
+      "cells": [
+        {
+          "table": "airlines",
+          "row": 16,
+          "primary_key": {
+            "alid": 4248
+          },
+          "column": "active",
+          "old": "Y",
+          "new": "N"
+        }
+      ],
+      "edits": [
+        {
+          "file": "airlines.md",
+          "find": "The airline continues to be operational.",
+          "replace": "The airline is now defunct."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: airlines.md:79 still describes Royal Air Maroc’s hub as serving its transatlantic operations, and line 130 describes ongoing operational flight-plan filings. These support active status and conflict with the new defunct designation."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: airlines.md:79 still describes Royal Air Maroc’s hub as serving its transatlantic operations, and line 130 describes ongoing operational flight-plan filings. These support active status and conflict with the new defunct designation."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t035",
+      "reason": "codeshare only takes 'Y' or empty; the only other value is null/empty, which the tooling does not accept as a new value"
+    },
+    {
+      "target": "t012",
+      "reason": "US Airways' country is implied by its name, its 'U S AIR' callsign and its FAA certificate history; any other country would be implausible"
+    },
+    {
+      "target": "t013",
+      "reason": "Entebbe's country is entangled with many mentions (Uganda CAA, Kampala, 'gateway for Uganda') across airports.md and routes.md; another country would be implausible"
+    },
+    {
+      "target": "t015",
+      "reason": "Zagreb Airport's country is tied to Croatia Airlines, the Croatian agencies and 'Croatia's primary civil aviation hub'; another country would be implausible"
+    },
+    {
+      "target": "t021",
+      "reason": "the city is embedded in the airport's name (Chicago O'Hare International Airport), another cell repeated across all documents"
+    },
+    {
+      "target": "t022",
+      "reason": "ORD is also the destination code of route 59281 in many routes.md statements and is mirrored by the unchanged ICAO code KORD"
+    },
+    {
+      "target": "t026",
+      "reason": "LAX's country is implied by the city, FAA oversight and Los Angeles World Airports mentions; another country would be implausible"
+    },
+    {
+      "target": "t029",
+      "reason": "IAH's country is implied by Harris County, Texas, the Texas hub directive and FAA/CFR mentions; another country would be implausible"
+    },
+    {
+      "target": "t030",
+      "reason": "Hector's country is implied by 'Fargo, North Dakota', the Air National Guard and FAA mentions; another country would be implausible"
+    }
+  ]
+}

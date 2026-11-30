@@ -1,0 +1,2060 @@
+{
+  "case": "finance/case8",
+  "variant": "variant-3",
+  "source": "dataset/finance/case8",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 38,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Coupon 7: coupon_amount 508.44 -> 513.71 (500.00 + corrected service charge 13.71)",
+      "cells": [
+        {
+          "table": "Discount_Coupons",
+          "row": 6,
+          "primary_key": {
+            "coupon_id": 7
+          },
+          "column": "coupon_amount",
+          "old": 508.44,
+          "new": 513.71
+        }
+      ],
+      "edits": [
+        {
+          "file": "Discount_Coupons.md",
+          "find": "recording the actual service charge as $8.44",
+          "replace": "recording the actual service charge as $13.71"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Discount_Coupons",
+            "row": 6,
+            "column": "coupon_amount",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Coupon 10: coupon_amount 175.94 -> 192.63",
+      "cells": [
+        {
+          "table": "Discount_Coupons",
+          "row": 9,
+          "primary_key": {
+            "coupon_id": 10
+          },
+          "column": "coupon_amount",
+          "old": 175.94,
+          "new": 192.63
+        }
+      ],
+      "edits": [
+        {
+          "file": "Discount_Coupons.md",
+          "find": "a coupon valued at 175.94",
+          "replace": "a coupon valued at 192.63"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Discount_Coupons",
+            "row": 9,
+            "column": "coupon_amount",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Customer 1 Homenick: gender_mf 0 -> 1",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "gender_mf",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "our personnel database encodes gender as a digit, wherein '0' represents 'Male.'",
+          "replace": "our personnel database encodes Mr. Homenick's gender as a digit, wherein '1' represents 'Male.'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 0,
+            "column": "gender_mf",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Customer 3: first_name Rosalee -> Ramona",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 2,
+          "primary_key": {
+            "customer_id": 3
+          },
+          "column": "first_name",
+          "old": "Rosalee",
+          "new": "Ramona"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Meanwhile, Rosalee ",
+          "replace": "Meanwhile, Ramona "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Rosalee. ",
+          "replace": "Ramona. "
+        },
+        {
+          "file": "Customers.md",
+          "find": "of Rosalee ",
+          "replace": "of Ramona "
+        },
+        {
+          "file": "Customers.md",
+          "find": "name Rosalee ",
+          "replace": "name Ramona "
+        },
+        {
+          "file": "Customers.md",
+          "find": "like Rosalee ",
+          "replace": "like Ramona "
+        },
+        {
+          "file": "Customers.md",
+          "find": "to Rosalee Kessler ",
+          "replace": "to Ramona Kessler "
+        },
+        {
+          "file": "Customers.md",
+          "find": "\nRosalee ",
+          "replace": "\nRamona "
+        },
+        {
+          "file": "Customers.md",
+          "find": "to Rosalee Kessler. ",
+          "replace": "to Ramona Kessler. "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Rosalee's ",
+          "replace": "Ramona's "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "like Rosalee Kessler ",
+          "replace": "like Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Rosalee Kessler’s ",
+          "replace": "of Ramona Kessler’s "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the customer Rosalee Kessler, ",
+          "replace": "the customer Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "example, Rosalee ",
+          "replace": "example, Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "a review of Rosalee Kessler's account history ",
+          "replace": "a review of Ramona Kessler's account history "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "file for Rosalee Kessler, ",
+          "replace": "file for Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "returned by Rosalee Kessler. ",
+          "replace": "returned by Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "that Rosalee ",
+          "replace": "that Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "in Rosalee ",
+          "replace": "in Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "history of Rosalee Kessler, ",
+          "replace": "history of Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "is named Rosalee Kessler. ",
+          "replace": "is named Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "from customer Rosalee Kessler ",
+          "replace": "from customer Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "return for Rosalee Kessler. ",
+          "replace": "return for Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Rosalee Kessler. ",
+          "replace": "of Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "account for Rosalee Kessler ",
+          "replace": "account for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer named Rosalee Kessler destined ",
+          "replace": "customer named Ramona Kessler destined "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "case of Rosalee Kessler, ",
+          "replace": "case of Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "initiated for Rosalee Kessler ",
+          "replace": "initiated for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "submitted by Rosalee Kessler. ",
+          "replace": "submitted by Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "cadence. Rosalee ",
+          "replace": "cadence. Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "2018—including Rosalee ",
+          "replace": "2018—including Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for Rosalee concluded ",
+          "replace": "for Ramona concluded "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "reservation for Rosalee Kessler ",
+          "replace": "reservation for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "For Rosalee ",
+          "replace": "For Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "record. Rosalee ",
+          "replace": "record. Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "The customer Rosalee Kessler ",
+          "replace": "The customer Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "instance, customer Rosalee Kessler ",
+          "replace": "instance, customer Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "completed for Rosalee Kessler, ",
+          "replace": "completed for Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "to Rosalee Kessler’s ",
+          "replace": "to Ramona Kessler’s "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "tied to Rosalee Kessler ",
+          "replace": "tied to Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer named Rosalee Kessler. No ",
+          "replace": "customer named Ramona Kessler. No "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "record for Rosalee Kessler ",
+          "replace": "record for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "by customer Rosalee Kessler is ",
+          "replace": "by customer Ramona Kessler is "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the customer Rosalee Kessler ",
+          "replace": "the customer Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "like Rosalee Kessler, ",
+          "replace": "like Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the customer Rosalee Kessler. ",
+          "replace": "the customer Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "For customer Rosalee Kessler, ",
+          "replace": "For customer Ramona Kessler, "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "statement for Rosalee Kessler ",
+          "replace": "statement for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer named Rosalee Kessler. An ",
+          "replace": "customer named Ramona Kessler. An "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customers like Rosalee Kessler. ",
+          "replace": "customers like Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "members, like Rosalee Kessler. ",
+          "replace": "members, like Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "clients, Rosalee ",
+          "replace": "clients, Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "customer named Rosalee Kessler was ",
+          "replace": "customer named Ramona Kessler was "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "is Rosalee ",
+          "replace": "is Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "of Rosalee Kessler ",
+          "replace": "of Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "belonging to Rosalee Kessler ",
+          "replace": "belonging to Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "charges. Rosalee ",
+          "replace": "charges. Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "associated with Rosalee Kessler reflects ",
+          "replace": "associated with Ramona Kessler reflects "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "associated with Rosalee Kessler has ",
+          "replace": "associated with Ramona Kessler has "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "outstanding for Rosalee Kessler ",
+          "replace": "outstanding for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "specifics, Rosalee ",
+          "replace": "specifics, Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "$45.94. Rosalee ",
+          "replace": "$45.94. Ramona "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "a review of Rosalee Kessler's account was ",
+          "replace": "a review of Ramona Kessler's account was "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "processed for Rosalee Kessler ",
+          "replace": "processed for Ramona Kessler "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "for customer Rosalee Kessler. ",
+          "replace": "for customer Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "processed for Rosalee Kessler. ",
+          "replace": "processed for Ramona Kessler. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "by customer Rosalee Kessler was ",
+          "replace": "by customer Ramona Kessler was "
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 2,
+            "column": "first_name",
+            "read_mutated": "Ramona",
+            "read_original": "Rosalee",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Customer 5 Ericka Greenholt: date_last_hire 2018-02-25 04:40:15 -> 2018-02-22 19:06:44",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 4,
+          "primary_key": {
+            "customer_id": 5
+          },
+          "column": "date_last_hire",
+          "old": "2018-02-25 04:40:15",
+          "new": "2018-02-22 19:06:44"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "The most recent hiring date for Ericka Greenholt was on February 25, 2018. Her official hire was logged at 4 hours, 40 minutes, and 15 seconds past midnight",
+          "replace": "The most recent hiring date for Ericka Greenholt was on February 22, 2018. Her official hire was logged at 19 hours, 6 minutes, and 44 seconds past midnight"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 4,
+            "column": "date_last_hire",
+            "read_mutated": "2018-02-22 19:06:44",
+            "read_original": "2018-02-25 04:40:15",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Customer 7 Marilou Strosin: date_became_customer 2015-12-16 08:05:53 -> 2015-11-23 14:52:08 (provisional distractor moved too)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 6,
+          "primary_key": {
+            "customer_id": 7
+          },
+          "column": "date_became_customer",
+          "old": "2015-12-16 08:05:53",
+          "new": "2015-11-23 14:52:08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "mistakenly logged as December 15, 2015",
+          "replace": "mistakenly logged as November 22, 2015"
+        },
+        {
+          "file": "Customers.md",
+          "find": "solidified as 2015-12-16 08:05:53",
+          "replace": "solidified as 2015-11-23 14:52:08"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 6,
+            "column": "date_became_customer",
+            "read_mutated": "2015-11-23 14:52:08",
+            "read_original": "2015-12-16 08:05:53",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Customer 14 Tyler Breitenberg: good -> bad",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 13,
+          "primary_key": {
+            "customer_id": 14
+          },
+          "column": "good_or_bad_customer",
+          "old": "good",
+          "new": "bad"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "To illustrate, the file for Tyler Breitenberg is marked with a 'Prime' customer classification.",
+          "replace": "By contrast, the file for Tyler Breitenberg carries no 'Prime' classification and has instead been assigned status code '0'."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Customers",
+            "row": 13,
+            "column": "good_or_bad_customer",
+            "read_mutated": "bad",
+            "read_original": "good",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Booking 4: amount_of_refund 100.78 -> 117.46",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 3,
+          "primary_key": {
+            "booking_id": 4
+          },
+          "column": "amount_of_refund",
+          "old": 100.78,
+          "new": 117.46
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "for the amount of 100.78",
+          "replace": "for the amount of 117.46"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 3,
+            "column": "amount_of_refund",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Booking 6: amount_payable 209.41 -> 247.18",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 6
+          },
+          "column": "amount_payable",
+          "old": 209.41,
+          "new": 247.18
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "two hundred nine dollars and forty-one cents",
+          "replace": "two hundred forty-seven dollars and eighteen cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 5,
+            "column": "amount_payable",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Booking 7: count_hired 236 -> 417",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 6,
+          "primary_key": {
+            "booking_id": 7
+          },
+          "column": "count_hired",
+          "old": "236",
+          "new": "417"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "responsible for a total of 236 hires",
+          "replace": "responsible for a total of 417 hires"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 6,
+            "column": "count_hired",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020"
+      ],
+      "summary": "Booking 13 (Elinore Crona): booking_status_code Provisional -> Confirmed",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 12,
+          "primary_key": {
+            "booking_id": 13
+          },
+          "column": "booking_status_code",
+          "old": "Provisional",
+          "new": "Confirmed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "reflecting smooth transactional handling despite a provisional booking status. Indeed, our records indicate that the booking status for the customer Elinore Crona is Provisional, indicating the reservation is awaiting a final step towards full confirmation, yet under the priority scheme, it effectively advances more swiftly than typical provisional cases.",
+          "replace": "reflecting smooth transactional handling. Indeed, our records indicate that the booking status for the customer Elinore Crona is Confirmed, indicating the reservation is fully secured, the priority scheme having carried it past the provisional stage more swiftly than typical cases."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Bookings",
+            "row": 12,
+            "column": "booking_status_code",
+            "read_mutated": "Confirmed",
+            "read_original": "Provisional",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Product 1 Book collection C: daily_hire_cost 26.15 -> 28.40 (25.00 + 3.40)",
+      "cells": [
+        {
+          "table": "Products_for_Hire",
+          "row": 0,
+          "primary_key": {
+            "product_id": 1
+          },
+          "column": "daily_hire_cost",
+          "old": 26.15,
+          "new": 28.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_for_Hire.md",
+          "find": "fee of $1.15 applies to this collection, bringing your effective daily total to $26.15",
+          "replace": "fee of $3.40 applies to this collection, bringing your effective daily total to $28.40"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_for_Hire",
+            "row": 0,
+            "column": "daily_hire_cost",
+            "read_mutated": 28.4,
+            "read_original": 26.15,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Product 4 DVD collection A: daily_hire_cost 18.5 -> 22.75",
+      "cells": [
+        {
+          "table": "Products_for_Hire",
+          "row": 3,
+          "primary_key": {
+            "product_id": 4
+          },
+          "column": "daily_hire_cost",
+          "old": 18.5,
+          "new": 22.75
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_for_Hire.md",
+          "find": "a daily hire cost of precisely 18.5",
+          "replace": "a daily hire cost of precisely 22.75"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_for_Hire",
+            "row": 3,
+            "column": "daily_hire_cost",
+            "read_mutated": 22.75,
+            "read_original": 18.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Payment 1: payment_date 2018-03-09 16:28:00 -> 2018-03-14 19:51:29",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 0,
+          "primary_key": {
+            "payment_id": 1
+          },
+          "column": "payment_date",
+          "old": "2018-03-09 16:28:00",
+          "new": "2018-03-14 19:51:29"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "one year and nine months, plus an additional four days, after",
+          "replace": "one year and nine months, plus an additional nine days, after"
+        },
+        {
+          "file": "Payments.md",
+          "find": "exactly eleven hours, nine minutes, and forty-three seconds after",
+          "replace": "exactly fourteen hours, thirty-three minutes, and twelve seconds after"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 0,
+            "column": "payment_date",
+            "read_mutated": "2018-03-14 19:51:29",
+            "read_original": "2018-03-09 16:28:00",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Payment 3: amount_due 840.06 -> 793.51",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 2,
+          "primary_key": {
+            "payment_id": 3
+          },
+          "column": "amount_due",
+          "old": 840.06,
+          "new": 793.51
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "was recorded as 84,006 cents",
+          "replace": "was recorded as 79,351 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 2,
+            "column": "amount_due",
+            "read_mutated": 793.51,
+            "read_original": 840.06,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Payment 7: payment_date 2018-03-02 06:25:45 -> 2018-03-07 09:12:38",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 6,
+          "primary_key": {
+            "payment_id": 7
+          },
+          "column": "payment_date",
+          "old": "2018-03-02 06:25:45",
+          "new": "2018-03-07 09:12:38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "at 6:25:45 AM on the 61st day of 2018",
+          "replace": "at 9:12:38 AM on the 66th day of 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Payments",
+            "row": 6,
+            "column": "payment_date",
+            "read_mutated": "2018-03-07 09:12:38",
+            "read_original": "2018-03-02 06:25:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Products_Booked (booking 10, DVD collection A): booked_amount 123.43 -> 146.82",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 10,
+            "product_id": 4
+          },
+          "column": "booked_amount",
+          "old": 123.43,
+          "new": 146.82
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "a total charge of 12,343 cents",
+          "replace": "a total charge of 14,682 cents"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "registered as 12343 cents",
+          "replace": "registered as 14682 cents"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 5,
+            "column": "booked_amount",
+            "read_mutated": 146.82,
+            "read_original": 123.43,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Products_Booked (booking 11, DVD collection B): booked_count 3 -> 6 (8 - 2)",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 7,
+          "primary_key": {
+            "booking_id": 11,
+            "product_id": 5
+          },
+          "column": "booked_count",
+          "old": 3,
+          "new": 6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "Order #781, was initially created for 5 items",
+          "replace": "Order #781, was initially created for 8 items"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 7,
+            "column": "booked_count",
+            "read_mutated": 6,
+            "read_original": 3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Products_Booked (booking 15, Book collection C): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 9,
+          "primary_key": {
+            "booking_id": 15,
+            "product_id": 1
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "have been successfully closed through timely return processing (). This booking's return status was noted as 'On-Time,' corresponding to the systematic status code of zero that signifies punctuality and reinforces",
+          "replace": "have been closed only after a late return (). This booking's return status was noted as 'Overdue,' corresponding to the systematic status code of one that signifies a missed due date and reinforces"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "Its return status was noted as 'On-Time', mapped internally to code 0.",
+          "replace": "Its return status was noted as 'Overdue', mapped internally to code 1."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 9,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Products_Booked (booking 2, DVD collection A): booked_count 9 -> 11 (17 - 6)",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 10,
+          "primary_key": {
+            "booking_id": 2,
+            "product_id": 4
+          },
+          "column": "booked_count",
+          "old": 9,
+          "new": 11
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "initially reported 15 items",
+          "replace": "initially reported 17 items"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "the final nine-item manifest",
+          "replace": "the final eleven-item manifest"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "dispute changes. A booking for the 'DVD collection A' was confirmed with a start time of 11:42:31 on 2017-06-16. The original manifest for this booking listed a total of 15 items.",
+          "replace": "dispute changes. A booking for the 'DVD collection A' was confirmed with a start time of 11:42:31 on 2017-06-16. The original manifest for this booking listed a total of 17 items."
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "nine-item manifest was locked and forwarded to the dispatch queue. IMPORTANT: If you believe your item count has been adjusted in error, contact the reservations desk within 48 hours of your booking confirmation to initiate a review.\n\nIn the domain",
+          "replace": "eleven-item manifest was locked and forwarded to the dispatch queue. IMPORTANT: If you believe your item count has been adjusted in error, contact the reservations desk within 48 hours of your booking confirmation to initiate a review.\n\nIn the domain"
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "\n\nA booking for the 'DVD collection A' was confirmed with a start time of 11:42:31 on 2017-06-16. The original manifest for this booking listed a total of 15 items.",
+          "replace": "\n\nA booking for the 'DVD collection A' was confirmed with a start time of 11:42:31 on 2017-06-16. The original manifest for this booking listed a total of 17 items."
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "nine-item manifest was locked and forwarded to the dispatch queue. IMPORTANT: If you believe your item count has been adjusted in error, contact the reservations desk within 48 hours of your booking confirmation to initiate a review.\n\n## PREMIUM",
+          "replace": "eleven-item manifest was locked and forwarded to the dispatch queue. IMPORTANT: If you believe your item count has been adjusted in error, contact the reservations desk within 48 hours of your booking confirmation to initiate a review.\n\n## PREMIUM"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 10,
+            "column": "booked_count",
+            "read_mutated": 11,
+            "read_original": 9,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Products_Booked (booking 1, Book collection B): booked_count 5 -> 8",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 11,
+          "primary_key": {
+            "booking_id": 1,
+            "product_id": 2
+          },
+          "column": "booked_count",
+          "old": 5,
+          "new": 8
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "booked count was 5.",
+          "replace": "booked count was 8."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 11,
+            "column": "booked_count",
+            "read_mutated": 8,
+            "read_original": 5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Products_Booked (booking 1, Book collection B): returned_late_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 11,
+          "primary_key": {
+            "booking_id": 1,
+            "product_id": 2
+          },
+          "column": "returned_late_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "returned according to schedule, highlighting another instance of effective borrower compliance",
+          "replace": "returned after its due date, highlighting an instance where borrower compliance lapsed"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Products_Booked",
+            "row": 11,
+            "column": "returned_late_yn",
+            "read_mutated": "1",
+            "read_original": "0",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Customer 1: first_name Geovany -> Anselm (namesake distractors renamed too)",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 0,
+          "primary_key": {
+            "customer_id": 1
+          },
+          "column": "first_name",
+          "old": "Geovany",
+          "new": "Anselm"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "these, Geovany ",
+          "replace": "these, Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "to Geovany ",
+          "replace": "to Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Geovany: ",
+          "replace": "Anselm: "
+        },
+        {
+          "file": "Customers.md",
+          "find": "employee Geovany ",
+          "replace": "employee Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Geovany. ",
+          "replace": "Anselm. "
+        },
+        {
+          "file": "Customers.md",
+          "find": "second Geovany ",
+          "replace": "second Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "the Geovany ",
+          "replace": "the Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "named Geovany ",
+          "replace": "named Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "for Geovany ",
+          "replace": "for Anselm "
+        },
+        {
+          "file": "Customers.md",
+          "find": "alongside Geovany ",
+          "replace": "alongside Anselm "
+        },
+        {
+          "file": "Payments.md",
+          "find": "by Geovany Homenick ",
+          "replace": "by Anselm Homenick "
+        },
+        {
+          "file": "Payments.md",
+          "find": "schedule. Geovany ",
+          "replace": "schedule. Anselm "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Mr. Geovany ",
+          "replace": "Mr. Anselm "
+        },
+        {
+          "file": "Payments.md",
+          "find": "by Geovany Homenick. ",
+          "replace": "by Anselm Homenick. "
+        },
+        {
+          "file": "Payments.md",
+          "find": "named Geovany ",
+          "replace": "named Anselm "
+        },
+        {
+          "file": "Payments.md",
+          "find": "to Geovany ",
+          "replace": "to Anselm "
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: also renames explicitly separate people, including Carter and the second client in another regional partition. These changes exceed Customer 1’s first name."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: also renames explicitly separate people, including Carter and the second client in another regional partition. These changes exceed Customer 1’s first name."
+        }
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005"
+      ],
+      "summary": "Customer 2 Jailyn Gerlach: date_last_hire 2018-01-30 04:47:13 -> 2018-02-08 13:22:57",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 1,
+          "primary_key": {
+            "customer_id": 2
+          },
+          "column": "date_last_hire",
+          "old": "2018-01-30 04:47:13",
+          "new": "2018-02-08 13:22:57"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "officially assigned to this cohort is 2018-01-30 04:47:13",
+          "replace": "officially assigned to this cohort is 2018-02-08 13:22:57"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changes the shared last-hire timestamp for the entire Gerlach cohort, not just Jailyn."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changes the shared last-hire timestamp for the entire Gerlach cohort, not just Jailyn."
+        }
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Customer 15 Jamir: last_name Schroeder -> Vandermeer",
+      "cells": [
+        {
+          "table": "Customers",
+          "row": 14,
+          "primary_key": {
+            "customer_id": 15
+          },
+          "column": "last_name",
+          "old": "Schroeder",
+          "new": "Vandermeer"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Customers.md",
+          "find": "Schroeder's ",
+          "replace": "Vandermeer's "
+        },
+        {
+          "file": "Customers.md",
+          "find": "Schroeder’s ",
+          "replace": "Vandermeer’s "
+        },
+        {
+          "file": "Customers.md",
+          "find": "for Jamir Schroeder was created ",
+          "replace": "for Jamir Vandermeer was created "
+        },
+        {
+          "file": "Customers.md",
+          "find": "for Jamir Schroeder was February ",
+          "replace": "for Jamir Vandermeer was February "
+        },
+        {
+          "file": "Payments.md",
+          "find": "of Jamir Schroeder. This kind ",
+          "replace": "of Jamir Vandermeer. This kind "
+        },
+        {
+          "file": "Payments.md",
+          "find": "the Schroeder ",
+          "replace": "the Vandermeer "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Schroeder, ",
+          "replace": "Vandermeer, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "that Schroeder’s ",
+          "replace": "that Vandermeer’s "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder. You'll ",
+          "replace": "Jamir Vandermeer. You'll "
+        },
+        {
+          "file": "Payments.md",
+          "find": "The Schroeder account ",
+          "replace": "The Vandermeer account "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder placed ",
+          "replace": "Jamir Vandermeer placed "
+        },
+        {
+          "file": "Payments.md",
+          "find": "The Schroeder case ",
+          "replace": "The Vandermeer case "
+        },
+        {
+          "file": "Payments.md",
+          "find": "of Jamir Schroeder. This early-hour ",
+          "replace": "of Jamir Vandermeer. This early-hour "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder’s booking, ",
+          "replace": "Jamir Vandermeer’s booking, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder. One ",
+          "replace": "Jamir Vandermeer. One "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Schroeder's ",
+          "replace": "Vandermeer's "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder. A ",
+          "replace": "Jamir Vandermeer. A "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder’s booking ",
+          "replace": "Jamir Vandermeer’s booking "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder at ",
+          "replace": "Jamir Vandermeer at "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Jamir Schroeder’s April ",
+          "replace": "Jamir Vandermeer’s April "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder, and ",
+          "replace": "Jamir Vandermeer, and "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder illustrates ",
+          "replace": "Jamir Vandermeer illustrates "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder recently ",
+          "replace": "Jamir Vandermeer recently "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Mr. Schroeder ",
+          "replace": "Mr. Vandermeer "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder. A ",
+          "replace": "Jamir Vandermeer. A "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder. Following ",
+          "replace": "Jamir Vandermeer. Following "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Mr. Schroeder's booking ",
+          "replace": "Mr. Vandermeer's booking "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Mr. Schroeder’s ",
+          "replace": "Mr. Vandermeer’s "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder, but ",
+          "replace": "Jamir Vandermeer, but "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "the Schroeder ",
+          "replace": "the Vandermeer "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder with ",
+          "replace": "Jamir Vandermeer with "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder's record. ",
+          "replace": "Jamir Vandermeer's record. "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder to ",
+          "replace": "Jamir Vandermeer to "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder initially ",
+          "replace": "Jamir Vandermeer initially "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder deserves ",
+          "replace": "Jamir Vandermeer deserves "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder was ",
+          "replace": "Jamir Vandermeer was "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder’s ",
+          "replace": "Jamir Vandermeer’s "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder's account ",
+          "replace": "Jamir Vandermeer's account "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Jamir Schroeder, made ",
+          "replace": "Jamir Vandermeer, made "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "Mr. Schroeder's account ",
+          "replace": "Mr. Vandermeer's account "
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: final Payments.md also changes Layne Terry’s payment from fully paid to outstanding (line 55) and changes settlement timing (line 63). Neither is part of Jamir’s surname change."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: final Payments.md also changes Layne Terry’s payment from fully paid to outstanding (line 55) and changes settlement timing (line 63). Neither is part of Jamir’s surname change."
+        }
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Booking 1: amount_payable 214.39 -> 227.86 (100 x 2 + 27.86)",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 0,
+          "primary_key": {
+            "booking_id": 1
+          },
+          "column": "amount_payable",
+          "old": 214.39,
+          "new": 227.86
+        }
+      ],
+      "edits": [
+        {
+          "file": "Bookings.md",
+          "find": "An additional transaction charge of $14.39 is applied",
+          "replace": "An additional transaction charge of $27.86 is applied"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: changes the transaction charge in the billing rule for all Preferred accounts, rather than limiting it to Booking 1."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: changes the transaction charge in the billing rule for all Preferred accounts, rather than limiting it to Booking 1."
+        }
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Booking 1: booking_start_date 2016-12-07 23:39:17 -> 2016-11-30 22:16:48",
+      "cells": [
+        {
+          "table": "Bookings",
+          "row": 0,
+          "primary_key": {
+            "booking_id": 1
+          },
+          "column": "booking_start_date",
+          "old": "2016-12-07 23:39:17",
+          "new": "2016-11-30 22:16:48"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "registered on December 7, 2016, at ",
+          "replace": "registered on November 30, 2016, at "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "23:39:17 ",
+          "replace": "22:16:48 "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "initiated on 2016-12-07 at 23:39:17, has ",
+          "replace": "initiated on 2016-11-30 at 22:16:48, has "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "initiated on December 7, 2016, at 23:39:17, was ",
+          "replace": "initiated on November 30, 2016, at 22:16:48, was "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "began on 2016-12-07 at 23:39:17, the ",
+          "replace": "began on 2016-11-30 at 22:16:48, the "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "on 2016-12-07 23:39:17, ",
+          "replace": "on 2016-11-30 22:16:48, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "December 7, 2016 ",
+          "replace": "November 30, 2016 "
+        },
+        {
+          "file": "Payments.md",
+          "find": "at 23:39:17 was ",
+          "replace": "at 22:16:48 was "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Elinore Crona, which commenced at 23:39:17 on December 7, 2016, indicates ",
+          "replace": "Elinore Crona, which commenced at 22:16:48 on November 30, 2016, indicates "
+        },
+        {
+          "file": "Payments.md",
+          "find": "booking, which commenced at 23:39:17 on December 7, 2016, was ",
+          "replace": "booking, which commenced at 22:16:48 on November 30, 2016, was "
+        },
+        {
+          "file": "Payments.md",
+          "find": "of December 7, 2016, ",
+          "replace": "of November 30, 2016, "
+        },
+        {
+          "file": "Payments.md",
+          "find": "23:39:17. ",
+          "replace": "22:16:48. "
+        },
+        {
+          "file": "Payments.md",
+          "find": "timestamped at 23:39:17 on December 7, 2016, the customer ",
+          "replace": "timestamped at 22:16:48 on November 30, 2016, the customer "
+        },
+        {
+          "file": "Payments.md",
+          "find": "Elinore Crona, which commenced at 23:39:17 on December 7, 2016, the total ",
+          "replace": "Elinore Crona, which commenced at 22:16:48 on November 30, 2016, the total "
+        },
+        {
+          "file": "Bookings.md",
+          "find": "seventh of December, 2016",
+          "replace": "thirtieth of November, 2016"
+        },
+        {
+          "file": "Bookings.md",
+          "find": "11:39 PM and 17 seconds",
+          "replace": "10:16 PM and 48 seconds"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: final documents additionally change the booked count from 5 to 8, the return from on-time to late, and the settlement timestamp from day 61 at 06:25:45 to day 66 at 09:12:38. These are separate facts from the booking start date."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: final documents additionally change the booked count from 5 to 8, the return from on-time to late, and the settlement timestamp from day 61 at 06:25:45 to day 66 at 09:12:38. These are separate facts from the booking start date."
+        }
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Payment 3 (Strosin, Nov 6 2016 booking): amount_paid_in_full_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 2,
+          "primary_key": {
+            "payment_id": 3
+          },
+          "column": "amount_paid_in_full_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "IMPORTANT: Not every account follows this pattern. Company policy states that any account with a pending charge is not considered fully paid. The account for Marilou Strosin showed a pending charge related to her November 6th booking.",
+          "replace": "IMPORTANT: Not every account is cleared this way. Company policy states that any account with a pending charge is not considered fully paid. The account for Marilou Strosin, however, showed a zero balance with no pending charge on her November 6th booking."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Payments.md:137 still describes a positive balance of $150 minus $14.30 for the same November 6 Strosin booking, contradicting the edited zero-balance statement."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Payments.md:137 still describes a positive balance of $150 minus $14.30 for the same November 6 Strosin booking, contradicting the edited zero-balance statement."
+        }
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Payment 10 (Layne Terry, Nov 27 2016 booking): amount_paid_in_full_yn 1 -> 0",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 9,
+          "primary_key": {
+            "payment_id": 10
+          },
+          "column": "amount_paid_in_full_yn",
+          "old": "1",
+          "new": "0"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "Similarly, a review",
+          "replace": "By contrast, a review"
+        },
+        {
+          "file": "Payments.md",
+          "find": "confirms that the payment has been settled in its entirety. Both of these represent ideal resolution paths.",
+          "replace": "shows that the payment still carries an 'Outstanding Balance', the full amount not yet having been paid. Only the first of these represents an ideal resolution path."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: Bookings.md:17 still identifies German Little as the sole exception for unsettled payments, supporting full settlement for Layne Terry."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: Bookings.md:17 still identifies German Little as the sole exception for unsettled payments, supporting full settlement for Layne Terry."
+        }
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t028"
+      ],
+      "summary": "Payment 13 (Tyler Breitenberg, Apr 28 2017 booking): amount_paid_in_full_yn 0 -> 1",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 12,
+          "primary_key": {
+            "payment_id": 13
+          },
+          "column": "amount_paid_in_full_yn",
+          "old": "0",
+          "new": "1"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "was marked as 'Awaiting Settlement'.",
+          "replace": "was marked as 'Settlement Complete'."
+        },
+        {
+          "file": "Payments.md",
+          "find": "map the text status 'Awaiting Settlement' to the enumerated code 'PENDING_PAYMENT'. System logic dictates that any booking with the code 'PENDING_PAYMENT' is considered to have an outstanding balance and is therefore not paid in full.",
+          "replace": "map the text status 'Settlement Complete' to the enumerated code 'PAID_FULL'. System logic dictates that any booking with the code 'PAID_FULL' is considered to have no outstanding balance and is therefore paid in full."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2 and 4: Payments.md:121 and :147 still show $665.58 due and only $307.14 paid for the April 28 Breitenberg booking, supporting an unpaid balance."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2 and 4: Payments.md:121 and :147 still show $665.58 due and only $307.14 paid for the April 28 Breitenberg booking, supporting an unpaid balance."
+        }
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Payment 13 (Breitenberg account, Apr 28 booking): payment_type_code Direct Debit -> Check",
+      "cells": [
+        {
+          "table": "Payments",
+          "row": 12,
+          "primary_key": {
+            "payment_id": 13
+          },
+          "column": "payment_type_code",
+          "old": "Direct Debit",
+          "new": "Check"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Payments.md",
+          "find": "was arranged as an automated bank withdrawal. The payment system translates the term 'automated bank withdrawal' into the 'Direct Debit' payment type code.",
+          "replace": "was arranged as a bank-issued paper payment. The payment system translates the term 'bank-issued paper payment' into the 'Check' payment type code."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 2: Payments.md:23 retains the general rule assigning Direct Debit to reservations before noon. The April 28 booking at 08:35:56 still qualifies, with no exception stated."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 2: Payments.md:23 retains the general rule assigning Direct Debit to reservations before noon. The April 28 booking at 08:35:56 still qualifies, with no exception stated."
+        }
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Products_Booked (booking 4, Book collection C, premium tier): booked_amount 309.73 -> 326.14",
+      "cells": [
+        {
+          "table": "Products_Booked",
+          "row": 0,
+          "primary_key": {
+            "booking_id": 4,
+            "product_id": 1
+          },
+          "column": "booked_amount",
+          "old": 309.73,
+          "new": 326.14
+        }
+      ],
+      "edits": [
+        {
+          "file": "Products_Booked.md",
+          "find": "at 30,973 cents. This ",
+          "replace": "at 32,614 cents. This "
+        },
+        {
+          "file": "Products_Booked.md",
+          "find": "at 30,973 cents.  ",
+          "replace": "at 32,614 cents.  "
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 3: The edits change the fixed charge for every premium rental. All Book collection C rentals qualify, so other records are affected, including the April 25 and April 11 rentals."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 3: The edits change the fixed charge for every premium rental. All Book collection C rentals qualify, so other records are affected, including the April 25 and April 11 rentals."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t010",
+      "reason": "the documents never give Jamir Schroeder's current classification; they state only an early 'good' assessment and a precedence rule, with no later classification to change"
+    },
+    {
+      "target": "t014",
+      "reason": "Marilou Strosin's booking-status statements are not tied to a specific one of her three bookings (all Provisional), so booking 1's status cannot be changed alone"
+    },
+    {
+      "target": "t018",
+      "reason": "Rosalee Kessler has four bookings and the status statements about her are not tied to booking 10, so it cannot be changed cleanly"
+    },
+    {
+      "target": "t019",
+      "reason": "the damaged-return statements about Rosalee Kessler are not tied to booking 10 specifically (all four of her bookings carry the same value)"
+    },
+    {
+      "target": "t031",
+      "reason": "making the item unreturned would contradict the on-schedule return that supports this row's returned_late_yn = 0"
+    },
+    {
+      "target": "t032",
+      "reason": "making the item unreturned would contradict the 'timely return' statement that supports this row's returned_late_yn = 0"
+    }
+  ]
+}

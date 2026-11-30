@@ -1,0 +1,890 @@
+{
+  "case": "transportation/case2",
+  "variant": "variant-1",
+  "source": "dataset/transportation/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 15,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Flight 99 destination: Washington D.C. -> Philadelphia",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 0,
+          "primary_key": {
+            "flno": 99
+          },
+          "column": "destination",
+          "old": "Washington D.C.",
+          "new": "Philadelphia"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "arrived at its final destination of Washington D.C. at",
+          "replace": "arrived at its final destination of Philadelphia at"
+        },
+        {
+          "file": "flight.md",
+          "find": "reached its terminus in Washington, Dist. of Col., contrasting",
+          "replace": "reached its terminus in Phila., Penna., contrasting"
+        },
+        {
+          "file": "flight.md",
+          "find": "arriving in Washington D.C. departs at",
+          "replace": "arriving in Philadelphia departs at"
+        },
+        {
+          "file": "flight.md",
+          "find": "the flight path terminating in Washington D.C. spans",
+          "replace": "the flight path terminating in Philadelphia spans"
+        },
+        {
+          "file": "flight.md",
+          "find": "Finally, the Washington D.C. and Boston corridors",
+          "replace": "Finally, the Philadelphia and Boston corridors"
+        },
+        {
+          "file": "flight.md",
+          "find": "destined for Washington D.C. was allocated to the company's designated heavy transporter. Passengers purchasing tickets for this capital-bound route",
+          "replace": "destined for Philadelphia was allocated to the company's designated heavy transporter. Passengers purchasing tickets for this Philadelphia-bound route"
+        },
+        {
+          "file": "flight.md",
+          "find": "The cross-country service to the nation's capital also",
+          "replace": "The cross-country service to the City of Brotherly Love also"
+        },
+        {
+          "file": "flight.md",
+          "find": "from Los Angeles to Washington D.C., locking in",
+          "replace": "from Los Angeles to Philadelphia, locking in"
+        },
+        {
+          "file": "flight.md",
+          "find": "common at Washington-area airports",
+          "replace": "common at Philadelphia-area airports"
+        },
+        {
+          "file": "flight.md",
+          "find": "with a destination of Washington D.C. This journey",
+          "replace": "with a destination of Philadelphia. This journey"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 0,
+            "column": "destination",
+            "read_mutated": "Philadelphia",
+            "read_original": "Washington D.C.",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t002"
+      ],
+      "summary": "Flight 13 arrival: 04/12/2005 08:45 -> 04/12/2005 14:20",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 1,
+          "primary_key": {
+            "flno": 13
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 08:45",
+          "new": "04/12/2005 14:20"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "1749-mile flights arriving in Chicago on 04/12/2005 08:45.",
+          "replace": "1749-mile flights arriving in Chicago on 04/12/2005 14:20."
+        },
+        {
+          "file": "flight.md",
+          "find": "concluded with a touchdown on the twelfth of April, 2005, at forty-five minutes past eight in the morning.",
+          "replace": "concluded with a touchdown on the twelfth of April, 2005, at twenty minutes past two in the afternoon."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 1,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 14:20",
+            "read_original": "04/12/2005 08:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Flight 13 origin: Los Angeles -> Portland (San Francisco distractor kept)",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 1,
+          "primary_key": {
+            "flno": 13
+          },
+          "column": "origin",
+          "old": "Los Angeles",
+          "new": "Portland"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "the correct and final origin is explicitly Los Angeles.",
+          "replace": "the correct and final origin is explicitly Portland."
+        },
+        {
+          "file": "flight.md",
+          "find": "1749-mile scheduled service departing from Los Angeles on 04/12/2005 at 08:45",
+          "replace": "1749-mile scheduled service departing from Portland on 04/12/2005 at 08:45"
+        },
+        {
+          "file": "flight.md",
+          "find": "journeys departing from Los Angeles to Chicago on 04/12/2005 at 08:45",
+          "replace": "journeys departing from Portland to Chicago on 04/12/2005 at 08:45"
+        },
+        {
+          "file": "flight.md",
+          "find": "Ground crew shift rotations at LAX Terminal 2 were adjusted",
+          "replace": "Ground crew shift rotations at the Portland terminal were adjusted"
+        },
+        {
+          "file": "flight.md",
+          "find": "commercial corridor originating in Los Angeles and terminating in Chicago",
+          "replace": "commercial corridor originating in Portland and terminating in Chicago"
+        },
+        {
+          "file": "flight.md",
+          "find": "Reviewing the Los Angeles to Chicago corridor, the Airbus A340-300 was exclusively allocated to handle all passenger services for the 1749-mile air route originating in Los Angeles and terminating in Chicago.",
+          "replace": "Reviewing the Portland to Chicago corridor, the Airbus A340-300 was exclusively allocated to handle all passenger services for the 1749-mile air route originating in Portland and terminating in Chicago."
+        },
+        {
+          "file": "flight.md",
+          "find": "Finally, the eastbound transcontinental service to Chicago rounded out the hub's morning departure bank. For all passenger itineraries booked on the 1,749-mile journey departing Los Angeles for Chicago",
+          "replace": "Finally, the eastbound service from Portland to Chicago rounded out the morning departure review. For all passenger itineraries booked on the 1,749-mile journey departing Portland for Chicago"
+        },
+        {
+          "file": "flight.md",
+          "find": "beyond the Los Angeles to Chicago corridor",
+          "replace": "beyond the Portland to Chicago corridor"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 1,
+            "column": "origin",
+            "read_mutated": "Portland",
+            "read_original": "Los Angeles",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Flight 346 arrival: 04/12/2005 07:05 -> 04/12/2005 14:35",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 2,
+          "primary_key": {
+            "flno": 346
+          },
+          "column": "arrival_date",
+          "old": "04/12/2005 07:05",
+          "new": "04/12/2005 14:35"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "calculated as exactly 7 hours and 5 minutes past midnight (00:00) on 04/12/2005. The 07:05 arrival in Dallas",
+          "replace": "calculated as exactly 14 hours and 35 minutes past midnight (00:00) on 04/12/2005. The 14:35 arrival in Dallas"
+        },
+        {
+          "file": "flight.md",
+          "find": "connecting southbound feeder service by mid-morning.",
+          "replace": "connecting southbound feeder service by early evening."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 2,
+            "column": "arrival_date",
+            "read_mutated": "04/12/2005 14:35",
+            "read_original": "04/12/2005 07:05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t005",
+        "t006"
+      ],
+      "summary": "Flight 33 (Piper Archer III): Honolulu, 2551 mi -> Kahului, 2486 mi",
+      "cells": [
+        {
+          "table": "flight",
+          "row": 6,
+          "primary_key": {
+            "flno": 33
+          },
+          "column": "destination",
+          "old": "Honolulu",
+          "new": "Kahului"
+        },
+        {
+          "table": "flight",
+          "row": 6,
+          "primary_key": {
+            "flno": 33
+          },
+          "column": "distance",
+          "old": 2551,
+          "new": 2486
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "departing at 09:15 for Honolulu (covering 2551 miles and arriving",
+          "replace": "departing at 09:15 for Kahului (covering 2486 miles and arriving"
+        },
+        {
+          "file": "flight.md",
+          "find": "Two additional Los Angeles departures on April 12, 2005, targeted Honolulu, each assigned",
+          "replace": "Two additional Los Angeles departures on April 12, 2005, targeted the Hawaiian islands, each assigned"
+        },
+        {
+          "file": "flight.md",
+          "find": "encompassed exactly one scheduled destination: Honolulu.",
+          "replace": "encompassed exactly one scheduled destination: Kahului."
+        },
+        {
+          "file": "flight.md",
+          "find": "cover all scheduled operations for this itinerary, which consisted",
+          "replace": "cover all scheduled operations for the other itinerary, which consisted"
+        },
+        {
+          "file": "flight.md",
+          "find": "The Honolulu corridor presented a notable case of overlapping fleet assignments that merits detailed analysis. The Piper Archer III was exclusively assigned to manage the entire flight schedule from Los Angeles to Honolulu (departing",
+          "replace": "The Hawaiian corridors presented a notable case of parallel fleet assignments that merits detailed analysis. The Piper Archer III was exclusively assigned to manage the entire flight schedule from Los Angeles to Kahului (departing"
+        },
+        {
+          "file": "flight.md",
+          "find": "calculated by adding 2000 and 551.",
+          "replace": "calculated by adding 2000 and 486."
+        },
+        {
+          "file": "flight.md",
+          "find": "the Embraer ERJ-145 to the same city pair reflects",
+          "replace": "the Embraer ERJ-145 to neighbouring island city pairs reflects"
+        },
+        {
+          "file": "flight.md",
+          "find": "the Honolulu corridor continued to feature prominently in the day's schedule. Operating its exclusively allocated route from Los Angeles to Honolulu, the Piper Archer III covered the 2551-mile distance",
+          "replace": "the Hawaiian corridors continued to feature prominently in the day's schedule. Operating its exclusively allocated route from Los Angeles to Kahului, the Piper Archer III covered the 2486-mile distance"
+        },
+        {
+          "file": "flight.md",
+          "find": "fare differential between the two Honolulu departures",
+          "replace": "fare differential between the two Hawaiian departures"
+        },
+        {
+          "file": "flight.md",
+          "find": "The Honolulu corridor presented a dual-service structure that merits detailed financial comparison. Assigned to the 2551-mile Los Angeles to Honolulu route (ticket price: 375.23)",
+          "replace": "The Hawaiian corridors presented a dual-service structure that merits detailed financial comparison. Assigned to the 2486-mile Los Angeles to Kahului route (ticket price: 375.23)"
+        },
+        {
+          "file": "flight.md",
+          "find": "the growing demand on Honolulu-bound services",
+          "replace": "the growing demand on Hawaii-bound services"
+        },
+        {
+          "file": "flight.md",
+          "find": "The complete manifest for the 2551-mile journey from Los Angeles to Honolulu, departing",
+          "replace": "The complete manifest for the 2486-mile journey from Los Angeles to Kahului, departing"
+        },
+        {
+          "file": "flight.md",
+          "find": "a second Honolulu service was scheduled",
+          "replace": "a second Hawaiian service was scheduled"
+        },
+        {
+          "file": "flight.md",
+          "find": "fare differential between the two Honolulu services",
+          "replace": "fare differential between the two Hawaiian services"
+        },
+        {
+          "file": "flight.md",
+          "find": "for both Honolulu departures",
+          "replace": "for both Hawaiian departures"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "flight",
+            "row": 6,
+            "column": "destination",
+            "read_mutated": "Kahului",
+            "read_original": "Honolulu",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "flight",
+            "row": 6,
+            "column": "distance",
+            "read_mutated": 2486,
+            "read_original": 2551,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Aircraft 1 name: Boeing 747-400 -> McDonnell Douglas MD-11",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 0,
+          "primary_key": {
+            "aid": 1
+          },
+          "column": "name",
+          "old": "Boeing 747-400",
+          "new": "McDonnell Douglas MD-11"
+        }
+      ],
+      "edits": [
+        {
+          "file": "flight.md",
+          "find": "The second utilized a Boeing 747-400 for Flight 202",
+          "replace": "The second utilized a McDonnell Douglas MD-11 for Flight 202"
+        },
+        {
+          "file": "flight.md",
+          "find": "the Boeing 747-400 was designated to operate Flight 104",
+          "replace": "the McDonnell Douglas MD-11 was designated to operate Flight 104"
+        },
+        {
+          "file": "flight.md",
+          "find": "the Boeing 747-400 operates the primary route out of Los Angeles",
+          "replace": "the McDonnell Douglas MD-11 operates the primary route out of Los Angeles"
+        },
+        {
+          "file": "flight.md",
+          "find": "classified as a Boeing 747-400. To align with its scheduled arrival time of 04/12/2005 09:40, the Boeing 747-400's takeoff",
+          "replace": "classified as a McDonnell Douglas MD-11. To align with its scheduled arrival time of 04/12/2005 09:40, the McDonnell Douglas MD-11's takeoff"
+        },
+        {
+          "file": "flight.md",
+          "find": "the 747-400's departure from Gate 42B",
+          "replace": "the MD-11's departure from Gate 42B"
+        },
+        {
+          "file": "flight.md",
+          "find": "the Boeing 747-400 completes the transit",
+          "replace": "the McDonnell Douglas MD-11 completes the transit"
+        },
+        {
+          "file": "flight.md",
+          "find": "that the 747-400 flight deck was staffed",
+          "replace": "that the MD-11 flight deck was staffed"
+        },
+        {
+          "file": "flight.md",
+          "find": "Operations logs confirm that the Boeing 747-400 was the specific aircraft deployed for the 09:30 departure. To calculate the final ticket price for flying on this Boeing 747-400,",
+          "replace": "Operations logs confirm that the McDonnell Douglas MD-11 was the specific aircraft deployed for the 09:30 departure. To calculate the final ticket price for flying on this McDonnell Douglas MD-11,"
+        },
+        {
+          "file": "flight.md",
+          "find": "this particular 747-400 had recently",
+          "replace": "this particular MD-11 had recently"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "stated the flight distance of the Boeing 747-400.",
+          "replace": "stated the flight distance of the McDonnell Douglas MD-11."
+        },
+        {
+          "file": "aircraft.md",
+          "find": "The officially verified flight distance of the Boeing 747-400 is",
+          "replace": "The officially verified flight distance of the McDonnell Douglas MD-11 is"
+        },
+        {
+          "file": "aircraft.md",
+          "find": "regarding the SAAB 340, Boeing 747-400, British",
+          "replace": "regarding the SAAB 340, McDonnell Douglas MD-11, British"
+        },
+        {
+          "file": "certificate.md",
+          "find": "crew shuffle for the Boeing 747-400, Betty",
+          "replace": "crew shuffle for the McDonnell Douglas MD-11, Betty"
+        },
+        {
+          "file": "certificate.md",
+          "find": "The 747-400 fleet has seen",
+          "replace": "The MD-11 fleet has seen"
+        },
+        {
+          "file": "certificate.md",
+          "find": "concerning the Boeing 747-400 were consolidated",
+          "replace": "concerning the McDonnell Douglas MD-11 were consolidated"
+        },
+        {
+          "file": "certificate.md",
+          "find": "the Echo Systems Group maintains the Boeing 747.",
+          "replace": "the Echo Systems Group maintains the McDonnell Douglas MD-11."
+        },
+        {
+          "file": "certificate.md",
+          "find": "Karen Scott is assigned to the Boeing 747-400 aircraft.",
+          "replace": "Karen Scott is assigned to the McDonnell Douglas MD-11 aircraft."
+        },
+        {
+          "file": "certificate.md",
+          "find": "dual assignment across the 747-400 and 767-400ER",
+          "replace": "dual assignment across the MD-11 and 767-400ER"
+        },
+        {
+          "file": "certificate.md",
+          "find": "to include a wide range of Boeing aircraft, namely the 737-800, 747-400, 757-300, 767-400ER, and the 777-300.",
+          "replace": "to include the McDonnell Douglas MD-11 and a wide range of Boeing aircraft, namely the 737-800, 757-300, 767-400ER, and the 777-300."
+        },
+        {
+          "file": "certificate.md",
+          "find": "encompasses the Boeing 747-400, Boeing 737-800",
+          "replace": "encompasses the McDonnell Douglas MD-11, Boeing 737-800"
+        },
+        {
+          "file": "certificate.md",
+          "find": "assigned to Karen Scott is the Boeing 747-400. Her transition to the 747-400 follows",
+          "replace": "assigned to Karen Scott is the McDonnell Douglas MD-11. Her transition to the MD-11 follows"
+        },
+        {
+          "file": "certificate.md",
+          "find": "eleven aircraft: the Boeing 747-400, Boeing 737-800",
+          "replace": "eleven aircraft: the McDonnell Douglas MD-11, Boeing 737-800"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 0,
+            "column": "name",
+            "read_mutated": "McDonnell Douglas MD-11",
+            "read_original": "Boeing 747-400",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Lockheed L1011 distance: 6900 -> 5850 (7.4k km distractor kept)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 9,
+          "primary_key": {
+            "aid": 9
+          },
+          "column": "distance",
+          "old": 6900,
+          "new": 5850
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "maximum distance of the aircraft at 6.9 thousand kilometers. This corrected figure of 6,900 kilometers",
+          "replace": "maximum distance of the aircraft at 5.85 thousand kilometers. This corrected figure of 5,850 kilometers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 9,
+            "column": "distance",
+            "read_mutated": 5850,
+            "read_original": 6900,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Boeing 727 distance: 1504 -> 1388 (1800 - 412)",
+      "cells": [
+        {
+          "table": "aircraft",
+          "row": 15,
+          "primary_key": {
+            "aid": 15
+          },
+          "column": "distance",
+          "old": 1504,
+          "new": 1388
+        }
+      ],
+      "edits": [
+        {
+          "file": "aircraft.md",
+          "find": "reduces this baseline flight distance by exactly 296 miles. The resulting effective range of 1,504 miles",
+          "replace": "reduces this baseline flight distance by exactly 412 miles. The resulting effective range of 1,388 miles"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "aircraft",
+            "row": 15,
+            "column": "distance",
+            "read_mutated": 1388,
+            "read_original": 1504,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t010"
+      ],
+      "summary": "John Williams salary: 153972 -> 167415 (distractor adjusted)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 2,
+          "primary_key": {
+            "eid": 11564812
+          },
+          "column": "salary",
+          "old": 153972,
+          "new": 167415
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "which had listed his salary as $152,973.",
+          "replace": "which had listed his salary as $164,715."
+        },
+        {
+          "file": "employee.md",
+          "find": "His actual, confirmed salary is 153,972.",
+          "replace": "His actual, confirmed salary is 167,415."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 2,
+            "column": "salary",
+            "read_mutated": 167415,
+            "read_original": 153972,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Michael Miller (eid 274878974) salary: 99890 -> 88525 (120000 - 31475 options)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 7,
+          "primary_key": {
+            "eid": 274878974
+          },
+          "column": "salary",
+          "old": 99890,
+          "new": 88525
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "These stock options are valued at $20,110.",
+          "replace": "These stock options are valued at $31,475."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 7,
+            "column": "salary",
+            "read_mutated": 48090,
+            "read_original": 48090,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t012"
+      ],
+      "summary": "George Wright salary: 289950 -> 263400",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 17,
+          "primary_key": {
+            "eid": 269734834
+          },
+          "column": "salary",
+          "old": 289950,
+          "new": 263400
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "this package is exactly 289.95k USD.",
+          "replace": "this package is exactly 263.4k USD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 17,
+            "column": "salary",
+            "read_mutated": 263400,
+            "read_original": 289950,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t013"
+      ],
+      "summary": "William Moore salary: 48250 -> 54750 (bonus 8.25k -> 14.75k)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 21,
+          "primary_key": {
+            "eid": 159542516
+          },
+          "column": "salary",
+          "old": 48250,
+          "new": 54750
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "fixed yearly bonus of 8.25 thousand dollars.",
+          "replace": "fixed yearly bonus of 14.75 thousand dollars."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 21,
+            "column": "salary",
+            "read_mutated": 54750,
+            "read_original": 48250,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Elizabeth Taylor salary: 32021 -> 32385 (4 x 8000 + 385)",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 23,
+          "primary_key": {
+            "eid": 90873519
+          },
+          "column": "salary",
+          "old": 32021,
+          "new": 32385
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "set exactly 21 dollars higher than the male lead's earnings.",
+          "replace": "set exactly 385 dollars higher than the male lead's earnings."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 23,
+            "column": "salary",
+            "read_mutated": 32385,
+            "read_original": 32021,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Milo Brooks salary: 20 -> 45",
+      "cells": [
+        {
+          "table": "employee",
+          "row": 30,
+          "primary_key": {
+            "eid": 574489457
+          },
+          "column": "salary",
+          "old": 20,
+          "new": 45
+        }
+      ],
+      "edits": [
+        {
+          "file": "employee.md",
+          "find": "Milo Brooks has a salary of 20.",
+          "replace": "Milo Brooks has a salary of 45."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "employee",
+            "row": 30,
+            "column": "salary",
+            "read_mutated": 45,
+            "read_original": 20,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [],
+  "declined": []
+}

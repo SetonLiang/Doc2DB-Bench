@@ -1,0 +1,3719 @@
+{
+  "case": "medical/case2",
+  "variant": "variant-2",
+  "source": "dataset/medical/case2",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 89,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Laura Clark exam 1995-04-20: Thrombosis 0 -> 1",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 0,
+          "primary_key": {},
+          "column": "Thrombosis",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "The medical records for Laura Clark explicitly state that there was an absence of thrombosis.",
+          "replace": "The medical records for Laura Clark explicitly state a thrombosis degree of 1."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 0,
+            "column": "Thrombosis",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Margaret Gonzalez exam 1997-01-27: Thrombosis 0 -> 1",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 2,
+          "primary_key": {},
+          "column": "Thrombosis",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "Margaret Gonzalez did not present with thrombosis.",
+          "replace": "Margaret Gonzalez presented with a thrombosis degree of 1."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 2,
+            "column": "Thrombosis",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Betty Lopez exam 1993-09-30: ANA Pattern S -> P",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 3,
+          "primary_key": {},
+          "column": "ANA Pattern",
+          "old": "S",
+          "new": "P"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "30, 1993, her test was positive for only the 'S' pattern. This",
+          "replace": "30, 1993, her test was positive for only the 'P' pattern. This"
+        },
+        {
+          "file": "Examination.md",
+          "find": "30, 1993, her test was positive for only the 'S' pattern. For",
+          "replace": "30, 1993, her test was positive for only the 'P' pattern. For"
+        },
+        {
+          "file": "Examination.md",
+          "find": "positive ANA titer of 64 (Pattern: S)",
+          "replace": "positive ANA titer of 64 (Pattern: P)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 3,
+            "column": "ANA Pattern",
+            "read_mutated": "P",
+            "read_original": "S",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t006"
+      ],
+      "summary": "Pamela Green examination date 1993-10-05 -> 1993-11-16",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 4,
+          "primary_key": {},
+          "column": "Examination Date",
+          "old": "1993-10-05",
+          "new": "1993-11-16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "analysis. A clinical assessment for Pamela Green on October 5, 1993, supported diagnoses of both SLE and Sjögren's",
+          "replace": "analysis. A clinical assessment for Pamela Green on November 16, 1993, supported diagnoses of both SLE and Sjögren's"
+        },
+        {
+          "file": "Examination.md",
+          "find": "3.1. An examination of Pamela Green on October 5, 1993, related to her diagnoses of SLE",
+          "replace": "3.1. An examination of Pamela Green on November 16, 1993, related to her diagnoses of SLE"
+        },
+        {
+          "file": "Examination.md",
+          "find": "\nAn examination of Pamela Green on October 5, 1993, related to her diagnoses of SLE",
+          "replace": "\nAn examination of Pamela Green on November 16, 1993, related to her diagnoses of SLE"
+        },
+        {
+          "file": "Examination.md",
+          "find": "IgA. A clinical assessment for Pamela Green on October 5, 1993, supported diagnoses of both SLE and Sjögren's",
+          "replace": "IgA. A clinical assessment for Pamela Green on November 16, 1993, supported diagnoses of both SLE and Sjögren's"
+        },
+        {
+          "file": "Examination.md",
+          "find": "antibodies. On October 5, 1993, a",
+          "replace": "antibodies. On November 16, 1993, a"
+        },
+        {
+          "file": "Examination.md",
+          "find": "diagnosis. In her evaluation on October 5, 1993, which resulted in diagnoses",
+          "replace": "diagnosis. In her evaluation on November 16, 1993, which resulted in diagnoses"
+        },
+        {
+          "file": "Examination.md",
+          "find": "recorded. In her evaluation on October 5, 1993, which resulted in diagnoses",
+          "replace": "recorded. In her evaluation on November 16, 1993, which resulted in diagnoses"
+        },
+        {
+          "file": "Examination.md",
+          "find": "pattern) on October 5, 1993, supported",
+          "replace": "pattern) on November 16, 1993, supported"
+        },
+        {
+          "file": "Examination.md",
+          "find": "picture. On October 5, 1993, Pamela",
+          "replace": "picture. On November 16, 1993, Pamela"
+        },
+        {
+          "file": "Examination.md",
+          "find": "During her evaluation on October 5, 1993, which resulted in",
+          "replace": "During her evaluation on November 16, 1993, which resulted in"
+        },
+        {
+          "file": "Examination.md",
+          "find": "dated October 5, 1993,",
+          "replace": "dated November 16, 1993,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 4,
+            "column": "Examination Date",
+            "read_mutated": "1993-11-16",
+            "read_original": "1993-10-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t007"
+      ],
+      "summary": "Pamela Green exam: Thrombosis 0 -> 1",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 4,
+          "primary_key": {},
+          "column": "Thrombosis",
+          "old": 0,
+          "new": 1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "A review of thrombotic events proved similarly negative across several other individuals. Despite her diagnoses of both SLE and SjS, patient Pamela Green presented with an absence of thrombosis.",
+          "replace": "A review of thrombotic events proved largely negative across several other individuals. Alongside her diagnoses of both SLE and SjS, patient Pamela Green presented with a thrombosis degree of 1."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 4,
+            "column": "Thrombosis",
+            "read_mutated": 1,
+            "read_original": 0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Sarah Brooks examination date 1996-05-07 -> 1996-08-13",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 5,
+          "primary_key": {},
+          "column": "Examination Date",
+          "old": "1996-05-07",
+          "new": "1996-08-13"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "Sarah Brooks was recorded on the date 1996-05-07",
+          "replace": "Sarah Brooks was recorded on the date 1996-08-13"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 5,
+            "column": "Examination Date",
+            "read_mutated": "1996-08-13",
+            "read_original": "1996-05-07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Sarah Brooks aCL IgM 1.8 -> 3.4",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 5,
+          "primary_key": {},
+          "column": "aCL IgM",
+          "old": 1.8,
+          "new": 3.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "Sarah Brooks's anti-Cardiolipin antibody (IgM) concentration was 1.8.",
+          "replace": "Sarah Brooks's anti-Cardiolipin antibody (IgM) concentration was 3.4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 5,
+            "column": "aCL IgM",
+            "read_mutated": 3.4,
+            "read_original": 1.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Melissa Thompson aCL IgG 0.8 -> 2.7",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 6,
+          "primary_key": {},
+          "column": "aCL IgG",
+          "old": 0.8,
+          "new": 2.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "1996. Melissa Thompson had an anti-Cardiolipin antibody (IgG) concentration of 0.8. Lab",
+          "replace": "1996. Melissa Thompson had an anti-Cardiolipin antibody (IgG) concentration of 2.7. Lab"
+        },
+        {
+          "file": "Examination.md",
+          "find": "1997-01-27. Melissa Thompson had an anti-Cardiolipin antibody (IgG) concentration of 0.8. Laura",
+          "replace": "1997-01-27. Melissa Thompson had an anti-Cardiolipin antibody (IgG) concentration of 2.7. Laura"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 6,
+            "column": "aCL IgG",
+            "read_mutated": 2.7,
+            "read_original": 0.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Christopher Morris exam diagnosis SjS -> RA",
+      "cells": [
+        {
+          "table": "Examination",
+          "row": 7,
+          "primary_key": {},
+          "column": "Diagnosis",
+          "old": "SjS",
+          "new": "RA"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Examination.md",
+          "find": "Christopher Morris was diagnosed with SjS.",
+          "replace": "Christopher Morris was diagnosed with RA."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Examination",
+            "row": 7,
+            "column": "Diagnosis",
+            "read_mutated": "RA",
+            "read_original": "SjS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Patient 'Linda Johnson' renamed to 'Gwendolyn Pratt'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 1,
+          "primary_key": {
+            "ID": 304157
+          },
+          "column": "Name",
+          "old": "Linda Johnson",
+          "new": "Gwendolyn Pratt"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "involved Linda Johnson was a female",
+          "replace": "involved Gwendolyn Pratt was a female"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Linda Johnson was a female. Margaret",
+          "replace": "Gwendolyn Pratt was a female. Margaret"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Linda Johnson's birth year",
+          "replace": "Gwendolyn Pratt's birth year"
+        },
+        {
+          "file": "Patient.md",
+          "find": "the first date Linda Johnson's patient data",
+          "replace": "the first date Gwendolyn Pratt's patient data"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The first data for the patient, Linda Johnson first came",
+          "replace": "The first data for the patient, Gwendolyn Pratt first came"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The first date of data recording for Linda Johnson was",
+          "replace": "The first date of data recording for Gwendolyn Pratt was"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Linda Johnson's case was managed",
+          "replace": "Gwendolyn Pratt's case was managed"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Linda Johnson's initial workup",
+          "replace": "Gwendolyn Pratt's initial workup"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 1,
+            "column": "Name",
+            "read_mutated": "Gwendolyn Pratt",
+            "read_original": "Linda Johnson",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Barbara Brown Diagnosis 'PSS, SJS' -> 'SLE, SJS'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 3,
+          "primary_key": {
+            "ID": 4025072
+          },
+          "column": "Diagnosis",
+          "old": "PSS, SJS",
+          "new": "SLE, SJS"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Barbara Brown was diagnosed with Progressive Systemic Sclerosis (PSS).",
+          "replace": "Barbara Brown was diagnosed with Systemic Lupus Erythematosus (SLE)."
+        },
+        {
+          "file": "Patient.md",
+          "find": "confirmed the diagnoses of both PSS and SJS.",
+          "replace": "confirmed the diagnoses of both SLE and SJS."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 3,
+            "column": "Diagnosis",
+            "read_mutated": "SLE, SJS",
+            "read_original": "PSS, SJS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Karen Davis SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 7,
+          "primary_key": {
+            "ID": 5646148
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "included Karen Davis is a female patient",
+          "replace": "included Karen Davis is a male patient"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Karen Davis is a female patient. Ashley",
+          "replace": "Karen Davis is a male patient. Ashley"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Due to the severity of her symptoms, Ms. Davis was admitted to the hospital for further evaluation. Her initial ECG",
+          "replace": "Due to the severity of his symptoms, Mr. Davis was admitted to the hospital for further evaluation. His initial ECG"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 7,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018",
+        "t019"
+      ],
+      "summary": "Patient 'Lisa Martinez' renamed 'Rafael Quintero' and SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 9,
+          "primary_key": {
+            "ID": 5795462
+          },
+          "column": "Name",
+          "old": "Lisa Martinez",
+          "new": "Rafael Quintero"
+        },
+        {
+          "table": "Patient",
+          "row": 9,
+          "primary_key": {
+            "ID": 5795462
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Lisa Martinez is female.",
+          "replace": "Rafael Quintero is male."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Lisa Martinez, DOB verified. Lisa Martinez was born",
+          "replace": "Rafael Quintero, DOB verified. Rafael Quintero was born"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The first patient data for Lisa Martinez was recorded on the eighth of July. This initial record was from the year 1998. Her insurance",
+          "replace": "The first patient data for Rafael Quintero was recorded on the eighth of July. This initial record was from the year 1998. His insurance"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Lisa Martinez first came to the hospital",
+          "replace": "Rafael Quintero first came to the hospital"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Lisa Martinez was not admitted to the hospital. She was advised to follow up with her PCP within 48 hours. Instead, her case",
+          "replace": "Rafael Quintero was not admitted to the hospital. He was advised to follow up with his PCP within 48 hours. Instead, his case"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Lisa Martinez was diagnosed with",
+          "replace": "Rafael Quintero was diagnosed with"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 9,
+            "column": "Name",
+            "read_mutated": "Rafael Quintero",
+            "read_original": "Lisa Martinez",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Patient",
+            "row": 9,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t020"
+      ],
+      "summary": "James Hernandez SEX M -> F",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 10,
+          "primary_key": {
+            "ID": 5149517
+          },
+          "column": "SEX",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "involved the patient, James Hernandez, is male.",
+          "replace": "involved the patient, James Hernandez, is female."
+        },
+        {
+          "file": "Patient.md",
+          "find": "report. James Hernandez, is male.",
+          "replace": "report. James Hernandez, is female."
+        },
+        {
+          "file": "Patient.md",
+          "find": "June 21, 1977. He complained",
+          "replace": "June 21, 1977. She complained"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The final diagnosis for Mr. Hernandez",
+          "replace": "The final diagnosis for Ms. Hernandez"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 10,
+            "column": "SEX",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t021"
+      ],
+      "summary": "Patient 'John Thomas' renamed 'Gerald Pruitt'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 15,
+          "primary_key": {
+            "ID": 3936069
+          },
+          "column": "Name",
+          "old": "John Thomas",
+          "new": "Gerald Pruitt"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Finally, Mr. John Thomas presented",
+          "replace": "Finally, Mr. Gerald Pruitt presented"
+        },
+        {
+          "file": "Patient.md",
+          "find": "John Thomas, DOB from chart. John Thomas's date",
+          "replace": "Gerald Pruitt, DOB from chart. Gerald Pruitt's date"
+        },
+        {
+          "file": "Patient.md",
+          "find": "a review of John Thomas's patient record",
+          "replace": "a review of Gerald Pruitt's patient record"
+        },
+        {
+          "file": "Patient.md",
+          "find": "same intake clerk as the Thomas record",
+          "replace": "same intake clerk as the Pruitt record"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The patient chart for John Thomas includes",
+          "replace": "The patient chart for Gerald Pruitt includes"
+        },
+        {
+          "file": "Patient.md",
+          "find": "in Mr. Thomas's record, this designated field",
+          "replace": "in Mr. Pruitt's record, this designated field"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Mr. John Thomas was not admitted",
+          "replace": "Mr. Gerald Pruitt was not admitted"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The final diagnosis for Mr. John Thomas",
+          "replace": "The final diagnosis for Mr. Gerald Pruitt"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 15,
+            "column": "Name",
+            "read_mutated": "Gerald Pruitt",
+            "read_original": "John Thomas",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Kimberly Taylor SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 16,
+          "primary_key": {
+            "ID": 5518991
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Kimberly Taylor is female. Her chart was reviewed",
+          "replace": "Kimberly Taylor is male. His chart was reviewed"
+        },
+        {
+          "file": "Patient.md",
+          "find": "January 17, 1986. She denied",
+          "replace": "January 17, 1986. He denied"
+        },
+        {
+          "file": "Patient.md",
+          "find": "in Kimberly Taylor's file, the section for a general description was left blank. Her file",
+          "replace": "in Kimberly Taylor's file, the section for a general description was left blank. His file"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Kimberly Taylor was not admitted to the hospital. Her case",
+          "replace": "Kimberly Taylor was not admitted to the hospital. His case"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 16,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Emily Moore Birthday 1972-04-02 -> 1969-11-14",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 17,
+          "primary_key": {
+            "ID": 5820274
+          },
+          "column": "Birthday",
+          "old": "1972-04-02",
+          "new": "1969-11-14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Emily Moore was born on April 2, 1972.",
+          "replace": "Emily Moore was born on November 14, 1969."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 17,
+            "column": "Birthday",
+            "read_mutated": "1969-11-14",
+            "read_original": "1972-04-02",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Donna Jackson First Date 1989-09-07 -> 1990-03-19",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 18,
+          "primary_key": {
+            "ID": 355009
+          },
+          "column": "First Date",
+          "old": "1989-09-07",
+          "new": "1990-03-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Ms. Jackson first came to the hospital on September 7, 1989.",
+          "replace": "Ms. Jackson first came to the hospital on March 19, 1990."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 18,
+            "column": "First Date",
+            "read_mutated": "1990-03-19",
+            "read_original": "1989-09-07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Amanda Perez SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 21,
+          "primary_key": {
+            "ID": 5134582
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Amanda Perez is female.",
+          "replace": "Amanda Perez is male."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Female pronouns are used in the chart.",
+          "replace": "Male pronouns are used in the chart."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Due to the severity of her symptoms, Ms. Perez",
+          "replace": "Due to the severity of his symptoms, Mr. Perez"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 21,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t026"
+      ],
+      "summary": "Melissa Thompson Diagnosis 'SJS' -> 'PSS'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 22,
+          "primary_key": {
+            "ID": 3813010
+          },
+          "column": "Diagnosis",
+          "old": "SJS",
+          "new": "PSS"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Melissa Thompson was diagnosed with SJS.",
+          "replace": "Melissa Thompson was diagnosed with PSS."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 22,
+            "column": "Diagnosis",
+            "read_mutated": "PSS",
+            "read_original": "SJS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Rebecca Sanchez Diagnosis 'RA susp' -> 'SLE susp'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 25,
+          "primary_key": {
+            "ID": 4325853
+          },
+          "column": "Diagnosis",
+          "old": "RA susp",
+          "new": "SLE susp"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "updated to note a suspected case of Rheumatoid Arthritis.",
+          "replace": "updated to note a suspected case of Systemic Lupus Erythematosus."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 25,
+            "column": "Diagnosis",
+            "read_mutated": "SLE susp",
+            "read_original": "RA susp",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Robert Walker Diagnosis 'BEHCET' -> 'PM'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 30,
+          "primary_key": {
+            "ID": 3002676
+          },
+          "column": "Diagnosis",
+          "old": "BEHCET",
+          "new": "PM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "A definitive diagnosis was made for Robert Walker's condition, which was identified as Behçet's disease. For a different patient",
+          "replace": "A definitive diagnosis was made for Robert Walker's condition, which was identified as polymyositis (PM). For a different patient"
+        },
+        {
+          "file": "Patient.md",
+          "find": "A definitive diagnosis was made for Robert Walker's condition, which was identified as Behçet's disease. Physicians initially",
+          "replace": "A definitive diagnosis was made for Robert Walker's condition, which was identified as polymyositis (PM). Physicians initially"
+        },
+        {
+          "file": "Patient.md",
+          "find": "A definitive diagnosis was made for Robert Walker's condition, which was identified as Behçet's disease. Angela Scott's",
+          "replace": "A definitive diagnosis was made for Robert Walker's condition, which was identified as polymyositis (PM). Angela Scott's"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 30,
+            "column": "Diagnosis",
+            "read_mutated": "PM",
+            "read_original": "BEHCET",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Amy King First Date 1993-01-12 -> 1994-06-03",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 33,
+          "primary_key": {
+            "ID": 1936676
+          },
+          "column": "First Date",
+          "old": "1993-01-12",
+          "new": "1994-06-03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "The first date Amy King came to the hospital was recorded as January twelfth, 1993.",
+          "replace": "The first date Amy King came to the hospital was recorded as June third, 1994."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 33,
+            "column": "First Date",
+            "read_mutated": "1994-06-03",
+            "read_original": "1993-01-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t031"
+      ],
+      "summary": "Patient 'Anna Hill' renamed 'Noreen Ashby'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 38,
+          "primary_key": {
+            "ID": 5834596
+          },
+          "column": "Name",
+          "old": "Anna Hill",
+          "new": "Noreen Ashby"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "the chart for Anna Hill lists",
+          "replace": "the chart for Noreen Ashby lists"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Anna Hill was born on",
+          "replace": "Noreen Ashby was born on"
+        },
+        {
+          "file": "Patient.md",
+          "find": "The first time Anna Hill's patient data",
+          "replace": "The first time Noreen Ashby's patient data"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Anna Hill first came to the hospital",
+          "replace": "Noreen Ashby first came to the hospital"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Anna Hill was managed at the outpatient clinic",
+          "replace": "Noreen Ashby was managed at the outpatient clinic"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 38,
+            "column": "Name",
+            "read_mutated": "Noreen Ashby",
+            "read_original": "Anna Hill",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Nicole Adams Admission '-' -> '+'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 41,
+          "primary_key": {
+            "ID": 5352018
+          },
+          "column": "Admission",
+          "old": "-",
+          "new": "+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Regarding her case, Nicole Adams was not admitted to the hospital.",
+          "replace": "Regarding her case, Nicole Adams was the exception and was admitted to the hospital as an inpatient."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 41,
+            "column": "Admission",
+            "read_mutated": "+",
+            "read_original": "-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Joseph Hall Admission '-' -> '+'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 44,
+          "primary_key": {
+            "ID": 4951865
+          },
+          "column": "Admission",
+          "old": "-",
+          "new": "+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Joseph Hall was followed at the outpatient clinic.",
+          "replace": "Joseph Hall, unlike these patients, was admitted to the hospital as an inpatient."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 44,
+            "column": "Admission",
+            "read_mutated": "+",
+            "read_original": "-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Samantha Campbell: Diagnosis SJS -> MCTD",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 46,
+          "primary_key": {
+            "ID": 5671814
+          },
+          "column": "Diagnosis",
+          "old": "SJS",
+          "new": "MCTD"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Samantha Campbell's diagnosis was SJS.",
+          "replace": "Samantha Campbell's diagnosis was MCTD."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 46,
+            "column": "Diagnosis",
+            "read_mutated": "MCTD",
+            "read_original": "SJS",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Katherine Mitchell: Admission + -> -",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 47,
+          "primary_key": {
+            "ID": 4450997
+          },
+          "column": "Admission",
+          "old": "+",
+          "new": "-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "For Katherine Mitchell, the admission status was documented with a '+' symbol. In contrast, Emma Rivera",
+          "replace": "For Katherine Mitchell, the admission status was documented with a '-' symbol. Likewise, Emma Rivera"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 47,
+            "column": "Admission",
+            "read_mutated": "-",
+            "read_original": "+",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Christine Carter: Diagnosis RA susp -> SLE susp",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 48,
+          "primary_key": {
+            "ID": 4885421
+          },
+          "column": "Diagnosis",
+          "old": "RA susp",
+          "new": "SLE susp"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "symptoms were consistent with Rheumatoid Arthritis, and this working diagnosis",
+          "replace": "symptoms were consistent with Systemic Lupus Erythematosus, and this working diagnosis"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 48,
+            "column": "Diagnosis",
+            "read_mutated": "SLE susp",
+            "read_original": "RA susp",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Christine Carter renamed Lorraine Becker",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 48,
+          "primary_key": {
+            "ID": 4885421
+          },
+          "column": "Name",
+          "old": "Christine Carter",
+          "new": "Lorraine Becker"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Christine Carter is a female patient.",
+          "replace": "Lorraine Becker is a female patient."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Christine Carter was born on October 20, 1936.",
+          "replace": "Lorraine Becker was born on October 20, 1936."
+        },
+        {
+          "file": "Patient.md",
+          "find": "For Christine Carter, a diagnosis of osteoarthritis",
+          "replace": "For Lorraine Becker, a diagnosis of osteoarthritis"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Christine Carter first came to the hospital",
+          "replace": "Lorraine Becker first came to the hospital"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 48,
+            "column": "Name",
+            "read_mutated": "Lorraine Becker",
+            "read_original": "Christine Carter",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Janet Diaz: Admission - -> +",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 54,
+          "primary_key": {
+            "ID": 4419176
+          },
+          "column": "Admission",
+          "old": "-",
+          "new": "+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Similarly, Janet Diaz was not admitted to the hospital. Her care was instead managed at the outpatient clinic.",
+          "replace": "Janet Diaz, by contrast, was admitted to the hospital. The patient's care was instead managed on an inpatient basis."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 54,
+            "column": "Admission",
+            "read_mutated": "+",
+            "read_original": "-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Janet Diaz: SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 54,
+          "primary_key": {
+            "ID": 4419176
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Janet Diaz is female.",
+          "replace": "Janet Diaz is male."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Her primary care physician was notified via secure message.",
+          "replace": "His primary care physician was notified via secure message."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 54,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Catherine Parker: Description 1991-08-12 -> 1993-05-24",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 55,
+          "primary_key": {
+            "ID": 1617548
+          },
+          "column": "Description",
+          "old": "1991-08-12",
+          "new": "1993-05-24"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "recorded for Catherine Parker was August 12, 1991. Both records",
+          "replace": "recorded for Catherine Parker was May 24, 1993. Both records"
+        },
+        {
+          "file": "Patient.md",
+          "find": "recorded for Catherine Parker was August 12, 1991. The first record of patient data for Joan Cooper",
+          "replace": "recorded for Catherine Parker was May 24, 1993. The first record of patient data for Joan Cooper"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 55,
+            "column": "Description",
+            "read_mutated": "1993-05-24",
+            "read_original": "1991-08-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m035",
+      "targets": [
+        "t043"
+      ],
+      "summary": "Maria Cruz: Birthday 1926-03-03 -> 1931-06-19",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 56,
+          "primary_key": {
+            "ID": 2098731
+          },
+          "column": "Birthday",
+          "old": "1926-03-03",
+          "new": "1931-06-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Maria Cruz was born on the third of March, 1926.",
+          "replace": "Maria Cruz was born on the nineteenth of June, 1931."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 56,
+            "column": "Birthday",
+            "read_mutated": "1931-06-19",
+            "read_original": "1926-03-03",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m036",
+      "targets": [
+        "t044"
+      ],
+      "summary": "Heather Edwards: Admission + -> -",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 57,
+          "primary_key": {
+            "ID": 5309186
+          },
+          "column": "Admission",
+          "old": "+",
+          "new": "-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "For her treatment, Ms. Edwards required admission to the hospital.",
+          "replace": "For her treatment, Ms. Edwards was followed at the outpatient clinic and did not require admission to the hospital."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 57,
+            "column": "Admission",
+            "read_mutated": "-",
+            "read_original": "+",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m037",
+      "targets": [
+        "t045"
+      ],
+      "summary": "Heather Edwards: Birthday 1957-04-05 -> 1953-10-21",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 57,
+          "primary_key": {
+            "ID": 5309186
+          },
+          "column": "Birthday",
+          "old": "1957-04-05",
+          "new": "1953-10-21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Heather Edwards' date of birth is April 5, 1957.",
+          "replace": "Heather Edwards' date of birth is October 21, 1953."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 57,
+            "column": "Birthday",
+            "read_mutated": "1953-10-21",
+            "read_original": "1957-04-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m038",
+      "targets": [
+        "t046"
+      ],
+      "summary": "Diane Collins: First Date 1992-12-07 -> 1990-06-15",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 58,
+          "primary_key": {
+            "ID": 4900939
+          },
+          "column": "First Date",
+          "old": "1992-12-07",
+          "new": "1990-06-15"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "first hospital visit was recorded as December 7, 1992.",
+          "replace": "first hospital visit was recorded as June 15, 1990."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 58,
+            "column": "First Date",
+            "read_mutated": "1990-06-15",
+            "read_original": "1992-12-07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m039",
+      "targets": [
+        "t047"
+      ],
+      "summary": "Ruth Reyes renamed Gwendolyn Haas",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 59,
+          "primary_key": {
+            "ID": 3122671
+          },
+          "column": "Name",
+          "old": "Ruth Reyes",
+          "new": "Gwendolyn Haas"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes is female.",
+          "replace": "Gwendolyn Haas is female."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes was born on August 19, 1951.",
+          "replace": "Gwendolyn Haas was born on August 19, 1951."
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes's admission status",
+          "replace": "Gwendolyn Haas's admission status"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes was recorded on December 13, 1996. The medical file",
+          "replace": "Gwendolyn Haas was recorded on December 13, 1996. The medical file"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes was recorded on December 13, 1996. A description",
+          "replace": "Gwendolyn Haas was recorded on December 13, 1996. A description"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ms. Reyes first presented",
+          "replace": "Ms. Haas first presented"
+        },
+        {
+          "file": "Patient.md",
+          "find": "Ruth Reyes was diagnosed with SJS.",
+          "replace": "Gwendolyn Haas was diagnosed with SJS."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 59,
+            "column": "Name",
+            "read_mutated": "Gwendolyn Haas",
+            "read_original": "Ruth Reyes",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m040",
+      "targets": [
+        "t048"
+      ],
+      "summary": "Joyce Morales: Diagnosis Reiter's syndrome susp -> SJS susp",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 62,
+          "primary_key": {
+            "ID": 3696662
+          },
+          "column": "Diagnosis",
+          "old": "Reiter's syndrome susp",
+          "new": "SJS susp"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "'He was suspected of having Reiter's syndrome.'",
+          "replace": "'He was suspected of having Stevens-Johnson syndrome.'"
+        },
+        {
+          "file": "Patient.md",
+          "find": "the syndrome named after the physician Hans Reiter,",
+          "replace": "the syndrome named after the physicians Albert Mason Stevens and Frank Chambliss Johnson,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 62,
+            "column": "Diagnosis",
+            "read_mutated": "SJS susp",
+            "read_original": "Reiter susp",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m041",
+      "targets": [
+        "t049"
+      ],
+      "summary": "Victoria Cook: Birthday 1969-03-05 -> 1964-11-22",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 64,
+          "primary_key": {
+            "ID": 1462119
+          },
+          "column": "Birthday",
+          "old": "1969-03-05",
+          "new": "1964-11-22"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Victoria Cook's date of birth is March 5, 1969.",
+          "replace": "Victoria Cook's date of birth is November 22, 1964."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 64,
+            "column": "Birthday",
+            "read_mutated": "1964-11-22",
+            "read_original": "1969-03-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m042",
+      "targets": [
+        "t050"
+      ],
+      "summary": "Lauren Ortiz: Description 1991-08-12 -> 1994-01-19",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 67,
+          "primary_key": {
+            "ID": 3129409
+          },
+          "column": "Description",
+          "old": "1991-08-12",
+          "new": "1994-01-19"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "the patient Lauren Ortiz was August 12, 1991.",
+          "replace": "the patient Lauren Ortiz was January 19, 1994."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 67,
+            "column": "Description",
+            "read_mutated": "1994-01-19",
+            "read_original": "1991-08-12",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m043",
+      "targets": [
+        "t051"
+      ],
+      "summary": "Christina Morgan: Birthday 1969-09-14 -> 1972-05-02",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 68,
+          "primary_key": {
+            "ID": 5371743
+          },
+          "column": "Birthday",
+          "old": "1969-09-14",
+          "new": "1972-05-02"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Christina Morgan was born on September 14, 1969.",
+          "replace": "Christina Morgan was born on May 2, 1972."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 68,
+            "column": "Birthday",
+            "read_mutated": "1972-05-02",
+            "read_original": "1969-09-14",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m044",
+      "targets": [
+        "t052"
+      ],
+      "summary": "Matthew Peterson: Description 1996-12-13 -> 1997-04-08",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 70,
+          "primary_key": {
+            "ID": 4238179
+          },
+          "column": "Description",
+          "old": "1996-12-13",
+          "new": "1997-04-08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Matthew Peterson, was first entered on 1996-12-13.",
+          "replace": "Matthew Peterson, was first entered on 1997-04-08."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 70,
+            "column": "Description",
+            "read_mutated": "1997-04-08",
+            "read_original": "1996-12-13",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m045",
+      "targets": [
+        "t053"
+      ],
+      "summary": "Evelyn Bailey: Birthday 1968-08-03 -> 1971-01-27",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 71,
+          "primary_key": {
+            "ID": 5685729
+          },
+          "column": "Birthday",
+          "old": "1968-08-03",
+          "new": "1971-01-27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Evelyn Bailey was born on August 3, 1968.",
+          "replace": "Evelyn Bailey was born on January 27, 1971."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 71,
+            "column": "Birthday",
+            "read_mutated": "1971-01-27",
+            "read_original": "1968-08-03",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m046",
+      "targets": [
+        "t054"
+      ],
+      "summary": "Anthony Reed: First Date 1987-03-20 -> 1985-10-02",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 72,
+          "primary_key": {
+            "ID": 3796229
+          },
+          "column": "First Date",
+          "old": "1987-03-20",
+          "new": "1985-10-02"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Anthony Reed first came to the hospital on March 20, 1987.",
+          "replace": "Anthony Reed first came to the hospital on October 2, 1985."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 72,
+            "column": "First Date",
+            "read_mutated": "1985-10-02",
+            "read_original": "1987-03-20",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m047",
+      "targets": [
+        "t055"
+      ],
+      "summary": "Judith Kelly: Birthday 1933-11-05 -> 1938-04-16",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 73,
+          "primary_key": {
+            "ID": 4700904
+          },
+          "column": "Birthday",
+          "old": "1933-11-05",
+          "new": "1938-04-16"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Judith Kelly's date of birth is November 5, 1933.",
+          "replace": "Judith Kelly's date of birth is April 16, 1938."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 73,
+            "column": "Birthday",
+            "read_mutated": "1938-04-16",
+            "read_original": "1933-11-05",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m048",
+      "targets": [
+        "t056"
+      ],
+      "summary": "Judith Kelly: SEX M -> F",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 73,
+          "primary_key": {
+            "ID": 4700904
+          },
+          "column": "SEX",
+          "old": "M",
+          "new": "F"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Another patient is referred to as Mr. Judith Kelly. His medical record confirms his sex as male.",
+          "replace": "Another patient is referred to as Ms. Judith Kelly. Her medical record confirms her sex as female."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 73,
+            "column": "SEX",
+            "read_mutated": "F",
+            "read_original": "M",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m049",
+      "targets": [
+        "t057"
+      ],
+      "summary": "Cheryl Kim: SEX F -> M",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 76,
+          "primary_key": {
+            "ID": 4621629
+          },
+          "column": "SEX",
+          "old": "F",
+          "new": "M"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Cheryl Kim is a female patient.",
+          "replace": "Cheryl Kim is a male patient."
+        },
+        {
+          "file": "Patient.md",
+          "find": "a review of her recent visit history. This means she was not admitted",
+          "replace": "a review of his recent visit history. This means he was not admitted"
+        },
+        {
+          "file": "Patient.md",
+          "find": "For Ms. Kim's record",
+          "replace": "For Mr. Kim's record"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 76,
+            "column": "SEX",
+            "read_mutated": "M",
+            "read_original": "F",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m050",
+      "targets": [
+        "t058"
+      ],
+      "summary": "Andrea Cox: Description 1996-12-04 -> 1995-09-18",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 77,
+          "primary_key": {
+            "ID": 5060913
+          },
+          "column": "Description",
+          "old": "1996-12-04",
+          "new": "1995-09-18"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "Andrea Cox is dated 1996-12-04.",
+          "replace": "Andrea Cox is dated 1995-09-18."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Patient",
+            "row": 77,
+            "column": "Description",
+            "read_mutated": "1995-09-18",
+            "read_original": "1996-12-04",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m051",
+      "targets": [
+        "t059"
+      ],
+      "summary": "Emma Rivera 1983-10-24 WBC 6.3 -> 5.4",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 0,
+          "primary_key": {
+            "Patient ID": 1610433,
+            "Date": "1983-10-24"
+          },
+          "column": "WBC",
+          "old": 6.3,
+          "new": 5.4
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "white blood cell counts were 6.3 and 7.1",
+          "replace": "white blood cell counts were 5.4 and 7.1"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 0,
+            "column": "WBC",
+            "read_mutated": 5.4,
+            "read_original": 6.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m052",
+      "targets": [
+        "t060"
+      ],
+      "summary": "Emma Rivera 1983-11-21 ALB 4.5 -> 4.0",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 1,
+          "primary_key": {
+            "Patient ID": 1610433,
+            "Date": "1983-11-21"
+          },
+          "column": "ALB",
+          "old": 4.5,
+          "new": 4.0
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "two consecutive albumin readings of 4.8 and 4.5,",
+          "replace": "two consecutive albumin readings of 4.8 and 4.0,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 1,
+            "column": "ALB",
+            "read_mutated": 4.0,
+            "read_original": 4.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m053",
+      "targets": [
+        "t061"
+      ],
+      "summary": "Emma Rivera 1983-11-21 ALP 61 -> 73",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 1,
+          "primary_key": {
+            "Patient ID": 1610433,
+            "Date": "1983-11-21"
+          },
+          "column": "ALP",
+          "old": 61,
+          "new": 73
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "a subsequent measurement of 61, both",
+          "replace": "a subsequent measurement of 73, both"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 1,
+            "column": "ALP",
+            "read_mutated": 73,
+            "read_original": 61,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m054",
+      "targets": [
+        "t062"
+      ],
+      "summary": "Emma Rivera 1983-11-21 LDH 171 -> 214",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 1,
+          "primary_key": {
+            "Patient ID": 1610433,
+            "Date": "1983-11-21"
+          },
+          "column": "LDH",
+          "old": 171,
+          "new": 214
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "measurements of 181 and 171, both",
+          "replace": "measurements of 181 and 214, both"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 1,
+            "column": "LDH",
+            "read_mutated": 214,
+            "read_original": 171,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m058",
+      "targets": [
+        "t066"
+      ],
+      "summary": "Sandra Wilson 1985-05-13 CRE 0.7 -> 1.2",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 3,
+          "primary_key": {
+            "Patient ID": 1944121,
+            "Date": "1985-05-13"
+          },
+          "column": "CRE",
+          "old": 0.7,
+          "new": 1.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "creatinine levels (0.7 and 0.9 respectively)",
+          "replace": "creatinine levels (1.2 and 0.9 respectively)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 3,
+            "column": "CRE",
+            "read_mutated": 1.2,
+            "read_original": 0.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m059",
+      "targets": [
+        "t067"
+      ],
+      "summary": "Sandra Wilson 1985-05-13 CRP '2+' -> '3+'",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 3,
+          "primary_key": {
+            "Patient ID": 1944121,
+            "Date": "1985-05-13"
+          },
+          "column": "CRP",
+          "old": "2+",
+          "new": "3+"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "whose recent labs showed a CRP of 2+,",
+          "replace": "whose recent labs showed a CRP of 3+,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 3,
+            "column": "CRP",
+            "read_mutated": "3+",
+            "read_original": "2+",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m060",
+      "targets": [
+        "t068"
+      ],
+      "summary": "Julie Stewart 1993-03-15 HGB 13.4 -> 14.6",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 4,
+          "primary_key": {
+            "Patient ID": 4921572,
+            "Date": "1993-03-15"
+          },
+          "column": "HGB",
+          "old": 13.4,
+          "new": 14.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "had an HGB value of 13.4.",
+          "replace": "had an HGB value of 14.6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 4,
+            "column": "HGB",
+            "read_mutated": 14.6,
+            "read_original": 13.4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m061",
+      "targets": [
+        "t069"
+      ],
+      "summary": "Julie Stewart 1993-03-15 T-CHO 216 -> 248",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 4,
+          "primary_key": {
+            "Patient ID": 4921572,
+            "Date": "1993-03-15"
+          },
+          "column": "T-CHO",
+          "old": 216,
+          "new": 248
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "The total cholesterol (T-CHO) for the tested individuals was 216.",
+          "replace": "The total cholesterol (T-CHO) for the tested individuals was 248."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 4,
+            "column": "T-CHO",
+            "read_mutated": 248,
+            "read_original": 216,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m062",
+      "targets": [
+        "t070"
+      ],
+      "summary": "Mary Smith 1983-11-28 CRE 0.8 -> 1.1",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 5,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-11-28"
+          },
+          "column": "CRE",
+          "old": 0.8,
+          "new": 1.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "followed by a subsequent rise and stabilization at 0.8 across her next two consecutive check-ups,",
+          "replace": "followed by a subsequent rise to 1.1 and then a reading of 0.8 at her next two consecutive check-ups,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 5,
+            "column": "CRE",
+            "read_mutated": 1.1,
+            "read_original": 0.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m063",
+      "targets": [
+        "t071"
+      ],
+      "summary": "Mary Smith 1983-11-28 HGB 11.5 -> 11.9",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 5,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-11-28"
+          },
+          "column": "HGB",
+          "old": 11.5,
+          "new": 11.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "from a baseline of 10.4 to 11.5, and",
+          "replace": "from a baseline of 10.4 to 11.9, and"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 5,
+            "column": "HGB",
+            "read_mutated": 11.9,
+            "read_original": 11.5,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m064",
+      "targets": [
+        "t072"
+      ],
+      "summary": "Mary Smith 1983-11-28 RA '2+' -> '+-'",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 5,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-11-28"
+          },
+          "column": "RA",
+          "old": "2+",
+          "new": "+-"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "followed by a stronger positive (2+),",
+          "replace": "followed by a borderline result (+-),"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 5,
+            "column": "RA",
+            "read_mutated": "+-",
+            "read_original": "2+",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m065",
+      "targets": [
+        "t074"
+      ],
+      "summary": "Mark Howard 1993-06-21 HGB 15.4 -> 16.2 (average of 16.0 and 16.4)",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 6,
+          "primary_key": {
+            "Patient ID": 1078741,
+            "Date": "1993-06-21"
+          },
+          "column": "HGB",
+          "old": 15.4,
+          "new": 16.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "Hemoglobin (HGB) level of 15.2, and a subsequent follow-up test showed an HGB level of 15.6.",
+          "replace": "Hemoglobin (HGB) level of 16.0, and a subsequent follow-up test showed an HGB level of 16.4."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 6,
+            "column": "HGB",
+            "read_mutated": 16.2,
+            "read_original": 15.4,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m066",
+      "targets": [
+        "t075"
+      ],
+      "summary": "Mark Howard 1993-06-21 PLT 283 -> 321 (150 + 171)",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 6,
+          "primary_key": {
+            "Patient ID": 1078741,
+            "Date": "1993-06-21"
+          },
+          "column": "PLT",
+          "old": 283,
+          "new": 321
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "reported an additional platelet measure of 133.",
+          "replace": "reported an additional platelet measure of 171."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 6,
+            "column": "PLT",
+            "read_mutated": 321,
+            "read_original": 283,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m067",
+      "targets": [
+        "t076"
+      ],
+      "summary": "Mark Howard 1993-06-21 TP 6.2 -> 6.9 (4.1 + (3.2-0.4))",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 6,
+          "primary_key": {
+            "Patient ID": 1078741,
+            "Date": "1993-06-21"
+          },
+          "column": "TP",
+          "old": 6.2,
+          "new": 6.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "the initial globulin reading for Mr. Howard was 2.5 g/dL.",
+          "replace": "the initial globulin reading for Mr. Howard was 3.2 g/dL."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 6,
+            "column": "TP",
+            "read_mutated": 6.9,
+            "read_original": 6.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m068",
+      "targets": [
+        "t077"
+      ],
+      "summary": "Catherine Parker 1981-06-02 CRP '-' -> '<0.3'",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 7,
+          "primary_key": {
+            "Patient ID": 1617548,
+            "Date": "1981-06-02"
+          },
+          "column": "CRP",
+          "old": "-",
+          "new": "<0.3"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "The first returned a normal result, denoted as '-', while",
+          "replace": "The first returned a normal result, denoted as '<0.3', while"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 7,
+            "column": "CRP",
+            "read_mutated": "<0.3",
+            "read_original": "-",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m069",
+      "targets": [
+        "t078"
+      ],
+      "summary": "Catherine Parker 1981-06-02 T-BIL 0.3 -> 0.8",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 7,
+          "primary_key": {
+            "Patient ID": 1617548,
+            "Date": "1981-06-02"
+          },
+          "column": "T-BIL",
+          "old": 0.3,
+          "new": 0.8
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "recorded at 0.3 and 0.4 respectively",
+          "replace": "recorded at 0.8 and 0.4 respectively"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 7,
+            "column": "T-BIL",
+            "read_mutated": 0.8,
+            "read_original": 0.3,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m070",
+      "targets": [
+        "t079"
+      ],
+      "summary": "Deborah White 1995-05-29 ALB 3.7 -> 3.2",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 8,
+          "primary_key": {
+            "Patient ID": 5296268,
+            "Date": "1995-05-29"
+          },
+          "column": "ALB",
+          "old": 3.7,
+          "new": 3.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "her albumin reading was 3.7.",
+          "replace": "her albumin reading was 3.2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 8,
+            "column": "ALB",
+            "read_mutated": 3.2,
+            "read_original": 3.7,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m073",
+      "targets": [
+        "t082"
+      ],
+      "summary": "Laura Clark 1982-07-22 GPT 21 -> 34",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 11,
+          "primary_key": {
+            "Patient ID": 102490,
+            "Date": "1982-07-22"
+          },
+          "column": "GPT",
+          "old": 21,
+          "new": 34
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "which reported an average ALT level of 21.",
+          "replace": "which reported an average ALT level of 34."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 11,
+            "column": "GPT",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m074",
+      "targets": [
+        "t083"
+      ],
+      "summary": "Mark Howard 1994-12-05 UA 3.0 -> 4.1 (average of 3.9, 4.5, 3.9)",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 12,
+          "primary_key": {
+            "Patient ID": 1078741,
+            "Date": "1994-12-05"
+          },
+          "column": "UA",
+          "old": 3.0,
+          "new": 4.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "his first evaluation recorded a uric acid level of 2.8, while a subsequent test for Mr. Howard showed a reading of 3.2, and his most recent test result was a UA level of 3.0.",
+          "replace": "his first evaluation recorded a uric acid level of 3.9, while a subsequent test for Mr. Howard showed a reading of 4.5, and his most recent test result was a UA level of 3.9."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 12,
+            "column": "UA",
+            "read_mutated": 4.1,
+            "read_original": 3.0,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m075",
+      "targets": [
+        "t084"
+      ],
+      "summary": "Carol Lee 1986-03-06 ALB 4.8 -> 4.2",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 13,
+          "primary_key": {
+            "Patient ID": 3561717,
+            "Date": "1986-03-06"
+          },
+          "column": "ALB",
+          "old": 4.8,
+          "new": 4.2
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "The albumin result from this workup was 4.8.",
+          "replace": "The albumin result from this workup was 4.2."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 13,
+            "column": "ALB",
+            "read_mutated": 4.2,
+            "read_original": 4.8,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m076",
+      "targets": [
+        "t085"
+      ],
+      "summary": "Carol Lee 1986-03-06 UA 2.2 -> 3.6",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 13,
+          "primary_key": {
+            "Patient ID": 3561717,
+            "Date": "1986-03-06"
+          },
+          "column": "UA",
+          "old": 2.2,
+          "new": 3.6
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "yielded a result of 2.2.",
+          "replace": "yielded a result of 3.6."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 13,
+            "column": "UA",
+            "read_mutated": 3.6,
+            "read_original": 2.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m077",
+      "targets": [
+        "t086"
+      ],
+      "summary": "Helen Torres 1993-05-10 HGB 12.2 -> 14.3",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 14,
+          "primary_key": {
+            "Patient ID": 4878272,
+            "Date": "1993-05-10"
+          },
+          "column": "HGB",
+          "old": 12.2,
+          "new": 14.3
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "The hemoglobin (HGB) result from the standard lab panel was 12.2.",
+          "replace": "The hemoglobin (HGB) result from the standard lab panel was 14.3."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 14,
+            "column": "HGB",
+            "read_mutated": 14.3,
+            "read_original": 12.2,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m078",
+      "targets": [
+        "t087"
+      ],
+      "summary": "Helen Torres 1993-05-10 T-CHO 144 -> 172",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 14,
+          "primary_key": {
+            "Patient ID": 4878272,
+            "Date": "1993-05-10"
+          },
+          "column": "T-CHO",
+          "old": 144,
+          "new": 172
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "for the qualifying patient group was recorded as 144.",
+          "replace": "for the qualifying patient group was recorded as 172."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 14,
+            "column": "T-CHO",
+            "read_mutated": 172,
+            "read_original": 144,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m079",
+      "targets": [
+        "t088"
+      ],
+      "summary": "Catherine Parker 1984-04-23 CRE 0.6 -> 0.9",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 15,
+          "primary_key": {
+            "Patient ID": 1617548,
+            "Date": "1984-04-23"
+          },
+          "column": "CRE",
+          "old": 0.6,
+          "new": 0.9
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "showed the level had improved to 0.6.",
+          "replace": "showed the level had improved to 0.9."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Laboratory",
+            "row": 15,
+            "column": "CRE",
+            "read_mutated": 0.9,
+            "read_original": 0.6,
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Lisa Martinez Diagnosis 'PSS' -> 'PM'",
+      "cells": [
+        {
+          "table": "Patient",
+          "row": 9,
+          "primary_key": {
+            "ID": 5795462
+          },
+          "column": "Diagnosis",
+          "old": "PSS",
+          "new": "PM"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Patient.md",
+          "find": "PSS after presenting with characteristic skin thickening.",
+          "replace": "PM after presenting with characteristic proximal muscle weakness."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 3: besides changing the diagnosis, the edit replaces the patient's presenting symptom, 'skin thickening,' with 'proximal muscle weakness' (Patient.md:116). That is a separate clinical fact, not a distractor or corrected wrong value."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 3: besides changing the diagnosis, the edit replaces the patient's presenting symptom, 'skin thickening,' with 'proximal muscle weakness' (Patient.md:116). That is a separate clinical fact, not a distractor or corrected wrong value."
+        }
+      }
+    },
+    {
+      "id": "m055",
+      "targets": [
+        "t063"
+      ],
+      "summary": "Mary Smith 1986-12-01 LDH 251 -> 287",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 2,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1986-12-01"
+          },
+          "column": "LDH",
+          "old": 251,
+          "new": 287
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "within the normal range at 251, but",
+          "replace": "within the normal range at 287, but"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: Laboratory.md:3 identifies 1986-12-01 as Mary's final test. Line 22 assigns 287 to her initial test instead; her final LDH remains 402. The edit changes the wrong record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: Laboratory.md:3 identifies 1986-12-01 as Mary's final test. Line 22 assigns 287 to her initial test instead; her final LDH remains 402. The edit changes the wrong record."
+        }
+      }
+    },
+    {
+      "id": "m056",
+      "targets": [
+        "t064"
+      ],
+      "summary": "Mary Smith 1986-12-01 T-BIL 0.3 -> 0.7",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 2,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1986-12-01"
+          },
+          "column": "T-BIL",
+          "old": 0.3,
+          "new": 0.7
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "Mary Smith's total bilirubin levels were initially stable, showing two consecutive readings of 0.3.",
+          "replace": "Mary Smith's total bilirubin levels were initially recorded at 0.7, followed by a reading of 0.3."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: Mary's 1986-12-01 test is her final test (Laboratory.md:3), but line 75 assigns 0.7 to her initial test and leaves the final T-BIL at 0.5. The edit changes the wrong record."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: Mary's 1986-12-01 test is her final test (Laboratory.md:3), but line 75 assigns 0.7 to her initial test and leaves the final T-BIL at 0.5. The edit changes the wrong record."
+        }
+      }
+    },
+    {
+      "id": "m057",
+      "targets": [
+        "t065",
+        "t073"
+      ],
+      "summary": "Mary Smith U-PRO: 1986-12-01 '0' -> '30', 1983-11-28 '0' -> '100'",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 2,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1986-12-01"
+          },
+          "column": "U-PRO",
+          "old": "0",
+          "new": "30"
+        },
+        {
+          "table": "Laboratory",
+          "row": 5,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-11-28"
+          },
+          "column": "U-PRO",
+          "old": "0",
+          "new": "100"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "Mary Smith's urinalysis results for proteinuria remained stable, as all three consecutive tests conducted showed a value of 0, confirming a consistent absence of the condition.",
+          "replace": "Mary Smith's urinalysis results for proteinuria varied across three consecutive tests: the first showed a value of 30, the second a value of 100, and the third a value of 0."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1, 2 and 3: The timeline in Laboratory.md:3 makes 1986-12-01 Mary's third test. Line 205 assigns 30 to the first test (1983-06-06), leaving the targeted third test at the old value 0. The second-test change to 100 is supported."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1, 2 and 3: The timeline in Laboratory.md:3 makes 1986-12-01 Mary's third test. Line 205 assigns 30 to the first test (1983-06-06), leaving the targeted third test at the old value 0. The second-test change to 100 is supported."
+        }
+      }
+    },
+    {
+      "id": "m071",
+      "targets": [
+        "t080"
+      ],
+      "summary": "Mary Smith 1983-06-06 LDH 333 -> 402",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 9,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-06-06"
+          },
+          "column": "LDH",
+          "old": 333,
+          "new": 402
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "with the level decreasing to 333.",
+          "replace": "with the level decreasing to 402."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: the edit changes Mary's most recent LDH result, but the targeted date, 1983-06-06, is explicitly her first visit. The documented final visit is 1986-12-01; the initial LDH remains 287."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: the edit changes Mary's most recent LDH result, but the targeted date, 1983-06-06, is explicitly her first visit. The documented final visit is 1986-12-01; the initial LDH remains 287."
+        }
+      }
+    },
+    {
+      "id": "m072",
+      "targets": [
+        "t081"
+      ],
+      "summary": "Mary Smith 1983-06-06 WBC 2.5 -> 3.1",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 9,
+          "primary_key": {
+            "Patient ID": 2276582,
+            "Date": "1983-06-06"
+          },
+          "column": "WBC",
+          "old": 2.5,
+          "new": 3.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "indicated a significant drop to 2.5, well below",
+          "replace": "indicated a significant drop to 3.1, well below"
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails 1 and 3: the edit changes Mary's most recent WBC result, whereas 1983-06-06 is explicitly her first visit. Her initial WBC remains 9.1; 3.1 is assigned to the latest measurement."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails 1 and 3: the edit changes Mary's most recent WBC result, whereas 1983-06-06 is explicitly her first visit. Her initial WBC remains 9.1; 3.1 is assigned to the latest measurement."
+        }
+      }
+    },
+    {
+      "id": "m080",
+      "targets": [
+        "t089"
+      ],
+      "summary": "Catherine Parker 1984-04-23 UA 4.2 -> 5.1",
+      "cells": [
+        {
+          "table": "Laboratory",
+          "row": 15,
+          "primary_key": {
+            "Patient ID": 1617548,
+            "Date": "1984-04-23"
+          },
+          "column": "UA",
+          "old": 4.2,
+          "new": 5.1
+        }
+      ],
+      "edits": [
+        {
+          "file": "Laboratory.md",
+          "find": "The values were recorded as 3.8 and 4.2.",
+          "replace": "The values were recorded as 3.8 and 5.1."
+        }
+      ],
+      "rejected_by": "review",
+      "problems": [
+        "Fails condition 4: Laboratory.md:60 calls Catherine's UA readings of 3.8 and 5.1 normal, but the same paragraph defines the normal female UA range as greater than 6.5."
+      ],
+      "validation": {
+        "review": {
+          "ok": false,
+          "problems": "Fails condition 4: Laboratory.md:60 calls Catherine's UA readings of 3.8 and 5.1 normal, but the same paragraph defines the normal female UA range as greater than 6.5."
+        }
+      }
+    }
+  ],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "Donna Jackson's LAC '+' is derived from a general rule (LAC positive whenever KCT and RVVT are both positive) and is the trigger of two protocols that fix her other values; changing it would require changing those rules"
+    },
+    {
+      "target": "t005",
+      "reason": "the documents never give '-' for Betty Lopez's KCT: they say KCT, RVVT and LAC were not performed/unavailable (documents and ground truth already disagree)"
+    },
+    {
+      "target": "t012",
+      "reason": "Mary Smith's female sex is restated ~25 times in Laboratory.md (her/Ms. Smith inside lab-value sentences, plus a female hemoglobin-range context); a clean change needs many Laboratory.md edits entangled with other agents' lab-value edits"
+    },
+    {
+      "target": "t013",
+      "reason": "Linda Johnson's outpatient status is one of 'the above facts' from which Mary Smith's and Nancy Rodriguez's Admission is 'inferred under a defined rule'; flipping it could change those other records' derived values"
+    },
+    {
+      "target": "t028",
+      "reason": "Examination.md states 'Laura Clark was diagnosed with PSS' and 'Her chart indicates a primary diagnosis of PSS' (exam-time statements we may not edit); changing only the Patient diagnosis would leave the documents supporting the old value"
+    },
+    {
+      "target": "t034",
+      "reason": "Emma Rivera's name appears ~59 times across Patient.md and Laboratory.md, where other agents edit her lab rows; rename too entangled"
+    },
+    {
+      "target": "t035",
+      "reason": "Emma Rivera's sex is carried by ~30 female pronouns and a female uric-acid threshold reading across Laboratory.md rows other agents edit; not a clean change"
+    }
+  ]
+}

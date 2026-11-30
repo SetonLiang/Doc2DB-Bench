@@ -1,0 +1,2209 @@
+{
+  "case": "others/case10",
+  "variant": "variant-3",
+  "source": "dataset/others/case10",
+  "rate": 0.1,
+  "generator": "Claude Code subagents (claude-opus-5-5), following mutation/INSTRUCTIONS.md",
+  "validator": "codex exec, model gpt-6-astra",
+  "targets": 42,
+  "mutations": [
+    {
+      "id": "m001",
+      "targets": [
+        "t001"
+      ],
+      "summary": "Address 1: line_1 '25518 Ortiz Centers' -> '71403 Ortiz Centers'",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 0,
+          "primary_key": {
+            "address_id": 1
+          },
+          "column": "line_1_number_building",
+          "old": "25518 Ortiz Centers",
+          "new": "71403 Ortiz Centers"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "25518 Ortiz Centers",
+          "replace": "71403 Ortiz Centers"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 0,
+            "column": "line_1_number_building",
+            "read_mutated": "71403 Ortiz Centers",
+            "read_original": "25518 Ortiz Centers",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "targets": [
+        "t003"
+      ],
+      "summary": "Address 11: line_1 '3986 Bergstrom Stravenue' -> '8152 Bergstrom Stravenue'",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 10,
+          "primary_key": {
+            "address_id": 11
+          },
+          "column": "line_1_number_building",
+          "old": "3986 Bergstrom Stravenue",
+          "new": "8152 Bergstrom Stravenue"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "3986 Bergstrom Stravenue",
+          "replace": "8152 Bergstrom Stravenue"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 10,
+            "column": "line_1_number_building",
+            "read_mutated": null,
+            "read_original": null,
+            "verdict": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "targets": [
+        "t004"
+      ],
+      "summary": "Address 13 (Lake Gertrudeton, Montana) zip 603 -> 748, in all documents",
+      "cells": [
+        {
+          "table": "Addresses",
+          "row": 12,
+          "primary_key": {
+            "address_id": 13
+          },
+          "column": "zip_postcode",
+          "old": "603",
+          "new": "748"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Addresses.md",
+          "find": "603 postal code,",
+          "replace": "748 postal code,"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "603 postal code is Lake",
+          "replace": "748 postal code is Lake"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "603 located",
+          "replace": "748 located"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "by the 603",
+          "replace": "by the 748"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "603 postal code is located",
+          "replace": "748 postal code is located"
+        },
+        {
+          "file": "Addresses.md",
+          "find": "603,",
+          "replace": "748,"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "603 postal code.",
+          "replace": "748 postal code."
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "603 district,",
+          "replace": "748 district,"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "603 postal region.",
+          "replace": "748 postal region."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Addresses",
+            "row": 12,
+            "column": "zip_postcode",
+            "read_mutated": "748",
+            "read_original": "603",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m004",
+      "targets": [
+        "t008"
+      ],
+      "summary": "Individual 3 last name Kutch -> Gislason",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 2,
+          "primary_key": {
+            "individual_id": 3
+          },
+          "column": "individual_last_name",
+          "old": "Kutch",
+          "new": "Gislason"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Kutch’s",
+          "replace": "Gislason’s"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Kutch uses",
+          "replace": "Gislason uses"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Kutch,",
+          "replace": "Gislason,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 2,
+            "column": "individual_last_name",
+            "read_mutated": "Gislason",
+            "read_original": "Kutch",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "targets": [
+        "t009"
+      ],
+      "summary": "Individual 5 middle name Rene -> Lucius",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 4,
+          "primary_key": {
+            "individual_id": 5
+          },
+          "column": "individual_middle_name",
+          "old": "Rene",
+          "new": "Lucius"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Rene Schuster utilizes",
+          "replace": "Lucius Schuster utilizes"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Rene Schuster,",
+          "replace": "Lucius Schuster,"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Rene Schuster is",
+          "replace": "Lucius Schuster is"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Rene Schuster’s",
+          "replace": "Lucius Schuster’s"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rene Schuster initiated",
+          "replace": "Lucius Schuster initiated"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rene Schuster had",
+          "replace": "Lucius Schuster had"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 4,
+            "column": "individual_middle_name",
+            "read_mutated": "Lucius",
+            "read_original": "Rene",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m006",
+      "targets": [
+        "t010"
+      ],
+      "summary": "Shany D'Amore phone (030)939-8437x6141 -> (030)512-6093x2287",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 7,
+          "primary_key": {
+            "individual_id": 8
+          },
+          "column": "inidividual_phone",
+          "old": "(030)939-8437x6141",
+          "new": "(030)512-6093x2287"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "The main line, identifiable as 939-8437, establishes",
+          "replace": "The main line, identifiable as 512-6093, establishes"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "specifically x6141,",
+          "replace": "specifically x2287,"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 7,
+            "column": "inidividual_phone",
+            "read_mutated": "(030)512-6093x2287",
+            "read_original": "(030)939-8437x6141",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m007",
+      "targets": [
+        "t011"
+      ],
+      "summary": "Individual 9 last name Rutherford -> Brekke",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 8,
+          "primary_key": {
+            "individual_id": 9
+          },
+          "column": "individual_last_name",
+          "old": "Rutherford",
+          "new": "Brekke"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Rutherford's",
+          "replace": "Brekke's"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Rutherford’s",
+          "replace": "Brekke’s"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Rutherford resides",
+          "replace": "Brekke resides"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "contact between Allene Erwin Rutherford",
+          "replace": "contact between Allene Erwin Brekke"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford's",
+          "replace": "Brekke's"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford as",
+          "replace": "Brekke as"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford was assigned",
+          "replace": "Brekke was assigned"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford registered",
+          "replace": "Brekke registered"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Contact between Allene Erwin Rutherford",
+          "replace": "Contact between Allene Erwin Brekke"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford had",
+          "replace": "Brekke had"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Rutherford was logged",
+          "replace": "Brekke was logged"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 8,
+            "column": "individual_last_name",
+            "read_mutated": "Brekke",
+            "read_original": "Rutherford",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m008",
+      "targets": [
+        "t012"
+      ],
+      "summary": "Lafayette Rau email hickle.ewell@example.com -> torp.marlon@example.com",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 9,
+          "primary_key": {
+            "individual_id": 10
+          },
+          "column": "individual_email",
+          "old": "hickle.ewell@example.com",
+          "new": "torp.marlon@example.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "hickle.ewell@example.com",
+          "replace": "torp.marlon@example.com"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 9,
+            "column": "individual_email",
+            "read_mutated": "torp.marlon@example.com",
+            "read_original": "hickle.ewell@example.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m009",
+      "targets": [
+        "t013"
+      ],
+      "summary": "Individual 15 first name Jaylen -> Treyton",
+      "cells": [
+        {
+          "table": "Individuals",
+          "row": 14,
+          "primary_key": {
+            "individual_id": 15
+          },
+          "column": "individual_first_name",
+          "old": "Jaylen",
+          "new": "Treyton"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Individuals.md",
+          "find": "Jaylen Jewell",
+          "replace": "Treyton Jewell"
+        },
+        {
+          "file": "Individuals.md",
+          "find": "Jaylen O'Conner’s",
+          "replace": "Treyton O'Conner’s"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Individuals",
+            "row": 14,
+            "column": "individual_first_name",
+            "read_mutated": "Treyton",
+            "read_original": "Jaylen",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "targets": [
+        "t014"
+      ],
+      "summary": "Organization 1 name 'Labour Party' -> 'Unity Party', in all documents",
+      "cells": [
+        {
+          "table": "Organizations",
+          "row": 0,
+          "primary_key": {
+            "organization_id": 1
+          },
+          "column": "organization_name",
+          "old": "Labour Party",
+          "new": "Unity Party"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organizations.md",
+          "find": "Labour Party presents",
+          "replace": "Unity Party presents"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Labour Party's official",
+          "replace": "Unity Party's official"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Labour Party's UK",
+          "replace": "Unity Party's UK"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Labour Party,",
+          "replace": "Unity Party,"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party.",
+          "replace": "Unity Party."
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Bradtke's Labour",
+          "replace": "Bradtke's Unity"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party on the",
+          "replace": "Unity Party on the"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party and",
+          "replace": "Unity Party and"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party engagement",
+          "replace": "Unity Party engagement"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party occurred",
+          "replace": "Unity Party occurred"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party contact",
+          "replace": "Unity Party contact"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour-affiliated",
+          "replace": "Unity-affiliated"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party at",
+          "replace": "Unity Party at"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party on her",
+          "replace": "Unity Party on her"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party .",
+          "replace": "Unity Party ."
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "coordinated Labour",
+          "replace": "coordinated Unity"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour Party concluded",
+          "replace": "Unity Party concluded"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Labour liaison",
+          "replace": "Unity liaison"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organizations",
+            "row": 0,
+            "column": "organization_name",
+            "read_mutated": "Unity Party",
+            "read_original": "Labour Party",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m011",
+      "targets": [
+        "t015"
+      ],
+      "summary": "Organization 5 name 'Green Party' -> 'Earthwise Party', in all documents",
+      "cells": [
+        {
+          "table": "Organizations",
+          "row": 4,
+          "primary_key": {
+            "organization_id": 5
+          },
+          "column": "organization_name",
+          "old": "Green Party",
+          "new": "Earthwise Party"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organizations.md",
+          "find": "established the Green Party",
+          "replace": "established the Earthwise Party"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party for",
+          "replace": "Earthwise Party for"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party was",
+          "replace": "Earthwise Party was"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "of the Green Party",
+          "replace": "of the Earthwise Party"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party temporally",
+          "replace": "Earthwise Party temporally"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party reflect",
+          "replace": "Earthwise Party reflect"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party,",
+          "replace": "Earthwise Party,"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party’s environmental",
+          "replace": "Earthwise Party’s environmental"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party's officially",
+          "replace": "Earthwise Party's officially"
+        },
+        {
+          "file": "Organizations.md",
+          "find": "Green Party’s rigorously",
+          "replace": "Earthwise Party’s rigorously"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party. Daniella",
+          "replace": "Earthwise Party. Daniella"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party. The",
+          "replace": "Earthwise Party. The"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party communication",
+          "replace": "Earthwise Party communication"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party contacts",
+          "replace": "Earthwise Party contacts"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party-affiliated",
+          "replace": "Earthwise Party-affiliated"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Dooley to the Green Party",
+          "replace": "Dooley to the Earthwise Party"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party domains:",
+          "replace": "Earthwise Party domains:"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party record",
+          "replace": "Earthwise Party record"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party and",
+          "replace": "Earthwise Party and"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party portfolio",
+          "replace": "Earthwise Party portfolio"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "final Green Party",
+          "replace": "final Earthwise Party"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party,",
+          "replace": "Earthwise Party,"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party log",
+          "replace": "Earthwise Party log"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party was",
+          "replace": "Earthwise Party was"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party’s",
+          "replace": "Earthwise Party’s"
+        },
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "Green Party interactions",
+          "replace": "Earthwise Party interactions"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organizations",
+            "row": 4,
+            "column": "organization_name",
+            "read_mutated": "Earthwise Party",
+            "read_original": "Green Party",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "targets": [
+        "t016"
+      ],
+      "summary": "Party enrico09: payment Cheque -> Direct Debit",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 0,
+          "primary_key": {
+            "party_id": 1
+          },
+          "column": "payment_method_code",
+          "old": "Cheque",
+          "new": "Direct Debit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "where the designated payment method is Cheque and the contact number is 05374656172. This pairing epitomizes a traditional but still prevalent interaction mode between payers and payees—where a formal financial instrument accompanies a straightforward phone contact. Though such cheque-based settlements may induce longer verification times compared to electronic transactions, their continued usage underscores a demand for tangible audit trails within certain user demographics and institutional policies.",
+          "replace": "where the designated payment method is Direct Debit and the contact number is 05374656172. This pairing epitomizes a recurring yet still understated interaction mode between payers and payees—where a standing bank authorization accompanies a straightforward phone contact. Though such pre-authorized settlements require an initial mandate setup compared to one-off transactions, their continued usage underscores a demand for predictable collection cycles within certain user demographics and institutional policies."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 0,
+            "column": "payment_method_code",
+            "read_mutated": "Direct Debit",
+            "read_original": "Cheque",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m013",
+      "targets": [
+        "t017"
+      ],
+      "summary": "Party 3 email frida57@example.org -> frida.kunde@example.org, in all documents",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 2,
+          "primary_key": {
+            "party_id": 3
+          },
+          "column": "party_email",
+          "old": "frida57@example.org",
+          "new": "frida.kunde@example.org"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "by frida57@example.org",
+          "replace": "by frida.kunde@example.org"
+        },
+        {
+          "file": "Parties.md",
+          "find": "frida57@example.org,",
+          "replace": "frida.kunde@example.org,"
+        },
+        {
+          "file": "Parties.md",
+          "find": "frida57@example.org is",
+          "replace": "frida.kunde@example.org is"
+        },
+        {
+          "file": "Parties.md",
+          "find": "frida57@example.org’s contact",
+          "replace": "frida.kunde@example.org’s contact"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "frida57@example.org:",
+          "replace": "frida.kunde@example.org:"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "frida57@example.org),",
+          "replace": "frida.kunde@example.org),"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org was officially",
+          "replace": "frida.kunde@example.org was officially"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "for frida57@example.org",
+          "replace": "for frida.kunde@example.org"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org on",
+          "replace": "frida.kunde@example.org on"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org,",
+          "replace": "frida.kunde@example.org,"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org account",
+          "replace": "frida.kunde@example.org account"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org followed",
+          "replace": "frida.kunde@example.org followed"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org's",
+          "replace": "frida.kunde@example.org's"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org had",
+          "replace": "frida.kunde@example.org had"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "frida57@example.org arranged",
+          "replace": "frida.kunde@example.org arranged"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 2,
+            "column": "party_email",
+            "read_mutated": "frida.kunde@example.org",
+            "read_original": "frida57@example.org",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m014",
+      "targets": [
+        "t018"
+      ],
+      "summary": "Party 4 email wuckert.misty@example.com -> mwuckert@example.com, in all documents",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 3,
+          "primary_key": {
+            "party_id": 4
+          },
+          "column": "party_email",
+          "old": "wuckert.misty@example.com",
+          "new": "mwuckert@example.com"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "of wuckert.misty@example.com",
+          "replace": "of mwuckert@example.com"
+        },
+        {
+          "file": "Parties.md",
+          "find": "under wuckert.misty@example.com",
+          "replace": "under mwuckert@example.com"
+        },
+        {
+          "file": "Parties.md",
+          "find": "wuckert.misty@example.com is",
+          "replace": "mwuckert@example.com is"
+        },
+        {
+          "file": "Parties.md",
+          "find": "with wuckert.misty@example.com",
+          "replace": "with mwuckert@example.com"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "wuckert.misty@example.com demonstrated",
+          "replace": "mwuckert@example.com demonstrated"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "wuckert.misty@example.com underwent",
+          "replace": "mwuckert@example.com underwent"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "wuckert.misty@example.com),",
+          "replace": "mwuckert@example.com),"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "wuckert.misty@example.com was",
+          "replace": "mwuckert@example.com was"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "wuckert.misty@example.com indicates",
+          "replace": "mwuckert@example.com indicates"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "wuckert.misty@example.com,",
+          "replace": "mwuckert@example.com,"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "wuckert.misty@example.com bookings",
+          "replace": "mwuckert@example.com bookings"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 3,
+            "column": "party_email",
+            "read_mutated": "mwuckert@example.com",
+            "read_original": "wuckert.misty@example.com",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m015",
+      "targets": [
+        "t019"
+      ],
+      "summary": "Party 6 email daniel.charity@example.net -> dcharity@example.net, in all documents",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 5,
+          "primary_key": {
+            "party_id": 6
+          },
+          "column": "party_email",
+          "old": "daniel.charity@example.net",
+          "new": "dcharity@example.net"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "daniel.charity@example.net—offers",
+          "replace": "dcharity@example.net—offers"
+        },
+        {
+          "file": "Parties.md",
+          "find": "daniel.charity@example.net,",
+          "replace": "dcharity@example.net,"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "daniel.charity@example.net holds",
+          "replace": "dcharity@example.net holds"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "daniel.charity@example.net until",
+          "replace": "dcharity@example.net until"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "daniel.charity@example.net accessed",
+          "replace": "dcharity@example.net accessed"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "daniel.charity@example.net,",
+          "replace": "dcharity@example.net,"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "daniel.charity@example.net initiated",
+          "replace": "dcharity@example.net initiated"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "daniel.charity@example.net occurred",
+          "replace": "dcharity@example.net occurred"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "daniel.charity@example.net confirms",
+          "replace": "dcharity@example.net confirms"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "daniel.charity@example.net shows an arrangement for an Education service, which was confirmed 7 minutes and 31 seconds prior to noon on March 25th, 2018. This",
+          "replace": "dcharity@example.net shows an arrangement for an Education service, which was confirmed 7 minutes and 31 seconds prior to noon on March 25th, 2018. This"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "daniel.charity@example.net’s",
+          "replace": "dcharity@example.net’s"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "2018 A record for the account daniel.charity@example.net",
+          "replace": "2018 A record for the account dcharity@example.net"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 5,
+            "column": "party_email",
+            "read_mutated": "dcharity@example.net",
+            "read_original": "daniel.charity@example.net",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m016",
+      "targets": [
+        "t020",
+        "t021"
+      ],
+      "summary": "Party 9: email evie97@example.org -> evie.lockman@example.org; payment Cash -> Direct Debit",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 8,
+          "primary_key": {
+            "party_id": 9
+          },
+          "column": "party_email",
+          "old": "evie97@example.org",
+          "new": "evie.lockman@example.org"
+        },
+        {
+          "table": "Parties",
+          "row": 8,
+          "primary_key": {
+            "party_id": 9
+          },
+          "column": "payment_method_code",
+          "old": "Cash",
+          "new": "Direct Debit"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": " , evie97@example.org , and the generalized",
+          "replace": " and the generalized"
+        },
+        {
+          "file": "Parties.md",
+          "find": "The account registered to evie97@example.org, whose most recent transaction was settled via Cash,",
+          "replace": "The account registered to evie.lockman@example.org, whose most recent transaction was settled via Direct Debit,"
+        },
+        {
+          "file": "Parties.md",
+          "find": "evie97@example.org is",
+          "replace": "evie.lockman@example.org is"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "evie97@example.org,",
+          "replace": "evie.lockman@example.org,"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "evie97@example.org was",
+          "replace": "evie.lockman@example.org was"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "evie97@example.org’s",
+          "replace": "evie.lockman@example.org’s"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "evie97@example.org initiated",
+          "replace": "evie.lockman@example.org initiated"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "evie97@example.org on",
+          "replace": "evie.lockman@example.org on"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "evie97@example.org's",
+          "replace": "evie.lockman@example.org's"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "evie97@example.org successfully",
+          "replace": "evie.lockman@example.org successfully"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "evie97@example.org.",
+          "replace": "evie.lockman@example.org."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 8,
+            "column": "party_email",
+            "read_mutated": "evie.lockman@example.org",
+            "read_original": "evie97@example.org",
+            "verdict": "confirmed"
+          },
+          {
+            "table": "Parties",
+            "row": 8,
+            "column": "payment_method_code",
+            "read_mutated": "Direct Debit",
+            "read_original": "Cash",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m017",
+      "targets": [
+        "t022"
+      ],
+      "summary": "Party 10 email hilll.elyssa@example.net -> ehilll@example.net, in all documents",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 9,
+          "primary_key": {
+            "party_id": 10
+          },
+          "column": "party_email",
+          "old": "hilll.elyssa@example.net",
+          "new": "ehilll@example.net"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "of hilll.elyssa@example.net",
+          "replace": "of ehilll@example.net"
+        },
+        {
+          "file": "Parties.md",
+          "find": "for hilll.elyssa@example.net",
+          "replace": "for ehilll@example.net"
+        },
+        {
+          "file": "Parties.md",
+          "find": "hilll.elyssa@example.net)",
+          "replace": "ehilll@example.net)"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "hilll.elyssa@example.net became",
+          "replace": "ehilll@example.net became"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "hilll.elyssa@example.net)",
+          "replace": "ehilll@example.net)"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "hilll.elyssa@example.net represents",
+          "replace": "ehilll@example.net represents"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "hilll.elyssa@example.net,",
+          "replace": "ehilll@example.net,"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "hilll.elyssa@example.net indicates",
+          "replace": "ehilll@example.net indicates"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "hilll.elyssa@example.net)",
+          "replace": "ehilll@example.net)"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 9,
+            "column": "party_email",
+            "read_mutated": "ehilll@example.net",
+            "read_original": "hilll.elyssa@example.net",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m018",
+      "targets": [
+        "t023"
+      ],
+      "summary": "Party 12 email eden67@example.net -> eden.schaden@example.net, in all documents",
+      "cells": [
+        {
+          "table": "Parties",
+          "row": 11,
+          "primary_key": {
+            "party_id": 12
+          },
+          "column": "party_email",
+          "old": "eden67@example.net",
+          "new": "eden.schaden@example.net"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Parties.md",
+          "find": "eden67@example.net  reflect",
+          "replace": "eden.schaden@example.net  reflect"
+        },
+        {
+          "file": "Parties.md",
+          "find": "eden67@example.net corresponds",
+          "replace": "eden.schaden@example.net corresponds"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net. Similarly,",
+          "replace": "eden.schaden@example.net. Similarly,"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net. Despite",
+          "replace": "eden.schaden@example.net. Despite"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net and",
+          "replace": "eden.schaden@example.net and"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net is",
+          "replace": "eden.schaden@example.net is"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net lacks",
+          "replace": "eden.schaden@example.net lacks"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "eden67@example.net,",
+          "replace": "eden.schaden@example.net,"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "eden67@example.net indicates",
+          "replace": "eden.schaden@example.net indicates"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "eden67@example.net.",
+          "replace": "eden.schaden@example.net."
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "eden67@example.net at",
+          "replace": "eden.schaden@example.net at"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "eden67@example.net was",
+          "replace": "eden.schaden@example.net was"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "eden67@example.net initiated",
+          "replace": "eden.schaden@example.net initiated"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Parties",
+            "row": 11,
+            "column": "party_email",
+            "read_mutated": "eden.schaden@example.net",
+            "read_original": "eden67@example.net",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m019",
+      "targets": [
+        "t024"
+      ],
+      "summary": "Bradtke-Labour contact to 2018-03-25 10:27:18 -> 2018-03-22 09:14:51",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 0,
+          "primary_key": {
+            "individual_id": 13,
+            "organization_id": 1
+          },
+          "column": "date_contact_to",
+          "old": "2018-03-25 10:27:18",
+          "new": "2018-03-22 09:14:51"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "was recorded at 10:27:18 on March 25, 2018",
+          "replace": "was recorded at 09:14:51 on March 22, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organization_Contact_Individuals",
+            "row": 0,
+            "column": "date_contact_to",
+            "read_mutated": "2018-03-22 09:14:51",
+            "read_original": "2018-03-25 10:27:18",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m020",
+      "targets": [
+        "t025"
+      ],
+      "summary": "Dooley-Green Party contact from 2017-02-19 08:51:41 -> 2017-02-11 07:26:04",
+      "cells": [
+        {
+          "table": "Organization_Contact_Individuals",
+          "row": 12,
+          "primary_key": {
+            "individual_id": 14,
+            "organization_id": 5
+          },
+          "column": "date_contact_from",
+          "old": "2017-02-19 08:51:41",
+          "new": "2017-02-11 07:26:04"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Organization_Contact_Individuals.md",
+          "find": "on February 19, 2017, early in the day at 08:51:41",
+          "replace": "on February 11, 2017, early in the day at 07:26:04"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Organization_Contact_Individuals",
+            "row": 12,
+            "column": "date_contact_from",
+            "read_mutated": "2017-02-11 07:26:04",
+            "read_original": "2017-02-19 08:51:41",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m021",
+      "targets": [
+        "t027"
+      ],
+      "summary": "Party alanna.boehm / address 10 (023): date_address_from 2016-04-04 03:57:02 -> 2016-03-22 05:14:38",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 4,
+          "primary_key": {
+            "party_id": 5,
+            "address_id": 10
+          },
+          "column": "date_address_from",
+          "old": "2016-04-04 03:57:02",
+          "new": "2016-03-22 05:14:38"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "logged at the early hour of 03:57:02 on April 4, 2016",
+          "replace": "logged at the early hour of 05:14:38 on March 22, 2016"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Addresses",
+            "row": 4,
+            "column": "date_address_from",
+            "read_mutated": "2016-03-22 05:14:38",
+            "read_original": "2016-04-04 03:57:02",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m022",
+      "targets": [
+        "t029"
+      ],
+      "summary": "Party frida57 / address 2 (227): date_address_to 2018-03-11 00:08:16 -> 2018-03-16 07:41:29",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 6,
+          "primary_key": {
+            "party_id": 3,
+            "address_id": 2
+          },
+          "column": "date_address_to",
+          "old": "2018-03-11 00:08:16",
+          "new": "2018-03-16 07:41:29"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "was established at 00:08:16 on March 11, 2018",
+          "replace": "was established at 07:41:29 on March 16, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Addresses",
+            "row": 6,
+            "column": "date_address_to",
+            "read_mutated": "2018-03-16 07:41:29",
+            "read_original": "2018-03-11 00:08:16",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m023",
+      "targets": [
+        "t030"
+      ],
+      "summary": "Party alanna.boehm / address 4 (993): date_address_to 2018-03-04 08:34:45 -> 2018-03-09 15:22:07",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 8,
+          "primary_key": {
+            "party_id": 5,
+            "address_id": 4
+          },
+          "column": "date_address_to",
+          "old": "2018-03-04 08:34:45",
+          "new": "2018-03-09 15:22:07"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "with a date stamp of 2018-03-04 08:34:45",
+          "replace": "with a date stamp of 2018-03-09 15:22:07"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Addresses",
+            "row": 8,
+            "column": "date_address_to",
+            "read_mutated": "2018-03-09 15:22:07",
+            "read_original": "2018-03-04 08:34:45",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m024",
+      "targets": [
+        "t032"
+      ],
+      "summary": "Party alanna.boehm / address 13 (603): type Billing -> Delivery",
+      "cells": [
+        {
+          "table": "Party_Addresses",
+          "row": 14,
+          "primary_key": {
+            "party_id": 5,
+            "address_id": 13
+          },
+          "column": "address_type_code",
+          "old": "Billing",
+          "new": "Delivery"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Addresses.md",
+          "find": "Adding another layer, all financial communications have also been documented as routed",
+          "replace": "Adding another layer, all parcel shipments have also been documented as routed"
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "the exclusively designated billing address.",
+          "replace": "the exclusively designated delivery address."
+        },
+        {
+          "file": "Party_Addresses.md",
+          "find": "These multi-site financial arrangements",
+          "replace": "These multi-site arrangements"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Addresses",
+            "row": 14,
+            "column": "address_type_code",
+            "read_mutated": "Delivery",
+            "read_original": "Billing",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m025",
+      "targets": [
+        "t033"
+      ],
+      "summary": "Party_Forms noe.ziemann / Moving Form: started 2017-12-16 15:25:48 -> 2017-12-12 09:58:21",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 1,
+          "primary_key": {
+            "party_id": 15,
+            "form_id": 4
+          },
+          "column": "date_completion_started",
+          "old": "2017-12-16 15:25:48",
+          "new": "2017-12-12 09:58:21"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "on December 16, 2017, a system user named",
+          "replace": "on December 12, 2017, a system user named"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "officially recorded timestamp of 15:25:48",
+          "replace": "officially recorded timestamp of 09:58:21"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 1,
+            "column": "date_completion_started",
+            "read_mutated": "2017-12-12 09:58:21",
+            "read_original": "2017-12-16 15:25:48",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m026",
+      "targets": [
+        "t034"
+      ],
+      "summary": "Party_Forms jamir / Account Application: fully completed 2018-02-10 14:07:46 -> 2018-02-13 19:22:08",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 5,
+          "primary_key": {
+            "party_id": 11,
+            "form_id": 5
+          },
+          "column": "date_fully_completed",
+          "old": "2018-02-10 14:07:46",
+          "new": "2018-02-13 19:22:08"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "conclusively updated on 2018-02-10 at 14:07:46",
+          "replace": "conclusively updated on 2018-02-13 at 19:22:08"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "Its final completion was officially recorded on 2018-02-10 at 14:07:46",
+          "replace": "Its final completion was officially recorded on 2018-02-13 at 19:22:08"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 5,
+            "column": "date_fully_completed",
+            "read_mutated": "2018-02-13 19:22:08",
+            "read_original": "2018-02-10 14:07:46",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m027",
+      "targets": [
+        "t035"
+      ],
+      "summary": "Party_Forms jamir / Account Application: status Not Started -> Completed",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 5,
+          "primary_key": {
+            "party_id": 11,
+            "form_id": 5
+          },
+          "column": "form_status_code",
+          "old": "Not Started",
+          "new": "Completed"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "have been viewed, with the notable exception of the 'Account Application' form, which remains unseen by the assigned user .",
+          "replace": "have been viewed, including the 'Account Application' form, which the assigned user has reviewed and fully submitted ."
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "this lack of viewing activity categorizes the form as 'Not Started'",
+          "replace": "this completed processing categorizes the form as 'Completed'"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 5,
+            "column": "form_status_code",
+            "read_mutated": "Completed",
+            "read_original": "Not Started",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m028",
+      "targets": [
+        "t036"
+      ],
+      "summary": "Party_Forms brakus / Account Application: fully completed 2018-02-09 09:49:09 -> 2018-02-14 15:03:27",
+      "cells": [
+        {
+          "table": "Party_Forms",
+          "row": 11,
+          "primary_key": {
+            "party_id": 2,
+            "form_id": 5
+          },
+          "column": "date_fully_completed",
+          "old": "2018-02-09 09:49:09",
+          "new": "2018-02-14 15:03:27"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Forms.md",
+          "find": "the final approval at 09:49:09 on February 9, 2018",
+          "replace": "the final approval at 15:03:27 on February 14, 2018"
+        },
+        {
+          "file": "Party_Forms.md",
+          "find": "Account Application finalized on February 9",
+          "replace": "Account Application finalized on February 14"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Forms",
+            "row": 11,
+            "column": "date_fully_completed",
+            "read_mutated": "2018-02-14 15:03:27",
+            "read_original": "2018-02-09 09:49:09",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m029",
+      "targets": [
+        "t037"
+      ],
+      "summary": "Booking 3 (wuckert Welfare): service 2018-03-08 10:39:29 -> 2018-03-08 08:51:05",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 2,
+          "primary_key": {
+            "booking_id": 3
+          },
+          "column": "service_datetime",
+          "old": "2018-03-08 10:39:29",
+          "new": "2018-03-08 08:51:05"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "recorded precisely 569 seconds after 10:30 AM.",
+          "replace": "recorded precisely 1265 seconds after 8:30 AM."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 2,
+            "column": "service_datetime",
+            "read_mutated": "2018-03-08 08:51:05",
+            "read_original": "2018-03-08 10:39:29",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m030",
+      "targets": [
+        "t038"
+      ],
+      "summary": "Booking 5 (brakus Welfare): service 2018-03-17 18:35:26 -> 2018-03-17 19:04:51",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 4,
+          "primary_key": {
+            "booking_id": 5
+          },
+          "column": "service_datetime",
+          "old": "2018-03-17 18:35:26",
+          "new": "2018-03-17 19:04:51"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "exactly thirty-five minutes and twenty-six seconds past 6 PM. The temporal",
+          "replace": "exactly four minutes and fifty-one seconds past 7 PM. The temporal"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "logged exactly thirty-five minutes and twenty-six seconds past 6 PM, indicating",
+          "replace": "logged exactly four minutes and fifty-one seconds past 7 PM, indicating"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 4,
+            "column": "service_datetime",
+            "read_mutated": "2018-03-17 19:04:51",
+            "read_original": "2018-03-17 18:35:26",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m031",
+      "targets": [
+        "t039"
+      ],
+      "summary": "Booking 6 (rhauck Welfare): service 2018-03-17 08:16:30 -> 2018-03-17 08:47:03",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 5,
+          "primary_key": {
+            "booking_id": 6
+          },
+          "column": "service_datetime",
+          "old": "2018-03-17 08:16:30",
+          "new": "2018-03-17 08:47:03"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "exactly thirty seconds after 8:16 AM",
+          "replace": "exactly three seconds after 8:47 AM"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 5,
+            "column": "service_datetime",
+            "read_mutated": "2018-03-17 08:47:03",
+            "read_original": "2018-03-17 08:16:30",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m032",
+      "targets": [
+        "t040"
+      ],
+      "summary": "Booking 12 (evie97 Education): booking made 2018-03-24 18:05:07 -> 2018-03-24 20:41:36",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 11,
+          "primary_key": {
+            "booking_id": 12
+          },
+          "column": "booking_made_date",
+          "old": "2018-03-24 18:05:07",
+          "new": "2018-03-24 20:41:36"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "booking at 6:05:07 PM on March 24, 2018",
+          "replace": "booking at 8:41:36 PM on March 24, 2018"
+        },
+        {
+          "file": "Party_Services.md",
+          "find": "logged precisely seven seconds after 6:05 PM on March 24th, 2018",
+          "replace": "logged precisely thirty-six seconds after 8:41 PM on March 24th, 2018"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 11,
+            "column": "booking_made_date",
+            "read_mutated": "2018-03-24 20:41:36",
+            "read_original": "2018-03-24 18:05:07",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m033",
+      "targets": [
+        "t041"
+      ],
+      "summary": "Booking 12 (evie97 Education): service 2018-03-19 14:38:29 -> 2018-03-19 11:06:52",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 11,
+          "primary_key": {
+            "booking_id": 12
+          },
+          "column": "service_datetime",
+          "old": "2018-03-19 14:38:29",
+          "new": "2018-03-19 11:06:52"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "logged precisely thirty-one seconds before 2:39 PM",
+          "replace": "logged precisely eight seconds before 11:07 AM"
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 11,
+            "column": "service_datetime",
+            "read_mutated": "2018-03-19 11:06:52",
+            "read_original": "2018-03-19 14:38:29",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m034",
+      "targets": [
+        "t042"
+      ],
+      "summary": "Booking 15 (eden67 Welfare): service 2018-03-01 04:41:58 -> 2018-03-02 05:27:14",
+      "cells": [
+        {
+          "table": "Party_Services",
+          "row": 14,
+          "primary_key": {
+            "booking_id": 15
+          },
+          "column": "service_datetime",
+          "old": "2018-03-01 04:41:58",
+          "new": "2018-03-02 05:27:14"
+        }
+      ],
+      "edits": [
+        {
+          "file": "Party_Services.md",
+          "find": "recorded fifty-eight seconds after 4:41 AM on the first day of March, 2018.",
+          "replace": "recorded fourteen seconds after 5:27 AM on the second day of March, 2018."
+        }
+      ],
+      "validation": {
+        "review": {
+          "ok": true,
+          "problems": ""
+        },
+        "blind": [
+          {
+            "table": "Party_Services",
+            "row": 14,
+            "column": "service_datetime",
+            "read_mutated": "2018-03-02 05:27:14",
+            "read_original": "2018-03-01 04:41:58",
+            "verdict": "confirmed"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": [],
+  "declined": [
+    {
+      "target": "t002",
+      "reason": "every address is in the USA and this one is in Georgia (215); another country would contradict the state and the documents' national framing"
+    },
+    {
+      "target": "t005",
+      "reason": "service 6 is one of two identical Welfare/Welfare services the documents never distinguish; its type comes only from shared statements about 'the Welfare service'"
+    },
+    {
+      "target": "t006",
+      "reason": "service 15 is indistinguishable from service 2 (both Health/Welfare); the documents only make shared statements about 'the Health service'"
+    },
+    {
+      "target": "t007",
+      "reason": "service 15 is indistinguishable from service 2 (both Health/Welfare); the type comes from the shared reclassification statement about 'the Health service'"
+    },
+    {
+      "target": "t026",
+      "reason": "the Delivery type follows from the corporate policy routing all '@example.com' mail through a single central Delivery site in 993, a general rule; no record-specific statement to rewrite"
+    },
+    {
+      "target": "t028",
+      "reason": "Jamir Hyatt's 227 Billing type is given only through 'the same billing address principle', a sentence that also carries Frida's 227 billing address; can't change one without the other"
+    },
+    {
+      "target": "t031",
+      "reason": "Noe Ziemann's 227 Billing type is stated in four places and tied to the general rule that invoices go only to billing-type addresses; too entangled to change cleanly"
+    }
+  ]
+}
